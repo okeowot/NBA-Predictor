@@ -336,12 +336,18 @@ def availability_from_box(pg: pd.DataFrame) -> pd.DataFrame:
     return played[["game_id", "team", "athlete_id"]].assign(p_play=1.0)
 
 
-def rotation_candidates(rows: pd.DataFrame, states: pd.DataFrame) -> pd.DataFrame:
+def rotation_candidates(rows: pd.DataFrame, states: pd.DataFrame, only_games: set[str] | None = None) -> pd.DataFrame:
     """Rotation players for every team-game: those who appeared for the team earlier this season within the last
-    CANDIDATE_WINDOW team games. For an upcoming game, these are the players that need an availability."""
+    CANDIDATE_WINDOW team games. For an upcoming game, these are the players that need an availability.
+    `only_games` restricts the work to those games (live prediction needs a handful, not 30,000)."""
     idx = rows[["game_id", "team", "idx", "date", "season"]].rename(columns={"game_id": "g_game", "idx": "g_idx", "date": "g_date", "season": "g_season"})
     st = states.merge(rows[["game_id", "team", "idx", "season"]].rename(columns={"idx": "j_idx", "season": "j_season"}), on=["game_id", "team"])
     st = st[st.ew_min >= ROTATION_MIN]
+    if only_games is not None:
+        idx = idx[idx.g_game.isin(only_games)]
+        first = idx.groupby("team").g_idx.min().rename("first_g")
+        st = st.merge(first, left_on="team", right_index=True)
+        st = st[st.j_idx >= st.first_g - CANDIDATE_WINDOW].drop(columns="first_g")
     c = pd.concat([st.assign(g_idx=st.j_idx + k) for k in range(1, CANDIDATE_WINDOW + 1)], ignore_index=True)
     c = c.merge(idx, on=["team", "g_idx"])
     # Same season only: last season's players who left (or retired) would otherwise look like they are missing.
@@ -361,13 +367,32 @@ def availability_report_like(pg: pd.DataFrame) -> pd.DataFrame:
     return out.assign(p_play=1.0)
 
 
-def player_features(rows: pd.DataFrame, states: pd.DataFrame, p_play: pd.DataFrame) -> pd.DataFrame:
+# How likely a player is to play given ESPN's injury status. These are judgment values, not fitted: ESPN keeps no
+# injury history, so they cannot be backtested. The frozen injury list stored with each game lets us calibrate them
+# against what actually happened after a few weeks of games.
+P_PLAY = {"Out": 0.0, "Doubtful": 0.1, "Questionable": 0.5, "Day-To-Day": 0.7, "Probable": 0.9}
+
+
+def availability_from_injuries(candidates: pd.DataFrame, injuries: list[dict], probs: dict[str, float] = P_PLAY) -> pd.DataFrame:
+    """Live availability: every rotation candidate is expected to play unless the injury report says otherwise.
+
+    `candidates` comes from rotation_candidates; `injuries` is espn.injuries(). Returns the p_play table that
+    build_features expects, with one row per candidate."""
+    status = {str(i["playerId"]).split(":")[-1]: i["status"] for i in injuries}
+    p = candidates.athlete_id.map(lambda a: probs.get(status.get(a), 1.0))
+    return pd.DataFrame({"game_id": candidates.game_id_g.to_numpy(), "team": candidates.team.to_numpy(), "athlete_id": candidates.athlete_id.to_numpy(), "p_play": p.to_numpy()})
+
+
+def player_features(rows: pd.DataFrame, states: pd.DataFrame, p_play, only_games: set[str] | None = None) -> pd.DataFrame:
     """Rotation strength available versus missing for each team in each game.
 
     Candidates are players who appeared for the team in its last CANDIDATE_WINDOW games (so long-term injuries drop
     out and the team's own ratings absorb them). `p_play` says how likely each candidate is to play in the game; a
     candidate with no row counts as not playing, so for upcoming games list every candidate explicitly."""
-    c = rotation_candidates(rows, states).rename(columns={"game_id_g": "g_game"})
+    c = rotation_candidates(rows, states, only_games)
+    if callable(p_play):  # live prediction: availability comes from the injury report, which needs the candidates first
+        p_play = p_play(c)
+    c = c.rename(columns={"game_id_g": "g_game"})
     c = c.merge(p_play.rename(columns={"game_id": "g_game"}), on=["g_game", "team", "athlete_id"], how="left")
     c["p_play"] = c.p_play.fillna(0.0)
     c["avail_val"] = c.val * c.p_play
@@ -408,6 +433,7 @@ def build_features(
     p_play: pd.DataFrame | None = None,
     groups: tuple[str, ...] = GROUPS,
     first_season: int = 2003,
+    only_games: set[str] | None = None,
 ) -> pd.DataFrame:
     """One row per game with every feature computed from information available before tip-off.
 
@@ -446,7 +472,7 @@ def build_features(
     if "players" in groups:
         if p_play is None:
             p_play = availability_from_box(player_games)
-        pf = player_features(rows, player_states(player_games), p_play)
+        pf = player_features(rows, player_states(player_games), p_play, only_games)
         attach(pf)
         diffs = {f"{c}_diff": f[f"home_{c}"] - f[f"away_{c}"] for c in ("full_val", "avail_val", "missing_val", "top3_avail_val", "top3_missing_val", "missing_min")}
         f = pd.concat([f, pd.DataFrame(diffs)], axis=1)

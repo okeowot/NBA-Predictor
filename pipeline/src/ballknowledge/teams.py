@@ -21,3 +21,10 @@ def normalize_team(code: str) -> str:
 def is_nba_team(code: str) -> bool:
     """True for the 30 NBA franchises. The raw data also holds All-Star, exhibition and international sides."""
     return normalize_team(code) in NBA_TEAMS
+
+
+EAST: frozenset[str] = frozenset("ATL BOS BKN CHA CHI CLE DET IND MIA MIL NY ORL PHI TOR WSH".split())
+
+
+def conference(code: str) -> str:
+    return "East" if normalize_team(code) in EAST else "West"

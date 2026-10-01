@@ -36,12 +36,45 @@ export interface Game {
   prediction: Prediction | null;
   book: BookSnapshot | null;
   result: GameResult | null;
+  injuries?: { team: string; player: string; status: string }[];
 }
 
 export interface GamesDoc {
   season: number;
   date: string;
   generatedAt: string;
-  sample?: boolean; // true only for placeholder data that is not a real prediction
   games: Game[];
+}
+
+export interface GradeCounts {
+  hit: number;
+  miss: number;
+  push: number;
+}
+
+export interface RecordDoc {
+  updatedAt: string;
+  season: number;
+  backfilledGames: number;
+  overall: { winner: GradeCounts; spread: GradeCounts; total: GradeCounts };
+  byMonth: Record<string, { winner: GradeCounts; spread: GradeCounts; total: GradeCounts }>;
+  postseason: { winner: GradeCounts; spread: GradeCounts; total: GradeCounts };
+}
+
+export interface ModelDoc {
+  champion: string;
+  trainedOnGames: number;
+  featureCount: number;
+  backtest: {
+    seasons: string;
+    games: number;
+    logLoss: number;
+    winnerAccuracy: number;
+    bookLogLoss?: number;
+    bookWinnerAccuracy?: number;
+    atsWinRate?: number;
+    ouWinRate?: number;
+    calibration: { bin: string; predicted: number; actual: number; n: number }[];
+  };
+  drift: { psiMax: number | null; flagged: string[] };
 }

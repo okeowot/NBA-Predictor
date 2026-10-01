@@ -80,10 +80,18 @@ The market-independent model is about 0.011 log loss behind the book on the same
 **Drift:** the newest 300 regular-season games versus the same stretch of the previous five seasons flags league-style features (3-point attempt rate, rebounding, turnovers, team ratings). That is real change in how the league plays, and it supports the weekly retrain.
 
 ## Phase 4: Daily pipeline and grading (2 days)
-- [ ] `predict`, `lock`, `grade`, `publish` run daily. Predictions freeze before tip-off after the latest injury report, and are never rewritten.
-- [ ] Flagged backfill for games played before launch.
-- [ ] GitHub Actions: `refresh.yml` several times a day in season, `retrain.yml` weekly, `ci.yml`. Workflows commit as `okeowot` (Vercel blocks unrecognized authors).
-- **Gate:** a dry run over a past week reproduces the grades; a rerun leaves frozen picks unchanged.
+- [x] `python -m ballknowledge.daily run`: refresh data, fetch ESPN's slate for yesterday, today and tomorrow, predict games that have not tipped off with live availability from the injury report, lock games that have, grade finals, publish `games/{date}.json`, `record.json`, `standings.json`, `model.json`, `meta.json` and the daily injury snapshot. Preseason games are skipped.
+- [x] Predictions refresh on every run until tip-off, then freeze and are never rewritten. A game with no prediction at tip-off stays ungraded. Postponed games that vanish from ESPN are dropped; finished games are always kept.
+- [x] Each game stores the injury statuses behind its prediction (`injuries`), so the status-to-probability guesses can be calibrated after a few weeks of results.
+- [x] Live availability: `rotation_candidates()` lists the rotation players for each upcoming game; `availability_from_injuries()` maps ESPN's statuses to play probabilities (Out 0, Doubtful 0.1, Questionable 0.5, Day-To-Day 0.7, Probable 0.9; judgment values, not fitted).
+- [x] Source lag fix: the hoopR data lands about 8am Eastern, so games finished in the last 7 days that it does not have yet are filled from ESPN's game summary (`espn_box.py`). The parser was checked against hoopR on a real game: every team and player stat matches.
+- [x] `python -m ballknowledge.daily backfill --from --to`: flagged out-of-sample replay (model trained only on earlier seasons, availability as an injury report could know it). It never replaces a live prediction.
+- [x] Workflows: `refresh.yml` (nine runs a day: a morning sweep, matinee runs, and one run shortly before each wave of tip-offs, plus an overnight grading sweep), `retrain.yml` (Mondays, promotes unless worse than best-ever by more than 0.0015), and `ci.yml`. They commit as `okeowot`. They only run once the repo has a `main` branch.
+- **Gate (met):** a dry run over 2026-01-12 to 2026-01-18 reproduces the grades against an independent calculation from the history, `record.json` matches, and a rerun leaves picks unchanged and keeps a planted live prediction. 76 tests pass.
+
+**Bug found and fixed on the way:** hoopR stores player ids as floats ("3934719.0") while ESPN's injury report uses "3934719", so injured players would never have matched and every player would have looked healthy. Ids are now plain digit strings, with a test.
+
+**Known limitation, early-season totals:** in the first two weeks of a season the model projects totals about 2.8 points low on average (5.8 points below the book in 2026's opening weeks), because league scoring has risen from about 205 to 231 per game and the carried-over team ratings lag. A league-scoring feature did not fix it (bias got slightly worse), so it was dropped. Expect lopsided "under" leans on opening-week totals until a better fix; the over/under pick is about 50% either way.
 
 ## Phase 5: Player props (2-3 days)
 - [ ] Minutes projection first, then points, rebounds, assists, threes made. PRA is the sum of the three projections, not modeled separately.

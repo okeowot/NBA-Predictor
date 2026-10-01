@@ -9,8 +9,8 @@ requires-python = ">=3.11"
 dependencies = [
   "pandas",
   "pyarrow",
-  "scikit-learn",
-  "lightgbm",
+  "scikit-learn>=1.9,<2",
+  "lightgbm>=4.7,<5",
   "joblib",
   "requests",
   "pytest",

@@ -1,6 +1,6 @@
 # Data contract (pipeline → web)
 
-The pipeline (`python -m ballknowledge.daily`, added in phase 4) writes these JSON files; the web app only reads them.
+The pipeline (`python -m ballknowledge.daily run`) writes these JSON files; the web app only reads them.
 Change a shape here first, then in `web/lib/types.ts` and the pipeline validator.
 
 Probabilities are 0–1 floats. Times are ISO 8601 UTC (`2026-10-22T23:30Z`). Team codes are the ESPN abbreviations
@@ -44,8 +44,8 @@ There are no ties and no weeks. Games are grouped by **date**, the US Eastern ca
       //   "score": { "away": 108, "home": 111 },
       //   "grades": { "winner": "hit", "spread": "miss", "total": "push" }   // hit | miss | push; a grade is null
       // }                                //   if that pick didn't exist; `grades` is null if there was no prediction
-      "injuries": [                       // availability snapshot used by the prediction (see injuries/)
-        { "team": "BOS", "player": "Jayson Tatum", "status": "Out" }
+      "injuries": [                       // rotation players on the injury report when the prediction was frozen
+        { "team": "BOS", "player": "Jayson Tatum", "status": "Out" }   // Out | Doubtful | Questionable | Day-To-Day
       ]
     }
   ]

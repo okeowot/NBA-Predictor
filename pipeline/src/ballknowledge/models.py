@@ -73,7 +73,7 @@ class Ensemble:
         return self
 
     def predict(self, df: pd.DataFrame) -> pd.DataFrame:
-        X = df[self.features]
+        X = df[self.features].astype(float)  # all-empty columns (early season, no player history yet) arrive as object dtype
         p, m, t = self.win_lin.predict_proba(X)[:, 1], self.margin_lin.predict(X), self.total_lin.predict(X)
         if self.use_gbm:
             p, m, t = (p + self.win_gbm.predict_proba(X)[:, 1]) / 2, (m + self.margin_gbm.predict(X)) / 2, (t + self.total_gbm.predict(X)) / 2

@@ -1,0 +1,471 @@
+"""Daily pipeline: refresh data -> predict -> freeze -> grade -> publish JSON for the web app.
+
+    python -m ballknowledge.daily run                       # refresh data, predict open games, grade finals, publish
+    python -m ballknowledge.daily backfill --from 2026-01-12 --to 2026-01-18   # flagged out-of-sample replay
+    python -m ballknowledge.daily model                     # rewrite web/data/model.json from the champion
+
+Rules that keep the public record honest:
+  * A prediction can be refreshed until tip-off, then it is locked and never rewritten.
+  * A game with no prediction at tip-off stays ungraded; we never predict late.
+  * Backfilled predictions come from a model trained only on earlier seasons and are flagged. They never replace a
+    live prediction.
+  * Preseason games are not predicted or published.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import math
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+import numpy as np
+import pandas as pd
+
+from . import backtest, data, espn, features, models
+from .teams import conference
+
+WEB_DATA = Path(__file__).resolve().parents[3] / "web" / "data"
+KINDS = ("winner", "spread", "total")
+EASTERN = ZoneInfo("America/New_York")
+SEASON_TYPE_CODE = {"preseason": 1, "regular": 2, "playoffs": 3, "playin": 5}
+SEASON_TYPE_NAME = {v: k for k, v in SEASON_TYPE_CODE.items()}
+PATCH_LOOKBACK_DAYS = 7  # finished games this far back are checked for missing box scores
+
+
+# ---------------------------------------------------------------------------------------------------- helpers
+
+
+def utcnow() -> pd.Timestamp:
+    return pd.Timestamp.now(tz="UTC")
+
+
+def iso(ts: pd.Timestamp) -> str:
+    return ts.tz_convert("UTC").strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def eastern_date(ts) -> str:
+    """The US Eastern calendar date, which is how games are grouped and identified."""
+    return pd.Timestamp(ts).tz_convert(EASTERN).strftime("%Y-%m-%d")
+
+
+def _num(x, nd: int = 4):
+    if x is None:
+        return None
+    x = float(x)
+    return None if math.isnan(x) else round(x, nd)
+
+
+def game_id_for(tipoff: str, away: str, home: str) -> str:
+    return f"{eastern_date(tipoff)}_{away}_{home}"
+
+
+# ---------------------------------------------------------------------------------------------------- picks
+
+
+def make_prediction(home: str, away: str, home_win_prob: float, pred_margin: float, pred_total: float,
+                    book: dict | None, version: str, frozen_at: str) -> dict:
+    """Turn model output and the book's line into the frozen prediction object.
+
+    `book["spreadHome"]` is the home team's quoted line (-4.5 means home favored); the spread pick's `line` is the line
+    for the picked team."""
+    ph, pa = models.project_score(pred_margin, pred_total)
+    pred = {
+        "modelVersion": version,
+        "frozenAt": frozen_at,
+        "homeWinProb": _num(home_win_prob),
+        "projectedScore": {"away": _num(pa, 1), "home": _num(ph, 1)},
+        "spread": None,
+        "total": None,
+    }
+    if book and book.get("spreadHome") is not None:
+        line_home = float(book["spreadHome"])
+        p_home = float(models.spread_cover_prob(pred_margin, line_home))
+        if p_home >= 0.5:
+            pred["spread"] = {"pick": home, "line": line_home, "prob": _num(p_home)}
+        else:
+            pred["spread"] = {"pick": away, "line": -line_home, "prob": _num(1 - p_home)}
+    if book and book.get("total") is not None:
+        line = float(book["total"])
+        p_over = float(models.total_over_prob(pred_total, line))
+        pred["total"] = {"pick": "over" if p_over >= 0.5 else "under", "line": line, "prob": _num(max(p_over, 1 - p_over))}
+    return pred
+
+
+def grade(pred: dict | None, home: str, away: str, home_score: int, away_score: int) -> dict | None:
+    """hit / miss / push for each pick, against the line frozen in the prediction."""
+    if not pred:
+        return None
+    out = {"winner": None, "spread": None, "total": None}
+    if home_score == away_score:  # cannot happen in the NBA, but never crash a publish over it
+        out["winner"] = "push"
+    else:
+        picked_home = pred["homeWinProb"] >= 0.5
+        out["winner"] = "hit" if picked_home == (home_score > away_score) else "miss"
+    sp = pred.get("spread")
+    if sp:
+        mine, theirs = (home_score, away_score) if sp["pick"] == home else (away_score, home_score)
+        d = mine - theirs + sp["line"]
+        out["spread"] = "push" if d == 0 else "hit" if d > 0 else "miss"
+    tot = pred.get("total")
+    if tot:
+        t = home_score + away_score
+        if t == tot["line"]:
+            out["total"] = "push"
+        else:
+            out["total"] = "hit" if (t > tot["line"]) == (tot["pick"] == "over") else "miss"
+    return out
+
+
+def book_snapshot(g: dict) -> dict | None:
+    b = g.get("book")
+    if not b or (b.get("homeWinProb") is None and b.get("spreadHome") is None and b.get("total") is None):
+        return None
+    return {"homeWinProb": _num(b.get("homeWinProb")), "spreadHome": b.get("spreadHome"), "total": b.get("total")}
+
+
+# ---------------------------------------------------------------------------------------------------- game merge and lock
+
+
+def merge_game(old: dict | None, g: dict, pred_out: dict | None, now: pd.Timestamp, version: str, backfill: bool = False,
+               injuries: list[dict] | None = None) -> dict:
+    """Build the stored game object from the ESPN slate entry `g`. `pred_out` is the model's output for this game."""
+    tipoff = pd.Timestamp(g["tipoff"])
+    open_for_prediction = g["status"] == "scheduled" and now < tipoff
+    prediction = (old or {}).get("prediction")
+    book = (old or {}).get("book")
+    inj = (old or {}).get("injuries", [])
+
+    if open_for_prediction:
+        live = book_snapshot(g)
+        if live:
+            book = {**live, "asOf": iso(now)}
+        if pred_out is not None:
+            prediction = make_prediction(g["home"], g["away"], pred_out["home_win_prob"], pred_out["pred_margin"], pred_out["pred_total"], book, version, iso(now))
+            inj = injuries or []
+    elif backfill and pred_out is not None and (prediction is None or prediction.get("backfill")):
+        b = book_snapshot(g)
+        book = {**b, "asOf": iso(tipoff)} if b else None
+        prediction = make_prediction(g["home"], g["away"], pred_out["home_win_prob"], pred_out["pred_margin"], pred_out["pred_total"], b, version, iso(tipoff - pd.Timedelta(minutes=1)))
+        prediction["backfill"] = True
+        inj = []
+    # else: locked (tip-off has passed) or nothing to predict with: keep whatever was frozen
+
+    result = (old or {}).get("result")
+    if g["status"] == "final" and g.get("score"):
+        s = g["score"]
+        result = {"score": {"away": s["away"], "home": s["home"]}, "grades": grade(prediction, g["home"], g["away"], s["home"], s["away"])}
+    return {
+        "id": g["id"], "tipoff": g["tipoff"], "seasonType": g["seasonType"], "away": g["away"], "home": g["home"],
+        "status": g["status"], "prediction": prediction, "book": book, "result": result, "injuries": inj,
+    }
+
+
+def validate_games_doc(doc: dict) -> None:
+    """Cheap structural check of web/data/SCHEMA.md; raises AssertionError on a bad file."""
+    assert {"season", "date", "generatedAt", "games"} <= set(doc)
+    ids = [g["id"] for g in doc["games"]]
+    assert len(ids) == len(set(ids)), "duplicate game ids"
+    for g in doc["games"]:
+        assert {"id", "tipoff", "seasonType", "away", "home", "status", "prediction", "book", "result"} <= set(g)
+        assert g["id"].startswith(doc["date"]), "game id date does not match the file"
+        assert g["status"] in ("scheduled", "live", "final")
+        assert g["seasonType"] in ("regular", "playin", "playoffs")
+        p = g["prediction"]
+        if p:
+            assert 0 <= p["homeWinProb"] <= 1
+            assert {"away", "home"} <= set(p["projectedScore"])
+            for k in ("spread", "total"):
+                if p[k]:
+                    assert 0.5 <= p[k]["prob"] <= 1 and "line" in p[k] and "pick" in p[k]
+        if g["result"]:
+            assert {"score", "grades"} <= set(g["result"])
+            assert g["status"] == "final"
+
+
+# ---------------------------------------------------------------------------------------------------- aggregates
+
+
+def build_record(season: int, games_dir: Path) -> dict:
+    """Season record from every graded prediction. Regular season by month; play-in and playoffs in their own block."""
+    empty = lambda: {k: {"hit": 0, "miss": 0, "push": 0} for k in KINDS}
+    overall, post, by_month, backfilled = empty(), empty(), {}, 0
+    for f in sorted(games_dir.glob("*.json")):
+        doc = json.loads(f.read_text())
+        if doc["season"] != season:
+            continue
+        for g in doc["games"]:
+            grades = (g.get("result") or {}).get("grades")
+            if not grades:
+                continue
+            backfilled += bool((g["prediction"] or {}).get("backfill"))
+            regular = g["seasonType"] == "regular"
+            month = by_month.setdefault(g["id"][:7], empty()) if regular else None
+            for k in KINDS:
+                if grades.get(k):
+                    (overall if regular else post)[k][grades[k]] += 1
+                    if month is not None:
+                        month[k][grades[k]] += 1
+    return {"updatedAt": iso(utcnow()), "season": season, "backfilledGames": backfilled, "overall": overall, "byMonth": by_month, "postseason": post}
+
+
+def build_standings(games: pd.DataFrame, season: int) -> dict:
+    d = games[(games.season == season) & (games.season_type == 2) & games.home_pts.notna()]
+    rows: dict[str, dict] = {}
+    for r in d.itertuples():
+        for team, pf, pa in ((r.home, r.home_pts, r.away_pts), (r.away, r.away_pts, r.home_pts)):
+            t = rows.setdefault(team, {"team": team, "conference": conference(team), "w": 0, "l": 0, "pf": 0, "pa": 0})
+            t["pf"] += int(pf)
+            t["pa"] += int(pa)
+            t["w" if pf > pa else "l"] += 1
+    teams = sorted(rows.values(), key=lambda t: (-t["w"] / max(t["w"] + t["l"], 1), -(t["pf"] - t["pa"])))
+    return {"season": season, "updatedAt": iso(utcnow()), "teams": teams}
+
+
+def build_model_json() -> dict | None:
+    champ = models.champion()
+    if not champ:
+        return None
+    meta = json.loads((models.MODELS_DIR / champ["version"] / "meta.json").read_text())
+    bt = meta["backtest"]
+    keep = ["seasons", "scope", "games", "logLoss", "brier", "winnerAccuracy", "bookGames", "bookWinnerAccuracy", "bookLogLoss",
+            "modelLogLossOnBookGames", "modelAccuracyOnBookGames", "atsWinRate", "ouWinRate", "breakEven", "marginRmse", "totalRmse",
+            "bookSpreadRmse", "bookTotalRmse", "calibration", "bySeason", "postseason"]
+    out_bt = {k: bt[k] for k in keep if k in bt}
+    if "postseason" in out_bt:
+        out_bt["postseason"] = {k: out_bt["postseason"][k] for k in ("games", "logLoss", "winnerAccuracy") if k in out_bt["postseason"]}
+    return {"champion": meta["version"], "trainedOnGames": meta["trainedOnGames"], "featureCount": meta["featureCount"], "backtest": out_bt, "drift": meta["drift"]}
+
+
+# ---------------------------------------------------------------------------------------------------- I/O
+
+
+def write_json(path: Path, obj) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(obj, indent=1, allow_nan=False) + "\n", encoding="utf-8")
+    tmp.replace(path)
+
+
+def read_games_doc(path: Path) -> dict:
+    return {g["id"]: g for g in json.loads(path.read_text(encoding="utf-8"))["games"]} if path.exists() else {}
+
+
+def to_slate(games: list[dict]) -> list[dict]:
+    """ESPN scoreboard games, without preseason, each with its id and Eastern date."""
+    out = []
+    for g in games:
+        if g["seasonType"] == "preseason":
+            continue
+        out.append({**g, "id": game_id_for(g["tipoff"], g["away"], g["home"]), "date": eastern_date(g["tipoff"])})
+    return out
+
+
+def write_day(date: str, season: int, slate: list[dict], preds: dict[str, dict], versions: dict[str, str], now: pd.Timestamp,
+              out_dir: Path, injuries_by_game: dict[str, list[dict]] | None = None, backfill: bool = False) -> dict | None:
+    """Merge one date's slate into web/data/games/{date}.json. Games that vanished from ESPN and never finished
+    (postponed or moved to another day) are dropped; finished games are always kept."""
+    path = out_dir / "games" / f"{date}.json"
+    old = read_games_doc(path)
+    merged = [
+        merge_game(old.get(g["id"]), g, preds.get(g["id"]), now, versions.get(g["id"], ""), backfill, (injuries_by_game or {}).get(g["id"]))
+        for g in slate
+    ]
+    seen = {g["id"] for g in slate}
+    merged += [g for gid, g in old.items() if gid not in seen and g["status"] == "final"]
+    if not merged:
+        return None
+    merged.sort(key=lambda x: (x["tipoff"], x["id"]))
+    doc = {"season": season, "date": date, "generatedAt": iso(now), "games": merged}
+    validate_games_doc(doc)
+    write_json(path, doc)
+    return doc
+
+
+# ---------------------------------------------------------------------------------------------------- live prediction
+
+
+def ensure_games(games: pd.DataFrame, slate: list[dict]) -> pd.DataFrame:
+    """Make sure every slate game is in the games table, using ESPN's tip-off and teams (the schedule file can lag)."""
+    if not slate:
+        return games
+    ids = {g["gameId"] for g in slate}
+    games = games[~games.game_id.isin(ids)]
+    rows = pd.DataFrame(
+        {
+            "game_id": [g["gameId"] for g in slate],
+            "id": [g["id"] for g in slate],
+            "season": [g["season"] for g in slate],
+            "season_type": [SEASON_TYPE_CODE[g["seasonType"]] for g in slate],
+            "tipoff": [pd.Timestamp(g["tipoff"]) for g in slate],
+            "date": [g["date"] for g in slate],
+            "home": [g["home"] for g in slate],
+            "away": [g["away"] for g in slate],
+            "neutral_site": False,
+        }
+    )
+    return pd.concat([games, rows], ignore_index=True).sort_values(["tipoff", "game_id"]).reset_index(drop=True)
+
+
+def predict_open_games(open_games: list[dict], injuries: list[dict], model: models.Ensemble) -> tuple[dict[str, dict], dict[str, list[dict]]]:
+    """Model output for games that have not tipped off, with availability taken from the current injury report.
+
+    Returns ({game id: prediction dict}, {game id: injured rotation players})."""
+    if not open_games:
+        return {}, {}
+    games = ensure_games(features.read_games_with_upcoming(), open_games)
+    ids = {g["gameId"] for g in open_games}
+    captured: dict[str, pd.DataFrame] = {}
+
+    def live_p_play(cands: pd.DataFrame) -> pd.DataFrame:
+        captured["cands"] = cands
+        return features.availability_from_injuries(cands, injuries)
+
+    feats = features.build_features(games, data.read_processed("team_games"), data.read_processed("player_games"), p_play=live_p_play, only_games=ids)
+    feats = feats[feats.game_id.isin(ids)].set_index("game_id")
+    out = model.predict(feats)
+    preds = {gid: out.loc[gid].to_dict() for gid in out.index}
+
+    status = {str(i["playerId"]).split(":")[-1]: i for i in injuries}
+    flagged: dict[str, list[dict]] = {}
+    cands = captured.get("cands")
+    if cands is not None:
+        c = cands[cands.game_id_g.isin(ids)].sort_values("val", ascending=False)
+        for r in c.itertuples():
+            i = status.get(r.athlete_id)
+            if i and i["status"] != "Probable":
+                flagged.setdefault(r.game_id_g, []).append({"team": r.team, "player": i["player"], "status": i["status"]})
+    return preds, flagged
+
+
+# ---------------------------------------------------------------------------------------------------- run
+
+
+def refresh_aggregates(season: int, out_dir: Path, games: pd.DataFrame | None = None) -> None:
+    write_json(out_dir / "record.json", build_record(season, out_dir / "games"))
+    if games is not None:
+        write_json(out_dir / "standings.json", build_standings(games, season))
+    mj = build_model_json()
+    if mj:
+        write_json(out_dir / "model.json", mj)
+    write_json(out_dir / "meta.json", {"updatedAt": iso(utcnow()), "season": season, "champion": (models.champion() or {}).get("version")})
+
+
+def run(now: pd.Timestamp | None = None, out_dir: Path = WEB_DATA, refresh: bool = True, model: models.Ensemble | None = None) -> dict:
+    now = now or utcnow()
+    today = pd.Timestamp(eastern_date(now))
+    window = [(today + pd.Timedelta(days=d)).strftime("%Y-%m-%d") for d in (-1, 0, 1)]
+    if refresh:
+        data.refresh()
+
+    # Games finished in the last week that the daily source files do not carry yet come from ESPN directly.
+    lookback = [(today - pd.Timedelta(days=d)).strftime("%Y-%m-%d") for d in range(PATCH_LOOKBACK_DAYS + 1)]
+    slates = {d: to_slate(espn.scoreboard(d)) for d in dict.fromkeys(lookback + window)}
+    finals = [g["gameId"] for s in slates.values() for g in s if g["status"] == "final"]
+    patched = data.patch_games(finals)
+    data.build_processed()
+
+    injuries = espn.injuries()
+    espn.save_injury_snapshot(injuries, now=now.to_pydatetime(), out_dir=out_dir / "injuries")
+
+    # Everything in the window, grouped by the game's own Eastern date (ESPN's day can differ for late tip-offs).
+    by_date: dict[str, list[dict]] = {}
+    for s in (slates[d] for d in window):
+        for g in s:
+            by_date.setdefault(g["date"], []).append(g)
+    slate_all = {g["gameId"]: g for s in by_date.values() for g in s}
+    open_games = [g for g in slate_all.values() if g["status"] == "scheduled" and now < pd.Timestamp(g["tipoff"])]
+
+    champ = models.champion()
+    preds, flagged = {}, {}
+    if open_games:
+        model = model or models.load_model()
+        preds, flagged = predict_open_games(open_games, injuries, model)
+    versions = {gid: (champ or {}).get("version", "") for gid in preds}
+    inj_by_id = {slate_all[gid]["id"]: v for gid, v in flagged.items()}
+    pred_by_id = {slate_all[gid]["id"]: p for gid, p in preds.items()}
+    ver_by_id = {slate_all[gid]["id"]: v for gid, v in versions.items()}
+
+    written = 0
+    season = max((g["season"] for g in slate_all.values()), default=0)
+    for date, slate in sorted(by_date.items()):
+        doc = write_day(date, slate[0]["season"], slate, pred_by_id, ver_by_id, now, out_dir, inj_by_id)
+        written += bool(doc)
+
+    games = data.read_processed("games")
+    season = season or int(games.season.max())
+    if not (games.season == season).any():  # offseason or preseason: the standings still describe the last real season
+        season_for_table = int(games.season.max())
+    else:
+        season_for_table = season
+    refresh_aggregates(season_for_table, out_dir, games)
+    return {"dates": written, "predicted": len(preds), "patched": patched, "open": len(open_games), "season": season}
+
+
+def backfill(start: str, end: str, out_dir: Path = WEB_DATA, model_for=None, now: pd.Timestamp | None = None) -> dict:
+    """Flagged, out-of-sample replay of finished games from the processed history. For each season the model is
+    trained only on earlier seasons, and availability is what an injury report could have known."""
+    now = now or utcnow()
+    df = backtest.load_frame(False, "report")
+    done = df[df.home_pts.notna()]
+    window = done[(done.date >= start) & (done.date <= end) & done.season_type.isin([2, 3, 5])]
+    if window.empty:
+        raise RuntimeError(f"no finished games between {start} and {end}")
+    champ = models.champion()
+    meta = json.loads((models.MODELS_DIR / champ["version"] / "meta.json").read_text())
+    cache: dict[int, models.Ensemble] = {}
+    counts = {"days": 0, "games": 0}
+    for season, sdf in window.groupby("season"):
+        if model_for is not None:
+            cache[season] = model_for(season)
+        else:
+            cache[season] = models.Ensemble(meta["features"], {k: v for k, v in meta["params"].items()}).fit(done[done.season < season])
+        out = cache[season].predict(sdf)
+        for date, day in sdf.groupby("date"):
+            slate, preds, versions = [], {}, {}
+            for r in day.itertuples():
+                gid = r.id
+                book = None
+                if pd.notna(r.book_spread_home) or pd.notna(r.book_total):
+                    book = {"homeWinProb": None, "spreadHome": None if pd.isna(r.book_spread_home) else float(r.book_spread_home),
+                            "total": None if pd.isna(r.book_total) else float(r.book_total)}
+                slate.append({
+                    "gameId": r.game_id, "id": gid, "date": date, "season": int(season), "tipoff": iso(pd.Timestamp(r.tipoff)),
+                    "seasonType": SEASON_TYPE_NAME[int(r.season_type)], "home": r.home, "away": r.away, "status": "final",
+                    "score": {"home": int(r.home_pts), "away": int(r.away_pts)}, "book": book,
+                })
+                preds[gid] = out.loc[r.Index].to_dict()
+                versions[gid] = f"backfill_{int(season)}"
+            write_day(date, int(season), slate, preds, versions, now, out_dir, backfill=True)
+            counts["days"] += 1
+            counts["games"] += len(slate)
+    refresh_aggregates(int(window.season.max()), out_dir, data.read_processed("games"))
+    return counts
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    r = sub.add_parser("run", help="refresh, predict open games, grade finals, publish")
+    r.add_argument("--no-refresh", action="store_true", help="reuse the cached raw data (faster, may be a day stale)")
+    sub.add_parser("model", help="rewrite web/data/model.json from the champion's metadata")
+    b = sub.add_parser("backfill", help="flagged out-of-sample replay of finished games")
+    b.add_argument("--from", dest="start", required=True)
+    b.add_argument("--to", dest="end", required=True)
+    a = ap.parse_args()
+
+    if a.cmd == "run":
+        print(run(refresh=not a.no_refresh))
+    elif a.cmd == "model":
+        mj = build_model_json()
+        if mj is None:
+            raise SystemExit("no champion model registered")
+        write_json(WEB_DATA / "model.json", mj)
+        print(f"wrote model.json for {mj['champion']}")
+    else:
+        print(backfill(a.start, a.end))
+
+
+if __name__ == "__main__":
+    main()

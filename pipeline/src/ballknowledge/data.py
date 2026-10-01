@@ -100,21 +100,74 @@ def refresh(first: int = FIRST_SEASON, last: int | None = None, force: bool = Fa
 # ---------------------------------------------------------------------------------------------------- loading
 
 
+def _patch_path(kind: str) -> Path:
+    return RAW_DIR / f"patch_{kind}.parquet"
+
+
 def _read_all(kind: str, cols: list[str]) -> pd.DataFrame:
     files = sorted(RAW_DIR.glob(f"{kind}_*.parquet"))
     if not files:
         raise DataError(f"no {kind} files in {RAW_DIR}; run `python -m ballknowledge.data refresh`")
     frames = []
     for f in files:
-        df = pd.read_parquet(f)
-        for c in cols:
-            if c not in df.columns:
-                if c == "reason":  # ESPN only started publishing DNP reasons around 2015
-                    df[c] = pd.NA
-                else:
-                    raise DataError(f"{f.name} is missing column {c!r}")
-        frames.append(df[cols])
+        frames.append(_normalize_columns(pd.read_parquet(f), cols, f.name))
+    patch = _patch_path(kind)
+    if patch.exists():
+        # Patched games (fetched from ESPN) count only until the source files carry them.
+        have = set().union(*[set(x.game_id.astype(str)) for x in frames])
+        extra = pd.read_parquet(patch)
+        extra = extra[~extra.game_id.astype(str).isin(have)]
+        if len(extra):
+            frames.append(_normalize_columns(extra, cols, patch.name))
     return pd.concat(frames, ignore_index=True)
+
+
+def _normalize_columns(df: pd.DataFrame, cols: list[str], name: str) -> pd.DataFrame:
+    for c in cols:
+        if c not in df.columns:
+            if c == "reason":  # ESPN only started publishing DNP reasons around 2015
+                df[c] = pd.NA
+            else:
+                raise DataError(f"{name} is missing column {c!r}")
+    return df[cols]
+
+
+def known_game_ids() -> set[str]:
+    """Games that already have a team box score (from the source files or an earlier patch)."""
+    ids: set[str] = set()
+    for f in RAW_DIR.glob("team_box_*.parquet"):
+        ids |= set(pd.read_parquet(f, columns=["game_id"]).game_id.astype(str))
+    patch = _patch_path("team_box")
+    if patch.exists():
+        ids |= set(pd.read_parquet(patch, columns=["game_id"]).game_id.astype(str))
+    return ids
+
+
+def patch_games(game_ids: list[str], fetch=None) -> list[str]:
+    """Fetch ESPN box scores for finished games the source files do not have yet and keep them in a local patch.
+
+    The source repo refreshes once a day, so without this a game that ended last night would be missing from every
+    rolling rating. Returns the ids that were added."""
+    if fetch is None:
+        from .espn_box import box_score as fetch
+
+    known = known_game_ids()
+    missing = [g for g in dict.fromkeys(game_ids) if g not in known]
+    team_rows: list[dict] = []
+    player_rows: list[dict] = []
+    for gid in missing:
+        t, p = fetch(gid)
+        team_rows += t
+        player_rows += p
+    if missing:
+        for kind, rows, key in (("team_box", team_rows, ["game_id", "team_abbreviation"]), ("player_box", player_rows, ["game_id", "athlete_id"])):
+            new = pd.DataFrame(rows)
+            path = _patch_path(kind)
+            if path.exists():
+                new = pd.concat([pd.read_parquet(path), new], ignore_index=True)
+            path.parent.mkdir(parents=True, exist_ok=True)
+            new.drop_duplicates(key, keep="last").to_parquet(path, index=False)
+    return missing
 
 
 def _eastern_date(utc: pd.Series) -> pd.Series:
@@ -176,13 +229,19 @@ def build_games(team_games: pd.DataFrame, schedule: pd.DataFrame | None = None, 
     return g.sort_values(["tipoff", "game_id"]).reset_index(drop=True)
 
 
+def athlete_ids(col: pd.Series) -> pd.Series:
+    """ESPN athlete ids as plain digit strings. The source files store them as floats ("3934719.0"), which would never
+    match the ids in ESPN's injury report ("3934719")."""
+    return pd.to_numeric(col, errors="coerce").astype("Int64").astype(str)
+
+
 def load_player_games() -> pd.DataFrame:
     """One row per player per game, including players listed as did-not-play (with ESPN's reason where it exists)."""
     df = _read_all("player_box", PLAYER_BOX_COLS)
     df = df[df.season_type.isin(KEEP_SEASON_TYPES) & df.team_abbreviation.map(is_nba_team)].copy()
     df["team"] = df.team_abbreviation.map(normalize_team)
     df["game_id"] = df.game_id.astype(str)
-    df["athlete_id"] = df.athlete_id.astype(str)
+    df["athlete_id"] = athlete_ids(df.athlete_id)
     df["tipoff"] = pd.to_datetime(df.game_date_time, utc=True)
     df["date"] = _eastern_date(df.game_date_time)
     df["minutes"] = pd.to_numeric(df.minutes, errors="coerce")

@@ -118,6 +118,7 @@ def parse_scoreboard(doc: dict) -> list[dict]:
         out.append(
             {
                 "gameId": str(e["id"]),
+                "season": int((e.get("season") or {}).get("year") or 0),
                 "tipoff": datetime.fromisoformat(e["date"].replace("Z", "+00:00")).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
                 "seasonType": {1: "preseason", 2: "regular", 3: "playoffs", 5: "playin"}.get((e.get("season") or {}).get("type"), "regular"),
                 "home": home,

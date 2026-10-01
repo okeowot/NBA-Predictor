@@ -1,0 +1,62 @@
+name: Refresh predictions
+
+# Predicts games that have not tipped off, locks the ones that have, grades finals and republishes the JSON.
+# Predictions are refreshed until tip-off, so runs cluster just before each wave of tip-offs. Times are UTC.
+# Scheduled workflows only run from the default branch.
+on:
+  schedule:
+    - cron: "30 13 * * *" # daily sweep after the hoopR data refresh (about 12:10): lines, injuries, the day's games
+    - cron: "15 16 * * *" # weekend and holiday matinees
+    - cron: "15 19 * * *"
+    - cron: "15 22 * * *" # 7:00 and 7:30 pm Eastern tip-offs
+    - cron: "15 23 * * *" # 8:00 pm
+    - cron: "15 0 * * *" # 8:30 and 9:00 pm
+    - cron: "15 1 * * *" # 10:00 pm
+    - cron: "15 2 * * *" # 10:30 pm west coast
+    - cron: "30 6 * * *" # grading sweep after the last game
+  workflow_dispatch:
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pipeline/pyproject.toml
+
+      - name: Restore data cache
+        uses: actions/cache@v4
+        with:
+          path: pipeline/cache
+          key: ballknowledge-data-${{ github.run_id }}
+          restore-keys: ballknowledge-data-
+
+      - name: Install
+        run: pip install -e pipeline
+
+      - name: Predict, lock, grade and publish
+        working-directory: pipeline
+        run: python -m ballknowledge.daily run
+
+      # Commits must use the account Vercel recognizes (the repo owner), otherwise deploys show "Blocked".
+      - name: Commit data
+        run: |
+          git config user.name "okeowot"
+          git config user.email "okeowot@users.noreply.github.com"
+          git add web/data
+          if git diff --cached --quiet; then echo "no data changes"; exit 0; fi
+          git commit -m "Data refresh $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase origin "${{ github.ref_name }}"
+          git push origin "HEAD:${{ github.ref_name }}"
