@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+/* Design tokens. Brand colors come from the NBA logo palette: blue #17408B and red #C9082A on white.
+   Light by default, dark via the OS setting or the toggle. Hit/miss/push always pair color with an icon and text. */
+:root {
+  --bg: #f5f7fb;
+  --surface: #ffffff;
+  --surface-2: #eaeff8;
+  --line: #d8dfec;
+  --fg: #0e1a33;
+  --muted: #53607a;
+  --accent: #17408b; /* NBA blue */
+  --accent-fg: #ffffff;
+  --accent-soft: #dfe8f8;
+  --brand-red: #c9082a; /* NBA red */
+  --brand-red-soft: #fbe3e7;
+  --hit: #0d7a3d;
+  --hit-soft: #e0f3e7;
+  --miss: #b3261e;
+  --miss-soft: #fae5e2;
+  --push: #7f5400;
+  --push-soft: #f8edcf;
+  --bar-away: #c9082a;
+  --bar-home: #17408b;
+  --shadow: 0 1px 2px rgb(14 26 51 / 0.06), 0 4px 14px rgb(14 26 51 / 0.05);
+}
+
+/* Dark palette. Applied when the user picks Dark (data-theme="dark" on <html>), or when they haven't picked
+   Light and their device prefers dark. The two blocks below must stay identical. */
+:root[data-theme="dark"] {
+  --bg: #0a1020;
+  --surface: #111a30;
+  --surface-2: #19243f;
+  --line: #26334f;
+  --fg: #e8edf8;
+  --muted: #9aa8c4;
+  --accent: #5b8def;
+  --accent-fg: #06101f;
+  --accent-soft: #15264a;
+  --brand-red: #ff5c70;
+  --brand-red-soft: #3d1620;
+  --hit: #55d68b;
+  --hit-soft: #133323;
+  --miss: #ff8f86;
+  --miss-soft: #3b1a17;
+  --push: #f2c465;
+  --push-soft: #35290e;
+  --bar-away: #ff5c70;
+  --bar-home: #5b8def;
+  --shadow: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0a1020;
+    --surface: #111a30;
+    --surface-2: #19243f;
+    --line: #26334f;
+    --fg: #e8edf8;
+    --muted: #9aa8c4;
+    --accent: #5b8def;
+    --accent-fg: #06101f;
+    --accent-soft: #15264a;
+    --brand-red: #ff5c70;
+    --brand-red-soft: #3d1620;
+    --hit: #55d68b;
+    --hit-soft: #133323;
+    --miss: #ff8f86;
+    --miss-soft: #3b1a17;
+    --push: #f2c465;
+    --push-soft: #35290e;
+    --bar-away: #ff5c70;
+    --bar-home: #5b8def;
+    --shadow: none;
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-fg: var(--accent-fg);
+  --color-accent-soft: var(--accent-soft);
+  --color-brand-red: var(--brand-red);
+  --color-brand-red-soft: var(--brand-red-soft);
+  --color-hit: var(--hit);
+  --color-hit-soft: var(--hit-soft);
+  --color-miss: var(--miss);
+  --color-miss-soft: var(--miss-soft);
+  --color-push: var(--push);
+  --color-push-soft: var(--push-soft);
+  --color-bar-away: var(--bar-away);
+  --color-bar-home: var(--bar-home);
+  --font-sans: var(--font-geist-sans), system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+}
+
+html {
+  color-scheme: light dark;
+}
+html[data-theme="light"] {
+  color-scheme: light;
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  font-feature-settings: "tnum" 1;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Numbers line up in tables and cards. */
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}

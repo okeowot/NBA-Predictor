@@ -1,0 +1,138 @@
+# Data contract (pipeline → web)
+
+The pipeline (`python -m ballknowledge.daily`, added in phase 4) writes these JSON files; the web app only reads them.
+Change a shape here first, then in `web/lib/types.ts` and the pipeline validator.
+
+Probabilities are 0–1 floats. Times are ISO 8601 UTC (`2026-10-22T23:30Z`). Team codes are the ESPN abbreviations
+(`BOS`, `NYK`, `GS`, ...); the pipeline normalizes relocated and renamed franchises to the current code.
+
+There are no ties and no weeks. Games are grouped by **date**, the US Eastern calendar date of tip-off.
+
+## `games/{YYYY-MM-DD}.json`
+
+```jsonc
+{
+  "season": 2027,                          // the season's ending year (2026-27 → 2027)
+  "date": "2026-10-22",
+  "generatedAt": "2026-10-22T14:00:00Z",
+  "games": [                               // sorted by tip-off
+    {
+      "id": "2026-10-22_BOS_NYK",         // {date}_{away}_{home}
+      "tipoff": "2026-10-22T23:30Z",
+      "seasonType": "regular",            // preseason | regular | playin | playoffs
+      "away": "BOS",
+      "home": "NYK",
+      "status": "scheduled",              // scheduled | live | final
+      "prediction": {                     // null if the game had no prediction at tip-off (never graded)
+        "modelVersion": "20261022_120000",// or "backfill_2027"
+        "frozenAt": "2026-10-22T21:30:00Z",   // last refresh; locked at tip-off
+        "homeWinProb": 0.54,
+        "projectedScore": { "away": 112.3, "home": 114.1 },
+        "spread": { "pick": "BOS", "line": 2.5, "prob": 0.51 },   // null if no book line; line is for the pick;
+                                                                  // prob = chance the pick covers (>= 0.5)
+        "total": { "pick": "over", "line": 224.5, "prob": 0.52 }, // null if no book line
+        "backfill": true                  // present only on replayed predictions
+      },
+      "book": {                           // sportsbook snapshot at the last pre-tip-off refresh; null if none
+        "homeWinProb": 0.55,              // no-vig implied, may be null
+        "spreadHome": -2.5,               // home team's quoted line: -2.5 = home favored
+        "total": 224.5,
+        "asOf": "2026-10-22T21:30:00Z"
+      },
+      "result": null,                     // set once final
+      // "result": {
+      //   "score": { "away": 108, "home": 111 },
+      //   "grades": { "winner": "hit", "spread": "miss", "total": "push" }   // hit | miss | push; a grade is null
+      // }                                //   if that pick didn't exist; `grades` is null if there was no prediction
+      "injuries": [                       // availability snapshot used by the prediction (see injuries/)
+        { "team": "BOS", "player": "Jayson Tatum", "status": "Out" }
+      ]
+    }
+  ]
+}
+```
+
+A game with a `"sample": true` flag on its file is placeholder data and is never counted or shown as a real pick.
+The book is evaluation-only: it is stored for comparison and grading and is never a model input.
+
+## `injuries/{YYYY-MM-DD}.json`
+
+A daily snapshot of ESPN's injury report (`site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries`), saved
+every day so we build our own history (ESPN only serves the current report).
+
+```jsonc
+{ "date": "2026-10-22", "capturedAt": "2026-10-22T21:30:00Z",
+  "players": [ { "team": "BOS", "playerId": "espn:3917376", "player": "Jayson Tatum",
+                 "status": "Out", "note": "..." } ] }   // status: Out | Doubtful | Questionable | Day-To-Day | Probable
+```
+
+## `props/{gameId}.json` (phase 5)
+
+One file per game, read only by `/games/[id]`. Written for games that haven't tipped off, locked at tip-off.
+Key players per team: top rotation players by projected minutes, excluding anyone ruled Out.
+
+```jsonc
+{
+  "gameId": "2026-10-22_BOS_NYK",
+  "modelVersion": "20261022_120000",
+  "frozenAt": "2026-10-22T21:30:00Z",
+  "tolerance": { "min": 4.1, "pts": 5.8, "reb": 2.2, "ast": 1.7, "fg3m": 1.1 },   // backtest median absolute error
+  "props": [
+    { "player": "Jalen Brunson", "playerId": "espn:3934672", "team": "NYK",
+      "stat": "pts",                    // min | pts | reb | ast | fg3m (pra is the sum of pts + reb + ast)
+      "projection": 27.4,               // expected value given he plays
+      "actual": null,                   // set once the box score is published
+      "grade": null }                   // null | "hit" | "miss" | "void"
+  ]
+}
+```
+
+No market prop lines exist in our data. Grading is transparent: `hit` when `|actual - projection| <= tolerance[stat]`,
+where the tolerance is the backtest's median absolute error for that stat, so a well-calibrated model hits about 50%.
+`void` means the player has no box-score row (did not play). PRA is derived from the three projections, never modeled
+separately. A stat is published only if its backtest MAE beats the naive recent-average baseline.
+
+## `record.json`
+
+```jsonc
+{
+  "updatedAt": "2026-10-23T04:00:00Z",
+  "season": 2027,
+  "backfilledGames": 0,
+  "overall": { "winner": {"hit":0,"miss":0,"push":0}, "spread": {...}, "total": {...} },
+  "byMonth": { "2026-10": { "winner": {...}, "spread": {...}, "total": {...} } }
+}
+```
+
+Regular-season games only; playoffs and play-in are tracked in a separate `postseason` block of the same shape.
+
+## `standings.json`
+
+```jsonc
+{ "season": 2027, "updatedAt": "...", "teams": [ { "team": "BOS", "conference": "East", "w": 3, "l": 0, "pf": 340, "pa": 301 } ] }
+```
+
+## `model.json`
+
+Copied from the champion model's metadata after each retrain.
+
+```jsonc
+{
+  "champion": "20261022_120000",
+  "trainedOnGames": 0,
+  "featureCount": 0,
+  "backtest": {
+    "seasons": "2015-2025", "games": 0,
+    "logLoss": 0, "brier": 0, "winnerAccuracy": 0,
+    "bookWinnerAccuracy": null, "bookLogLoss": null,   // null if no historical book lines were available
+    "atsWinRate": null, "ouWinRate": null, "breakEven": 0.524,
+    "calibration": [ { "bin": "0.5-0.6", "predicted": 0.551, "actual": 0.566, "n": 0 } ],
+    "bySeason": [ { "season": 2015, "games": 0, "logLoss": 0, "winnerAccuracy": 0 } ]
+  },
+  "drift": { "psiMax": 0, "flagged": [] }
+}
+```
+
+## `teams.json` and `schedule.json` (phase 6)
+
+Feed the team pages. Games already played only; ranks are among the 30 teams, 1 = best. Shapes are finalized in phase 6.

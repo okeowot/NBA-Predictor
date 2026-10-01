@@ -1,0 +1,26 @@
+{
+  "season": 2027,
+  "date": "2026-10-22",
+  "generatedAt": "2026-10-01T00:00:00Z",
+  "sample": true,
+  "games": [
+    {
+      "id": "2026-10-22_BOS_NYK",
+      "tipoff": "2026-10-22T23:30Z",
+      "seasonType": "regular",
+      "away": "BOS",
+      "home": "NYK",
+      "status": "scheduled",
+      "prediction": {
+        "modelVersion": "sample",
+        "frozenAt": "2026-10-01T00:00:00Z",
+        "homeWinProb": 0.5,
+        "projectedScore": { "away": 110.0, "home": 110.0 },
+        "spread": null,
+        "total": null
+      },
+      "book": null,
+      "result": null
+    }
+  ]
+}
