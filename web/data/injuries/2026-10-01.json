@@ -1,0 +1,656 @@
+{
+ "date": "2026-10-01",
+ "capturedAt": "2026-10-01T04:52:51Z",
+ "players": [
+  {
+   "team": "ATL",
+   "playerId": "espn:None",
+   "player": "Henri Veesaar",
+   "position": "C",
+   "status": "Out",
+   "note": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
+   "returnDate": "2027-07-01",
+   "updated": "2026-09-21T19:50Z"
+  },
+  {
+   "team": "ATL",
+   "playerId": "espn:None",
+   "player": "Mouhamed Gueye",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Gueye underwent surgery Tuesday to repair a fractured left foot that he suffered during a workout last week, Brad Rowland of the Locked On Podcast Network reports.",
+   "returnDate": "2026-10-15",
+   "updated": "2026-07-19T00:14Z"
+  },
+  {
+   "team": "ATL",
+   "playerId": "espn:None",
+   "player": "Keshon Gilbert",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Gilbert (hip) won't play in Saturday's Las Vegas Summer League game against the Wizards, Brad Rowland of the Locked On Podcast Network reports.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-07-18T23:19Z"
+  },
+  {
+   "team": "ATL",
+   "playerId": "espn:None",
+   "player": "RayJ Dennis",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Dennis (Achilles) has been ruled out for Saturday's Summer League game against the Wizards, Brad Rowland of the Locked On Podcast Network reports.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-07-18T23:18Z"
+  },
+  {
+   "team": "BKN",
+   "playerId": "espn:None",
+   "player": "Mikel Brown Jr.",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "General manager Sean Marks said Monday that Brown rolled his ankle last week and will ramp up at the start of training camp, Erik Slater of ClutchPoints.com reports.",
+   "returnDate": "2026-10-06",
+   "updated": "2026-09-28T14:36Z"
+  },
+  {
+   "team": "CHA",
+   "playerId": "espn:None",
+   "player": "Kon Knueppel",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Hornets general manager Jeff Peterson said Monday that he \"doesn't know\" whether Knueppel (hamstring) will be available for the team's regular-season opener against the Nets, Owen Watterson of SI.com reports.",
+   "returnDate": "2026-10-21",
+   "updated": "2026-09-28T14:25Z"
+  },
+  {
+   "team": "CHA",
+   "playerId": "espn:None",
+   "player": "Grant Williams",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Williams will miss the preseason after suffering a right hamstring injury, the Hornets announced Friday.",
+   "returnDate": "2026-10-21",
+   "updated": "2026-09-25T23:03Z"
+  },
+  {
+   "team": "CHA",
+   "playerId": "espn:None",
+   "player": "PJ Hall",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "The Hornets announced Thursday that Hall underwent a procedure to address a fractured right ankle and will miss the remainder of the 2025-26 campaign.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-06-16T14:32Z"
+  },
+  {
+   "team": "CHI",
+   "playerId": "espn:None",
+   "player": "Zach Collins",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Head coach Tiago Splitter said Monday that Collins (toe) is dealing with a soft tissue injury and isn't expected to practice Tuesday, K.C. Johnson of Chicago Sports Network reports.",
+   "returnDate": "2026-10-07",
+   "updated": "2026-09-28T23:31Z"
+  },
+  {
+   "team": "DEN",
+   "playerId": "espn:None",
+   "player": "Peyton Watson",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Although head coach Kenny Atkinson said the starting lineup for the beginning of the 2026-27 season is not yet set, he praised Watson's (hamstring) fit in Cleveland and added that \"there's a lot of room for growth in his offensive game,\" Chris Fedor of Cleveland.com reports.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-09-25T22:58Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
+   "player": "Morez Johnson Jr.",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Head coach Dusty May said Wednesday that Johnson has been limited in training camp due to lower-leg soreness, Ron Harrod Jr. of DLLS Sports reports.",
+   "returnDate": "2026-10-09",
+   "updated": "2026-10-01T01:45Z"
+  },
+  {
+   "team": "MEM",
+   "playerId": "espn:None",
+   "player": "Santi Aldama",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Aldama (undisclosed) was limited during Saturday's practice, Noah Weber of TheSmokingCuban.com reported.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-09-26T18:15Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
+   "player": "Kyrie Irving",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Mavericks president Masai Ujiri offered an encouraging update on Irving's recovery Friday, saying the veteran guard is \"right there\" as he works toward returning to game action, Mike Curtis of The Dallas Morning News reports.",
+   "returnDate": "2026-10-09",
+   "updated": "2026-09-25T15:38Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
+   "player": "Dereck Lively II",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Mavericks president Masai Ujiri said Friday that Lively (foot) is \"making good progress\" in his recovery, Mike Curtis of The Dallas Morning News reports.",
+   "returnDate": "2026-10-09",
+   "updated": "2026-09-25T15:34Z"
+  },
+  {
+   "team": "DEN",
+   "playerId": "espn:None",
+   "player": "Trevon Brazile",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Brazile is out for Sunday's Summer League finale for undisclosed reasons, Ryan Blackburn of MileHighSports.com reports.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-07-19T22:41Z"
+  },
+  {
+   "team": "DET",
+   "playerId": "espn:None",
+   "player": "Jalen Duren",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Duren won't attend the Pistons' media day Monday and isn't planning to show up for the start of training camp, Shams Charania of ESPN reports.",
+   "returnDate": "2026-10-05",
+   "updated": "2026-09-29T18:06Z"
+  },
+  {
+   "team": "GS",
+   "playerId": "espn:None",
+   "player": "Kristaps Porzingis",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Porzingis is out indefinitely due to an undisclosed issue, Anthony Slater of ESPN.com reports.",
+   "returnDate": "2026-10-13",
+   "updated": "2026-09-28T15:15Z"
+  },
+  {
+   "team": "GS",
+   "playerId": "espn:None",
+   "player": "Jimmy Butler III",
+   "position": "F",
+   "status": "Out",
+   "note": "Butler has been cleared to participate in light on-court activities, Evan Webeck of the California Post reports.",
+   "returnDate": "2026-12-01",
+   "updated": "2026-09-28T15:08Z"
+  },
+  {
+   "team": "GS",
+   "playerId": "espn:None",
+   "player": "Moses Moody",
+   "position": "G",
+   "status": "Out",
+   "note": "Moody has progressed to light on-court activities as he continues his recovery from a ruptured left patellar tendon, Evan Webeck of The Mercury News reports.",
+   "returnDate": "2026-12-01",
+   "updated": "2026-09-28T15:06Z"
+  },
+  {
+   "team": "GS",
+   "playerId": "espn:None",
+   "player": "Alex Toohey",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Toohey (knee) signed an Exhibit 10 contract with the Warriors on Wednesday, Anthony Slater of ESPN.com reports.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-09-10T01:12Z"
+  },
+  {
+   "team": "CLE",
+   "playerId": "espn:None",
+   "player": "Larry Nance Jr.",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Pacers coach Rick Carlisle said Nance is limited to 5-on-0 work at training camp after suffering a hamstring injury just over two weeks ago, Tony East of Forbes.com reports.",
+   "returnDate": "2026-10-07",
+   "updated": "2026-09-29T17:33Z"
+  },
+  {
+   "team": "IND",
+   "playerId": "espn:None",
+   "player": "Johnny Furphy",
+   "position": "G",
+   "status": "Out",
+   "note": "Furphy was diagnosed with a torn right ACL on Monday and will miss the remainder of the season, Michael Scotto of USA Today reports.",
+   "returnDate": "2027-01-01",
+   "updated": "2026-02-09T21:43Z"
+  },
+  {
+   "team": "LAC",
+   "playerId": "espn:None",
+   "player": "Bradley Beal",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Beal (knee) will miss the start of training camp, Law Murray of The Athletic reports.",
+   "returnDate": "2026-10-04",
+   "updated": "2026-09-28T18:12Z"
+  },
+  {
+   "team": "LAC",
+   "playerId": "espn:None",
+   "player": "Yanic Konan Niederhauser",
+   "position": "C",
+   "status": "Out",
+   "note": "Niederhauser (foot) won't be ready for the start of the season, Law Murray of The Athletic reports.",
+   "returnDate": "2026-11-01",
+   "updated": "2026-09-28T18:07Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
+   "player": "Brandon Ingram",
+   "position": "F",
+   "status": "Out",
+   "note": "Ingram won't be ready for the start of the season due to a partially torn Achilles, per Joey Linn of SI.com.",
+   "returnDate": "2026-11-01",
+   "updated": "2026-09-28T18:01Z"
+  },
+  {
+   "team": "LAC",
+   "playerId": "espn:None",
+   "player": "Jordan Miller",
+   "position": "G",
+   "status": "Out",
+   "note": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
+   "returnDate": "2027-03-01",
+   "updated": "2026-08-26T20:04Z"
+  },
+  {
+   "team": "NO",
+   "playerId": "espn:None",
+   "player": "Micah Peavy",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "General manager Zach Kleiman said Monday that Peavy recently turned his ankle and it'll be \"some time\" before the team gets a full look at him, Damichael Cole of The Memphis Commercial Appeal reports.",
+   "returnDate": "2026-10-05",
+   "updated": "2026-09-28T16:31Z"
+  },
+  {
+   "team": "MEM",
+   "playerId": "espn:None",
+   "player": "Zach Edey",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "General manager Zach Kleiman said Monday that Edey (ankle/elbow) has been cleared for on-court activity and is on pace to suit up for Memphis' regular-season opener against the Jazz on Wednesday, Oct. 21, Chris Herrington of The Daily Memphian reports.",
+   "returnDate": "2026-10-05",
+   "updated": "2026-09-28T16:12Z"
+  },
+  {
+   "team": "MEM",
+   "playerId": "espn:None",
+   "player": "Scotty Pippen Jr.",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Pippen (toe) has a chance to begin the new year as Memphis' starting point guard after Portland acquired Ja Morant in a trade with the Grizzlies earlier this offseason.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-07-27T18:26Z"
+  },
+  {
+   "team": "MEM",
+   "playerId": "espn:None",
+   "player": "Walter Clayton Jr.",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Clayton (knee) won't play in Sunday's Summer League title game against the Warriors, Drew Hill of The Daily Memphian reports.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-07-20T01:00Z"
+  },
+  {
+   "team": "MEM",
+   "playerId": "espn:None",
+   "player": "Karim Lopez",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Lopez (undisclosed) is out for Sunday's Summer League championship game against the Warriors, Drew Hill of The Daily Memphian reports.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-07-20T00:57Z"
+  },
+  {
+   "team": "MEM",
+   "playerId": "espn:None",
+   "player": "Jaylen Wells",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Wells (toe) should continue competing for rotation minutes on the wing despite Memphis adding Cameron Boozer with the No. 3 overall pick.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-06-24T17:36Z"
+  },
+  {
+   "team": "MIA",
+   "playerId": "espn:None",
+   "player": "Ryan Conwell",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Conwell (hip) won't play again during the Las Vegas Summer League, per Tim Reynolds of Associated Press.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-07-15T18:28Z"
+  },
+  {
+   "team": "MIA",
+   "playerId": "espn:None",
+   "player": "Myron Gardner",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Gardner (ankle) won't participate in the Las Vegas Summer League, per Ira Winderman of the South Florida Sun Sentinel.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-07-08T19:52Z"
+  },
+  {
+   "team": "MIL",
+   "playerId": "espn:None",
+   "player": "Kevin Porter Jr.",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Porter exercised his $5.39 million player option for the 2026-27 campaign Thursday, Michael Scotto of USA Today reports.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-06-26T00:46Z"
+  },
+  {
+   "team": "MIN",
+   "playerId": "espn:None",
+   "player": "Donte DiVincenzo",
+   "position": "G",
+   "status": "Out",
+   "note": "Team president Tim Connelly believes DiVincenzo (Achilles) will return at some point this season, Jack Borman of the Locked On Wolves Podcast reports.",
+   "returnDate": "2027-04-01",
+   "updated": "2026-09-28T17:39Z"
+  },
+  {
+   "team": "NO",
+   "playerId": "espn:None",
+   "player": "Bryce McGowens",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "McGowens (toe) is out for Sunday's game against the Timberwolves.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-06-16T14:36Z"
+  },
+  {
+   "team": "SAC",
+   "playerId": "espn:None",
+   "player": "Drew Eubanks",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Eubanks (thumb) agreed to a training camp contract with the Knicks on Tuesday, Ian Begley of SportsNet New York reports.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-09-16T01:15Z"
+  },
+  {
+   "team": "NY",
+   "playerId": "espn:None",
+   "player": "Mohamed Diawara",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Diawara (finger) didn't play in Friday's 110-88 Summer League loss to the Mavericks.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-07-18T02:45Z"
+  },
+  {
+   "team": "OKC",
+   "playerId": "espn:None",
+   "player": "Ajay Mitchell",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Thunder general manager Sam Presti has mentioned Mitchell (calf) multiple times as a player who could take on more minutes and make a jump this season, according to Brandon Rahbar of Daily Thunder.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-09-24T17:41Z"
+  },
+  {
+   "team": "OKC",
+   "playerId": "espn:None",
+   "player": "Thomas Sorber",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Sorber will be limited to begin training camp, Clemente Almanza of USA Today reports.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-09-24T16:04Z"
+  },
+  {
+   "team": "OKC",
+   "playerId": "espn:None",
+   "player": "Nikola Topic",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Topic (back) will be limited when training camp begins, Clemente Almanza of USA Today reports",
+   "returnDate": "2026-10-01",
+   "updated": "2026-09-24T16:01Z"
+  },
+  {
+   "team": "OKC",
+   "playerId": "espn:None",
+   "player": "Isaiah Hartenstein",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Hartenstein (ankle) participated in an offseason workout with the Thunder on Monday, Clemente Almanza of USA Today reports.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-09-07T21:31Z"
+  },
+  {
+   "team": "OKC",
+   "playerId": "espn:None",
+   "player": "Otega Oweh",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Oweh (lower leg) didn't play in Sunday's 108-90 Summer League loss to the Nets.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-07-19T22:56Z"
+  },
+  {
+   "team": "ORL",
+   "playerId": "espn:None",
+   "player": "Noah Penda",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Penda tweaked his hamstring and is sidelined to begin training camp, according to Orlando Magic Daily.",
+   "returnDate": "2026-10-07",
+   "updated": "2026-09-30T16:11Z"
+  },
+  {
+   "team": "ORL",
+   "playerId": "espn:None",
+   "player": "Anthony Black",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Magic coach Sean Sweeney said Wednesday that Black is sidelined to begin training camp with a minor ankle sprain, according to Orlando Magic Daily.",
+   "returnDate": "2026-10-07",
+   "updated": "2026-09-30T16:10Z"
+  },
+  {
+   "team": "ORL",
+   "playerId": "espn:None",
+   "player": "Izaiyah Nelson",
+   "position": "F",
+   "status": "Out",
+   "note": "Team president Jeff Weltman said Monday that Nelson (ankle) remains about a month away from returning to the court after offseason surgery, per Philip Rossman-Reich of OrlandoMagicDaily.com.",
+   "returnDate": "2026-11-01",
+   "updated": "2026-09-28T21:33Z"
+  },
+  {
+   "team": "ORL",
+   "playerId": "espn:None",
+   "player": "Jonathan Isaac",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Isaac (knee) said he will be limited to open training camp, according to Orlando Magic Daily.",
+   "returnDate": "2026-10-07",
+   "updated": "2026-09-28T17:13Z"
+  },
+  {
+   "team": "PHI",
+   "playerId": "espn:None",
+   "player": "Adem Bona",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Bona (foot) will be re-evaluated at the start of training camp, Derek Bodner of AllPHLY.com reports.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-09-17T20:15Z"
+  },
+  {
+   "team": "MEM",
+   "playerId": "espn:None",
+   "player": "Kentavious Caldwell-Pope",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Caldwell-Pope (finger) agreed to a buyout with the Grizzlies on Saturday and plans to sign a one-year, $3.9 million contract with the 76ers, Shams Charania of ESPN reports.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-07-25T21:44Z"
+  },
+  {
+   "team": "POR",
+   "playerId": "espn:None",
+   "player": "Duop Reath",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Reath (foot) agreed to a one-year veteran minimum contract with the Suns on Wednesday, John Gambadoro of Arizona Sports 98.7 FM reports.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-09-17T02:30Z"
+  },
+  {
+   "team": "PHX",
+   "playerId": "espn:None",
+   "player": "Mark Williams",
+   "position": "C",
+   "status": "Out",
+   "note": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
+   "returnDate": "2027-02-03",
+   "updated": "2026-09-11T16:03Z"
+  },
+  {
+   "team": "PHX",
+   "playerId": "espn:None",
+   "player": "CJ Huntley",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Huntley (hamstring) is out for Saturday's Las Vegas Summer League finale versus the Spurs, Duane Rankin of The Arizona Republic reports.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-07-19T02:49Z"
+  },
+  {
+   "team": "POR",
+   "playerId": "espn:None",
+   "player": "Shaedon Sharpe",
+   "position": "G",
+   "status": "Out",
+   "note": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",
+   "returnDate": "2027-03-02",
+   "updated": "2026-08-24T20:23Z"
+  },
+  {
+   "team": "SA",
+   "playerId": "espn:None",
+   "player": "David Jones Garcia",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Jones Garcia (ankle) agreed to a two-way contract with the Spurs on Wednesday, per Michael Scotto of HoopsHype.com.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-07-22T19:16Z"
+  },
+  {
+   "team": "SA",
+   "playerId": "espn:None",
+   "player": "Jayden Quaintance",
+   "position": "F",
+   "status": "Out",
+   "note": "Quaintance underwent right knee surgery Wednesday and has no timetable for a return, Brett Siegel of ClutchPoints.com reports.",
+   "returnDate": "2026-12-01",
+   "updated": "2026-07-19T12:33Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
+   "player": "Nate Bittle",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Bittle (lower leg) was spotted in a walking boot Wednesday, Esfandiar Baraheni of The Athletic reports.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-09-10T01:30Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
+   "player": "Alijah Martin",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Martin (knee) won't play in Sunday's Summer League game against the Nuggets, Zulfi Sheikh of Sportsnet reports.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-07-19T22:30Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
+   "player": "Chucky Hepburn",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Hepburn (knee) won't play in Sunday's Summer League game against the Nuggets, Zulfi Sheikh of Sportsnet reports.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-07-19T22:26Z"
+  },
+  {
+   "team": "UTAH",
+   "playerId": "espn:None",
+   "player": "Jaren Jackson Jr.",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "With Walker Kessler now in Los Angeles, Jackson (knee) figures to be an even more essential piece for the Jazz in 2026-27, per ESPN's Tim MacMahon.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-09-10T00:41Z"
+  },
+  {
+   "team": "NO",
+   "playerId": "espn:None",
+   "player": "Trey Alexander",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Alexander (rib) is out for Friday's Summer League game against Portland, per Ben Anderson of KSL News Salt Lake City.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-07-17T19:29Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
+   "player": "Anthony Davis",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "General manager Will Dawkins said during Thursday's press conference that Davis (finger) is \"very much a motivated player\" and that he expects the veteran big man to bounce back in 2026-27.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-09-24T17:25Z"
+  },
+  {
+   "team": "WSH",
+   "playerId": "espn:None",
+   "player": "Alex Sarr",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Sarr will be a partial participant when training camp begins as he continues his recovery from surgery to repair a fractured right foot,Josh Robbins of The Athletic reports.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-09-24T15:17Z"
+  },
+  {
+   "team": "WSH",
+   "playerId": "espn:None",
+   "player": "Trae Young",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Young (quadriceps) has been doing sand-dune workouts during the offseason, and his trainer discussed the guard's outlook and leadership criticism Monday, Mark Medina of RG reports.",
+   "returnDate": "2026-10-01",
+   "updated": "2026-09-21T18:19Z"
+  },
+  {
+   "team": "WSH",
+   "playerId": "espn:None",
+   "player": "Jamir Watkins",
+   "position": "G",
+   "status": "Out",
+   "note": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.",
+   "returnDate": "2027-04-01",
+   "updated": "2026-07-30T20:11Z"
+  }
+ ]
+}

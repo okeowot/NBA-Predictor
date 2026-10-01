@@ -34,12 +34,14 @@ Data contract between the halves is JSON only. The web app never runs Python. Ga
 - **Gate:** both projects run hello-world; schema reviewed.
 
 ## Phase 1: Data (2 days)
-- [ ] Check the data sources first: sportsdataverse/hoopR data releases (schedules, box scores, play-by-play) for 2005 to present, ESPN NBA scoreboard for live scores and lines, and whether historical closing lines are available and licensed. Report findings before committing to a source. Avoid stats.nba.com (blocks cloud IPs).
-- [ ] Load 2005 to present (2005-2014 is burn-in for a 2015 backtest). Cache as parquet.
-- [ ] ESPN client: scoreboard, lines, injuries (`site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries`, current report only). Retries, shape validation, fail loudly.
-- [ ] Save a daily injury snapshot from day one (we build our own history). Infer past absences from box scores for training.
-- [ ] Team-code normalization for relocated and renamed franchises.
-- **Gate:** tests pass; one command refreshes all data; about 30,000 completed games since 2005.
+- [x] Source check. Primary: sportsdataverse `hoopR-nba-data` repo (ESPN-derived team and player box scores and schedules, 2002 to present, parquet on raw.githubusercontent.com, so GitHub Actions can fetch it). Not stats.nba.com (blocks cloud IPs).
+- [x] Load 2002 to present (2005-2014 is burn-in for a 2015 backtest). Raw files cached under `pipeline/cache` (gitignored); processed tables: `games`, `team_games`, `player_games`, `schedule`.
+- [x] ESPN client (`espn.py`): scoreboard with book lines (spread, total, no-vig win probability from the moneyline) and the injury report. Retries, shape validation, fails loudly.
+- [x] Daily injury snapshot saved to `web/data/injuries/` (first one 2026-10-01). `injuries.yml` runs it daily once the repo has a `main` branch.
+- [x] Team-code normalization (NJ to BKN, SEA to OKC); All-Star, exhibition and international sides filtered out.
+- [x] Closing lines: the source has them from July 2020 only (7,930 games). The book comparison covers 2020 onward; the 2015-2025 backtest runs without a book before that.
+- [x] DNP reasons exist from about 2015. Most DNPs are "coach's decision" (85%), so "injured" versus "bench" needs care in phase 2.
+- **Gate (met):** one command refreshes everything (`python -m ballknowledge.data refresh`, about 2 minutes first time); 32,176 completed games since 2002, 28,368 since 2005 (the earlier "about 30,000" estimate was a bit high); 23 tests pass. Known gaps: a few regular-season games are missing from the source (2013: 1,224 of 1,230; 4 of 2026's 1,326 scheduled games), which does not matter for training.
 
 ## Phase 2: Features (3-4 days)
 - [ ] Per team-game rolling and EWMA stats from prior games only: offensive and defensive rating, pace, net rating.
