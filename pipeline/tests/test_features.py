@@ -109,3 +109,15 @@ def test_availability_from_box_ignores_dnp_and_zero_minutes():
 def test_feature_names_exclude_ids_targets_and_book_lines():
     df = pd.DataFrame(columns=F.META + F.TARGETS + F.BOOK + ["elo_diff", "home_ew_net"])
     assert F.feature_names(df) == ["elo_diff", "home_ew_net"]
+
+
+def test_report_like_availability_treats_healthy_scratches_as_available():
+    pg = pd.DataFrame(
+        {
+            "game_id": ["1"] * 5, "team": ["BOS"] * 5, "athlete_id": ["played", "injured", "scratch", "rest", "old"],
+            "did_not_play": [False, True, True, True, True], "minutes": [30.0, np.nan, np.nan, np.nan, np.nan],
+            "reason": [pd.NA, "LEFT ANKLE SPRAIN", "COACH'S DECISION", "REST", pd.NA],
+        }
+    )
+    got = set(F.availability_report_like(pg).athlete_id)
+    assert got == {"played", "scratch"}  # injured, rest and no-reason players are out

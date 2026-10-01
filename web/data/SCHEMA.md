@@ -122,7 +122,7 @@ Copied from the champion model's metadata after each retrain.
   "trainedOnGames": 0,
   "featureCount": 0,
   "backtest": {
-    "seasons": "2015-2025", "games": 0,
+    "seasons": "2015-2026", "games": 0,
     "logLoss": 0, "brier": 0, "winnerAccuracy": 0,
     "bookWinnerAccuracy": null, "bookLogLoss": null,   // null if no historical book lines were available
     "atsWinRate": null, "ouWinRate": null, "breakEven": 0.524,

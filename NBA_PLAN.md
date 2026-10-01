@@ -56,10 +56,28 @@ Data contract between the halves is JSON only. The web app never runs Python. Ga
 - **Training versus live availability:** in training, a player counts as available if he played. For an upcoming game, `rotation_candidates()` lists the players that need an availability from the injury report (Out is 0, Questionable and Day-To-Day are fractional). Phase 4 builds that mapping.
 
 ## Phase 3: Models and backtest (3-4 days)
-- [ ] Win probability: logistic regression + LightGBM, averaged. Margin and total: ridge + LightGBM.
-- [ ] Walk-forward backtest 2015-2025 (season N trained on seasons before N only). Report log loss, accuracy, Brier, 8-bin calibration, ATS and O/U win rates, all compared to the sportsbook where lines exist.
-- [ ] Model registry (versioned artifacts, `champion` pointer). Promote only if log loss is within 0.0015 of best-ever. PSI drift check.
-- **Gate (honest targets):** about 65-68% winners, log loss about 0.59-0.62, calibration near the diagonal. Do not expect ATS above 52.4%. If the backtest looks too good, hunt for leakage (injury data especially).
+- [x] Win probability: logistic regression + LightGBM, averaged. Margin and total: ridge + LightGBM. Linear strengths and tree settings chosen on 2011-2014 folds only, so the 2015+ test stays untouched.
+- [x] Walk-forward backtest 2015-2026 (season N trained on seasons before N only; 14,440 regular-season games). Reported: log loss, accuracy, Brier, 9-bin calibration, ATS and O/U win rates, all compared to the sportsbook where lines exist (2020 onward, 7,309 games). Postseason is scored separately.
+- [x] Model registry (versioned artifacts, `champion.json`, last 3 versions kept, committed so the retrain job can persist state). Promote unless log loss is worse than best-ever by more than 0.0015. PSI drift check on inputs.
+- **Gate (met):** 67.2% winners, log loss 0.6035, calibration within about 2 points of the diagonal in every bin that matters, ATS 50.1% (no betting edge claimed).
+
+**Result (walk-forward 2015-2026, regular season, availability as an injury report could know it):**
+
+| | Model | Sportsbook (2020-2026 games) |
+|---|---|---|
+| Winner accuracy | 67.2% | 68.0% (model 67.0% on the same games) |
+| Log loss | 0.6035 | 0.5966 (model 0.6076 on the same games) |
+| Margin RMSE | 13.08 | 13.45 (model 13.68 on the same games) |
+| Total RMSE | 18.63 | 18.03 (model 18.69 on the same games) |
+| ATS / O/U win rate | 50.1% / 49.7% | break-even is 52.4% |
+
+The market-independent model is about 0.011 log loss behind the book on the same games, close to the NFL's 0.02 gap. Postseason: 64.4%, log loss 0.634.
+
+**What drives it (linear ensemble ablations, log loss):** removing the player-availability features costs 0.011 (0.6140 vs 0.6029), removing Elo costs 0.0015, removing the 3-point features costs 0.0006 (kept). The LightGBM half adds about 0.001 over linear alone.
+
+**Availability honesty check.** The first backtest counted everyone who played as available, which is hindsight. Re-running with only what an injury report could know (healthy scratches count as available; injured, rest, illness and suspended players are out) costs 0.0017 log loss (0.6017 to 0.6034) and the ATS rate drops from 51.9% to 50.1%, so the small ATS edge was hindsight. The champion is trained on the report-like version because that matches live use. Live accuracy will still be somewhat lower than the backtest when statuses are uncertain (Questionable, Day-To-Day), which we cannot backtest because ESPN keeps no injury history.
+
+**Drift:** the newest 300 regular-season games versus the same stretch of the previous five seasons flags league-style features (3-point attempt rate, rebounding, turnovers, team ratings). That is real change in how the league plays, and it supports the weekly retrain.
 
 ## Phase 4: Daily pipeline and grading (2 days)
 - [ ] `predict`, `lock`, `grade`, `publish` run daily. Predictions freeze before tip-off after the latest injury report, and are never rewritten.

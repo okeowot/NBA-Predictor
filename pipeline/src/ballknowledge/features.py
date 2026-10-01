@@ -349,6 +349,18 @@ def rotation_candidates(rows: pd.DataFrame, states: pd.DataFrame) -> pd.DataFram
     return c.sort_values("j_idx", ascending=False).drop_duplicates(["team", "g_idx", "athlete_id"]).rename(columns={"g_game": "game_id_g"})
 
 
+def availability_report_like(pg: pd.DataFrame) -> pd.DataFrame:
+    """Availability as an injury report could have told us before tip-off, for training that matches live use.
+
+    Players who played count as available. So do players who sat for "coach's decision": a report does not list a
+    healthy scratch, so before the game we would have expected them to play. Anyone who sat for an injury, illness,
+    rest, suspension or personal reason is out, as are players with no reason on file (before about 2015)."""
+    played = pg[(~pg.did_not_play) & (pg.minutes > 0)]
+    healthy_scratch = pg[pg.did_not_play & pg.reason.fillna("").str.upper().str.contains("COACH")]
+    out = pd.concat([played, healthy_scratch])[["game_id", "team", "athlete_id"]].drop_duplicates()
+    return out.assign(p_play=1.0)
+
+
 def player_features(rows: pd.DataFrame, states: pd.DataFrame, p_play: pd.DataFrame) -> pd.DataFrame:
     """Rotation strength available versus missing for each team in each game.
 
@@ -441,9 +453,12 @@ def build_features(
     return f[f.season >= first_season].reset_index(drop=True)
 
 
-def build_all(groups: tuple[str, ...] = GROUPS) -> pd.DataFrame:
+def build_all(groups: tuple[str, ...] = GROUPS, availability: str = "box") -> pd.DataFrame:
+    """availability: "box" counts everyone who played (perfect hindsight); "report" mimics what an injury report knows."""
     games = read_games_with_upcoming()
-    return build_features(games, data.read_processed("team_games"), data.read_processed("player_games"), groups=groups)
+    pg = data.read_processed("player_games")
+    p_play = availability_report_like(pg) if availability == "report" else None
+    return build_features(games, data.read_processed("team_games"), pg, p_play=p_play, groups=groups)
 
 
 def read_games_with_upcoming() -> pd.DataFrame:
@@ -452,10 +467,11 @@ def read_games_with_upcoming() -> pd.DataFrame:
 
 def main(argv: list[str]) -> int:
     if argv[:1] != ["build"]:
-        print("usage: python -m ballknowledge.features build")
+        print("usage: python -m ballknowledge.features build [--availability report]")
         return 2
-    df = build_all()
-    path = data.PROCESSED_DIR / "features.parquet"
+    availability = argv[argv.index("--availability") + 1] if "--availability" in argv else "box"
+    df = build_all(availability=availability)
+    path = data.PROCESSED_DIR / ("features.parquet" if availability == "box" else f"features_{availability}.parquet")
     df.to_parquet(path, index=False)
     print(f"wrote {path}: {len(df)} games, {len(feature_names(df))} features")
     return 0
