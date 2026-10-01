@@ -44,14 +44,16 @@ Data contract between the halves is JSON only. The web app never runs Python. Ga
 - **Gate (met):** one command refreshes everything (`python -m ballknowledge.data refresh`, about 2 minutes first time); 32,176 completed games since 2002, 28,368 since 2005 (the earlier "about 30,000" estimate was a bit high); 23 tests pass. Known gaps: a few regular-season games are missing from the source (2013: 1,224 of 1,230; 4 of 2026's 1,326 scheduled games), which does not matter for training.
 
 ## Phase 2: Features (3-4 days)
-- [ ] Per team-game rolling and EWMA stats from prior games only: offensive and defensive rating, pace, net rating.
-- [ ] Four factors, offense and defense: eFG%, turnover rate, rebound rate, free-throw rate, **plus 3P% and 3-point attempt rate**. Keep the 3-point features only if they help in the backtest.
-- [ ] Elo with margin of victory, carried across seasons with regression to the mean.
-- [ ] Schedule context: rest days, back-to-back, 3-in-4, 4-in-6, road-trip length, travel distance, timezone, altitude (Denver), home court.
-- [ ] Player-availability layer: rolling player value, expected-minutes weighting, value of players expected to play versus missing, star-out flags.
-- [ ] Season-stage features (early-season uncertainty, late-season resting).
-- [ ] About 90 features. Sportsbook lines kept as `book_*` evaluation columns only. Leakage test: no feature uses data from the predicted game or later.
-- **Gate:** leakage test passes; feature table saved; no NaN holes beyond documented cases.
+- [x] Team ratings, exponentially weighted (half-life 10 games, plus 4 for the key stats) and carried across seasons: offensive and defensive rating, pace, margin, win rate.
+- [x] Four factors for offense and defense: eFG%, turnover rate, rebound rate, free-throw rate, **plus 3P% and 3-point attempt rate** (the 3-point features are in; phase 3 decides whether they earn their place).
+- [x] Margin-of-victory Elo (K 20, home court 100, 25% regression to the mean each season).
+- [x] Schedule context: rest, back-to-back, 3-in-4 and 4-in-6 (games in the last 3 and 6 days), road-trip and home-stand length, travel miles (this game and the last four), time-zone shift, altitude (Denver, Utah), neutral site, season day, postseason, games played and win % to date, and last season's net rating as a prior.
+- [x] Player-availability layer: each player's Game Score per minute (shrunk toward the league rate) times expected minutes gives a value above an average player. For each team-game we sum the value of the rotation players who are available versus missing, and flag star absences. The rotation is the players who appeared earlier this season in the team's last 12 games, so long-term injuries are absorbed by the team ratings and last season's departed players never look "missing".
+- [x] 128 features (the plan said about 90; phase 3 can prune). Sportsbook lines kept as `book_*` evaluation columns only and never in the feature list (tested).
+- [x] Leakage test: rebuild a date with every later score, box score and game removed; that date's features are identical. Runs on four dates across 2019-2025.
+- **Gate (met):** leakage test passes; feature table saved (`python -m ballknowledge.features build`, about 1 minute); no NaN holes beyond the documented ones (a team's first season for `prev_net`, and each team's first 3 games of a season for the player features).
+- **Sanity:** Elo alone picks 65.8% of winners since 2010. Correlation with the home margin: Elo 0.40, rolling net rating 0.40, available-roster value 0.34. An away back-to-back is worth about 1.9 points to the home team; a missing home star swings the margin about 4.7 points.
+- **Training versus live availability:** in training, a player counts as available if he played. For an upcoming game, `rotation_candidates()` lists the players that need an availability from the injury report (Out is 0, Questionable and Day-To-Day are fractional). Phase 4 builds that mapping.
 
 ## Phase 3: Models and backtest (3-4 days)
 - [ ] Win probability: logistic regression + LightGBM, averaged. Margin and total: ridge + LightGBM.
