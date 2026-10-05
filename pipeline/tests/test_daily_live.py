@@ -61,14 +61,16 @@ def test_grades_match_an_independent_calculation_from_the_history(replay):
 
 def test_record_json_counts_the_same_grades(replay):
     out, _ = replay
-    record = json.loads((out / "record.json").read_text())
+    record = json.loads((out / "seasons" / "2026" / "record.json").read_text())
     winners = {"hit": 0, "miss": 0, "push": 0}
     for doc in _docs(out).values():
         for g in doc["games"]:
             if g["seasonType"] == "regular":
                 winners[g["result"]["grades"]["winner"]] += 1
     assert record["overall"]["winner"] == winners and record["backfilledGames"] == sum(len(d["games"]) for d in _docs(out).values())
-    assert (out / "model.json").exists() and (out / "meta.json").exists() and (out / "standings.json").exists()
+    assert (out / "model.json").exists() and (out / "meta.json").exists() and (out / "seasons" / "2026" / "standings.json").exists()
+    idx = json.loads((out / "seasons.json").read_text())
+    assert idx["current"] == 2027 and {x["season"] for x in idx["seasons"]} == {2026, 2027}  # the replayed season is listed beside the current one
 
 
 def test_rerun_does_not_change_picks_and_never_overwrites_a_live_prediction(replay):

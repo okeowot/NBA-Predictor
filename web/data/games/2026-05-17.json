@@ -1,0 +1,53 @@
+{
+ "season": 2026,
+ "date": "2026-05-17",
+ "generatedAt": "2026-10-05T20:34:37Z",
+ "games": [
+  {
+   "id": "2026-05-17_CLE_DET",
+   "tipoff": "2026-05-18T00:00:00Z",
+   "seasonType": "playoffs",
+   "away": "CLE",
+   "home": "DET",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2026-05-17T23:59:00Z",
+    "homeWinProb": 0.6699,
+    "projectedScore": {
+     "away": 104.2,
+     "home": 111.1
+    },
+    "spread": {
+     "pick": "DET",
+     "line": -4.5,
+     "prob": 0.5739
+    },
+    "total": {
+     "pick": "over",
+     "line": 204.5,
+     "prob": 0.7192
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -4.5,
+    "total": 204.5,
+    "asOf": "2026-05-18T00:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 125,
+     "home": 94
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "miss",
+     "total": "hit"
+    }
+   },
+   "injuries": []
+  }
+ ]
+}

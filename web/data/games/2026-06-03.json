@@ -1,0 +1,53 @@
+{
+ "season": 2026,
+ "date": "2026-06-03",
+ "generatedAt": "2026-10-05T20:34:37Z",
+ "games": [
+  {
+   "id": "2026-06-03_NY_SA",
+   "tipoff": "2026-06-04T00:30:00Z",
+   "seasonType": "playoffs",
+   "away": "NY",
+   "home": "SA",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2026-06-04T00:29:00Z",
+    "homeWinProb": 0.599,
+    "projectedScore": {
+     "away": 106.1,
+     "home": 110.5
+    },
+    "spread": {
+     "pick": "NY",
+     "line": 5.0,
+     "prob": 0.518
+    },
+    "total": {
+     "pick": "under",
+     "line": 217.0,
+     "prob": 0.5068
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -5.0,
+    "total": 217.0,
+    "asOf": "2026-06-04T00:30:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 105,
+     "home": 95
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "hit",
+     "total": "hit"
+    }
+   },
+   "injuries": []
+  }
+ ]
+}

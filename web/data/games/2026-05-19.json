@@ -1,0 +1,53 @@
+{
+ "season": 2026,
+ "date": "2026-05-19",
+ "generatedAt": "2026-10-05T20:34:37Z",
+ "games": [
+  {
+   "id": "2026-05-19_CLE_NY",
+   "tipoff": "2026-05-20T00:00:00Z",
+   "seasonType": "playoffs",
+   "away": "CLE",
+   "home": "NY",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2026-05-19T23:59:00Z",
+    "homeWinProb": 0.7462,
+    "projectedScore": {
+     "away": 104.0,
+     "home": 112.4
+    },
+    "spread": {
+     "pick": "NY",
+     "line": -6.0,
+     "prob": 0.5737
+    },
+    "total": {
+     "pick": "under",
+     "line": 218.0,
+     "prob": 0.5335
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -6.0,
+    "total": 218.0,
+    "asOf": "2026-05-20T00:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 104,
+     "home": 115
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "hit",
+     "total": "miss"
+    }
+   },
+   "injuries": []
+  }
+ ]
+}

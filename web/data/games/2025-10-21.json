@@ -1,0 +1,99 @@
+{
+ "season": 2026,
+ "date": "2025-10-21",
+ "generatedAt": "2026-10-05T20:34:37Z",
+ "games": [
+  {
+   "id": "2025-10-21_HOU_OKC",
+   "tipoff": "2025-10-21T23:30:00Z",
+   "seasonType": "regular",
+   "away": "HOU",
+   "home": "OKC",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2025-10-21T23:29:00Z",
+    "homeWinProb": 0.6781,
+    "projectedScore": {
+     "away": 106.3,
+     "home": 111.7
+    },
+    "spread": {
+     "pick": "HOU",
+     "line": 6.5,
+     "prob": 0.5316
+    },
+    "total": {
+     "pick": "under",
+     "line": 225.5,
+     "prob": 0.6563
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -6.5,
+    "total": 225.5,
+    "asOf": "2025-10-21T23:30:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 124,
+     "home": 125
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "hit",
+     "total": "miss"
+    }
+   },
+   "injuries": []
+  },
+  {
+   "id": "2025-10-21_GS_LAL",
+   "tipoff": "2025-10-22T02:00:00Z",
+   "seasonType": "regular",
+   "away": "GS",
+   "home": "LAL",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2025-10-22T01:59:00Z",
+    "homeWinProb": 0.4486,
+    "projectedScore": {
+     "away": 109.2,
+     "home": 107.7
+    },
+    "spread": {
+     "pick": "LAL",
+     "line": 2.5,
+     "prob": 0.5317
+    },
+    "total": {
+     "pick": "under",
+     "line": 227.5,
+     "prob": 0.7164
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": 2.5,
+    "total": 227.5,
+    "asOf": "2025-10-22T02:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 119,
+     "home": 109
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "miss",
+     "total": "miss"
+    }
+   },
+   "injuries": []
+  }
+ ]
+}

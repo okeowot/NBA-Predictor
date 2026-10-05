@@ -491,15 +491,47 @@ def write_props_model_json(out_dir: Path) -> None:
 # ---------------------------------------------------------------------------------------------------- run
 
 
+def season_label(season: int) -> str:
+    """2026 -> "2025-26" (seasons are named by the year they end)."""
+    return f"{season - 1}-{str(season)[2:]}"
+
+
+def published_seasons(games_dir: Path) -> dict[int, int]:
+    """{season: number of published game files} from the games folder."""
+    out: dict[int, int] = {}
+    for f in games_dir.glob("*.json"):
+        season = json.loads(f.read_text(encoding="utf-8"))["season"]
+        out[season] = out.get(season, 0) + 1
+    return out
+
+
+def write_season_files(season: int, out_dir: Path, games: pd.DataFrame, schedule: pd.DataFrame | None, team_games: pd.DataFrame | None, player_games: pd.DataFrame | None, current: bool) -> None:
+    """Everything the site shows for one season, under seasons/{season}/: record, standings, schedule and team ratings."""
+    d = out_dir / "seasons" / str(season)
+    write_json(d / "record.json", build_record(season, out_dir / "games"))
+    write_json(d / "standings.json", build_standings(games, season))
+    if schedule is not None and (schedule.season == season).any():
+        write_json(d / "schedule.json", build_schedule(season, schedule, games))
+    if team_games is not None and player_games is not None and ((games.season == season) & (games.season_type == 2)).any():
+        write_json(d / "teams.json", build_teams(season, team_games, player_games))
+
+
 def refresh_aggregates(season: int, out_dir: Path, games: pd.DataFrame | None = None, full: bool = False) -> None:
-    write_json(out_dir / "record.json", build_record(season, out_dir / "games"))
-    if games is not None:
-        write_json(out_dir / "standings.json", build_standings(games, season))
-    if full and games is not None:
+    """Publish the per-season files (the current season, every season that has published games, and the latest season
+    with regular-season games so team ratings exist before the new season starts), the season index and the model files.
+
+    `season` is the current season: the one the record and standings describe even before it has games."""
+    have = published_seasons(out_dir / "games")
+    if games is not None and full:
         schedule = data.read_processed("schedule")
-        write_json(out_dir / "schedule.json", build_schedule(int(schedule.season.max()), schedule, games))
-        last = int(games[(games.season_type == 2)].season.max())  # team stats describe the latest season with games
-        write_json(out_dir / "teams.json", build_teams(last, data.read_processed("team_games"), data.read_processed("player_games")))
+        team_games, player_games = data.read_processed("team_games"), data.read_processed("player_games")
+        last = int(games[games.season_type == 2].season.max())
+        for s in sorted({season, last, *have}):
+            write_season_files(s, out_dir, games, schedule, team_games, player_games, s == season)
+    elif games is not None:
+        write_season_files(season, out_dir, games, None, None, None, True)
+    seasons = sorted({season, *have}, reverse=True)
+    write_json(out_dir / "seasons.json", {"current": season, "seasons": [{"season": s, "label": season_label(s), "gameDays": have.get(s, 0)} for s in seasons]})
     if (out_dir / "props").exists():
         write_json(out_dir / "props_record.json", build_props_record(season, out_dir / "games", out_dir / "props"))
     write_props_model_json(out_dir)
@@ -600,7 +632,9 @@ def backfill(start: str, end: str, out_dir: Path = WEB_DATA, model_for=None, now
             write_day(date, int(season), slate, preds, versions, now, out_dir, backfill=True)
             counts["days"] += 1
             counts["games"] += len(slate)
-    refresh_aggregates(int(window.season.max()), out_dir, data.read_processed("games"))
+    games = data.read_processed("games")
+    current = max(int(data.read_processed("schedule").season.max()), int(games.season.max()))
+    refresh_aggregates(current, out_dir, games, full=True)
     return counts
 
 

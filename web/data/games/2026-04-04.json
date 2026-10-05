@@ -1,0 +1,145 @@
+{
+ "season": 2026,
+ "date": "2026-04-04",
+ "generatedAt": "2026-10-05T20:34:37Z",
+ "games": [
+  {
+   "id": "2026-04-04_SA_DEN",
+   "tipoff": "2026-04-04T19:00:00Z",
+   "seasonType": "regular",
+   "away": "SA",
+   "home": "DEN",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2026-04-04T18:59:00Z",
+    "homeWinProb": 0.4393,
+    "projectedScore": {
+     "away": 120.3,
+     "home": 118.0
+    },
+    "spread": {
+     "pick": "SA",
+     "line": -1.5,
+     "prob": 0.523
+    },
+    "total": {
+     "pick": "under",
+     "line": 243.5,
+     "prob": 0.6092
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": 1.5,
+    "total": 243.5,
+    "asOf": "2026-04-04T19:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 134,
+     "home": 136
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "miss",
+     "total": "miss"
+    }
+   },
+   "injuries": []
+  },
+  {
+   "id": "2026-04-04_WSH_MIA",
+   "tipoff": "2026-04-04T19:00:00Z",
+   "seasonType": "regular",
+   "away": "WSH",
+   "home": "MIA",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2026-04-04T18:59:00Z",
+    "homeWinProb": 0.8808,
+    "projectedScore": {
+     "away": 114.1,
+     "home": 127.8
+    },
+    "spread": {
+     "pick": "WSH",
+     "line": 18.0,
+     "prob": 0.6287
+    },
+    "total": {
+     "pick": "under",
+     "line": 246.5,
+     "prob": 0.5991
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -18.0,
+    "total": 246.5,
+    "asOf": "2026-04-04T19:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 136,
+     "home": 152
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "hit",
+     "total": "miss"
+    }
+   },
+   "injuries": []
+  },
+  {
+   "id": "2026-04-04_DET_PHI",
+   "tipoff": "2026-04-04T23:00:00Z",
+   "seasonType": "regular",
+   "away": "DET",
+   "home": "PHI",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2026-04-04T22:59:00Z",
+    "homeWinProb": 0.3543,
+    "projectedScore": {
+     "away": 118.8,
+     "home": 114.3
+    },
+    "spread": {
+     "pick": "DET",
+     "line": -4.0,
+     "prob": 0.5123
+    },
+    "total": {
+     "pick": "over",
+     "line": 226.0,
+     "prob": 0.6487
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": 4.0,
+    "total": 226.0,
+    "asOf": "2026-04-04T23:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 116,
+     "home": 93
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "hit",
+     "total": "miss"
+    }
+   },
+   "injuries": []
+  }
+ ]
+}

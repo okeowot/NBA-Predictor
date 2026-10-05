@@ -115,7 +115,21 @@ baseline by at least 1% and its RMSE is no worse; PRA also needs all three parts
                       "maeGain": 0.019, "tolerance": 3.95, "publish": true } } }
 ```
 
-## `record.json`
+## `seasons.json` and `seasons/{season}/`
+
+Per-season files live under `seasons/{season}/` (the season is the ending year: 2026 is 2025-26): `record.json`, `standings.json`,
+`schedule.json` and `teams.json`. `seasons.json` is the index the site uses for its season toggle.
+
+```jsonc
+{ "current": 2027, "seasons": [ { "season": 2027, "label": "2026-27", "gameDays": 0 }, { "season": 2026, "label": "2025-26", "gameDays": 212 } ] }
+```
+
+The current season is the one the record and standings describe, even before it has games (every team 0-0). A past season
+appears once its games are published; last season's are replays (see `backfill` in the pipeline). `teams.json` exists only for seasons
+with regular-season games, so before the new season starts the site shows the latest season that has ratings and says so.
+The shapes below are unchanged; only the paths moved.
+
+## `seasons/{season}/record.json`
 
 ```jsonc
 {
@@ -129,7 +143,7 @@ baseline by at least 1% and its RMSE is no worse; PRA also needs all three parts
 
 Regular-season games only; playoffs and play-in are tracked in a separate `postseason` block of the same shape.
 
-## `standings.json`
+## `seasons/{season}/standings.json`
 
 ```jsonc
 { "season": 2027, "updatedAt": "...", "teams": [ { "team": "BOS", "conference": "East", "w": 3, "l": 0, "pf": 340, "pa": 301 } ] }
@@ -156,7 +170,7 @@ Copied from the champion model's metadata after each retrain.
 }
 ```
 
-## `schedule.json`
+## `seasons/{season}/schedule.json`
 
 Every game of the season (played and upcoming) in compact form, for team pages and the date strip. The id matches the
 game's `games/{date}.json` entry when a prediction file exists.
@@ -169,7 +183,7 @@ game's `games/{date}.json` entry when a prediction file exists.
                "score": null } ] }            // { "away": 108, "home": 111 } once final
 ```
 
-## `teams.json`
+## `seasons/{season}/teams.json`
 
 Season-to-date team ratings for the latest season with games (regular season only). Ranks are among the 30 teams,
 1 = best. Ratings are per 100 possessions. Offense stats are the team's own; `d_*` are what opponents did against it.

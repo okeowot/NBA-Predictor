@@ -1,0 +1,99 @@
+{
+ "season": 2026,
+ "date": "2026-05-07",
+ "generatedAt": "2026-10-05T20:34:37Z",
+ "games": [
+  {
+   "id": "2026-05-07_CLE_DET",
+   "tipoff": "2026-05-07T23:00:00Z",
+   "seasonType": "playoffs",
+   "away": "CLE",
+   "home": "DET",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2026-05-07T22:59:00Z",
+    "homeWinProb": 0.6914,
+    "projectedScore": {
+     "away": 105.8,
+     "home": 112.3
+    },
+    "spread": {
+     "pick": "DET",
+     "line": -4.0,
+     "prob": 0.5737
+    },
+    "total": {
+     "pick": "over",
+     "line": 215.0,
+     "prob": 0.5663
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -4.0,
+    "total": 215.0,
+    "asOf": "2026-05-07T23:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 97,
+     "home": 107
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "hit",
+     "total": "miss"
+    }
+   },
+   "injuries": []
+  },
+  {
+   "id": "2026-05-07_LAL_OKC",
+   "tipoff": "2026-05-08T01:30:00Z",
+   "seasonType": "playoffs",
+   "away": "LAL",
+   "home": "OKC",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2026-05-08T01:29:00Z",
+    "homeWinProb": 0.7816,
+    "projectedScore": {
+     "away": 103.3,
+     "home": 113.0
+    },
+    "spread": {
+     "pick": "LAL",
+     "line": 15.5,
+     "prob": 0.6702
+    },
+    "total": {
+     "pick": "over",
+     "line": 211.5,
+     "prob": 0.6022
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -15.5,
+    "total": 211.5,
+    "asOf": "2026-05-08T01:30:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 107,
+     "home": 125
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "miss",
+     "total": "hit"
+    }
+   },
+   "injuries": []
+  }
+ ]
+}

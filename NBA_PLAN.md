@@ -130,6 +130,8 @@ Gains are modest, as with the NFL props. Threes made loses to the baseline on MA
 
 **Preview data:** the site was checked against replayed 2026 playoff games, demo props and live predictions for the October 22 opening slate, in a local folder outside the repo (`BALLKNOWLEDGE_DATA_DIR` points the build at it). None of that replay data is committed, so the real site starts empty and fills as the pipeline runs.
 
+**Season browser (added after launch).** Last season (2025-26) is published in full: 1,322 games over 212 days, each with a replayed pick from a model trained only on earlier seasons (replays are labeled everywhere). Standings, schedule, team ratings and record are now per season under `seasons/{season}/`, with a season toggle on Picks, Standings and Team pages. The Picks page lets you choose the window: day, 2 days, 3 days, week (Monday to Sunday), month or the whole season, with earlier/later navigation. Windows up to 3 days show full game cards; longer ones show a compact table with date separators (the whole-season table lists all 1,322 games; about 180 KB compressed). 2,084 static pages build in about a minute. The window logic has its own tests (`npm test`, also run in CI).
+
 **Not built:** highlights (the NFL site had ESPN clips; our pipeline does not fetch them) and team charts.
 
 ## Phase 7: Ship (1 day)

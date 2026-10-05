@@ -1,0 +1,99 @@
+{
+ "season": 2026,
+ "date": "2025-12-10",
+ "generatedAt": "2026-10-05T20:34:37Z",
+ "games": [
+  {
+   "id": "2025-12-10_PHX_OKC",
+   "tipoff": "2025-12-11T00:30:00Z",
+   "seasonType": "regular",
+   "away": "PHX",
+   "home": "OKC",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2025-12-11T00:29:00Z",
+    "homeWinProb": 0.8736,
+    "projectedScore": {
+     "away": 107.8,
+     "home": 120.9
+    },
+    "spread": {
+     "pick": "PHX",
+     "line": 15.5,
+     "prob": 0.5719
+    },
+    "total": {
+     "pick": "over",
+     "line": 221.5,
+     "prob": 0.6498
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -15.5,
+    "total": 221.5,
+    "asOf": "2025-12-11T00:30:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 89,
+     "home": 138
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "miss",
+     "total": "hit"
+    }
+   },
+   "injuries": []
+  },
+  {
+   "id": "2025-12-10_SA_LAL",
+   "tipoff": "2025-12-11T03:00:00Z",
+   "seasonType": "regular",
+   "away": "SA",
+   "home": "LAL",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2025-12-11T02:59:00Z",
+    "homeWinProb": 0.7344,
+    "projectedScore": {
+     "away": 115.0,
+     "home": 122.0
+    },
+    "spread": {
+     "pick": "SA",
+     "line": 7.0,
+     "prob": 0.5004
+    },
+    "total": {
+     "pick": "under",
+     "line": 242.5,
+     "prob": 0.6149
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -7.0,
+    "total": 242.5,
+    "asOf": "2025-12-11T03:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 132,
+     "home": 119
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "hit",
+     "total": "miss"
+    }
+   },
+   "injuries": []
+  }
+ ]
+}

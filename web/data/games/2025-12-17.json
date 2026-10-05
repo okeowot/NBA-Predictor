@@ -1,0 +1,99 @@
+{
+ "season": 2026,
+ "date": "2025-12-17",
+ "generatedAt": "2026-10-05T20:34:37Z",
+ "games": [
+  {
+   "id": "2025-12-17_CLE_CHI",
+   "tipoff": "2025-12-18T01:00:00Z",
+   "seasonType": "regular",
+   "away": "CLE",
+   "home": "CHI",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2025-12-18T00:59:00Z",
+    "homeWinProb": 0.3605,
+    "projectedScore": {
+     "away": 121.6,
+     "home": 117.2
+    },
+    "spread": {
+     "pick": "CHI",
+     "line": 5.5,
+     "prob": 0.5356
+    },
+    "total": {
+     "pick": "under",
+     "line": 242.5,
+     "prob": 0.5794
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": 5.5,
+    "total": 242.5,
+    "asOf": "2025-12-18T01:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 111,
+     "home": 127
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "hit",
+     "total": "hit"
+    }
+   },
+   "injuries": []
+  },
+  {
+   "id": "2025-12-17_MEM_MIN",
+   "tipoff": "2025-12-18T01:00:00Z",
+   "seasonType": "regular",
+   "away": "MEM",
+   "home": "MIN",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2025-12-18T00:59:00Z",
+    "homeWinProb": 0.7449,
+    "projectedScore": {
+     "away": 110.5,
+     "home": 118.0
+    },
+    "spread": {
+     "pick": "MIN",
+     "line": -6.5,
+     "prob": 0.5299
+    },
+    "total": {
+     "pick": "over",
+     "line": 227.0,
+     "prob": 0.5315
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -6.5,
+    "total": 227.0,
+    "asOf": "2025-12-18T01:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 116,
+     "home": 110
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "miss",
+     "total": "miss"
+    }
+   },
+   "injuries": []
+  }
+ ]
+}

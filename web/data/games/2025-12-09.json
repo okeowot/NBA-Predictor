@@ -1,0 +1,99 @@
+{
+ "season": 2026,
+ "date": "2025-12-09",
+ "generatedAt": "2026-10-05T20:34:37Z",
+ "games": [
+  {
+   "id": "2025-12-09_MIA_ORL",
+   "tipoff": "2025-12-09T23:00:00Z",
+   "seasonType": "regular",
+   "away": "MIA",
+   "home": "ORL",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2025-12-09T22:59:00Z",
+    "homeWinProb": 0.5304,
+    "projectedScore": {
+     "away": 115.4,
+     "home": 117.4
+    },
+    "spread": {
+     "pick": "ORL",
+     "line": -1.5,
+     "prob": 0.5164
+    },
+    "total": {
+     "pick": "under",
+     "line": 235.0,
+     "prob": 0.5467
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -1.5,
+    "total": 235.0,
+    "asOf": "2025-12-09T23:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 108,
+     "home": 117
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "hit",
+     "total": "hit"
+    }
+   },
+   "injuries": []
+  },
+  {
+   "id": "2025-12-09_NY_TOR",
+   "tipoff": "2025-12-10T01:30:00Z",
+   "seasonType": "regular",
+   "away": "NY",
+   "home": "TOR",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2025-12-10T01:29:00Z",
+    "homeWinProb": 0.2883,
+    "projectedScore": {
+     "away": 116.3,
+     "home": 109.8
+    },
+    "spread": {
+     "pick": "NY",
+     "line": -6.5,
+     "prob": 0.501
+    },
+    "total": {
+     "pick": "under",
+     "line": 226.5,
+     "prob": 0.5079
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": 6.5,
+    "total": 226.5,
+    "asOf": "2025-12-10T01:30:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 117,
+     "home": 101
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "hit",
+     "total": "hit"
+    }
+   },
+   "injuries": []
+  }
+ ]
+}

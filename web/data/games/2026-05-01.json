@@ -1,0 +1,145 @@
+{
+ "season": 2026,
+ "date": "2026-05-01",
+ "generatedAt": "2026-10-05T20:34:37Z",
+ "games": [
+  {
+   "id": "2026-05-01_DET_ORL",
+   "tipoff": "2026-05-01T23:00:00Z",
+   "seasonType": "playoffs",
+   "away": "DET",
+   "home": "ORL",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2026-05-01T22:59:00Z",
+    "homeWinProb": 0.3439,
+    "projectedScore": {
+     "away": 111.0,
+     "home": 107.3
+    },
+    "spread": {
+     "pick": "DET",
+     "line": -3.5,
+     "prob": 0.5053
+    },
+    "total": {
+     "pick": "over",
+     "line": 210.5,
+     "prob": 0.6635
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": 3.5,
+    "total": 210.5,
+    "asOf": "2026-05-01T23:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 93,
+     "home": 79
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "hit",
+     "total": "miss"
+    }
+   },
+   "injuries": []
+  },
+  {
+   "id": "2026-05-01_CLE_TOR",
+   "tipoff": "2026-05-01T23:30:00Z",
+   "seasonType": "playoffs",
+   "away": "CLE",
+   "home": "TOR",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2026-05-01T23:29:00Z",
+    "homeWinProb": 0.432,
+    "projectedScore": {
+     "away": 111.4,
+     "home": 111.0
+    },
+    "spread": {
+     "pick": "TOR",
+     "line": 4.5,
+     "prob": 0.6227
+    },
+    "total": {
+     "pick": "over",
+     "line": 218.5,
+     "prob": 0.583
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": 4.5,
+    "total": 218.5,
+    "asOf": "2026-05-01T23:30:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 110,
+     "home": 112
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "hit",
+     "total": "hit"
+    }
+   },
+   "injuries": []
+  },
+  {
+   "id": "2026-05-01_LAL_HOU",
+   "tipoff": "2026-05-02T01:30:00Z",
+   "seasonType": "playoffs",
+   "away": "LAL",
+   "home": "HOU",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2026-05-02T01:29:00Z",
+    "homeWinProb": 0.6373,
+    "projectedScore": {
+     "away": 103.0,
+     "home": 109.1
+    },
+    "spread": {
+     "pick": "HOU",
+     "line": -5.0,
+     "prob": 0.5345
+    },
+    "total": {
+     "pick": "over",
+     "line": 203.5,
+     "prob": 0.6793
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -5.0,
+    "total": 203.5,
+    "asOf": "2026-05-02T01:30:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 98,
+     "home": 78
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "miss",
+     "total": "miss"
+    }
+   },
+   "injuries": []
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "season": 2026,
+ "date": "2026-01-08",
+ "generatedAt": "2026-10-05T20:34:37Z",
+ "games": [
+  {
+   "id": "2026-01-08_IND_CHA",
+   "tipoff": "2026-01-09T00:00:00Z",
+   "seasonType": "regular",
+   "away": "IND",
+   "home": "CHA",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2026-01-08T23:59:00Z",
+    "homeWinProb": 0.6836,
+    "projectedScore": {
+     "away": 112.7,
+     "home": 118.0
+    },
+    "spread": {
+     "pick": "CHA",
+     "line": -4.5,
+     "prob": 0.524
+    },
+    "total": {
+     "pick": "under",
+     "line": 232.5,
+     "prob": 0.5404
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -4.5,
+    "total": 232.5,
+    "asOf": "2026-01-09T00:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 114,
+     "home": 112
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "miss",
+     "total": "hit"
+    }
+   },
+   "injuries": []
+  },
+  {
+   "id": "2026-01-08_CLE_MIN",
+   "tipoff": "2026-01-09T01:00:00Z",
+   "seasonType": "regular",
+   "away": "CLE",
+   "home": "MIN",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2026-01-09T00:59:00Z",
+    "homeWinProb": 0.601,
+    "projectedScore": {
+     "away": 116.1,
+     "home": 120.2
+    },
+    "spread": {
+     "pick": "MIN",
+     "line": -3.0,
+     "prob": 0.5348
+    },
+    "total": {
+     "pick": "under",
+     "line": 239.5,
+     "prob": 0.569
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -3.0,
+    "total": 239.5,
+    "asOf": "2026-01-09T01:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 122,
+     "home": 131
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "hit",
+     "total": "miss"
+    }
+   },
+   "injuries": []
+  },
+  {
+   "id": "2026-01-08_DAL_UTAH",
+   "tipoff": "2026-01-09T02:00:00Z",
+   "seasonType": "regular",
+   "away": "DAL",
+   "home": "UTAH",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2026-01-09T01:59:00Z",
+    "homeWinProb": 0.4331,
+    "projectedScore": {
+     "away": 121.0,
+     "home": 119.6
+    },
+    "spread": {
+     "pick": "UTAH",
+     "line": 5.0,
+     "prob": 0.6094
+    },
+    "total": {
+     "pick": "under",
+     "line": 243.5,
+     "prob": 0.5616
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": 5.0,
+    "total": 243.5,
+    "asOf": "2026-01-09T02:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 114,
+     "home": 116
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "hit",
+     "total": "hit"
+    }
+   },
+   "injuries": []
+  }
+ ]
+}

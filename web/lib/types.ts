@@ -216,3 +216,8 @@ export interface PropsRecordDoc {
   byStat: Record<string, { hit: number; miss: number; void: number; hitRate: number | null; mae: number | null }>;
   byStatNew?: Record<string, { hit: number; miss: number; void: number; hitRate: number | null; mae: number | null }>;
 }
+
+export interface SeasonsDoc {
+  current: number;
+  seasons: { season: number; label: string; gameDays: number }[];
+}
