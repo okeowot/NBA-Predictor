@@ -104,7 +104,9 @@ export default async function TeamPage({ params }: { params: Promise<{ code: str
   const t = team(code);
   const season = getTeams();
   const s = season?.teams[code];
-  const standing = getStandings()?.teams.find((x) => x.team === code);
+  const standingsDoc = getStandings();
+  const standing = standingsDoc?.teams.find((x) => x.team === code);
+  const standingsSeason = standingsDoc?.season ?? null;
   const schedule = getSchedule();
   const published = new Map<string, Game>(getAllGames().map((g) => [g.id, g]));
 
@@ -135,6 +137,12 @@ export default async function TeamPage({ params }: { params: Promise<{ code: str
           <SectionTitle>
             Ratings, {season!.season - 1}-{String(season!.season).slice(2)}
           </SectionTitle>
+          {standingsSeason != null && season!.season < standingsSeason && (
+            <p className="-mt-1 mb-3 text-sm text-muted">
+              These are last season&apos;s ratings. The {standingsSeason - 1}-{String(standingsSeason).slice(2)} season hasn&apos;t started; this section
+              switches to the new season once games have been played.
+            </p>
+          )}
           <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
             <StatCard label="Net rating" value={signed(s.net)} rank={s.ranks.net} note={`${s.w}-${s.l} in ${s.gp} games`} />
             <StatCard label="Offensive rating" value={s.ortg.toFixed(1)} rank={s.ranks.ortg} note="points per 100 possessions" />
@@ -145,7 +153,9 @@ export default async function TeamPage({ params }: { params: Promise<{ code: str
             <FactorsTable s={s} />
           </div>
 
-          <SectionTitle>Leaders per game</SectionTitle>
+          <SectionTitle>
+            Leaders per game, {season!.season - 1}-{String(season!.season).slice(2)}
+          </SectionTitle>
           <div className="grid grid-cols-[minmax(0,1fr)] gap-3 sm:grid-cols-3">
             <Leaders title="Points" list={s.leaders.pts} />
             <Leaders title="Rebounds" list={s.leaders.reb} />

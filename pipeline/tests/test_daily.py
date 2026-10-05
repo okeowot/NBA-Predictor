@@ -200,3 +200,11 @@ def test_build_teams_has_ratings_ranks_and_leaders():
     assert ny["ranks"]["net"] == 1 and set(t["teams"]) == {"NY", "BOS", "LAL"}
     assert ny["leaders"]["pts"][0]["player"] == "A" and ny["leaders"]["pts"][0]["playerId"] == "espn:1"
     assert ny["ortg"] > 0 and ny["fg3p"] == round(12 / 33, 4)
+
+
+def test_standings_list_every_team_even_before_the_season_has_games():
+    empty = pd.DataFrame({"season": [2026], "season_type": [2], "home": ["BOS"], "away": ["NY"], "home_pts": [100.0], "away_pts": [90.0]})
+    s = daily.build_standings(empty, 2027)  # no 2027 games yet: last season's results must not leak in
+    assert s["season"] == 2027 and len(s["teams"]) == 30
+    assert all(t["w"] == 0 and t["l"] == 0 and t["pf"] == 0 for t in s["teams"])
+    assert {t["conference"] for t in s["teams"]} == {"East", "West"}

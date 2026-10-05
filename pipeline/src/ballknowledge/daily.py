@@ -24,7 +24,7 @@ import numpy as np
 import pandas as pd
 
 from . import backtest, data, espn, features, models, props
-from .teams import conference
+from .teams import NBA_TEAMS, conference
 
 WEB_DATA = Path(__file__).resolve().parents[3] / "web" / "data"
 KINDS = ("winner", "spread", "total")
@@ -212,10 +212,11 @@ def build_record(season: int, games_dir: Path) -> dict:
 
 def build_standings(games: pd.DataFrame, season: int) -> dict:
     d = games[(games.season == season) & (games.season_type == 2) & games.home_pts.notna()]
-    rows: dict[str, dict] = {}
+    # Every team is listed, 0-0 until it plays, so the table always describes the season it is labeled with.
+    rows: dict[str, dict] = {t: {"team": t, "conference": conference(t), "w": 0, "l": 0, "pf": 0, "pa": 0} for t in sorted(NBA_TEAMS)}
     for r in d.itertuples():
         for team, pf, pa in ((r.home, r.home_pts, r.away_pts), (r.away, r.away_pts, r.home_pts)):
-            t = rows.setdefault(team, {"team": team, "conference": conference(team), "w": 0, "l": 0, "pf": 0, "pa": 0})
+            t = rows[team]
             t["pf"] += int(pf)
             t["pa"] += int(pa)
             t["w" if pf > pa else "l"] += 1
@@ -554,12 +555,10 @@ def run(now: pd.Timestamp | None = None, out_dir: Path = WEB_DATA, refresh: bool
     props_graded = grade_props(finals_all, out_dir)
 
     games = data.read_processed("games")
-    season = season or int(games.season.max())
-    if not (games.season == season).any():  # offseason or preseason: the standings still describe the last real season
-        season_for_table = int(games.season.max())
-    else:
-        season_for_table = season
-    refresh_aggregates(season_for_table, out_dir, games, full=True)
+    # The record and standings describe the current season even before it has games (everyone 0-0), never last season.
+    # Once the schedule for the next season exists, that is the current one; team ratings still use the last season played.
+    current = max(season, int(data.read_processed("schedule").season.max()), int(games.season.max()))
+    refresh_aggregates(current, out_dir, games, full=True)
     return {"dates": written, "predicted": len(preds), "patched": patched, "open": len(open_games), "season": season,
             "propsWritten": props_written, "propsGraded": props_graded}
 

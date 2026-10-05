@@ -8,8 +8,10 @@ export const metadata: Metadata = { title: "Standings", description: "Regular-se
 
 type Row = { team: string; w: number; l: number; pf: number; pa: number };
 
-function Conference({ name, rows }: { name: "East" | "West"; rows: Row[] }) {
+function Conference({ name, rows, started }: { name: "East" | "West"; rows: Row[]; started: boolean }) {
+  // Before the first game every team is 0-0, so list them alphabetically and don't number seeds.
   const sorted = [...rows].sort((a, b) => {
+    if (!started) return team(a.team).nick.localeCompare(team(b.team).nick);
     const pa = a.w / Math.max(a.w + a.l, 1);
     const pb = b.w / Math.max(b.w + b.l, 1);
     return pb - pa || b.pf - b.pa - (a.pf - a.pa);
@@ -39,10 +41,10 @@ function Conference({ name, rows }: { name: "East" | "West"; rows: Row[] }) {
               const gb = lead ? (lead.w - r.w + (r.l - lead.l)) / 2 : 0;
               const diff = gp ? (r.pf - r.pa) / gp : 0;
               // Seeds 7-10 play in; the cut line under 6 and under 10 is drawn so the format is visible.
-              const cut = i === 5 || i === 9 ? "border-b-2 border-b-line" : "";
+              const cut = started && (i === 5 || i === 9) ? "border-b-2 border-b-line" : "";
               return (
                 <tr key={r.team} className={`border-t border-line ${cut}`}>
-                  <td className="py-2 pl-4 pr-1 text-muted">{i + 1}</td>
+                  <td className="py-2 pl-4 pr-1 text-muted">{started ? i + 1 : "-"}</td>
                   <th scope="row" className="px-2 py-2 font-medium">
                     <Link prefetch={false} href={`/teams/${r.team}`} className="flex items-center gap-2 hover:underline">
                       <TeamBadge code={r.team} size="sm" />
@@ -52,7 +54,7 @@ function Conference({ name, rows }: { name: "East" | "West"; rows: Row[] }) {
                   <td className="px-2 py-2 text-right">{r.w}</td>
                   <td className="px-2 py-2 text-right">{r.l}</td>
                   <td className="px-2 py-2 text-right">{gp ? (r.w / gp).toFixed(3).replace(/^0/, "") : "-"}</td>
-                  <td className="px-2 py-2 text-right">{i === 0 ? "-" : gb.toFixed(1)}</td>
+                  <td className="px-2 py-2 text-right">{!started || i === 0 ? "-" : gb.toFixed(1)}</td>
                   <td className="px-4 py-2 text-right">{diff > 0 ? `+${diff.toFixed(1)}` : diff.toFixed(1)}</td>
                 </tr>
               );
@@ -66,6 +68,7 @@ function Conference({ name, rows }: { name: "East" | "West"; rows: Row[] }) {
 
 export default function StandingsPage() {
   const s = getStandings();
+  const started = (s?.teams ?? []).some((t) => t.w + t.l > 0);
   const rows = (conf: "East" | "West"): Row[] => {
     const have = new Map((s?.teams ?? []).filter((t) => t.conference === conf).map((t) => [t.team, t]));
     return [...have.values()];
@@ -80,12 +83,19 @@ export default function StandingsPage() {
       </p>
 
       {!s || s.teams.length === 0 ? (
-        <p className="mt-6 rounded-2xl border border-dashed border-line p-8 text-center text-muted">No games have been played yet.</p>
+        <p className="mt-6 rounded-2xl border border-dashed border-line p-8 text-center text-muted">Standings aren&apos;t published yet.</p>
       ) : (
-        <div className="mt-6 grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-2">
-          <Conference name="East" rows={rows("East")} />
-          <Conference name="West" rows={rows("West")} />
-        </div>
+        <>
+          {!started && (
+            <p role="note" className="mt-4 rounded-xl border border-line bg-surface-2 px-4 py-3 text-sm text-muted">
+              The {s.season - 1}-{String(s.season).slice(2)} season hasn&apos;t started, so every team is 0-0. These standings fill in after the first games.
+            </p>
+          )}
+          <div className="mt-6 grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-2">
+            <Conference name="East" rows={rows("East")} started={started} />
+            <Conference name="West" rows={rows("West")} started={started} />
+          </div>
+        </>
       )}
     </div>
   );
