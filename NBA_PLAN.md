@@ -133,14 +133,19 @@ Gains are modest, as with the NFL props. Threes made loses to the baseline on MA
 **Not built:** highlights (the NFL site had ESPN clips; our pipeline does not fetch them) and team charts.
 
 ## Phase 7: Ship (1 day)
-- [ ] Deploy to Vercel (separate project). Attribution for data sources; "unaffiliated with the NBA/ESPN/sportsbooks", "not betting advice".
-- [ ] Cron failure notification; stale-data banner.
-- **Gate:** live URL; one full week runs unattended.
+- [x] Data license checked: hoopR NBA data is CC BY 4.0 (`LICENSE.md`; GitHub shows "other" because the repo also carries a template `LICENSE`). Commercial use is allowed with attribution, a license link and a note that we changed the data. The footer and About page now say so.
+- [x] Attribution and disclaimers: "unaffiliated with the NBA, ESPN or any sportsbook", "not betting advice", team names used for identification only, no logos bundled.
+- [x] Failure alerts: a failed refresh or retrain opens (or adds to) one GitHub issue, which GitHub emails to the repo owner, and the next good run closes it. The stale-data banner now appears after 36 hours without a refresh.
+- [x] Operations notes in the README (what runs when, what to do on failure, Vercel setup, Actions minutes).
+- [x] Rehearsals before shipping: (1) a fresh clone with no cache and no local files passes the 70 offline tests, completes a full `daily run` from scratch (downloads the data itself) and builds the web app, changing only `web/data` files; (2) the whole pipeline run as of opening-day morning (2026-10-22) predicted 14 games, wrote 14 props files and the injury snapshot, and a second run after tip-off left the frozen prediction untouched.
+- [ ] Push to GitHub as `main` (starts the scheduled jobs and gives Vercel its production branch).
+- [ ] Vercel production deploy checked (done by the user in the dashboard).
+- **Gate:** live URL; one full week runs unattended. This can only be confirmed once the regular season starts (opening night is 2026-10-20), so the gate stays open until the first week of results is in.
 
 ## Risks
 | Risk | Mitigation |
 |---|---|
-| No free historical closing lines or injuries | Check in phase 1; fall back to box-score absences and evaluate without the book |
+| No free historical closing lines or injuries | Closing lines exist from 2020 only and ESPN keeps no injury history: the backtest uses box-score availability and compares with the book on 2020+ games; live injury snapshots are saved daily |
 | Late scratches change the game | Freeze as late as the injury report allows; show a pending-status flag |
 | Feature leakage | Automated leakage test, walk-forward only |
 | ESPN's unofficial feed changes | Schema validation, alerts, cached fallback |
