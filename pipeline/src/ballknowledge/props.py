@@ -226,26 +226,92 @@ def load_props_model() -> tuple[dict[str, PropModel], dict]:
 # ---------------------------------------------------------------------------------------------------- candidates and projection
 
 
-def upcoming_rows(cands: pd.DataFrame, injuries: list[dict], pg: pd.DataFrame, games: pd.DataFrame) -> pd.DataFrame:
-    """Placeholder rows for the players expected to play in upcoming games.
+ROOKIE_GAMES = 5  # a player's first this-many career games are treated as "new player" games
+ROOKIE_MIN = 15.0  # only rotation-level games count toward the position average
+FILL_MIN_MINUTES = 8.0  # a veteran below the rotation cutoff can still fill an open slot if he plays at least this much
+POSITION_AVG_STATS = ("min", "pts", "reb", "ast")  # PRA is their sum
 
-    `cands` is features.rotation_candidates for those games. Anyone the injury report makes less likely than a coin
-    flip to play is left out."""
+
+def position_group(pos: str | None) -> str:
+    """G, F or C. Box scores use PG, SG, GF and so on; rosters use G, F and C."""
+    p = (pos or "").upper()
+    if "C" in p and "F" not in p and "G" not in p:
+        return "C"
+    if p.startswith("G") or p in ("PG", "SG"):
+        return "G"
+    return "F"
+
+
+def _first_games(pg: pd.DataFrame) -> pd.DataFrame:
+    """Rotation-level games from players' first ROOKIE_GAMES career games, for players who debuted in the data (season 2004+)."""
+    played = pg[(~pg.did_not_play) & (pg.minutes > 0)].sort_values(["athlete_id", "tipoff", "game_id"])
+    nth = played.groupby("athlete_id").cumcount()
+    debut = played.groupby("athlete_id").season.transform("min")
+    d = played[(nth < ROOKIE_GAMES) & (debut >= 2004) & (played.minutes >= ROOKIE_MIN)].copy()
+    d["group"] = d.athlete_position_abbreviation.map(position_group)
+    return d
+
+
+def rookie_priors(pg: pd.DataFrame, before_season: int | None = None) -> dict[str, dict[str, float]]:
+    """The projection for a rookie or new player with no usable history: the average line of rookies in their first
+    five games at his position (guard, forward or center), among those who played rotation minutes."""
+    d = _first_games(pg)
+    if before_season is not None:
+        d = d[d.season < before_season]
+    out = {}
+    for group, g in d.groupby("group"):
+        out[group] = {s: float(g[STATS[s]["col"]].mean()) for s in POSITION_AVG_STATS} | {"n": int(len(g))}
+    return out
+
+
+def evaluate_rookie_prior(pg: pd.DataFrame, seasons=range(FIRST_TEST, LAST_TEST + 1)) -> dict:
+    """Walk-forward check of the position average: for each season, priors from earlier seasons predict that season's
+    rookie games. Compared with the average of all rotation-level games at that position (the naive choice)."""
+    first = _first_games(pg)
+    played = pg[(~pg.did_not_play) & (pg.minutes >= ROOKIE_MIN)].copy()
+    played["group"] = played.athlete_position_abbreviation.map(position_group)
+    err = {s: {"prior": [], "baseline": []} for s in (*POSITION_AVG_STATS, "pra")}
+    for season in seasons:
+        priors = rookie_priors(pg, before_season=season)
+        base = played[played.season < season].groupby("group")[[STATS[s]["col"] for s in POSITION_AVG_STATS]].mean()
+        test = first[first.season == season]
+        for r in test.itertuples():
+            if r.group not in priors or r.group not in base.index:
+                continue
+            for stat in POSITION_AVG_STATS:
+                actual = getattr(r, STATS[stat]["col"])
+                err[stat]["prior"].append(abs(actual - priors[r.group][stat]))
+                err[stat]["baseline"].append(abs(actual - base.loc[r.group, STATS[stat]["col"]]))
+            cols = [STATS[x]["col"] for x in PRA_PARTS]
+            err["pra"]["prior"].append(abs(sum(getattr(r, c) for c in cols) - sum(priors[r.group][x] for x in PRA_PARTS)))
+            err["pra"]["baseline"].append(abs(sum(getattr(r, c) for c in cols) - sum(base.loc[r.group, c] for c in cols)))
+    n = len(err["pts"]["prior"])
+    return {
+        "n": n,
+        "mae": {s: float(np.mean(err[s]["prior"])) for s in err if n},
+        "baselineMae": {s: float(np.mean(err[s]["baseline"])) for s in err if n},
+        "tolerance": {s: float(np.median(err[s]["prior"])) for s in err if n},  # median miss, used to grade rookie projections
+    }
+
+
+def roster_rows(roster: list[dict], injuries: list[dict], slate: list[dict]) -> pd.DataFrame:
+    """Placeholder rows for every player on the current rosters of the teams in the upcoming games.
+
+    The roster (rather than who played earlier this season) is the right source for an opener and handles trades and
+    free agency. Players the injury report makes less likely than a coin flip to play are left out."""
     from .features import P_PLAY
 
     status = {str(i["playerId"]).split(":")[-1]: i["status"] for i in injuries}
-    c = cands.assign(p=cands.athlete_id.map(lambda a: P_PLAY.get(status.get(a), 1.0)))
-    c = c[c.p >= MIN_PLAY_PROB]
-    latest = pg.sort_values("tipoff").groupby("athlete_id").tail(1).set_index("athlete_id")
-    g = games.set_index("game_id")[["tipoff", "date", "season"]]
-    out = pd.DataFrame(
-        {
-            "game_id": c.game_id_g.to_numpy(), "athlete_id": c.athlete_id.to_numpy(), "team": c.team.to_numpy(),
-            "name": c.athlete_id.map(latest.athlete_display_name).to_numpy(), "position": c.athlete_id.map(latest.athlete_position_abbreviation).to_numpy(),
-            "tipoff": g.loc[c.game_id_g, "tipoff"].to_numpy(), "date": g.loc[c.game_id_g, "date"].to_numpy(), "season": g.loc[c.game_id_g, "season"].to_numpy(),
-        }
-    )
-    return out.dropna(subset=["name"])
+    r = pd.DataFrame(roster)
+    r["athlete_id"] = r.playerId.str.split(":").str[-1]
+    r = r[r.athlete_id.map(lambda a: P_PLAY.get(status.get(a), 1.0)) >= MIN_PLAY_PROB]
+    parts = []
+    for g in slate:
+        for team in (g["home"], g["away"]):
+            mine = r[r.team == team]
+            parts.append(mine.assign(game_id=g["gameId"], tipoff=pd.Timestamp(g["tipoff"]), date=g["date"], season=g["season"]))
+    out = pd.concat(parts, ignore_index=True).rename(columns={"player": "name"})
+    return out[["game_id", "athlete_id", "name", "team", "position", "tipoff", "date", "season", "experience", "salary"]]
 
 
 def pick_candidates(fut: pd.DataFrame) -> pd.DataFrame:
@@ -255,26 +321,65 @@ def pick_candidates(fut: pd.DataFrame) -> pd.DataFrame:
     return d[d["rank"] < TOP_K]
 
 
-def project_players(fut: pd.DataFrame, fitted: dict[str, PropModel], published: list[str] | None = None) -> list[dict]:
-    """Prop rows (without freeze metadata) for the key players in `fut`. PRA is the sum of the three projections."""
-    cand = pick_candidates(fut)
-    if cand.empty:
-        return []
+def pick_fillers(fut: pd.DataFrame, picked: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """When a team has fewer than TOP_K proven rotation players (an offseason of turnover, injuries), fill the open slots.
+
+    First with veterans below the rotation cutoff who still play (projected by the model), then with rookies and new
+    players, most expensive contract first as a stand-in for role (projected as the position average)."""
+    have = picked.groupby(["game_id", "team"]).size()
+    vets, new = [], []
+    for (gid, team), g in fut.groupby(["game_id", "team"]):
+        open_slots = TOP_K - int(have.get((gid, team), 0))
+        if open_slots <= 0:
+            continue
+        taken = set(picked[(picked.game_id == gid) & (picked.team == team)].athlete_id)
+        rest = g[~g.athlete_id.isin(taken)]
+        v = rest[(rest.n_prior >= MIN_PRIOR_GAMES) & (rest.ew_minutes >= FILL_MIN_MINUTES)].sort_values("ew_minutes", ascending=False).head(open_slots)
+        vets.append(v)
+        open_slots -= len(v)
+        if open_slots > 0:
+            n = rest[rest.n_prior < MIN_PRIOR_GAMES].sort_values("salary", ascending=False).head(open_slots)
+            new.append(n)
+    empty = fut.iloc[0:0]
+    return (pd.concat(vets) if vets else empty), (pd.concat(new) if new else empty)
+
+
+def project_players(fut: pd.DataFrame, fitted: dict[str, PropModel], published: list[str] | None = None, priors: dict | None = None) -> list[dict]:
+    """Prop rows (without freeze metadata) for the key players in `fut`. PRA is the sum of the three projections.
+
+    Proven rotation players come first, projected by the model. If `priors` is given (and `fut` has a `salary` column),
+    open slots are filled as described in pick_fillers, and rookies get the position average (basis "position average")."""
     published = published if published is not None else list(fitted)
-    proj = {stat: pd.Series(fitted[stat].predict(cand), index=cand.index) for stat in fitted}
+    picked = pick_candidates(fut)
+    modeled = picked
+    new = fut.iloc[0:0]
+    if priors is not None and "salary" in fut:
+        vets, new = pick_fillers(fut, picked)
+        modeled = pd.concat([picked, vets])
     rows = []
-    for r in cand.itertuples():
-        for stat in STATS:
-            if stat in published and stat in proj:
-                rows.append(_row(r, stat, float(proj[stat][r.Index]), STATS[stat]["nd"]))
-        if "pra" in published and all(p in proj for p in PRA_PARTS):
-            rows.append(_row(r, "pra", float(sum(proj[p][r.Index] for p in PRA_PARTS)), 1))
+    if not modeled.empty:
+        proj = {stat: pd.Series(fitted[stat].predict(modeled), index=modeled.index) for stat in fitted}
+        for r in modeled.itertuples():
+            for stat in STATS:
+                if stat in published and stat in proj:
+                    rows.append(_row(r, stat, float(proj[stat][r.Index]), STATS[stat]["nd"]))
+            if "pra" in published and all(p in proj for p in PRA_PARTS):
+                rows.append(_row(r, "pra", float(sum(proj[p][r.Index] for p in PRA_PARTS)), 1))
+    for r in new.itertuples():
+        prior = (priors or {}).get(position_group(r.position))
+        if not prior:
+            continue
+        for stat in POSITION_AVG_STATS:
+            if stat in published:
+                rows.append(_row(r, stat, prior[stat], 1, "position average"))
+        if "pra" in published and all(p in published for p in PRA_PARTS):
+            rows.append(_row(r, "pra", sum(prior[p] for p in PRA_PARTS), 1, "position average"))
     return rows
 
 
-def _row(r, stat: str, value: float, nd: int) -> dict:
+def _row(r, stat: str, value: float, nd: int, basis: str = "model") -> dict:
     return {"gameId": r.game_id, "player": r.name, "playerId": f"espn:{r.athlete_id}", "team": r.team, "position": r.position,
-            "stat": stat, "projection": round(value, nd), "actual": None, "grade": None}
+            "stat": stat, "projection": round(value, nd), "basis": basis, "actual": None, "grade": None}
 
 
 def actual_for(stat: str, played_row: pd.Series | None) -> float | None:
@@ -293,14 +398,17 @@ def grade_prop(prop: dict, actual: float | None, tolerance: float) -> tuple[floa
     return actual, "hit" if abs(actual - prop["projection"]) <= tolerance else "miss"
 
 
-def build_props_doc(game_id: str, rows: list[dict], version: str, frozen_at: str, tolerance: dict) -> dict:
+def build_props_doc(game_id: str, rows: list[dict], version: str, frozen_at: str, tolerance: dict, tolerance_new: dict | None = None) -> dict:
     order = {s: i for i, s in enumerate(ALL_STATS)}
     rows = sorted(rows, key=lambda r: (r["team"], r["player"], order[r["stat"]]))
-    return {
+    doc = {
         "gameId": game_id, "modelVersion": version, "frozenAt": frozen_at,
         "tolerance": {k: round(v, 2) for k, v in tolerance.items()},
         "props": [{k: v for k, v in r.items() if k != "gameId"} for r in rows],
     }
+    if tolerance_new and any(r.get("basis") == "position average" for r in rows):
+        doc["toleranceNew"] = {k: round(v, 2) for k, v in tolerance_new.items()}  # wider: rookies are harder to project
+    return doc
 
 
 # ---------------------------------------------------------------------------------------------------- CLI
@@ -309,6 +417,18 @@ def build_props_doc(game_id: str, rows: list[dict], version: str, frozen_at: str
 def _load_table() -> pd.DataFrame:
     feats = game_backtest.load_frame(False, "report")
     return build_player_table(data.read_processed("player_games"), feats)
+
+
+def save_rookie_eval() -> None:
+    """Walk-forward evaluation of the position-average projection for rookies, stored with the props meta."""
+    pg = data.read_processed("player_games")
+    ev = evaluate_rookie_prior(pg)
+    ev["priors"] = rookie_priors(pg)
+    meta_path = PROPS_DIR / "meta.json"
+    meta = json.loads(meta_path.read_text(encoding="utf-8"))
+    meta["rookie"] = ev
+    meta_path.write_text(json.dumps(meta, indent=1), encoding="utf-8")
+    print("rookie position average:", {k: round(v, 2) for k, v in ev["mae"].items()}, "vs naive", {k: round(v, 2) for k, v in ev["baselineMae"].items()}, f"n={ev['n']}")
 
 
 def _print_bt(bt: dict) -> None:
@@ -323,13 +443,18 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--backtest", action="store_true")
     ap.add_argument("--train", action="store_true")
+    ap.add_argument("--rookie", action="store_true", help="evaluate the rookie position average and store it in the saved meta")
     a = ap.parse_args()
+    if a.rookie:
+        save_rookie_eval()
+        return
     pt = _load_table()
     print(f"player table: {len(pt):,} rows, {pt.athlete_id.nunique():,} players")
     bt = backtest(pt)
     _print_bt(bt)
     if a.train:
         save_models(pt, bt)
+        save_rookie_eval()
         print(f"saved {PROPS_DIR}")
 
 

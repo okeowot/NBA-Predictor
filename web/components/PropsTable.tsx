@@ -56,6 +56,9 @@ export function PropsTable({ doc, teams }: { doc: PropsDoc; teams: string[] }) {
                     <tr key={pl.playerId} className="border-t border-line align-top">
                       <th scope="row" className="px-3 py-2 font-medium">
                         {pl.player} {pl.position && <span className="text-xs font-normal text-muted">{pl.position}</span>}
+                        {rows.some((r) => r.playerId === pl.playerId && r.basis === "position average") && (
+                          <div className="mt-0.5 text-xs font-normal text-muted">Rookie or new: position average</div>
+                        )}
                       </th>
                       {stats.map((s) => (
                         <Cell key={s} row={rows.find((r) => r.playerId === pl.playerId && r.stat === s)} />

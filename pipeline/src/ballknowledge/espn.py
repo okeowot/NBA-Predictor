@@ -184,6 +184,46 @@ def save_injury_snapshot(players: list[dict], now: datetime | None = None, out_d
     return path
 
 
+# ---------------------------------------------------------------------------------------------------- rosters
+
+
+def parse_roster(doc: dict) -> list[dict]:
+    """One team's current roster: id, name, position (G, F or C), years of experience and this season's salary."""
+    _require(doc, "athletes", "team", where="roster")
+    team = normalize_team(doc["team"]["abbreviation"])
+    out = []
+    for a in doc["athletes"]:
+        _require(a, "id", "displayName", where="roster athlete")
+        salary = (a.get("contract") or {}).get("salary")
+        if salary is None and a.get("contracts"):
+            salary = a["contracts"][0].get("salary")
+        out.append(
+            {
+                "team": team, "playerId": f"espn:{a['id']}", "player": a["displayName"],
+                "position": (a.get("position") or {}).get("abbreviation"),
+                "experience": (a.get("experience") or {}).get("years"), "salary": float(salary or 0),
+            }
+        )
+    return out
+
+
+def rosters() -> list[dict]:
+    """Current rosters for all 30 teams (30 small requests). Raises ESPNError if the team list changes shape."""
+    doc = _get_json("teams")
+    try:
+        teams = doc["sports"][0]["leagues"][0]["teams"]
+    except (KeyError, IndexError) as e:
+        raise ESPNError(f"ESPN team list changed shape: {e}") from e
+    out: list[dict] = []
+    for t in teams:
+        code = normalize_team(t["team"]["abbreviation"])
+        if is_nba_team(code):
+            out += parse_roster(_get_json(f"teams/{t['team']['id']}/roster"))
+    if len({r["team"] for r in out}) < 30:
+        raise ESPNError(f"expected rosters for 30 teams, got {len({r['team'] for r in out})}")
+    return out
+
+
 def main(argv: list[str]) -> int:
     cmd = argv[0] if argv else ""
     if cmd == "injuries":

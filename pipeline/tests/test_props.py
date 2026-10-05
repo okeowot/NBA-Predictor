@@ -119,16 +119,6 @@ def test_grade_prop_within_tolerance_is_a_hit_and_a_missing_player_is_void():
     assert props.actual_for("pra", row) == 31.0 and props.actual_for("fg3m", row) == 2.0 and props.actual_for("pts", None) is None
 
 
-def test_upcoming_rows_leave_out_players_the_report_makes_unlikely_to_play():
-    cands = pd.DataFrame({"game_id_g": ["g9"] * 4, "team": ["NY"] * 4, "athlete_id": ["1", "2", "3", "4"]})
-    inj = [{"playerId": "espn:1", "status": "Out"}, {"playerId": "espn:2", "status": "Questionable"}, {"playerId": "espn:3", "status": "Doubtful"}]
-    pg = pd.concat([_pg([10], aid=a).assign(athlete_display_name=f"P{a}") for a in "1234"])
-    games = pd.DataFrame({"game_id": ["g9"], "tipoff": [pd.Timestamp("2026-02-01T00:00Z")], "date": ["2026-01-31"], "season": [2026]})
-    up = props.upcoming_rows(cands, inj, pg, games)
-    assert set(up.athlete_id) == {"2", "4"}  # Out and Doubtful drop; Questionable (50%) stays; no entry means expected to play
-    assert set(up.name) == {"P2", "P4"}
-
-
 def test_props_doc_is_sorted_and_carries_tolerances():
     rows = [
         {"gameId": "x", "player": "B", "team": "NY", "stat": "pra", "projection": 30.0},
@@ -155,7 +145,9 @@ def test_daily_grades_props_from_the_box_score_and_builds_the_record(tmp_path, m
             {"player": "A", "playerId": "espn:1", "team": "NY", "position": "G", "stat": "pts", "projection": 20.0, "actual": None, "grade": None},
             {"player": "A", "playerId": "espn:1", "team": "NY", "position": "G", "stat": "pra", "projection": 41.0, "actual": None, "grade": None},
             {"player": "B", "playerId": "espn:2", "team": "NY", "position": "F", "stat": "pts", "projection": 12.0, "actual": None, "grade": None},
+            {"player": "R", "playerId": "espn:1", "team": "NY", "position": "G", "stat": "pts", "projection": 14.0, "basis": "position average", "actual": None, "grade": None},
         ],
+        "toleranceNew": {"pts": 9.0},
     }
     (tmp_path / "props").mkdir()
     (tmp_path / "games").mkdir()
@@ -164,8 +156,10 @@ def test_daily_grades_props_from_the_box_score_and_builds_the_record(tmp_path, m
     final = {"id": gid, "gameId": "401"}
     assert daily.grade_props([final], tmp_path) == 1
     got = json.loads((tmp_path / "props" / f"{gid}.json").read_text())["props"]
-    assert [(p["stat"], p["actual"], p["grade"]) for p in got] == [("pts", 22.0, "hit"), ("pra", 33.0, "miss"), ("pts", None, "void")]
+    assert [(p["stat"], p["actual"], p["grade"]) for p in got] == [("pts", 22.0, "hit"), ("pra", 33.0, "miss"), ("pts", None, "void"), ("pts", 22.0, "hit")]
+    # The rookie row: 22 against a 14 projection misses the veteran tolerance (5) but is inside the rookie tolerance (9).
     assert daily.grade_props([final], tmp_path) == 0  # already graded, nothing to redo
     rec = daily.build_props_record(2027, tmp_path / "games", tmp_path / "props")["byStat"]
-    assert rec["pts"] == {"hit": 1, "miss": 0, "void": 1, "hitRate": 1.0, "mae": 2.0}
+    assert rec["pts"] == {"hit": 1, "miss": 0, "void": 1, "hitRate": 1.0, "mae": 2.0}  # rookie rows are counted separately
+    assert daily.build_props_record(2027, tmp_path / "games", tmp_path / "props")["byStatNew"]["pts"]["hit"] == 1
     assert rec["pra"]["miss"] == 1 and rec["pra"]["mae"] == 8.0

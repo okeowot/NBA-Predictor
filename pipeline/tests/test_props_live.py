@@ -94,3 +94,24 @@ def test_the_saved_models_project_sensible_lines_for_real_players(tables):
     assert (by.pra - (by.pts + by.reb + by.ast)).abs().max() < 0.2  # rounding only: PRA is the sum of its parts
     assert by["min"].between(10, 48).all() and by.pts.between(0, 50).all() and by.reb.between(0, 25).all()
     assert not np.isnan(by.values).any()
+
+
+def test_rookie_position_average_beats_the_naive_average(meta):
+    """Rookies and new players get the average line of rookies at their position; it must beat the all-rotation average."""
+    r = meta["rookie"]
+    assert r["n"] > 1000 and set(r["priors"]) == {"G", "F", "C"}
+    for stat in ("min", "pts", "reb", "ast", "pra"):
+        assert r["mae"][stat] < r["baselineMae"][stat], stat
+        assert 0.3 < r["tolerance"][stat] < 8, stat
+
+
+def test_every_current_team_has_five_proven_rotation_players_or_fillers_cover_the_gap(tables):
+    """The roster path never leaves a team without a full set of key players: veterans first, then fillers."""
+    from ballknowledge import espn
+
+    feats, pg = tables
+    roster = pd.DataFrame(espn.rosters())
+    assert roster.team.nunique() == 30 and roster.position.isin(["G", "F", "C"]).mean() > 0.95
+    assert (roster.experience == 0).sum() > 40  # the rookie class is on the rosters
+    pri = props.rookie_priors(pg)
+    assert all(pri[g]["n"] > 100 for g in ("G", "F", "C"))

@@ -200,6 +200,18 @@ export default function ModelPage() {
             The gains are modest. Hit rate counts a projection as a hit when the actual is within the stat&apos;s typical miss, so about 50% is what a
             well-calibrated model should show. Counts are in brackets.
           </p>
+          {pm.rookie && (
+            <div className="mt-4 max-w-2xl text-sm leading-6 text-muted">
+              <strong className="text-fg">Rookies and new players.</strong> With no history to learn from, a rookie or new player (fewer than five
+              games) is shown at the average line of rookies in their first five games at his position, among those who played rotation minutes. Tested
+              on {pm.rookie.n.toLocaleString()} rookie games, that beats using the average of all rotation players at the position: minutes miss{" "}
+              {pm.rookie.mae.min.toFixed(1)} vs {pm.rookie.baselineMae.min.toFixed(1)}, points {pm.rookie.mae.pts.toFixed(1)} vs{" "}
+              {pm.rookie.baselineMae.pts.toFixed(1)}, rebounds {pm.rookie.mae.reb.toFixed(1)} vs {pm.rookie.baselineMae.reb.toFixed(1)}, assists{" "}
+              {pm.rookie.mae.ast.toFixed(1)} vs {pm.rookie.baselineMae.ast.toFixed(1)}. They only appear when a team has fewer than five proven
+              rotation players, and they are graded and counted separately
+              {pr?.byStatNew && Object.keys(pr.byStatNew).length > 0 ? "" : " (none graded yet)"}.
+            </div>
+          )}
         </>
       )}
 

@@ -224,6 +224,16 @@ export default async function GamePage({ params }: { params: Promise<{ id: strin
               .join(", ")}
             ). A player who doesn&apos;t play is marked void. PRA is points plus rebounds plus assists.
           </p>
+          {props.toleranceNew && (
+            <p className="-mt-2 mb-4 text-sm leading-6 text-muted">
+              Rookies and new players with no usable history are shown at the average for their position (guard, forward or center) and are marked
+              &quot;position average&quot;. They are harder to project, so they are graded against a wider miss (
+              {Object.entries(props.toleranceNew)
+                .map(([k, v]) => `${k === "pra" ? "PRA" : STAT_LABELS[k]?.toLowerCase() ?? k} ±${v}`)
+                .join(", ")}
+              ).
+            </p>
+          )}
           <PropsTable doc={props} teams={[g.away, g.home]} />
         </>
       )}

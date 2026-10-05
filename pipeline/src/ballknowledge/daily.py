@@ -394,24 +394,29 @@ def predict_open_games(open_games: list[dict], injuries: list[dict], model: mode
 # ---------------------------------------------------------------------------------------------------- props
 
 
-def write_props(slate_all: dict[str, dict], open_ids: set[str], ctx: dict, injuries: list[dict], now: pd.Timestamp, out_dir: Path) -> int:
+def write_props(slate_all: dict[str, dict], open_ids: set[str], ctx: dict, injuries: list[dict], now: pd.Timestamp, out_dir: Path, roster: list[dict] | None = None) -> int:
     """Project props for games that have not tipped off (refreshed until tip-off, then locked). Returns games written.
-    Does nothing if no props model has been trained."""
+    Players come from the current ESPN rosters, so season openers, trades and free agency are covered; rookies and other
+    new players get the position average. Does nothing if no props model has been trained."""
     if not open_ids or not ctx or not (props.PROPS_DIR / "model.joblib").exists():
         return 0
     fitted, meta = props.load_props_model()
-    tol = {s: meta["stats"][s]["tolerance"] for s in meta["published"]}
+    published = meta["published"]
+    tol = {s: meta["stats"][s]["tolerance"] for s in published}
+    tol_new = {s: v for s, v in (meta.get("rookie") or {}).get("tolerance", {}).items() if s in published}
     pg = data.read_processed("player_games")
-    cands = ctx["cands"][ctx["cands"].game_id_g.isin(open_ids)]
-    up = props.upcoming_rows(cands, injuries, pg, ctx["games"])
+    roster = roster if roster is not None else espn.rosters()
+    open_slate = [g for g in slate_all.values() if g["gameId"] in open_ids]
+    up = props.roster_rows(roster, injuries, open_slate)
     pt = props.build_player_table(pg, ctx["feats"], upcoming=up)
-    rows = props.project_players(pt[pt.future], fitted, meta["published"])
+    fut = pt[pt.future].merge(up[["game_id", "athlete_id", "salary"]], on=["game_id", "athlete_id"], how="left")
+    rows = props.project_players(fut, fitted, published, priors=props.rookie_priors(pg))
     by_game: dict[str, list[dict]] = {}
     for r in rows:
         by_game.setdefault(r["gameId"], []).append(r)
     written = 0
     for espn_id, mine in by_game.items():
-        doc = props.build_props_doc(slate_all[espn_id]["id"], mine, meta["version"], iso(now), tol)
+        doc = props.build_props_doc(slate_all[espn_id]["id"], mine, meta["version"], iso(now), tol, tol_new)
         write_json(out_dir / "props" / f"{doc['gameId']}.json", doc)
         written += 1
     return written
@@ -433,7 +438,8 @@ def grade_props(finals: list[dict], out_dir: Path) -> int:
         for p in doc["props"]:
             aid = p["playerId"].split(":")[-1]
             actual = props.actual_for(p["stat"], by_player.loc[aid] if aid in by_player.index else None)
-            p["actual"], p["grade"] = props.grade_prop(p, actual, doc["tolerance"][p["stat"]])
+            tol = doc.get("toleranceNew", {}) if p.get("basis") == "position average" else doc["tolerance"]
+            p["actual"], p["grade"] = props.grade_prop(p, actual, tol[p["stat"]])
         write_json(path, doc)
         graded += 1
     return graded
@@ -446,6 +452,7 @@ def build_props_record(season: int, games_dir: Path, props_dir: Path) -> dict:
         if doc["season"] == season:
             ids |= {g["id"] for g in doc["games"]}
     stats: dict[str, dict] = {}
+    new_stats: dict[str, dict] = {}  # rookies and new players projected as the position average, counted separately
     for gid in sorted(ids):
         path = props_dir / f"{gid}.json"
         if not path.exists():
@@ -453,15 +460,19 @@ def build_props_record(season: int, games_dir: Path, props_dir: Path) -> dict:
         for p in json.loads(path.read_text(encoding="utf-8"))["props"]:
             if not p["grade"]:
                 continue
-            s = stats.setdefault(p["stat"], {"hit": 0, "miss": 0, "void": 0, "absErr": 0.0})
+            bucket = new_stats if p.get("basis") == "position average" else stats
+            s = bucket.setdefault(p["stat"], {"hit": 0, "miss": 0, "void": 0, "absErr": 0.0})
             s[p["grade"]] += 1
             if p["grade"] != "void":
                 s["absErr"] += abs(p["actual"] - p["projection"])
-    out = {}
-    for stat, s in stats.items():
-        n = s["hit"] + s["miss"]
-        out[stat] = {"hit": s["hit"], "miss": s["miss"], "void": s["void"], "hitRate": round(s["hit"] / n, 4) if n else None, "mae": round(s["absErr"] / n, 3) if n else None}
-    return {"updatedAt": iso(utcnow()), "season": season, "byStat": out}
+    def summarize(bucket: dict[str, dict]) -> dict:
+        out = {}
+        for stat, s in bucket.items():
+            n = s["hit"] + s["miss"]
+            out[stat] = {"hit": s["hit"], "miss": s["miss"], "void": s["void"], "hitRate": round(s["hit"] / n, 4) if n else None, "mae": round(s["absErr"] / n, 3) if n else None}
+        return out
+
+    return {"updatedAt": iso(utcnow()), "season": season, "byStat": summarize(stats), "byStatNew": summarize(new_stats)}
 
 
 def write_props_model_json(out_dir: Path) -> None:
@@ -469,7 +480,11 @@ def write_props_model_json(out_dir: Path) -> None:
         return
     pm = json.loads((props.PROPS_DIR / "meta.json").read_text(encoding="utf-8"))
     keep = ("n", "model", "baseline", "maeGain", "tolerance", "publish")
-    write_json(out_dir / "props_model.json", {"version": pm["version"], "published": pm["published"], "stats": {k: {kk: v[kk] for kk in keep} for k, v in pm["stats"].items()}})
+    doc = {"version": pm["version"], "published": pm["published"], "stats": {k: {kk: v[kk] for kk in keep} for k, v in pm["stats"].items()}}
+    if pm.get("rookie"):
+        r = pm["rookie"]
+        doc["rookie"] = {"n": r["n"], "mae": r["mae"], "baselineMae": r["baselineMae"], "tolerance": r["tolerance"]}
+    write_json(out_dir / "props_model.json", doc)
 
 
 # ---------------------------------------------------------------------------------------------------- run

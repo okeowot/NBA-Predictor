@@ -21,7 +21,11 @@ export default function AboutPage() {
       <ul className="mt-2 list-disc space-y-1 pl-5">
         <li>A win probability for each team and a projected score.</li>
         <li>A spread pick and an over/under pick, made against the sportsbook&apos;s posted line, each with a probability.</li>
-        <li>Projected minutes, points, rebounds and assists for each team&apos;s key rotation players, and the three added together.</li>
+        <li>
+          Projected minutes, points, rebounds and assists for each team&apos;s key rotation players, and the three added together. Players come from
+          the teams&apos; current rosters, so openers, trades and free agency are covered. A rookie or new player with no history is shown at the
+          average for his position and labeled as such.
+        </li>
         <li>The rotation players on the injury report, since availability is the biggest thing that moves an NBA game.</li>
       </ul>
 

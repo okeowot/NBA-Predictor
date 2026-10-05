@@ -70,8 +70,11 @@ every day so we build our own history (ESPN only serves the current report).
 
 One file per game (the id is `{date}_{away}_{home}`), read only by `/games/[id]`. Written for games that haven't
 tipped off, refreshed until tip-off, then locked. Only games that had a file at tip-off are ever graded.
-Key players per team: the 5 with the most expected minutes (at least 15 expected and 5 prior games), excluding anyone
-the injury report makes less likely than a coin flip to play (Out, Doubtful).
+Key players per team: the 5 with the most expected minutes (at least 15 expected and 5 prior games), picked from the
+team's current ESPN roster (so openers, trades and free agency are covered), excluding anyone the injury report makes
+less likely than a coin flip to play (Out, Doubtful). If a team has fewer than 5 such players, open slots are filled by
+veterans below the cutoff who still play, then by rookies and new players (fewer than 5 prior games, highest salary
+first) who are shown at the average for their position and marked `"basis": "position average"`.
 
 ```jsonc
 {
@@ -79,10 +82,12 @@ the injury report makes less likely than a coin flip to play (Out, Doubtful).
   "modelVersion": "20261022_120000",
   "frozenAt": "2026-10-22T21:30:00Z",
   "tolerance": { "min": 3.84, "pts": 3.95, "reb": 1.6, "ast": 1.07, "pra": 5.16 },   // backtest median absolute error
+  "toleranceNew": { "min": 4.79, "pts": 3.71, "reb": 1.65, "ast": 1.09, "pra": 5.0 }, // only if the game has position-average rows
   "props": [
     { "player": "Jalen Brunson", "playerId": "espn:3934672", "team": "NY", "position": "G",
       "stat": "pts",                    // min | pts | reb | ast | pra (fg3m is trained but not published)
       "projection": 27.4,               // expected value given he plays
+      "basis": "model",                 // model | position average (rookie or new player, no usable history)
       "actual": null,                   // set once the box score is published
       "grade": null }                   // null | "hit" | "miss" | "void"
   ]
@@ -100,10 +105,12 @@ baseline by at least 1% and its RMSE is no worse; PRA also needs all three parts
 ```jsonc
 // props_record.json: graded live props for the season, per stat
 { "updatedAt": "...", "season": 2027,
-  "byStat": { "pts": { "hit": 40, "miss": 38, "void": 5, "hitRate": 0.51, "mae": 4.6 } } }
+  "byStat": { "pts": { "hit": 40, "miss": 38, "void": 5, "hitRate": 0.51, "mae": 4.6 } },
+  "byStatNew": {} }   // same shape, for position-average rows only, graded against toleranceNew
 
 // props_model.json: walk-forward 2015-2026 backtest vs. the naive recent-average baseline
 { "version": "20261005_120000", "published": ["ast", "min", "pra", "pts", "reb"],
+  "rookie": { "n": 1871, "mae": { "pts": 4.44 }, "baselineMae": { "pts": 5.79 }, "tolerance": { "pts": 3.71 } },
   "stats": { "pts": { "n": 257525, "model": {"mae": 4.759, "rmse": 6.094}, "baseline": {"mae": 4.849, "rmse": 6.218},
                       "maeGain": 0.019, "tolerance": 3.95, "publish": true } } }
 ```

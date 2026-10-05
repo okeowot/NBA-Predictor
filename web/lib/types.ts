@@ -191,6 +191,7 @@ export interface PropRow {
   position: string | null;
   stat: PropStat;
   projection: number;
+  basis?: "model" | "position average"; // position average = a rookie or new player with no usable history
   actual: number | null;
   grade: PropGrade | null;
 }
@@ -199,16 +200,19 @@ export interface PropsDoc {
   modelVersion: string;
   frozenAt: string;
   tolerance: Partial<Record<PropStat, number>>;
+  toleranceNew?: Partial<Record<PropStat, number>>; // wider tolerance for position-average rows
   props: PropRow[];
 }
 
 export interface PropsModelDoc {
   version: string;
   published: string[];
+  rookie?: { n: number; mae: Record<string, number>; baselineMae: Record<string, number>; tolerance: Record<string, number> };
   stats: Record<string, { n: number; model: { mae: number; rmse: number }; baseline: { mae: number; rmse: number }; maeGain: number; tolerance: number; publish: boolean }>;
 }
 export interface PropsRecordDoc {
   updatedAt: string;
   season: number;
   byStat: Record<string, { hit: number; miss: number; void: number; hitRate: number | null; mae: number | null }>;
+  byStatNew?: Record<string, { hit: number; miss: number; void: number; hitRate: number | null; mae: number | null }>;
 }
