@@ -1,6 +1,11 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import { SiteHeader } from "@/components/SiteHeader";
+import { SiteFooter } from "@/components/SiteFooter";
+import { StaleBanner } from "@/components/StaleBanner";
+import { IntroModal } from "@/components/IntroModal";
+import { getMeta } from "@/lib/data";
 import { SITE_NAME, SITE_TAGLINE, THEME_KEY } from "@/lib/site";
 
 // Runs before first paint: applies a saved Light/Dark choice so the page never flashes the wrong theme.
@@ -12,10 +17,11 @@ const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"]
 export const metadata: Metadata = {
   title: { default: `${SITE_NAME}: ${SITE_TAGLINE}`, template: `%s | ${SITE_NAME}` },
   description:
-    "A win probability, projected score and spread and total picks for every NBA game, made before tip-off and graded against the final score.",
+    "A win probability, projected score, spread and total picks and player projections for every NBA game, made before tip-off and graded against the final score.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
+  const meta = getMeta();
   return (
     // suppressHydrationWarning: the inline script may set data-theme on <html> before React hydrates.
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`} suppressHydrationWarning>
@@ -29,19 +35,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         >
           Skip to content
         </a>
-        <header className="border-b border-line bg-surface">
-          <div className="mx-auto flex w-full max-w-5xl items-center gap-3 px-4 py-3 sm:px-6">
-            <span aria-hidden className="h-6 w-1.5 rounded-sm bg-brand-red" />
-            <span className="text-lg font-bold tracking-tight text-accent">{SITE_NAME}</span>
-            <span className="hidden text-sm text-muted sm:inline">{SITE_TAGLINE}</span>
-          </div>
-        </header>
+        <SiteHeader />
+        {meta && <StaleBanner updatedAt={meta.updatedAt} />}
         <main id="main" className="mx-auto w-full max-w-5xl flex-1 px-4 pb-16 pt-6 sm:px-6">
           {children}
         </main>
-        <footer className="border-t border-line px-4 py-6 text-center text-xs text-muted sm:px-6">
-          Not affiliated with the NBA, ESPN or any sportsbook. Not betting advice.
-        </footer>
+        <SiteFooter updatedAt={meta?.updatedAt ?? null} />
+        <IntroModal />
       </body>
     </html>
   );

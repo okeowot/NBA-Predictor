@@ -158,3 +158,45 @@ def test_live_availability_marks_injured_candidates():
     ]
     p = features.availability_from_injuries(cands, inj).set_index("athlete_id").p_play
     assert p["1"] == 0.0 and p["2"] == 0.5 and p["3"] == 0.7 and p["4"] == 1.0  # no entry means expected to play
+
+
+def _team_games():
+    rows = []
+    for gid, (home, away, hp, ap) in enumerate([("NY", "BOS", 110, 100), ("BOS", "NY", 99, 105), ("NY", "LAL", 120, 90)]):
+        for team, opp, pts, opp_pts, is_home in ((home, away, hp, ap, True), (away, home, ap, hp, False)):
+            rows.append({"game_id": str(gid), "season": 2027, "season_type": 2, "team": team, "opp": opp, "is_home": is_home, "pts": float(pts),
+                         "opp_pts": float(opp_pts), "win": pts > opp_pts, "field_goals_made": 40.0, "field_goals_attempted": 85.0,
+                         "three_point_field_goals_made": 12.0, "three_point_field_goals_attempted": 33.0, "free_throws_made": 18.0,
+                         "free_throws_attempted": 22.0, "offensive_rebounds": 9.0, "defensive_rebounds": 33.0, "assists": 24.0,
+                         "total_turnovers": 13.0, "turnovers": 11.0})
+    return pd.DataFrame(rows)
+
+
+def test_build_schedule_marks_played_games_final_and_keeps_upcoming():
+    sched = pd.DataFrame(
+        {"game_id": ["1", "2", "3"], "season": [2027] * 3, "season_type": [2, 2, 1],
+         "tipoff": [pd.Timestamp("2026-10-22T23:00Z"), pd.Timestamp("2026-10-23T23:00Z"), pd.Timestamp("2026-10-01T23:00Z")],
+         "home": ["NY", "GS", "LAL"], "away": ["BOS", "LAL", "DEN"]}
+    )
+    games = pd.DataFrame({"game_id": ["1"], "season": [2027], "home_pts": [110.0], "away_pts": [100.0]})
+    out = daily.build_schedule(2027, sched, games)["games"]
+    assert [g["id"] for g in out] == ["2026-10-22_BOS_NY", "2026-10-23_LAL_GS"]  # preseason game excluded
+    assert out[0]["status"] == "final" and out[0]["score"] == {"away": 100, "home": 110}
+    assert out[1]["status"] == "scheduled" and out[1]["score"] is None
+
+
+def test_build_teams_has_ratings_ranks_and_leaders():
+    tg = _team_games()
+    pg = pd.DataFrame(
+        [
+            {"season": 2027, "season_type": 2, "team": "NY", "athlete_id": "1", "athlete_display_name": "A", "game_id": str(g), "did_not_play": False,
+             "minutes": 30.0, "points": 20.0 + g, "rebounds": 5.0, "assists": 6.0}
+            for g in range(3)
+        ]
+    )
+    t = daily.build_teams(2027, tg, pg)
+    ny = t["teams"]["NY"]
+    assert (ny["w"], ny["l"], ny["gp"]) == (3, 0, 3)
+    assert ny["ranks"]["net"] == 1 and set(t["teams"]) == {"NY", "BOS", "LAL"}
+    assert ny["leaders"]["pts"][0]["player"] == "A" and ny["leaders"]["pts"][0]["playerId"] == "espn:1"
+    assert ny["ortg"] > 0 and ny["fg3p"] == round(12 / 33, 4)

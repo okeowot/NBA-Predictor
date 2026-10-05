@@ -223,6 +223,58 @@ def build_standings(games: pd.DataFrame, season: int) -> dict:
     return {"season": season, "updatedAt": iso(utcnow()), "teams": teams}
 
 
+def build_schedule(season: int, schedule: pd.DataFrame, games: pd.DataFrame) -> dict:
+    """Every game of the season (played and upcoming) in compact form, for team pages and the date picker."""
+    s = schedule[(schedule.season == season) & schedule.season_type.isin([2, 3, 5])]
+    played = games[games.season == season].set_index("game_id")
+    rows = []
+    for r in s.sort_values("tipoff").itertuples():
+        gid = f"{eastern_date(r.tipoff)}_{r.away}_{r.home}"
+        row = {"id": gid, "date": eastern_date(r.tipoff), "tipoff": iso(r.tipoff), "away": r.away, "home": r.home,
+               "seasonType": SEASON_TYPE_NAME[int(r.season_type)], "status": "scheduled", "score": None}
+        if r.game_id in played.index:
+            p = played.loc[r.game_id]
+            row["status"], row["score"] = "final", {"away": int(p.away_pts), "home": int(p.home_pts)}
+        rows.append(row)
+    return {"season": season, "updatedAt": iso(utcnow()), "games": rows}
+
+
+# Team stats shown on team pages: (key, higher is better).
+TEAM_RANKED = [
+    ("ortg", True), ("drtg", False), ("efg", True), ("tov", False), ("orb", True), ("ftr", True), ("fg3p", True),
+    ("d_efg", False), ("d_tov", True), ("d_orb", False), ("d_ftr", False), ("d_fg3p", False),
+]
+
+
+def build_teams(season: int, team_games: pd.DataFrame, player_games: pd.DataFrame) -> dict:
+    """Season-to-date team ratings, four factors (offense and defense), ranks among the 30 teams, and the top three
+    players per team in points, rebounds and assists per game. Regular season only."""
+    tg = team_games[(team_games.season == season) & (team_games.season_type == 2)]
+    stats = features.box_stats(tg)
+    keys = ["ortg", "drtg", "pace", "efg", "tov", "orb", "ftr", "fg3p", "fg3r", "d_efg", "d_tov", "d_orb", "d_ftr", "d_fg3p", "d_fg3r"]
+    means = stats.groupby("team")[keys].mean()
+    ppg = tg.groupby("team").agg(gp=("game_id", "count"), pts=("pts", "mean"), opp_pts=("opp_pts", "mean"), w=("win", "sum"))
+    out = {}
+    pg = player_games[(player_games.season == season) & (player_games.season_type == 2) & (~player_games.did_not_play) & (player_games.minutes > 0)]
+    per = pg.groupby(["team", "athlete_id", "athlete_display_name"]).agg(gp=("game_id", "count"), pts=("points", "mean"), reb=("rebounds", "mean"), ast=("assists", "mean")).reset_index()
+    for team, m in means.iterrows():
+        g = ppg.loc[team]
+        row = {"gp": int(g.gp), "w": int(g.w), "l": int(g.gp - g.w), "pts": round(float(g.pts), 1), "oppPts": round(float(g.opp_pts), 1)}
+        row.update({k: round(float(m[k]), 4 if k not in ("ortg", "drtg", "pace") else 1) for k in keys})
+        row["net"] = round(float(m.ortg - m.drtg), 1)
+        row["ranks"] = {}
+        for k, higher in TEAM_RANKED + [("net", True)]:
+            col = (means.ortg - means.drtg) if k == "net" else means[k]
+            row["ranks"][k] = int(col.rank(ascending=not higher, method="min")[team])
+        mine = per[(per.team == team) & (per.gp >= max(1, int(g.gp) // 4))]
+        row["leaders"] = {
+            stat: [{"player": r.athlete_display_name, "playerId": f"espn:{r.athlete_id}", "value": round(float(getattr(r, stat)), 1), "gp": int(r.gp)} for r in mine.nlargest(3, stat).itertuples()]
+            for stat in ("pts", "reb", "ast")
+        }
+        out[team] = row
+    return {"season": season, "updatedAt": iso(utcnow()), "teams": out}
+
+
 def build_model_json() -> dict | None:
     champ = models.champion()
     if not champ:
@@ -231,7 +283,7 @@ def build_model_json() -> dict | None:
     bt = meta["backtest"]
     keep = ["seasons", "scope", "games", "logLoss", "brier", "winnerAccuracy", "bookGames", "bookWinnerAccuracy", "bookLogLoss",
             "modelLogLossOnBookGames", "modelAccuracyOnBookGames", "atsWinRate", "ouWinRate", "breakEven", "marginRmse", "totalRmse",
-            "bookSpreadRmse", "bookTotalRmse", "calibration", "bySeason", "postseason"]
+            "bookSpreadRmse", "bookTotalRmse", "modelSpreadRmseOnBookGames", "modelTotalRmseOnBookGames", "calibration", "bySeason", "postseason"]
     out_bt = {k: bt[k] for k in keep if k in bt}
     if "postseason" in out_bt:
         out_bt["postseason"] = {k: out_bt["postseason"][k] for k in ("games", "logLoss", "winnerAccuracy") if k in out_bt["postseason"]}
@@ -423,10 +475,15 @@ def write_props_model_json(out_dir: Path) -> None:
 # ---------------------------------------------------------------------------------------------------- run
 
 
-def refresh_aggregates(season: int, out_dir: Path, games: pd.DataFrame | None = None) -> None:
+def refresh_aggregates(season: int, out_dir: Path, games: pd.DataFrame | None = None, full: bool = False) -> None:
     write_json(out_dir / "record.json", build_record(season, out_dir / "games"))
     if games is not None:
         write_json(out_dir / "standings.json", build_standings(games, season))
+    if full and games is not None:
+        schedule = data.read_processed("schedule")
+        write_json(out_dir / "schedule.json", build_schedule(int(schedule.season.max()), schedule, games))
+        last = int(games[(games.season_type == 2)].season.max())  # team stats describe the latest season with games
+        write_json(out_dir / "teams.json", build_teams(last, data.read_processed("team_games"), data.read_processed("player_games")))
     if (out_dir / "props").exists():
         write_json(out_dir / "props_record.json", build_props_record(season, out_dir / "games", out_dir / "props"))
     write_props_model_json(out_dir)
@@ -487,7 +544,7 @@ def run(now: pd.Timestamp | None = None, out_dir: Path = WEB_DATA, refresh: bool
         season_for_table = int(games.season.max())
     else:
         season_for_table = season
-    refresh_aggregates(season_for_table, out_dir, games)
+    refresh_aggregates(season_for_table, out_dir, games, full=True)
     return {"dates": written, "predicted": len(preds), "patched": patched, "open": len(open_games), "season": season,
             "propsWritten": props_written, "propsGraded": props_graded}
 

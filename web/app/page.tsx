@@ -1,61 +1,68 @@
-import { getGamesForDate, getModel, getRecord, listGameDates } from "@/lib/data";
-import { SITE_NAME, SITE_TAGLINE } from "@/lib/site";
-
-function pct(x: number | undefined | null) {
-  return x == null ? "n/a" : `${(x * 100).toFixed(1)}%`;
-}
+import Link from "next/link";
+import { DayView } from "@/components/DayView";
+import { IntroTrigger } from "@/components/IntroTrigger";
+import { TeamBadge } from "@/components/ui";
+import { getFocusDate, getModel, getNextScheduled } from "@/lib/data";
+import { pct, tipoffET } from "@/lib/format";
+import { SITE_TAGLINE } from "@/lib/site";
+import { teamName } from "@/lib/teams";
 
 export default function Home() {
-  const dates = listGameDates();
-  const latest = dates.length ? getGamesForDate(dates[dates.length - 1]) : null;
-  const record = getRecord();
-  const model = getModel();
-  const graded = record ? record.overall.winner.hit + record.overall.winner.miss : 0;
+  const focus = getFocusDate();
+  if (focus) return <DayView date={focus} hero />;
 
+  // Before the season (or before the first pipeline run) there is nothing to grade: say so, and show what is coming.
+  const next = getNextScheduled();
+  const bt = getModel()?.backtest;
   return (
-    <div className="space-y-6">
-      <section className="rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)]">
-        <h1 className="text-3xl font-bold tracking-tight text-accent">{SITE_NAME}</h1>
-        <p className="mt-1 text-muted">{SITE_TAGLINE}</p>
-        <p className="mt-4 text-sm">
-          {latest
-            ? `Latest games: ${latest.date} (${latest.games.length} games).`
-            : "The 2026-27 season has not started yet. Predictions appear here before each tip-off."}
+    <div className="grid gap-6">
+      <section className="grid gap-4 pt-2">
+        <h1 className="max-w-3xl text-3xl font-bold leading-tight tracking-tight sm:text-4xl">{SITE_TAGLINE}.</h1>
+        <p className="max-w-2xl text-base leading-7 text-muted">
+          Every game gets a win probability, a projected score, and spread and total picks before tip-off, plus projections for key players. Each
+          one is graded against the final score.
+          {bt?.bookWinnerAccuracy != null && (
+            <>
+              {" "}
+              Over {bt.seasons.replace("-", " to ")} of testing, the model picked {pct(bt.winnerAccuracy, 1)} of winners; the sportsbook picked{" "}
+              {pct(bt.bookWinnerAccuracy, 1)} on the games it has lines for. It has no edge on spreads or totals, so read it as analysis, not betting advice.
+            </>
+          )}
         </p>
+        <div className="flex flex-wrap gap-2">
+          <IntroTrigger className="press min-h-11 rounded-lg bg-accent px-4 text-sm font-semibold text-accent-fg hover:opacity-90" />
+          <Link prefetch={false} href="/model" className="press inline-flex min-h-11 items-center rounded-lg border border-line bg-surface px-4 text-sm font-medium hover:bg-surface-2">
+            See the record
+          </Link>
+        </div>
       </section>
 
-      {model && (
-        <section aria-labelledby="model" className="rounded-xl border border-line bg-surface p-6">
-          <h2 id="model" className="text-lg font-semibold">
-            The model
-          </h2>
-          <p className="mt-1 text-sm text-muted">
-            Backtest {model.backtest.seasons}, {model.backtest.games.toLocaleString()} regular-season games: picks{" "}
-            {pct(model.backtest.winnerAccuracy)} of winners, log loss {model.backtest.logLoss.toFixed(4)}.
-          </p>
-          {graded > 0 && record && (
-            <p className="mt-2 text-sm tnum">
-              {record.season} record, winners: {record.overall.winner.hit}-{record.overall.winner.miss}
-            </p>
-          )}
-        </section>
-      )}
-
-      {latest && (
-        <section aria-labelledby="games" className="rounded-xl border border-line bg-surface p-6">
-          <h2 id="games" className="text-lg font-semibold">
-            Games on {latest.date}
-          </h2>
-          <ul className="mt-3 space-y-1 text-sm">
-            {latest.games.map((g) => (
-              <li key={g.id} className="tnum">
-                {g.away} at {g.home}
-                {g.prediction ? `: home win ${pct(g.prediction.homeWinProb)}` : ""}
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
+      <section aria-labelledby="soon" className="rounded-2xl border border-line bg-surface p-5 shadow-[var(--shadow)]">
+        <h2 id="soon" className="text-lg font-bold tracking-[-0.01em]">
+          {next ? "The season starts soon" : "No predictions yet"}
+        </h2>
+        {next ? (
+          <>
+            <p className="mt-1 text-sm text-muted">The first game on the schedule is below. Predictions appear here a day ahead and lock at tip-off.</p>
+            <div className="mt-4 flex flex-wrap items-center gap-4">
+              <div className="flex items-center -space-x-2">
+                <TeamBadge code={next.away} size="lg" />
+                <TeamBadge code={next.home} size="lg" />
+              </div>
+              <div>
+                <div className="font-semibold">
+                  {teamName(next.away)} at {teamName(next.home)}
+                </div>
+                <time dateTime={next.tipoff} className="tnum text-sm text-muted">
+                  {tipoffET(next.tipoff)}
+                </time>
+              </div>
+            </div>
+          </>
+        ) : (
+          <p className="mt-1 text-sm text-muted">Check back once the first games are on the schedule.</p>
+        )}
+      </section>
     </div>
   );
 }

@@ -23,6 +23,7 @@
   --bar-away: #c9082a;
   --bar-home: #17408b;
   --shadow: 0 1px 2px rgb(14 26 51 / 0.06), 0 4px 14px rgb(14 26 51 / 0.05);
+  --logo-filter: none; /* dark mode adds a hairline outline so dark logos stay visible */
 }
 
 /* Dark palette. Applied when the user picks Dark (data-theme="dark" on <html>), or when they haven't picked
@@ -48,6 +49,7 @@
   --bar-away: #ff5c70;
   --bar-home: #5b8def;
   --shadow: none;
+  --logo-filter: drop-shadow(0 0 1px rgb(255 255 255 / 0.75));
 }
 
 @media (prefers-color-scheme: dark) {
@@ -72,6 +74,7 @@
     --bar-away: #ff5c70;
     --bar-home: #5b8def;
     --shadow: none;
+    --logo-filter: drop-shadow(0 0 1px rgb(255 255 255 / 0.75));
   }
 }
 
@@ -141,4 +144,152 @@ h1,
 h2,
 h3 {
   text-wrap: balance;
+}
+
+/* ===================================================================== Polish pass */
+
+/* Press feedback (skill §1): respond on pointer-down, instantly, with a small scale. Colors still ease. */
+.press {
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    transform 100ms ease-out,
+    background-color 150ms ease,
+    color 150ms ease,
+    border-color 150ms ease;
+}
+.press:active {
+  transform: scale(0.97);
+}
+
+/* Hit area (skill §10): an invisible ring that grows a small control to about 44px without changing how it looks. */
+.hit-area {
+  position: relative;
+}
+.hit-area::after {
+  content: "";
+  position: absolute;
+  inset: -0.5rem;
+}
+
+/* Balanced headings avoid a single orphaned word on the last line. */
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+/* Reduced transparency (skill §14): the header stops being a blurred layer and becomes solid. */
+@media (prefers-reduced-transparency: reduce) {
+  .site-header {
+    background: var(--bg) !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+}
+
+/* Increased contrast (skill §14): stronger borders and secondary text. Dark variants mirror the theme logic above. */
+@media (prefers-contrast: more) {
+  :root {
+    --line: #6b7690;
+    --muted: #2f3b57;
+  }
+}
+@media (prefers-contrast: more) and (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --line: #8794b0;
+    --muted: #c8d2e6;
+  }
+}
+@media (prefers-contrast: more) {
+  :root[data-theme="dark"] {
+    --line: #8794b0;
+    --muted: #c8d2e6;
+  }
+  :root[data-theme="light"] {
+    --line: #6b7690;
+    --muted: #2f3b57;
+  }
+}
+
+/* Theme switch easing (skill §14): ease the brightness change instead of jumping. Added briefly by setTheme(). */
+html.theme-fade,
+html.theme-fade *,
+html.theme-fade *::before,
+html.theme-fade *::after {
+  transition:
+    background-color 220ms ease,
+    color 220ms ease,
+    border-color 220ms ease,
+    fill 220ms ease,
+    stroke 220ms ease !important;
+}
+
+/* Header edge (skill §12): no hard divider at the top of the page; it fades in as content scrolls under the bar.
+   Browsers without scroll-driven animations keep the plain border. */
+@supports (animation-timeline: scroll()) {
+  .site-header {
+    border-bottom-color: transparent;
+    animation: header-edge linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0 48px;
+  }
+  @keyframes header-edge {
+    to {
+      border-bottom-color: var(--line);
+      box-shadow: 0 6px 16px -10px rgb(0 0 0 / 0.25);
+    }
+  }
+}
+
+/* Dialog (skill §7): scales in from the control that opened it (origin set in IntroModal). It closes instantly:
+   animating the exit needs display/overlay transitions that aren't worth the risk of a stuck, invisible dialog. */
+dialog {
+  opacity: 0;
+  transform: scale(0.94);
+  transition:
+    opacity 220ms ease-out,
+    transform 220ms cubic-bezier(0.2, 0.9, 0.3, 1);
+}
+dialog[open] {
+  opacity: 1;
+  transform: none;
+}
+@starting-style {
+  dialog[open] {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+}
+dialog::backdrop {
+  opacity: 0;
+  transition: opacity 220ms ease-out;
+}
+dialog[open]::backdrop {
+  opacity: 1;
+}
+@starting-style {
+  dialog[open]::backdrop {
+    opacity: 0;
+  }
+}
+
+/* Win-probability bars settle into place from an even split when they appear (skill §8). */
+@keyframes bar-in {
+  from {
+    width: 50%;
+  }
+}
+.bar-fill {
+  animation: bar-in 450ms cubic-bezier(0.2, 0.9, 0.3, 1) both;
+}
+
+/* Reduced motion: the existing rule zeroes durations; also keep the header divider static and skip the bar settle. */
+@media (prefers-reduced-motion: reduce) {
+  .site-header {
+    animation: none !important;
+    border-bottom-color: var(--line) !important;
+  }
+  .bar-fill {
+    animation: none !important;
+  }
 }

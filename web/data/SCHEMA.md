@@ -149,6 +149,33 @@ Copied from the champion model's metadata after each retrain.
 }
 ```
 
-## `teams.json` and `schedule.json` (phase 6)
+## `schedule.json`
 
-Feed the team pages. Games already played only; ranks are among the 30 teams, 1 = best. Shapes are finalized in phase 6.
+Every game of the season (played and upcoming) in compact form, for team pages and the date strip. The id matches the
+game's `games/{date}.json` entry when a prediction file exists.
+
+```jsonc
+{ "season": 2027, "updatedAt": "...",
+  "games": [ { "id": "2026-10-22_BOS_NYK", "date": "2026-10-22", "tipoff": "2026-10-22T23:30:00Z", "away": "BOS", "home": "NY",
+               "seasonType": "regular",       // regular | playin | playoffs
+               "status": "scheduled",         // scheduled | final
+               "score": null } ] }            // { "away": 108, "home": 111 } once final
+```
+
+## `teams.json`
+
+Season-to-date team ratings for the latest season with games (regular season only). Ranks are among the 30 teams,
+1 = best. Ratings are per 100 possessions. Offense stats are the team's own; `d_*` are what opponents did against it.
+
+```jsonc
+{ "season": 2026, "updatedAt": "...",
+  "teams": { "BOS": {
+    "gp": 82, "w": 56, "l": 26, "pts": 116.4, "oppPts": 108.5,
+    "ortg": 117.2, "drtg": 109.3, "net": 7.9, "pace": 98.0,
+    "efg": 0.554, "tov": 0.111, "orb": 0.29, "ftr": 0.211, "fg3p": 0.367, "fg3r": 0.467,
+    "d_efg": 0.52, "d_tov": 0.12, "d_orb": 0.27, "d_ftr": 0.2, "d_fg3p": 0.35, "d_fg3r": 0.43,
+    "ranks": { "net": 3, "ortg": 2, "drtg": 4, "efg": 11, "tov": 1, "orb": 6, "ftr": 30, "fg3p": 7, "d_efg": 5, "d_tov": 9, "d_orb": 12, "d_ftr": 8, "d_fg3p": 6 },
+    "leaders": { "pts": [ { "player": "Jaylen Brown", "playerId": "espn:3917376", "value": 28.7, "gp": 71 } ], "reb": [], "ast": [] } } } }
+```
+
+Leaders are the top three per game among players with at least a quarter of the team's games.

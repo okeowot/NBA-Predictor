@@ -1,8 +1,9 @@
 // Types for the JSON contract in web/data/SCHEMA.md. Change the schema doc first, then this file.
 
 export type GameStatus = "scheduled" | "live" | "final";
-export type SeasonType = "preseason" | "regular" | "playin" | "playoffs";
+export type SeasonType = "regular" | "playin" | "playoffs";
 export type Grade = "hit" | "miss" | "push";
+export type PropGrade = "hit" | "miss" | "void";
 
 export interface Prediction {
   modelVersion: string;
@@ -21,13 +22,25 @@ export interface BookSnapshot {
   asOf: string;
 }
 
+export interface Grades {
+  winner: Grade | null;
+  spread: Grade | null;
+  total: Grade | null;
+}
+
 export interface GameResult {
   score: { away: number; home: number };
-  grades: { winner: Grade | null; spread: Grade | null; total: Grade | null } | null;
+  grades: Grades | null;
+}
+
+export interface InjuryEntry {
+  team: string;
+  player: string;
+  status: string;
 }
 
 export interface Game {
-  id: string; // {YYYY-MM-DD}_{away}_{home}, date is the US Eastern game date
+  id: string; // {YYYY-MM-DD}_{away}_{home}, the date is the US Eastern game date
   tipoff: string;
   seasonType: SeasonType;
   away: string;
@@ -36,7 +49,7 @@ export interface Game {
   prediction: Prediction | null;
   book: BookSnapshot | null;
   result: GameResult | null;
-  injuries?: { team: string; player: string; status: string }[];
+  injuries?: InjuryEntry[];
 }
 
 export interface GamesDoc {
@@ -46,19 +59,31 @@ export interface GamesDoc {
   games: Game[];
 }
 
-export interface GradeCounts {
+export interface Tally {
   hit: number;
   miss: number;
   push: number;
+}
+export interface Tallies {
+  winner: Tally;
+  spread: Tally;
+  total: Tally;
 }
 
 export interface RecordDoc {
   updatedAt: string;
   season: number;
   backfilledGames: number;
-  overall: { winner: GradeCounts; spread: GradeCounts; total: GradeCounts };
-  byMonth: Record<string, { winner: GradeCounts; spread: GradeCounts; total: GradeCounts }>;
-  postseason: { winner: GradeCounts; spread: GradeCounts; total: GradeCounts };
+  overall: Tallies;
+  byMonth: Record<string, Tallies>;
+  postseason: Tallies;
+}
+
+export interface CalibrationBin {
+  bin: string;
+  predicted: number;
+  actual: number;
+  n: number;
 }
 
 export interface ModelDoc {
@@ -67,14 +92,123 @@ export interface ModelDoc {
   featureCount: number;
   backtest: {
     seasons: string;
+    scope?: string;
     games: number;
     logLoss: number;
+    brier?: number;
     winnerAccuracy: number;
-    bookLogLoss?: number;
+    bookGames?: number;
     bookWinnerAccuracy?: number;
+    bookLogLoss?: number;
+    modelLogLossOnBookGames?: number;
+    modelAccuracyOnBookGames?: number;
     atsWinRate?: number;
     ouWinRate?: number;
-    calibration: { bin: string; predicted: number; actual: number; n: number }[];
+    breakEven: number;
+    marginRmse: number;
+    totalRmse: number;
+    bookSpreadRmse?: number;
+    bookTotalRmse?: number;
+    modelSpreadRmseOnBookGames?: number;
+    modelTotalRmseOnBookGames?: number;
+    calibration: CalibrationBin[];
+    bySeason: { season: number; games: number; logLoss: number; winnerAccuracy: number; bookWinnerAccuracy?: number; atsWinRate?: number }[];
+    postseason?: { games: number; logLoss: number; winnerAccuracy: number };
   };
   drift: { psiMax: number | null; flagged: string[] };
+}
+
+export interface MetaDoc {
+  updatedAt: string;
+  season: number;
+  champion: string | null;
+}
+
+export interface StandingsDoc {
+  season: number;
+  updatedAt: string;
+  teams: { team: string; conference: "East" | "West"; w: number; l: number; pf: number; pa: number }[];
+}
+
+export interface ScheduleGame {
+  id: string;
+  date: string;
+  tipoff: string;
+  away: string;
+  home: string;
+  seasonType: SeasonType;
+  status: GameStatus;
+  score: { away: number; home: number } | null;
+}
+export interface ScheduleDoc {
+  season: number;
+  updatedAt: string;
+  games: ScheduleGame[];
+}
+
+export interface TeamLeader {
+  player: string;
+  playerId: string;
+  value: number;
+  gp: number;
+}
+export interface TeamSeason {
+  gp: number;
+  w: number;
+  l: number;
+  pts: number;
+  oppPts: number;
+  ortg: number;
+  drtg: number;
+  net: number;
+  pace: number;
+  efg: number;
+  tov: number;
+  orb: number;
+  ftr: number;
+  fg3p: number;
+  fg3r: number;
+  d_efg: number;
+  d_tov: number;
+  d_orb: number;
+  d_ftr: number;
+  d_fg3p: number;
+  d_fg3r: number;
+  ranks: Record<string, number>;
+  leaders: { pts: TeamLeader[]; reb: TeamLeader[]; ast: TeamLeader[] };
+}
+export interface TeamsDoc {
+  season: number;
+  updatedAt: string;
+  teams: Record<string, TeamSeason>;
+}
+
+export type PropStat = "min" | "pts" | "reb" | "ast" | "pra";
+export interface PropRow {
+  player: string;
+  playerId: string;
+  team: string;
+  position: string | null;
+  stat: PropStat;
+  projection: number;
+  actual: number | null;
+  grade: PropGrade | null;
+}
+export interface PropsDoc {
+  gameId: string;
+  modelVersion: string;
+  frozenAt: string;
+  tolerance: Partial<Record<PropStat, number>>;
+  props: PropRow[];
+}
+
+export interface PropsModelDoc {
+  version: string;
+  published: string[];
+  stats: Record<string, { n: number; model: { mae: number; rmse: number }; baseline: { mae: number; rmse: number }; maeGain: number; tolerance: number; publish: boolean }>;
+}
+export interface PropsRecordDoc {
+  updatedAt: string;
+  season: number;
+  byStat: Record<string, { hit: number; miss: number; void: number; hitRate: number | null; mae: number | null }>;
 }

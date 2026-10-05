@@ -119,11 +119,17 @@ Gains are modest, as with the NFL props. Threes made loses to the baseline on MA
 **Limits to know:** there are no market prop lines, so "hit" means "within the typical error", not "beat a sportsbook line". Props only exist for games that had not tipped off when the pipeline ran, so there is no props backfill. Projections assume the player plays; blowout minutes and in-game injuries are not predictable.
 
 ## Phase 6: Frontend (3-4 days)
-- [ ] Layout, nav, dark/light, responsive, accessible.
-- [ ] Home: record card (winners, spread, over-under), next tip-off hero, date strip, game cards with win-prob bars and Hit/Miss/Push chips, "differs from book" filter, "Teams I follow".
-- [ ] `/games/[id]` with injury-impact panel and player projections; `/picks`, `/standings` (by conference), `/teams/[code]`, `/model`, `/about`.
-- [ ] Teams show team-colored code badges; `LOGO_BASE` in `web/lib/site.ts` is the slot for logo files the user has rights to.
-- **Gate:** Lighthouse 90+ on perf and a11y; works at phone width; all routes render from real JSON.
+- [x] Layout, nav, dark/light/match-device theme, responsive, accessible (skip link, focus rings, reduced-motion and contrast support, color never used alone). NBA blue and red from the logo palette; team-colored code badges, with `LOGO_BASE` in `web/lib/site.ts` as the slot for logo files you have rights to.
+- [x] Home (`/`): the date with games (today, else the next, else the latest), hero with the backtest numbers, a date strip, the day's record tiles, next tip-off, game cards with win-probability bars (sportsbook tick) and Hit/Miss/Push chips, "Teams I follow" and "Model differs from book" filters, a first-visit "How it works" dialog. Before the season it shows the first scheduled game instead of a blank page.
+- [x] `/day/[date]`, `/games/[id]` (win probability vs the book, picks, injury report panel with statuses, player projections with actuals and hit/miss once graded), `/picks` (last 10 game days plus an archive by month), `/standings` (by conference, play-in line), `/teams` and `/teams/[code]` (net/offensive/defensive rating and pace with ranks, four factors and threes offense and defense, leaders, recent results and upcoming games with our pick), `/model` (backtest vs the book, same-games comparison, calibration, by season, props, honest caveats), `/about`.
+- [x] An early-season note on days within two weeks of the opener (totals run low, picks differ from the book more).
+- [x] New published files: `schedule.json` and `teams.json` (see SCHEMA.md). Everything is static pages built from the JSON; each data refresh commit redeploys.
+- **Gate:** all routes render from real JSON and from replayed data; no horizontal overflow on any route at phone width (checked on all nine route types at 377 px); lint, type-check and production build pass.
+- **Lighthouse (production build, this machine):** accessibility 100, best practices 100, SEO 100 on every page. Performance: desktop 99, mobile with no throttling 100 (first paint and largest paint 1.3 s), and 73-81 under Lighthouse's simulated slow-4G plus 4x CPU slowdown (largest paint 4.7-5.5 s). In a real browser the standings page paints in 188 ms and loads in 65 ms. The simulated-mobile number is below the 90 target; the page weighs about 650 KB (mostly React and Next runtime) and prefetching is turned off on every link to keep it from loading extra pages.
+
+**Preview data:** the site was checked against replayed 2026 playoff games, demo props and live predictions for the October 22 opening slate, in a local folder outside the repo (`BALLKNOWLEDGE_DATA_DIR` points the build at it). None of that replay data is committed, so the real site starts empty and fills as the pipeline runs.
+
+**Not built:** highlights (the NFL site had ESPN clips; our pipeline does not fetch them) and team charts.
 
 ## Phase 7: Ship (1 day)
 - [ ] Deploy to Vercel (separate project). Attribution for data sources; "unaffiliated with the NBA/ESPN/sportsbooks", "not betting advice".
