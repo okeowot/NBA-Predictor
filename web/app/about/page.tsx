@@ -83,11 +83,16 @@ export default function AboutPage() {
       <SectionTitle>Data</SectionTitle>
       <p>
         Box scores, schedules and closing lines come from the{" "}
-        <a className={link} href="https://github.com/sportsdataverse" target="_blank" rel="noreferrer">
-          sportsdataverse
+        <a className={link} href="https://github.com/sportsdataverse/hoopR-nba-data" target="_blank" rel="noreferrer">
+          hoopR NBA data
         </a>{" "}
-        project (hoopR). Live scores, sportsbook lines and the injury report come from ESPN&apos;s public feeds. Team names belong to their owners and
-        are used for identification only. The code is open at{" "}
+        by the SportsDataverse project, licensed{" "}
+        <a className={link} href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">
+          CC BY 4.0
+        </a>
+        . We changed it: we turned the box scores into ratings, rest and availability features, and the closing lines are used only to grade the model.
+        Live scores, sportsbook lines, rosters and the injury report come from ESPN&apos;s public feeds. Team names belong to their owners and are used
+        for identification only. The code is open at{" "}
         <a className={link} href={REPO_URL} target="_blank" rel="noreferrer">
           the project repository
         </a>

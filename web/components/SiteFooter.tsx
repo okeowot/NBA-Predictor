@@ -13,10 +13,14 @@ export function SiteFooter({ updatedAt }: { updatedAt: string | null }) {
         </p>
         <p>
           Data from{" "}
-          <a className="underline underline-offset-2 hover:text-fg" href="https://github.com/sportsdataverse" target="_blank" rel="noreferrer">
-            sportsdataverse
+          <a className="underline underline-offset-2 hover:text-fg" href="https://github.com/sportsdataverse/hoopR-nba-data" target="_blank" rel="noreferrer">
+            hoopR NBA data
           </a>{" "}
-          and ESPN&apos;s public scoreboard and injury feeds. See{" "}
+          (SportsDataverse,{" "}
+          <a className="underline underline-offset-2 hover:text-fg" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">
+            CC BY 4.0
+          </a>
+          , modified) and ESPN&apos;s public scoreboard and injury feeds. See{" "}
           <Link prefetch={false} className="underline underline-offset-2 hover:text-fg" href="/about">
             About
           </Link>{" "}

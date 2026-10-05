@@ -3,7 +3,7 @@
 import { useSyncExternalStore } from "react";
 import { stampET } from "@/lib/format";
 
-const STALE_AFTER_HOURS = 48;
+const STALE_AFTER_HOURS = 36; // the data refreshes several times a day, so a day and a half without one means the job is failing
 const subscribe = () => () => {};
 
 /** Warns when the data files are old (the refresh job may be failing). Evaluated in the browser so it stays honest between deploys. */
