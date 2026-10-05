@@ -23,7 +23,7 @@ from zoneinfo import ZoneInfo
 import numpy as np
 import pandas as pd
 
-from . import backtest, data, espn, features, models
+from . import backtest, data, espn, features, models, props
 from .teams import conference
 
 WEB_DATA = Path(__file__).resolve().parents[3] / "web" / "data"
@@ -308,12 +308,12 @@ def ensure_games(games: pd.DataFrame, slate: list[dict]) -> pd.DataFrame:
     return pd.concat([games, rows], ignore_index=True).sort_values(["tipoff", "game_id"]).reset_index(drop=True)
 
 
-def predict_open_games(open_games: list[dict], injuries: list[dict], model: models.Ensemble) -> tuple[dict[str, dict], dict[str, list[dict]]]:
+def predict_open_games(open_games: list[dict], injuries: list[dict], model: models.Ensemble) -> tuple[dict[str, dict], dict[str, list[dict]], dict]:
     """Model output for games that have not tipped off, with availability taken from the current injury report.
 
-    Returns ({game id: prediction dict}, {game id: injured rotation players})."""
+    Returns ({game id: prediction dict}, {game id: injured rotation players}, context for the props step)."""
     if not open_games:
-        return {}, {}
+        return {}, {}, {}
     games = ensure_games(features.read_games_with_upcoming(), open_games)
     ids = {g["gameId"] for g in open_games}
     captured: dict[str, pd.DataFrame] = {}
@@ -336,7 +336,88 @@ def predict_open_games(open_games: list[dict], injuries: list[dict], model: mode
             i = status.get(r.athlete_id)
             if i and i["status"] != "Probable":
                 flagged.setdefault(r.game_id_g, []).append({"team": r.team, "player": i["player"], "status": i["status"]})
-    return preds, flagged
+    return preds, flagged, {"feats": feats.reset_index(), "cands": cands, "games": games}
+
+
+# ---------------------------------------------------------------------------------------------------- props
+
+
+def write_props(slate_all: dict[str, dict], open_ids: set[str], ctx: dict, injuries: list[dict], now: pd.Timestamp, out_dir: Path) -> int:
+    """Project props for games that have not tipped off (refreshed until tip-off, then locked). Returns games written.
+    Does nothing if no props model has been trained."""
+    if not open_ids or not ctx or not (props.PROPS_DIR / "model.joblib").exists():
+        return 0
+    fitted, meta = props.load_props_model()
+    tol = {s: meta["stats"][s]["tolerance"] for s in meta["published"]}
+    pg = data.read_processed("player_games")
+    cands = ctx["cands"][ctx["cands"].game_id_g.isin(open_ids)]
+    up = props.upcoming_rows(cands, injuries, pg, ctx["games"])
+    pt = props.build_player_table(pg, ctx["feats"], upcoming=up)
+    rows = props.project_players(pt[pt.future], fitted, meta["published"])
+    by_game: dict[str, list[dict]] = {}
+    for r in rows:
+        by_game.setdefault(r["gameId"], []).append(r)
+    written = 0
+    for espn_id, mine in by_game.items():
+        doc = props.build_props_doc(slate_all[espn_id]["id"], mine, meta["version"], iso(now), tol)
+        write_json(out_dir / "props" / f"{doc['gameId']}.json", doc)
+        written += 1
+    return written
+
+
+def grade_props(finals: list[dict], out_dir: Path) -> int:
+    """Fill in actuals and hit/miss for props of finished games once their box score is in. Returns games graded."""
+    pg = data.read_processed("player_games")
+    graded = 0
+    for g in finals:
+        path = out_dir / "props" / f"{g['id']}.json"
+        played = pg[pg.game_id == g["gameId"]]
+        if not path.exists() or played.empty:  # never predicted (no late props), or the box score is not in yet
+            continue
+        doc = json.loads(path.read_text(encoding="utf-8"))
+        if all(p["grade"] for p in doc["props"]):
+            continue
+        by_player = played[(~played.did_not_play) & (played.minutes > 0)].set_index("athlete_id")
+        for p in doc["props"]:
+            aid = p["playerId"].split(":")[-1]
+            actual = props.actual_for(p["stat"], by_player.loc[aid] if aid in by_player.index else None)
+            p["actual"], p["grade"] = props.grade_prop(p, actual, doc["tolerance"][p["stat"]])
+        write_json(path, doc)
+        graded += 1
+    return graded
+
+
+def build_props_record(season: int, games_dir: Path, props_dir: Path) -> dict:
+    ids = set()
+    for f in games_dir.glob("*.json"):
+        doc = json.loads(f.read_text(encoding="utf-8"))
+        if doc["season"] == season:
+            ids |= {g["id"] for g in doc["games"]}
+    stats: dict[str, dict] = {}
+    for gid in sorted(ids):
+        path = props_dir / f"{gid}.json"
+        if not path.exists():
+            continue
+        for p in json.loads(path.read_text(encoding="utf-8"))["props"]:
+            if not p["grade"]:
+                continue
+            s = stats.setdefault(p["stat"], {"hit": 0, "miss": 0, "void": 0, "absErr": 0.0})
+            s[p["grade"]] += 1
+            if p["grade"] != "void":
+                s["absErr"] += abs(p["actual"] - p["projection"])
+    out = {}
+    for stat, s in stats.items():
+        n = s["hit"] + s["miss"]
+        out[stat] = {"hit": s["hit"], "miss": s["miss"], "void": s["void"], "hitRate": round(s["hit"] / n, 4) if n else None, "mae": round(s["absErr"] / n, 3) if n else None}
+    return {"updatedAt": iso(utcnow()), "season": season, "byStat": out}
+
+
+def write_props_model_json(out_dir: Path) -> None:
+    if not (props.PROPS_DIR / "meta.json").exists():
+        return
+    pm = json.loads((props.PROPS_DIR / "meta.json").read_text(encoding="utf-8"))
+    keep = ("n", "model", "baseline", "maeGain", "tolerance", "publish")
+    write_json(out_dir / "props_model.json", {"version": pm["version"], "published": pm["published"], "stats": {k: {kk: v[kk] for kk in keep} for k, v in pm["stats"].items()}})
 
 
 # ---------------------------------------------------------------------------------------------------- run
@@ -346,6 +427,9 @@ def refresh_aggregates(season: int, out_dir: Path, games: pd.DataFrame | None = 
     write_json(out_dir / "record.json", build_record(season, out_dir / "games"))
     if games is not None:
         write_json(out_dir / "standings.json", build_standings(games, season))
+    if (out_dir / "props").exists():
+        write_json(out_dir / "props_record.json", build_props_record(season, out_dir / "games", out_dir / "props"))
+    write_props_model_json(out_dir)
     mj = build_model_json()
     if mj:
         write_json(out_dir / "model.json", mj)
@@ -378,10 +462,10 @@ def run(now: pd.Timestamp | None = None, out_dir: Path = WEB_DATA, refresh: bool
     open_games = [g for g in slate_all.values() if g["status"] == "scheduled" and now < pd.Timestamp(g["tipoff"])]
 
     champ = models.champion()
-    preds, flagged = {}, {}
+    preds, flagged, ctx = {}, {}, {}
     if open_games:
         model = model or models.load_model()
-        preds, flagged = predict_open_games(open_games, injuries, model)
+        preds, flagged, ctx = predict_open_games(open_games, injuries, model)
     versions = {gid: (champ or {}).get("version", "") for gid in preds}
     inj_by_id = {slate_all[gid]["id"]: v for gid, v in flagged.items()}
     pred_by_id = {slate_all[gid]["id"]: p for gid, p in preds.items()}
@@ -393,6 +477,10 @@ def run(now: pd.Timestamp | None = None, out_dir: Path = WEB_DATA, refresh: bool
         doc = write_day(date, slate[0]["season"], slate, pred_by_id, ver_by_id, now, out_dir, inj_by_id)
         written += bool(doc)
 
+    props_written = write_props(slate_all, {g["gameId"] for g in open_games}, ctx, injuries, now, out_dir)
+    finals_all = [g for s in slates.values() for g in s if g["status"] == "final"]
+    props_graded = grade_props(finals_all, out_dir)
+
     games = data.read_processed("games")
     season = season or int(games.season.max())
     if not (games.season == season).any():  # offseason or preseason: the standings still describe the last real season
@@ -400,7 +488,8 @@ def run(now: pd.Timestamp | None = None, out_dir: Path = WEB_DATA, refresh: bool
     else:
         season_for_table = season
     refresh_aggregates(season_for_table, out_dir, games)
-    return {"dates": written, "predicted": len(preds), "patched": patched, "open": len(open_games), "season": season}
+    return {"dates": written, "predicted": len(preds), "patched": patched, "open": len(open_games), "season": season,
+            "propsWritten": props_written, "propsGraded": props_graded}
 
 
 def backfill(start: str, end: str, out_dir: Path = WEB_DATA, model_for=None, now: pd.Timestamp | None = None) -> dict:
@@ -462,6 +551,7 @@ def main() -> None:
         if mj is None:
             raise SystemExit("no champion model registered")
         write_json(WEB_DATA / "model.json", mj)
+        write_props_model_json(WEB_DATA)
         print(f"wrote model.json for {mj['champion']}")
     else:
         print(backfill(a.start, a.end))

@@ -1,0 +1,584 @@
+{
+ "version": "20261005_182836",
+ "features": [
+  "ew_minutes",
+  "ew_points",
+  "ew_rebounds",
+  "ew_assists",
+  "ew_three_point_field_goals_made",
+  "ew_field_goals_attempted",
+  "ew_free_throws_attempted",
+  "ew_three_point_field_goals_attempted",
+  "ew_turnovers",
+  "ew_steals",
+  "ew_blocks",
+  "ew_starter",
+  "sm_minutes",
+  "sm_points",
+  "sm_rebounds",
+  "sm_assists",
+  "sm_three_point_field_goals_made",
+  "n_prior",
+  "days_since",
+  "pos_guard",
+  "pos_center",
+  "t_ew_ortg",
+  "t_ew_drtg",
+  "t_ew_pace",
+  "t_ew_fg3r",
+  "t_rest",
+  "t_b2b",
+  "t_missing_val",
+  "t_top3_missing_val",
+  "t_avail_val",
+  "t_n_rot_missing",
+  "o_ew_ortg",
+  "o_ew_drtg",
+  "o_ew_pace",
+  "o_ew_d_fg3r",
+  "o_ew_d_fg3p",
+  "o_rest",
+  "o_b2b",
+  "elo_gap",
+  "is_home",
+  "postseason",
+  "season_day"
+ ],
+ "published": [
+  "ast",
+  "min",
+  "pra",
+  "pts",
+  "reb"
+ ],
+ "stats": {
+  "min": {
+   "n": 257525,
+   "model": {
+    "mae": 4.786655885793922,
+    "rmse": 6.199191540004448
+   },
+   "baseline": {
+    "mae": 5.027380071694926,
+    "rmse": 6.533155931466924
+   },
+   "maeGain": 0.04788263120513314,
+   "tolerance": 3.8406064722550717,
+   "publish": true,
+   "bySeason": [
+    {
+     "season": 2015,
+     "n": 21840,
+     "maeModel": 5.041335002087842,
+     "maeBaseline": 5.234897055188381
+    },
+    {
+     "season": 2016,
+     "n": 22117,
+     "maeModel": 4.8527730817959664,
+     "maeBaseline": 5.052439333197962
+    },
+    {
+     "season": 2017,
+     "n": 22127,
+     "maeModel": 4.777611754951751,
+     "maeBaseline": 4.935427133388518
+    },
+    {
+     "season": 2018,
+     "n": 22118,
+     "maeModel": 4.6800981835753515,
+     "maeBaseline": 4.870818519947057
+    },
+    {
+     "season": 2019,
+     "n": 22109,
+     "maeModel": 4.818678634378202,
+     "maeBaseline": 5.032987853632108
+    },
+    {
+     "season": 2020,
+     "n": 19303,
+     "maeModel": 4.722683070766138,
+     "maeBaseline": 4.96248263751701
+    },
+    {
+     "season": 2021,
+     "n": 19488,
+     "maeModel": 4.748444113137169,
+     "maeBaseline": 5.018626675739831
+    },
+    {
+     "season": 2022,
+     "n": 22024,
+     "maeModel": 4.827756211824153,
+     "maeBaseline": 5.130999513644679
+    },
+    {
+     "season": 2023,
+     "n": 21621,
+     "maeModel": 4.808603876510694,
+     "maeBaseline": 5.099318318190825
+    },
+    {
+     "season": 2024,
+     "n": 21313,
+     "maeModel": 4.764900193584428,
+     "maeBaseline": 5.035215168164231
+    },
+    {
+     "season": 2025,
+     "n": 21379,
+     "maeModel": 4.678662084506894,
+     "maeBaseline": 4.963508321864162
+    },
+    {
+     "season": 2026,
+     "n": 22086,
+     "maeModel": 4.705009213718583,
+     "maeBaseline": 4.985336092448262
+    }
+   ]
+  },
+  "pts": {
+   "n": 257525,
+   "model": {
+    "mae": 4.759271235431512,
+    "rmse": 6.093859931378913
+   },
+   "baseline": {
+    "mae": 4.849189026820922,
+    "rmse": 6.21828142255034
+   },
+   "maeGain": 0.01854285137000733,
+   "tolerance": 3.9540049914327113,
+   "publish": true,
+   "bySeason": [
+    {
+     "season": 2015,
+     "n": 21840,
+     "maeModel": 4.536431979829192,
+     "maeBaseline": 4.590894200452152
+    },
+    {
+     "season": 2016,
+     "n": 22117,
+     "maeModel": 4.536776002628756,
+     "maeBaseline": 4.6182422738428315
+    },
+    {
+     "season": 2017,
+     "n": 22127,
+     "maeModel": 4.562430312865433,
+     "maeBaseline": 4.615479640602825
+    },
+    {
+     "season": 2018,
+     "n": 22118,
+     "maeModel": 4.628398125276934,
+     "maeBaseline": 4.6899107712517445
+    },
+    {
+     "season": 2019,
+     "n": 22109,
+     "maeModel": 4.796463070149022,
+     "maeBaseline": 4.8540675654017225
+    },
+    {
+     "season": 2020,
+     "n": 19303,
+     "maeModel": 4.857086865645909,
+     "maeBaseline": 4.930272976472144
+    },
+    {
+     "season": 2021,
+     "n": 19488,
+     "maeModel": 4.808549623607883,
+     "maeBaseline": 4.892996031240396
+    },
+    {
+     "season": 2022,
+     "n": 22024,
+     "maeModel": 4.863293327900174,
+     "maeBaseline": 4.977942830531763
+    },
+    {
+     "season": 2023,
+     "n": 21621,
+     "maeModel": 4.895305829244714,
+     "maeBaseline": 5.0181097351326045
+    },
+    {
+     "season": 2024,
+     "n": 21313,
+     "maeModel": 4.869327965977223,
+     "maeBaseline": 4.995668050492843
+    },
+    {
+     "season": 2025,
+     "n": 21379,
+     "maeModel": 4.929113358181435,
+     "maeBaseline": 5.057867527445036
+    },
+    {
+     "season": 2026,
+     "n": 22086,
+     "maeModel": 4.856991962586095,
+     "maeBaseline": 4.978018370912793
+    }
+   ]
+  },
+  "reb": {
+   "n": 257525,
+   "model": {
+    "mae": 1.9781838067468651,
+    "rmse": 2.576685670787583
+   },
+   "baseline": {
+    "mae": 2.0012439774757804,
+    "rmse": 2.6102729347163542
+   },
+   "maeGain": 0.011522918239085356,
+   "tolerance": 1.5991242414139784,
+   "publish": true,
+   "bySeason": [
+    {
+     "season": 2015,
+     "n": 21840,
+     "maeModel": 1.9953597130658027,
+     "maeBaseline": 2.0161952747291454
+    },
+    {
+     "season": 2016,
+     "n": 22117,
+     "maeModel": 1.9879805598255877,
+     "maeBaseline": 2.01583208237954
+    },
+    {
+     "season": 2017,
+     "n": 22127,
+     "maeModel": 1.9529462220334524,
+     "maeBaseline": 1.9699531352644313
+    },
+    {
+     "season": 2018,
+     "n": 22118,
+     "maeModel": 1.9438950155949395,
+     "maeBaseline": 1.9578761471696775
+    },
+    {
+     "season": 2019,
+     "n": 22109,
+     "maeModel": 2.008898181562374,
+     "maeBaseline": 2.0326511382828936
+    },
+    {
+     "season": 2020,
+     "n": 19303,
+     "maeModel": 1.9948218189759095,
+     "maeBaseline": 2.017687983464844
+    },
+    {
+     "season": 2021,
+     "n": 19488,
+     "maeModel": 1.9748334806890742,
+     "maeBaseline": 1.9933537299011381
+    },
+    {
+     "season": 2022,
+     "n": 22024,
+     "maeModel": 1.9911523447001225,
+     "maeBaseline": 2.0152496132005746
+    },
+    {
+     "season": 2023,
+     "n": 21621,
+     "maeModel": 1.9715313409656197,
+     "maeBaseline": 2.0021541505230704
+    },
+    {
+     "season": 2024,
+     "n": 21313,
+     "maeModel": 1.9638448562426083,
+     "maeBaseline": 1.9861505102141863
+    },
+    {
+     "season": 2025,
+     "n": 21379,
+     "maeModel": 1.994089939597143,
+     "maeBaseline": 2.027443536841134
+    },
+    {
+     "season": 2026,
+     "n": 22086,
+     "maeModel": 1.9607003851146128,
+     "maeBaseline": 1.9821275228171893
+    }
+   ]
+  },
+  "ast": {
+   "n": 257525,
+   "model": {
+    "mae": 1.381392904267321,
+    "rmse": 1.8446479253071468
+   },
+   "baseline": {
+    "mae": 1.3966724554490064,
+    "rmse": 1.8741800825082404
+   },
+   "maeGain": 0.010939967436225606,
+   "tolerance": 1.0746227966822852,
+   "publish": true,
+   "bySeason": [
+    {
+     "season": 2015,
+     "n": 21840,
+     "maeModel": 1.3140546026793847,
+     "maeBaseline": 1.3265208919738978
+    },
+    {
+     "season": 2016,
+     "n": 22117,
+     "maeModel": 1.292641493847344,
+     "maeBaseline": 1.308516445141341
+    },
+    {
+     "season": 2017,
+     "n": 22127,
+     "maeModel": 1.3125097787127735,
+     "maeBaseline": 1.317984912564505
+    },
+    {
+     "season": 2018,
+     "n": 22118,
+     "maeModel": 1.343357690133564,
+     "maeBaseline": 1.350834925101251
+    },
+    {
+     "season": 2019,
+     "n": 22109,
+     "maeModel": 1.389202203105955,
+     "maeBaseline": 1.3990551548121528
+    },
+    {
+     "season": 2020,
+     "n": 19303,
+     "maeModel": 1.3741953512197125,
+     "maeBaseline": 1.3838944007669385
+    },
+    {
+     "season": 2021,
+     "n": 19488,
+     "maeModel": 1.3891347538825192,
+     "maeBaseline": 1.4017468397342137
+    },
+    {
+     "season": 2022,
+     "n": 22024,
+     "maeModel": 1.3979274392828926,
+     "maeBaseline": 1.4169705762120661
+    },
+    {
+     "season": 2023,
+     "n": 21621,
+     "maeModel": 1.4023298277628709,
+     "maeBaseline": 1.4249800272121325
+    },
+    {
+     "season": 2024,
+     "n": 21313,
+     "maeModel": 1.4580749439363028,
+     "maeBaseline": 1.4845419493439012
+    },
+    {
+     "season": 2025,
+     "n": 21379,
+     "maeModel": 1.456330345699014,
+     "maeBaseline": 1.4811551276602068
+    },
+    {
+     "season": 2026,
+     "n": 22086,
+     "maeModel": 1.4520794457657957,
+     "maeBaseline": 1.4688401217944154
+    }
+   ]
+  },
+  "fg3m": {
+   "n": 257525,
+   "model": {
+    "mae": 0.8864428986617953,
+    "rmse": 1.221709998237582
+   },
+   "baseline": {
+    "mae": 0.8806900309859962,
+    "rmse": 1.2347245914146547
+   },
+   "maeGain": -0.006532227541349966,
+   "tolerance": 0.6928460771547424,
+   "publish": false,
+   "bySeason": [
+    {
+     "season": 2015,
+     "n": 21840,
+     "maeModel": 0.6849074753130169,
+     "maeBaseline": 0.6722511764682527
+    },
+    {
+     "season": 2016,
+     "n": 22117,
+     "maeModel": 0.7323074663760983,
+     "maeBaseline": 0.723872787477707
+    },
+    {
+     "season": 2017,
+     "n": 22127,
+     "maeModel": 0.7951935106241993,
+     "maeBaseline": 0.7778750772525945
+    },
+    {
+     "season": 2018,
+     "n": 22118,
+     "maeModel": 0.841036946357405,
+     "maeBaseline": 0.8278346410498115
+    },
+    {
+     "season": 2019,
+     "n": 22109,
+     "maeModel": 0.8913776345441425,
+     "maeBaseline": 0.8785896738558195
+    },
+    {
+     "season": 2020,
+     "n": 19303,
+     "maeModel": 0.9376350265304617,
+     "maeBaseline": 0.9283219078719092
+    },
+    {
+     "season": 2021,
+     "n": 19488,
+     "maeModel": 0.9435785413122321,
+     "maeBaseline": 0.9401081018442954
+    },
+    {
+     "season": 2022,
+     "n": 22024,
+     "maeModel": 0.9560276221138438,
+     "maeBaseline": 0.9498208323847335
+    },
+    {
+     "season": 2023,
+     "n": 21621,
+     "maeModel": 0.9490022327090841,
+     "maeBaseline": 0.9538653588311994
+    },
+    {
+     "season": 2024,
+     "n": 21313,
+     "maeModel": 0.9543267020188839,
+     "maeBaseline": 0.9642453783530669
+    },
+    {
+     "season": 2025,
+     "n": 21379,
+     "maeModel": 0.9943934056564562,
+     "maeBaseline": 0.9969613545661691
+    },
+    {
+     "season": 2026,
+     "n": 22086,
+     "maeModel": 0.9762453635445372,
+     "maeBaseline": 0.9740746450393242
+    }
+   ]
+  },
+  "pra": {
+   "n": 257525,
+   "model": {
+    "mae": 6.142057864449784,
+    "rmse": 7.788235451249345
+   },
+   "baseline": {
+    "mae": 6.29825225958097,
+    "rmse": 7.996902258535379
+   },
+   "maeGain": 0.02479964102637855,
+   "tolerance": 5.16074725100172,
+   "publish": true,
+   "bySeason": [
+    {
+     "season": 2015,
+     "n": 21840,
+     "maeModel": 5.967608055779205,
+     "maeBaseline": 6.068592565218214
+    },
+    {
+     "season": 2016,
+     "n": 22117,
+     "maeModel": 5.905927525484067,
+     "maeBaseline": 6.048678962208333
+    },
+    {
+     "season": 2017,
+     "n": 22127,
+     "maeModel": 5.898845431740521,
+     "maeBaseline": 5.991699220152804
+    },
+    {
+     "season": 2018,
+     "n": 22118,
+     "maeModel": 5.966594934878716,
+     "maeBaseline": 6.078448136098897
+    },
+    {
+     "season": 2019,
+     "n": 22109,
+     "maeModel": 6.221988562709826,
+     "maeBaseline": 6.336146744794831
+    },
+    {
+     "season": 2020,
+     "n": 19303,
+     "maeModel": 6.246244895897781,
+     "maeBaseline": 6.386196258125658
+    },
+    {
+     "season": 2021,
+     "n": 19488,
+     "maeModel": 6.158075446104125,
+     "maeBaseline": 6.305668129217947
+    },
+    {
+     "season": 2022,
+     "n": 22024,
+     "maeModel": 6.243326116379869,
+     "maeBaseline": 6.435734377319681
+    },
+    {
+     "season": 2023,
+     "n": 21621,
+     "maeModel": 6.275619285568982,
+     "maeBaseline": 6.482885356720458
+    },
+    {
+     "season": 2024,
+     "n": 21313,
+     "maeModel": 6.304784273766151,
+     "maeBaseline": 6.510143511942813
+    },
+    {
+     "season": 2025,
+     "n": 21379,
+     "maeModel": 6.308043874539929,
+     "maeBaseline": 6.52089751867332
+    },
+    {
+     "season": 2026,
+     "n": 22086,
+     "maeModel": 6.235764377984414,
+     "maeBaseline": 6.443347106743711
+    }
+   ]
+  }
+ }
+}

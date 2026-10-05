@@ -45,6 +45,10 @@ jobs:
         working-directory: pipeline
         run: python -m ballknowledge.backtest --availability report --rebuild --register
 
+      - name: Retrain player props (only stats that beat the baseline are published)
+        working-directory: pipeline
+        run: python -m ballknowledge.props --train
+
       - name: Update model.json
         working-directory: pipeline
         run: python -m ballknowledge.daily model
@@ -53,7 +57,7 @@ jobs:
         run: |
           git config user.name "okeowot"
           git config user.email "okeowot@users.noreply.github.com"
-          git add pipeline/models web/data/model.json
+          git add pipeline/models web/data/model.json web/data/props_model.json
           if git diff --cached --quiet; then echo "no model changes"; exit 0; fi
           git commit -m "Retrain model $(date -u +%Y-%m-%d)"
           git pull --rebase origin "${{ github.ref_name }}"

@@ -94,10 +94,29 @@ The market-independent model is about 0.011 log loss behind the book on the same
 **Known limitation, early-season totals:** in the first two weeks of a season the model projects totals about 2.8 points low on average (5.8 points below the book in 2026's opening weeks), because league scoring has risen from about 205 to 231 per game and the carried-over team ratings lag. A league-scoring feature did not fix it (bias got slightly worse), so it was dropped. Expect lopsided "under" leans on opening-week totals until a better fix; the over/under pick is about 50% either way.
 
 ## Phase 5: Player props (2-3 days)
-- [ ] Minutes projection first, then points, rebounds, assists, threes made. PRA is the sum of the three projections, not modeled separately.
-- [ ] Backtest MAE against a naive rolling-average baseline. Publish only stats that beat it, with labeled uncertainty.
-- [ ] Grading: hit when the actual lands within the backtest median absolute error of the projection (about 50% expected).
-- **Gate:** MAE beats baseline.
+- [x] Minutes first, then points, rebounds, assists and threes made, one model each (ridge + LightGBM averaged). PRA is the sum of the points, rebounds and assists projections, never modeled separately, and is published only if all three parts are.
+- [x] Features, all prior-only: exponentially weighted averages of the player's own recent games (minutes, points, rebounds, assists, threes, shot attempts, turnovers, starter share), season-to-date averages, rest, position, plus game context from the game feature table: team and opponent ratings, pace, rest, back-to-backs, Elo gap, home court, and how much of the team's rotation is missing (which is what changes a player's usage).
+- [x] Key players: the 5 with the most expected minutes per team (at least 15 expected and 5 prior games), excluding anyone the injury report makes less likely than a coin flip to play.
+- [x] Wired into the daily run: props are written for games that have not tipped off (refreshed until tip-off, then locked), graded from the box score after the game, and summarized in `props_record.json` and `props_model.json`. The weekly retrain also retrains props.
+- [x] Grading: hit when the actual lands within the backtest median absolute error of the projection (about 50% expected); void if the player did not play.
+- **Gate (met):** every published stat beats the naive recent-average baseline on MAE (by at least 1%) with RMSE no worse.
+
+**Result (walk-forward 2015-2026, 257,525 rotation player-games, model vs. naive recent-average baseline, MAE):**
+
+| Stat | Model | Baseline | Gain | Published | Tolerance (median error) |
+|---|---|---|---|---|---|
+| Minutes | 4.787 | 5.027 | +4.8% | yes | 3.84 |
+| Points | 4.759 | 4.849 | +1.9% | yes | 3.95 |
+| Rebounds | 1.978 | 2.001 | +1.2% | yes | 1.60 |
+| Assists | 1.381 | 1.397 | +1.1% | yes | 1.07 |
+| PRA (sum) | 6.142 | 6.298 | +2.5% | yes | 5.16 |
+| Threes made | 0.886 | 0.881 | -0.7% | **no** | 0.69 |
+
+Gains are modest, as with the NFL props. Threes made loses to the baseline on MAE (it is a small count that is mostly luck), so it is trained but not shown.
+
+**Checks:** a placeholder row for a game not yet played gets exactly the features the played row gets (tested on 2025-12-20), so there is no train/serve skew; a game's own stats never reach its features; and PRA always equals the sum of its parts.
+
+**Limits to know:** there are no market prop lines, so "hit" means "within the typical error", not "beat a sportsbook line". Props only exist for games that had not tipped off when the pipeline ran, so there is no props backfill. Projections assume the player plays; blowout minutes and in-game injuries are not predictable.
 
 ## Phase 6: Frontend (3-4 days)
 - [ ] Layout, nav, dark/light, responsive, accessible.

@@ -66,20 +66,22 @@ every day so we build our own history (ESPN only serves the current report).
                  "status": "Out", "note": "..." } ] }   // status: Out | Doubtful | Questionable | Day-To-Day | Probable
 ```
 
-## `props/{gameId}.json` (phase 5)
+## `props/{gameId}.json`
 
-One file per game, read only by `/games/[id]`. Written for games that haven't tipped off, locked at tip-off.
-Key players per team: top rotation players by projected minutes, excluding anyone ruled Out.
+One file per game (the id is `{date}_{away}_{home}`), read only by `/games/[id]`. Written for games that haven't
+tipped off, refreshed until tip-off, then locked. Only games that had a file at tip-off are ever graded.
+Key players per team: the 5 with the most expected minutes (at least 15 expected and 5 prior games), excluding anyone
+the injury report makes less likely than a coin flip to play (Out, Doubtful).
 
 ```jsonc
 {
   "gameId": "2026-10-22_BOS_NYK",
   "modelVersion": "20261022_120000",
   "frozenAt": "2026-10-22T21:30:00Z",
-  "tolerance": { "min": 4.1, "pts": 5.8, "reb": 2.2, "ast": 1.7, "fg3m": 1.1 },   // backtest median absolute error
+  "tolerance": { "min": 3.84, "pts": 3.95, "reb": 1.6, "ast": 1.07, "pra": 5.16 },   // backtest median absolute error
   "props": [
-    { "player": "Jalen Brunson", "playerId": "espn:3934672", "team": "NYK",
-      "stat": "pts",                    // min | pts | reb | ast | fg3m (pra is the sum of pts + reb + ast)
+    { "player": "Jalen Brunson", "playerId": "espn:3934672", "team": "NY", "position": "G",
+      "stat": "pts",                    // min | pts | reb | ast | pra (fg3m is trained but not published)
       "projection": 27.4,               // expected value given he plays
       "actual": null,                   // set once the box score is published
       "grade": null }                   // null | "hit" | "miss" | "void"
@@ -87,10 +89,24 @@ Key players per team: top rotation players by projected minutes, excluding anyon
 }
 ```
 
-No market prop lines exist in our data. Grading is transparent: `hit` when `|actual - projection| <= tolerance[stat]`,
+There are no market prop lines in our data. Grading is transparent: `hit` when `|actual - projection| <= tolerance[stat]`,
 where the tolerance is the backtest's median absolute error for that stat, so a well-calibrated model hits about 50%.
-`void` means the player has no box-score row (did not play). PRA is derived from the three projections, never modeled
-separately. A stat is published only if its backtest MAE beats the naive recent-average baseline.
+`void` means the player has no box-score row (did not play). PRA is the sum of the points, rebounds and assists
+projections, never modeled separately. A stat is published only if its walk-forward MAE beats the naive recent-average
+baseline by at least 1% and its RMSE is no worse; PRA also needs all three parts published.
+
+## `props_record.json` and `props_model.json`
+
+```jsonc
+// props_record.json: graded live props for the season, per stat
+{ "updatedAt": "...", "season": 2027,
+  "byStat": { "pts": { "hit": 40, "miss": 38, "void": 5, "hitRate": 0.51, "mae": 4.6 } } }
+
+// props_model.json: walk-forward 2015-2026 backtest vs. the naive recent-average baseline
+{ "version": "20261005_120000", "published": ["ast", "min", "pra", "pts", "reb"],
+  "stats": { "pts": { "n": 257525, "model": {"mae": 4.759, "rmse": 6.094}, "baseline": {"mae": 4.849, "rmse": 6.218},
+                      "maeGain": 0.019, "tolerance": 3.95, "publish": true } } }
+```
 
 ## `record.json`
 
