@@ -66,7 +66,7 @@ def test_rookie_priors_use_only_first_games_of_players_who_debuted_in_the_data()
 def test_evaluate_rookie_prior_returns_errors_and_tolerances():
     pg = pd.concat([_career_pg(f"_{k}", shift=8 * k) for k in range(3)])
     ev = props.evaluate_rookie_prior(pg, seasons=range(2018, 2030))
-    assert ev["n"] > 0 and set(ev["mae"]) == {"min", "pts", "reb", "ast", "pra"} and all(v >= 0 for v in ev["tolerance"].values())
+    assert ev["n"] > 0 and set(ev["mae"]) == {"min", "pts", "reb", "ast", "pra"} and all(0 <= v <= 1 for v in ev["reachRate"].values())
 
 
 def _fut_vets(n, team="NY"):
@@ -117,13 +117,13 @@ def test_rookies_are_not_added_without_priors_and_unpublished_stats_stay_out():
     assert {r["stat"] for r in rows} == {"pts"}
 
 
-def test_rookie_rows_get_their_own_wider_tolerance_in_the_doc():
+def test_rookie_rows_are_marked_in_the_doc_and_graded_by_the_same_rule():
     rows = props.project_players(_fut(3, 2), FITTED, PUBLISHED, priors=PRIORS)
-    doc = props.build_props_doc("x", rows, "v1", "t", {"pts": 3.95}, {"pts": 3.71, "min": 4.79})
-    assert doc["toleranceNew"] == {"pts": 3.71, "min": 4.79}
+    doc = props.build_props_doc("x", rows, "v1", "t")
     assert {p["basis"] for p in doc["props"]} == {"model", "position average"}
-    only_model = props.build_props_doc("x", props.project_players(_fut(6, 0), FITTED, PUBLISHED), "v1", "t", {"pts": 3.95}, {"pts": 3.71})
-    assert "toleranceNew" not in only_model
+    assert "tolerance" not in doc and "toleranceNew" not in doc  # one rule for everyone: hit when the actual reaches the projection
+    rookie = next(p for p in doc["props"] if p["basis"] == "position average" and p["stat"] == "pts")
+    assert props.grade_prop(rookie, rookie["projection"]) [1] == "hit" and props.grade_prop(rookie, rookie["projection"] - 0.1)[1] == "miss"
 
 
 def test_parse_roster_reads_position_experience_and_salary():

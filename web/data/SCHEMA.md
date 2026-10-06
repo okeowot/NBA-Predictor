@@ -81,8 +81,7 @@ first) who are shown at the average for their position and marked `"basis": "pos
   "gameId": "2026-10-22_BOS_NYK",
   "modelVersion": "20261022_120000",
   "frozenAt": "2026-10-22T21:30:00Z",
-  "tolerance": { "min": 3.84, "pts": 3.95, "reb": 1.6, "ast": 1.07, "pra": 5.16 },   // backtest median absolute error
-  "toleranceNew": { "min": 4.79, "pts": 3.71, "reb": 1.65, "ast": 1.09, "pra": 5.0 }, // only if the game has position-average rows
+  "backfill": true,                     // only on replays (see below)
   "props": [
     { "player": "Jalen Brunson", "playerId": "espn:3934672", "team": "NY", "position": "G",
       "stat": "pts",                    // min | pts | reb | ast | pra (fg3m is trained but not published)
@@ -94,25 +93,31 @@ first) who are shown at the average for their position and marked `"basis": "pos
 }
 ```
 
-There are no market prop lines in our data. Grading is transparent: `hit` when `|actual - projection| <= tolerance[stat]`,
-where the tolerance is the backtest's median absolute error for that stat, so a well-calibrated model hits about 50%.
-`void` means the player has no box-score row (did not play). PRA is the sum of the points, rebounds and assists
-projections, never modeled separately. A stat is published only if its walk-forward MAE beats the naive recent-average
-baseline by at least 1% and its RMSE is no worse; PRA also needs all three parts published.
+**Grading rule:** a prop is a **hit when the actual is equal to or higher than the projection** (the player reaches it), a
+miss when it falls short, and void when the player has no box-score row (did not play). There are no market prop lines in
+our data. Projections are expected values and stat lines are right-skewed, so players reach theirs somewhat less than half
+the time (the walk-forward backtest records the rate per stat as `reachRate`: points 45.5%, rebounds 45.5%, assists 44%,
+minutes 51%). PRA is the sum of the points, rebounds and assists projections, never modeled separately. A stat is published only
+if its walk-forward MAE beats the naive recent-average baseline by at least 1% and its RMSE is no worse; PRA also needs
+all three parts published.
 
-## `props_record.json` and `props_model.json`
+**Replays (`"backfill": true`).** Past seasons' props are replayed with models trained only on earlier seasons, using
+each player-game's prior-only features, for each team's top rotation players *who played* (so a replay never contains a
+void). They are flagged and counted separately from live props.
+
+## `seasons/{season}/props_record.json` and `props_model.json`
 
 ```jsonc
-// props_record.json: graded live props for the season, per stat
+// seasons/{season}/props_record.json: graded props for that season, per stat
 { "updatedAt": "...", "season": 2027,
   "byStat": { "pts": { "hit": 40, "miss": 38, "void": 5, "hitRate": 0.51, "mae": 4.6 } },
-  "byStatNew": {} }   // same shape, for position-average rows only, graded against toleranceNew
+  "byStatNew": {} }   // same shape, for position-average rows only
 
 // props_model.json: walk-forward 2015-2026 backtest vs. the naive recent-average baseline
-{ "version": "20261005_120000", "published": ["ast", "min", "pra", "pts", "reb"],
-  "rookie": { "n": 1871, "mae": { "pts": 4.44 }, "baselineMae": { "pts": 5.79 }, "tolerance": { "pts": 3.71 } },
+{ "version": "20261006_042936", "published": ["ast", "min", "pra", "pts", "reb"],
+  "rookie": { "n": 1871, "mae": { "pts": 4.44 }, "baselineMae": { "pts": 5.79 }, "reachRate": { "pts": 0.436 } },
   "stats": { "pts": { "n": 257525, "model": {"mae": 4.759, "rmse": 6.094}, "baseline": {"mae": 4.849, "rmse": 6.218},
-                      "maeGain": 0.019, "tolerance": 3.95, "publish": true } } }
+                      "maeGain": 0.019, "reachRate": 0.455, "publish": true } } }
 ```
 
 ## `seasons.json` and `seasons/{season}/`

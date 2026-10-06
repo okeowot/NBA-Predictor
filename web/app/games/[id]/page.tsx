@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getAllGames, getGame, getProps } from "@/lib/data";
 import { dateLabel, line, num, pct, stampET, tipoffET } from "@/lib/format";
-import { differsFromBook, OUT_STATUSES, STAT_LABELS, winnerPick } from "@/lib/games";
+import { differsFromBook, OUT_STATUSES, winnerPick } from "@/lib/games";
 import { team, teamName } from "@/lib/teams";
 import { GradeChip, SectionTitle, StatusTag, TeamBadge, WinBar } from "@/components/ui";
 import { PropsTable } from "@/components/PropsTable";
@@ -217,21 +217,23 @@ export default async function GamePage({ params }: { params: Promise<{ id: strin
         <>
           <SectionTitle>Player projections</SectionTitle>
           <p className="mb-4 text-sm leading-6 text-muted">
-            Expected stat lines for key players, assuming they play. There are no market prop lines here: a projection counts as a hit when the actual
-            lands within the typical miss for that stat (
-            {Object.entries(props.tolerance)
-              .map(([k, v]) => `${k === "pra" ? "PRA" : STAT_LABELS[k]?.toLowerCase() ?? k} ±${v}`)
-              .join(", ")}
-            ). A player who doesn&apos;t play is marked void. PRA is points plus rebounds plus assists.
+            Expected stat lines for key players, assuming they play. A projection is a <strong className="text-fg">hit when the player reaches it</strong>: his
+            actual is equal to or higher than the projection. Falling short is a miss, and a player who doesn&apos;t play is void. Because a projection is an
+            expected value and big games are rarer than quiet ones, players reach theirs a bit less than half the time. PRA is points plus rebounds plus
+            assists. There are no market prop lines here.
+            {props.backfill && (
+              <>
+                {" "}
+                <strong className="text-fg">Replay.</strong> This game was played before these projections existed. They were made afterward by a model
+                trained only on earlier seasons, using what was known before the game, for the top rotation players who played. That is a fair test, not a live
+                record.
+              </>
+            )}
           </p>
-          {props.toleranceNew && (
+          {props.props.some((p) => p.basis === "position average") && (
             <p className="-mt-2 mb-4 text-sm leading-6 text-muted">
               Rookies and new players with no usable history are shown at the average for their position (guard, forward or center) and are marked
-              &quot;position average&quot;. They are harder to project, so they are graded against a wider miss (
-              {Object.entries(props.toleranceNew)
-                .map(([k, v]) => `${k === "pra" ? "PRA" : STAT_LABELS[k]?.toLowerCase() ?? k} ±${v}`)
-                .join(", ")}
-              ).
+              &quot;position average&quot;. They are graded the same way.
             </p>
           )}
           <PropsTable doc={props} teams={[g.away, g.home]} />

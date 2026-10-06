@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getModel, getPropsModel, getPropsRecord, getRecord } from "@/lib/data";
+import { getModel, getPropsModel, getPropsRecord, getRecord, getSeasons } from "@/lib/data";
 import { KINDS, STAT_LABELS } from "@/lib/games";
 import { pct, tallyPct, tallyText } from "@/lib/format";
 import { CalibrationChart } from "@/components/CalibrationChart";
@@ -28,6 +28,9 @@ export default function ModelPage() {
   const rec = getRecord();
   const pm = getPropsModel();
   const pr = getPropsRecord();
+  const seasonsDoc = getSeasons();
+  const lastSeason = seasonsDoc?.seasons.find((x) => x.season !== seasonsDoc.current && x.gameDays > 0);
+  const replay = lastSeason ? getPropsRecord(lastSeason.season) : null;
   if (!m) return <p className="text-muted">Model details aren&apos;t published yet.</p>;
   const bt = m.backtest;
   const bookYears = "2020 on";
@@ -171,13 +174,16 @@ export default function ModelPage() {
                   <th scope="col" className="px-3 py-2 text-right font-medium">Model error</th>
                   <th scope="col" className="px-3 py-2 text-right font-medium">Baseline error</th>
                   <th scope="col" className="px-3 py-2 text-right font-medium">Improvement</th>
-                  <th scope="col" className="px-3 py-2 text-right font-medium">Live hit rate</th>
+                  <th scope="col" className="px-3 py-2 text-right font-medium">Reached in testing</th>
+                  <th scope="col" className="px-3 py-2 text-right font-medium">Live</th>
+                  {lastSeason && <th scope="col" className="px-3 py-2 text-right font-medium">Replay {lastSeason.label}</th>}
                 </tr>
               </thead>
               <tbody>
                 {PROP_ORDER.filter((k) => pm.stats[k]).map((stat) => {
                   const s = pm.stats[stat];
                   const live = pr?.byStat[stat];
+                  const rep = replay?.byStat[stat];
                   return (
                     <tr key={stat} className="border-t border-line">
                       <th scope="row" className="px-3 py-2 font-medium">
@@ -187,9 +193,13 @@ export default function ModelPage() {
                       <td className="px-3 py-2 text-right font-semibold">{s.model.mae.toFixed(2)}</td>
                       <td className="px-3 py-2 text-right text-muted">{s.baseline.mae.toFixed(2)}</td>
                       <td className="px-3 py-2 text-right">{s.maeGain >= 0 ? `${(s.maeGain * 100).toFixed(1)}% better` : `${(-s.maeGain * 100).toFixed(1)}% worse`}</td>
+                      <td className="px-3 py-2 text-right">{s.publish ? pct(s.reachRate) : "-"}</td>
                       <td className="px-3 py-2 text-right text-muted">
                         {live && live.hitRate != null ? `${pct(live.hitRate)} (${live.hit + live.miss})` : "not graded yet"}
                       </td>
+                      {lastSeason && (
+                        <td className="px-3 py-2 text-right text-muted">{rep && rep.hitRate != null ? `${pct(rep.hitRate)} (${(rep.hit + rep.miss).toLocaleString()})` : "-"}</td>
+                      )}
                     </tr>
                   );
                 })}
@@ -197,8 +207,10 @@ export default function ModelPage() {
             </table>
           </div>
           <p className="mt-2 text-xs text-muted">
-            The gains are modest. Hit rate counts a projection as a hit when the actual is within the stat&apos;s typical miss, so about 50% is what a
-            well-calibrated model should show. Counts are in brackets.
+            The gains are modest. A projection is a hit when the player&apos;s actual is equal to or higher than it. The projection is an expected value
+            and stat lines are skewed (a few big games pull the average up), so players reach their projection less than half the time: that is the
+            &quot;reached in testing&quot; rate, measured across the same walk-forward games. The live and replay hit rates should land near it. Counts are in
+            brackets. Replay covers last season: projected after the fact by a model trained only on earlier seasons, for the top rotation players who played.
           </p>
           {pm.rookie && (
             <div className="mt-4 max-w-2xl text-sm leading-6 text-muted">
@@ -208,8 +220,9 @@ export default function ModelPage() {
               {pm.rookie.mae.min.toFixed(1)} vs {pm.rookie.baselineMae.min.toFixed(1)}, points {pm.rookie.mae.pts.toFixed(1)} vs{" "}
               {pm.rookie.baselineMae.pts.toFixed(1)}, rebounds {pm.rookie.mae.reb.toFixed(1)} vs {pm.rookie.baselineMae.reb.toFixed(1)}, assists{" "}
               {pm.rookie.mae.ast.toFixed(1)} vs {pm.rookie.baselineMae.ast.toFixed(1)}. They only appear when a team has fewer than five proven
-              rotation players, and they are graded and counted separately
-              {pr?.byStatNew && Object.keys(pr.byStatNew).length > 0 ? "" : " (none graded yet)"}.
+              rotation players, and they are graded the same way but counted separately
+              {pr?.byStatNew && Object.keys(pr.byStatNew).length > 0 ? "" : " (none graded yet)"}. In testing they reached the position average{" "}
+              {pm.rookie.reachRate?.pts != null ? `${pct(pm.rookie.reachRate.pts)} of the time for points` : ""}.
             </div>
           )}
         </>

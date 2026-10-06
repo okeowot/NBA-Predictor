@@ -199,16 +199,15 @@ export interface PropsDoc {
   gameId: string;
   modelVersion: string;
   frozenAt: string;
-  tolerance: Partial<Record<PropStat, number>>;
-  toleranceNew?: Partial<Record<PropStat, number>>; // wider tolerance for position-average rows
+  backfill?: boolean; // a replay: projected after the fact by a model trained only on earlier seasons
   props: PropRow[];
 }
 
 export interface PropsModelDoc {
   version: string;
   published: string[];
-  rookie?: { n: number; mae: Record<string, number>; baselineMae: Record<string, number>; tolerance: Record<string, number> };
-  stats: Record<string, { n: number; model: { mae: number; rmse: number }; baseline: { mae: number; rmse: number }; maeGain: number; tolerance: number; publish: boolean }>;
+  rookie?: { n: number; mae: Record<string, number>; baselineMae: Record<string, number>; reachRate: Record<string, number> };
+  stats: Record<string, { n: number; model: { mae: number; rmse: number }; baseline: { mae: number; rmse: number }; maeGain: number; reachRate: number; publish: boolean }>;
 }
 export interface PropsRecordDoc {
   updatedAt: string;

@@ -19,7 +19,6 @@ function readJson<T>(...parts: string[]): T | null {
 export const getMeta = () => readJson<MetaDoc>("meta.json");
 export const getModel = () => readJson<ModelDoc>("model.json");
 export const getPropsModel = () => readJson<PropsModelDoc>("props_model.json");
-export const getPropsRecord = () => readJson<PropsRecordDoc>("props_record.json");
 export const getProps = (gameId: string) => readJson<PropsDoc>("props", `${gameId}.json`);
 export const getGamesForDate = (date: string) => readJson<GamesDoc>("games", `${date}.json`);
 
@@ -37,6 +36,7 @@ const bySeason = <T,>(file: string) => (season?: number): T | null => {
   return s == null ? null : readJson<T>("seasons", String(s), file);
 };
 export const getRecord = bySeason<RecordDoc>("record.json");
+export const getPropsRecord = bySeason<PropsRecordDoc>("props_record.json");
 export const getStandings = bySeason<StandingsDoc>("standings.json");
 export const getSchedule = bySeason<ScheduleDoc>("schedule.json");
 

@@ -294,10 +294,11 @@ def build_model_json() -> dict | None:
 # ---------------------------------------------------------------------------------------------------- I/O
 
 
-def write_json(path: Path, obj) -> None:
+def write_json(path: Path, obj, compact: bool = False) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_suffix(".tmp")
-    tmp.write_text(json.dumps(obj, indent=1, allow_nan=False) + "\n", encoding="utf-8")
+    text = json.dumps(obj, separators=(",", ":"), allow_nan=False) if compact else json.dumps(obj, indent=1, allow_nan=False)
+    tmp.write_text(text + "\n", encoding="utf-8")
     tmp.replace(path)
 
 
@@ -403,8 +404,6 @@ def write_props(slate_all: dict[str, dict], open_ids: set[str], ctx: dict, injur
         return 0
     fitted, meta = props.load_props_model()
     published = meta["published"]
-    tol = {s: meta["stats"][s]["tolerance"] for s in published}
-    tol_new = {s: v for s, v in (meta.get("rookie") or {}).get("tolerance", {}).items() if s in published}
     pg = data.read_processed("player_games")
     roster = roster if roster is not None else espn.rosters()
     open_slate = [g for g in slate_all.values() if g["gameId"] in open_ids]
@@ -417,7 +416,7 @@ def write_props(slate_all: dict[str, dict], open_ids: set[str], ctx: dict, injur
         by_game.setdefault(r["gameId"], []).append(r)
     written = 0
     for espn_id, mine in by_game.items():
-        doc = props.build_props_doc(slate_all[espn_id]["id"], mine, meta["version"], iso(now), tol, tol_new)
+        doc = props.build_props_doc(slate_all[espn_id]["id"], mine, meta["version"], iso(now))
         write_json(out_dir / "props" / f"{doc['gameId']}.json", doc)
         written += 1
     return written
@@ -439,8 +438,7 @@ def grade_props(finals: list[dict], out_dir: Path) -> int:
         for p in doc["props"]:
             aid = p["playerId"].split(":")[-1]
             actual = props.actual_for(p["stat"], by_player.loc[aid] if aid in by_player.index else None)
-            tol = doc.get("toleranceNew", {}) if p.get("basis") == "position average" else doc["tolerance"]
-            p["actual"], p["grade"] = props.grade_prop(p, actual, tol[p["stat"]])
+            p["actual"], p["grade"] = props.grade_prop(p, actual)
         write_json(path, doc)
         graded += 1
     return graded
@@ -480,11 +478,11 @@ def write_props_model_json(out_dir: Path) -> None:
     if not (props.PROPS_DIR / "meta.json").exists():
         return
     pm = json.loads((props.PROPS_DIR / "meta.json").read_text(encoding="utf-8"))
-    keep = ("n", "model", "baseline", "maeGain", "tolerance", "publish")
+    keep = ("n", "model", "baseline", "maeGain", "reachRate", "publish")
     doc = {"version": pm["version"], "published": pm["published"], "stats": {k: {kk: v[kk] for kk in keep} for k, v in pm["stats"].items()}}
     if pm.get("rookie"):
         r = pm["rookie"]
-        doc["rookie"] = {"n": r["n"], "mae": r["mae"], "baselineMae": r["baselineMae"], "tolerance": r["tolerance"]}
+        doc["rookie"] = {"n": r["n"], "mae": r["mae"], "baselineMae": r["baselineMae"], "reachRate": r.get("reachRate", {})}
     write_json(out_dir / "props_model.json", doc)
 
 
@@ -514,6 +512,8 @@ def write_season_files(season: int, out_dir: Path, games: pd.DataFrame, schedule
         write_json(d / "schedule.json", build_schedule(season, schedule, games))
     if team_games is not None and player_games is not None and ((games.season == season) & (games.season_type == 2)).any():
         write_json(d / "teams.json", build_teams(season, team_games, player_games))
+    if (out_dir / "props").exists():
+        write_json(d / "props_record.json", build_props_record(season, out_dir / "games", out_dir / "props"))
 
 
 def refresh_aggregates(season: int, out_dir: Path, games: pd.DataFrame | None = None, full: bool = False) -> None:
@@ -532,8 +532,6 @@ def refresh_aggregates(season: int, out_dir: Path, games: pd.DataFrame | None = 
         write_season_files(season, out_dir, games, None, None, None, True)
     seasons = sorted({season, *have}, reverse=True)
     write_json(out_dir / "seasons.json", {"current": season, "seasons": [{"season": s, "label": season_label(s), "gameDays": have.get(s, 0)} for s in seasons]})
-    if (out_dir / "props").exists():
-        write_json(out_dir / "props_record.json", build_props_record(season, out_dir / "games", out_dir / "props"))
     write_props_model_json(out_dir)
     mj = build_model_json()
     if mj:
@@ -638,6 +636,35 @@ def backfill(start: str, end: str, out_dir: Path = WEB_DATA, model_for=None, now
     return counts
 
 
+def backfill_props(season: int, out_dir: Path = WEB_DATA) -> dict:
+    """Replay a past season's props: projected with models trained only on earlier seasons and graded from the box scores.
+    Flagged as a replay. Never replaces a live props file. Files are written compact because there are about 1,300 of them."""
+    published = props.load_props_model()[1]["published"]
+    pg = data.read_processed("player_games")
+    feats = backtest.load_frame(False, "report")
+    pt = props.build_player_table(pg, feats)
+    stats = [s for s in props.STATS if s in published or s in props.PRA_PARTS]
+    fitted = props.train_before(pt, season, stats)
+    rows = props.replay_season_rows(pt, season, fitted, published)
+    games = data.read_processed("games").set_index("game_id")
+    by_game: dict[str, list[dict]] = {}
+    for r in rows:
+        by_game.setdefault(r["gameId"], []).append(r)
+    written = skipped = 0
+    for espn_id, mine in by_game.items():
+        g = games.loc[espn_id]
+        path = out_dir / "props" / f"{g.id}.json"
+        if path.exists() and not json.loads(path.read_text(encoding="utf-8")).get("backfill"):
+            skipped += 1  # a live props file is never replaced
+            continue
+        doc = props.build_props_doc(g.id, mine, f"backfill_{season}", iso(pd.Timestamp(g.tipoff) - pd.Timedelta(minutes=1)), backfill=True)
+        write_json(path, doc, compact=True)
+        written += 1
+    current = max(int(data.read_processed("schedule").season.max()), int(data.read_processed("games").season.max()))
+    refresh_aggregates(current, out_dir, data.read_processed("games"), full=True)
+    return {"games": written, "skippedLive": skipped, "rows": len(rows)}
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -647,6 +674,8 @@ def main() -> None:
     b = sub.add_parser("backfill", help="flagged out-of-sample replay of finished games")
     b.add_argument("--from", dest="start", required=True)
     b.add_argument("--to", dest="end", required=True)
+    pb = sub.add_parser("props-backfill", help="replay a past season's player props (out-of-sample, flagged)")
+    pb.add_argument("--season", type=int, required=True)
     a = ap.parse_args()
 
     if a.cmd == "run":
@@ -658,6 +687,8 @@ def main() -> None:
         write_json(WEB_DATA / "model.json", mj)
         write_props_model_json(WEB_DATA)
         print(f"wrote model.json for {mj['champion']}")
+    elif a.cmd == "props-backfill":
+        print(backfill_props(a.season))
     else:
         print(backfill(a.start, a.end))
 

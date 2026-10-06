@@ -59,8 +59,9 @@ export default function AboutPage() {
         <li>A game with no prediction at tip-off is never predicted late and never graded.</li>
         <li>Each pick is a hit, miss or push against the final score, using the line that was locked with the prediction.</li>
         <li>
-          Player projections have no market lines to grade against, so a projection is a hit when the actual is within the stat&apos;s typical miss from
-          backtesting. About half should hit if the model is calibrated. A player who doesn&apos;t play is void.
+          Player projections have no market lines to grade against, so a projection is a hit when the player reaches it: his actual is equal to or higher
+          than the projection. Falling short is a miss, and a player who doesn&apos;t play is void. Projections are expected values and big games are rarer
+          than quiet ones, so players reach theirs somewhat less than half the time.
         </li>
         <li>
           Games marked &quot;Replay&quot; were predicted afterward by a model trained only on earlier seasons, using the closing line. They are a fair
