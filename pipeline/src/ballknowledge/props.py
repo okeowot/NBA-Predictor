@@ -348,13 +348,16 @@ def pick_fillers(fut: pd.DataFrame, picked: pd.DataFrame) -> tuple[pd.DataFrame,
     return (pd.concat(vets) if vets else empty), (pd.concat(new) if new else empty)
 
 
-def project_players(fut: pd.DataFrame, fitted: dict[str, PropModel], published: list[str] | None = None, priors: dict | None = None) -> list[dict]:
+def project_players(fut: pd.DataFrame, fitted: dict[str, PropModel], published: list[str] | None = None, priors: dict | None = None, extra: pd.DataFrame | None = None) -> list[dict]:
     """Prop rows (without freeze metadata) for the key players in `fut`. PRA is the sum of the three projections.
 
     Proven rotation players come first, projected by the model. If `priors` is given (and `fut` has a `salary` column),
-    open slots are filled as described in pick_fillers, and rookies get the position average (basis "position average")."""
+    open slots are filled as described in pick_fillers, and rookies get the position average (basis "position average").
+    `extra` adds players beyond the top few (used to cover everyone the sportsbook posts a line for)."""
     published = published if published is not None else list(fitted)
     picked = pick_candidates(fut)
+    if extra is not None and len(extra):
+        picked = pd.concat([picked, extra[~extra.index.isin(picked.index)]])
     modeled = picked
     new = fut.iloc[0:0]
     if priors is not None and "salary" in fut:
@@ -425,18 +428,33 @@ def train_before(pt: pd.DataFrame, season: int, stats: list[str]) -> dict[str, P
     return {stat: PropModel(FEATS).fit(rows, rows[STATS[stat]["col"]]) for stat in stats}
 
 
-def replay_season_rows(pt: pd.DataFrame, season: int, fitted: dict[str, PropModel], published: list[str]) -> list[dict]:
+LINE_STATS = ("pts", "reb", "ast", "pra")  # the stats sportsbooks post over/under lines for (minutes have none)
+
+
+def replay_season_rows(pt: pd.DataFrame, season: int, fitted: dict[str, PropModel], published: list[str], lines: dict | None = None) -> list[dict]:
     """Props for a past season as they would have been projected before each game, with the actuals and grades filled in.
 
     Features are the prior-only ones from the player table. The players are each team's top rotation players by expected
-    minutes among those who played, so a replay never contains a void (live props do, when a projected player sits)."""
+    minutes among those who played, so a replay never contains a void (live props do, when a projected player sits).
+
+    `lines` ({game id: {(athlete id, stat): {"line": ...}}}) are sportsbook lines. Where a game has them, every rotation
+    player with a line is projected too (not only the top few), and each prop row carries the book's `line`."""
     d = pt[(~pt.future) & (pt.season == season)]
-    rows = project_players(d, fitted, published)
+    extra = None
+    if lines:
+        domain = d[(d.ew_minutes >= MIN_EW_MINUTES) & (d.n_prior >= MIN_PRIOR_GAMES)]
+        keys = {(gid, aid) for gid, per in lines.items() for (aid, _stat) in per}
+        extra = domain[[(g, a) in keys for g, a in zip(domain.game_id, domain.athlete_id)]]
+    rows = project_players(d, fitted, published, extra=extra)
     actual = d.set_index(["game_id", "athlete_id"])
     for r in rows:
-        a = actual.loc[(r["gameId"], r["playerId"].split(":")[-1])]
+        aid = r["playerId"].split(":")[-1]
+        a = actual.loc[(r["gameId"], aid)]
         value = float(sum(a[STATS[p]["col"]] for p in PRA_PARTS)) if r["stat"] == "pra" else float(a[STATS[r["stat"]]["col"]])
         r["actual"], r["grade"] = grade_prop(r, value)
+        book = (lines or {}).get(r["gameId"], {}).get((aid, r["stat"])) if r["stat"] in LINE_STATS else None
+        if book:
+            r["line"] = book["line"]
     return rows
 
 

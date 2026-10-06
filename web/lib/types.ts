@@ -192,6 +192,7 @@ export interface PropRow {
   stat: PropStat;
   projection: number;
   basis?: "model" | "position average"; // position average = a rookie or new player with no usable history
+  line?: number; // the sportsbook's posted over/under line (DraftKings via ESPN), when there is one
   actual: number | null;
   grade: PropGrade | null;
 }
@@ -219,4 +220,24 @@ export interface PropsRecordDoc {
 export interface SeasonsDoc {
   current: number;
   seasons: { season: number; label: string; gameDays: number }[];
+}
+
+export interface PropsVsBookStat {
+  n: number;
+  maeModel: number;
+  maeBook: number;
+  bookOverRate: number;
+  modelLeansOver: number;
+  sideAccuracy: number | null;
+  sideGames: number;
+  bigGapAccuracy: number | null;
+  bigGapGames: number;
+}
+export interface PropsVsBookDoc {
+  season: number;
+  source: string;
+  games: number;
+  lines: number;
+  updatedAt: string;
+  stats: Record<string, PropsVsBookStat> & { all?: { n: number; sideAccuracy: number | null; sideGames: number } };
 }

@@ -23,7 +23,7 @@ from zoneinfo import ZoneInfo
 import numpy as np
 import pandas as pd
 
-from . import backtest, data, espn, features, models, props
+from . import backtest, data, espn, features, models, props, props_book
 from .teams import NBA_TEAMS, conference
 
 WEB_DATA = Path(__file__).resolve().parents[3] / "web" / "data"
@@ -414,6 +414,15 @@ def write_props(slate_all: dict[str, dict], open_ids: set[str], ctx: dict, injur
     by_game: dict[str, list[dict]] = {}
     for r in rows:
         by_game.setdefault(r["gameId"], []).append(r)
+    for espn_id, mine in by_game.items():
+        try:
+            lines = espn.prop_lines(espn_id)  # empty until (and unless) ESPN posts sportsbook lines for the game
+        except espn.ESPNError:
+            continue
+        for r in mine:
+            book = lines.get((r["playerId"].split(":")[-1], r["stat"])) if r["stat"] in props.LINE_STATS else None
+            if book:
+                r["line"] = book["line"]
     written = 0
     for espn_id, mine in by_game.items():
         doc = props.build_props_doc(slate_all[espn_id]["id"], mine, meta["version"], iso(now))
@@ -636,6 +645,40 @@ def backfill(start: str, end: str, out_dir: Path = WEB_DATA, model_for=None, now
     return counts
 
 
+LINES_DIR = data.CACHE_DIR / "props_lines"
+
+
+def pull_prop_lines(season: int, workers: int = 4, force: bool = False) -> dict:
+    """Download DraftKings player prop lines from ESPN for every game of a season into the local cache (one small file per
+    game; games ESPN has no lines for get an empty file so they are not asked again). ESPN has them for playoff games and
+    almost none for the regular season, so most requests are a single quick 404."""
+    from concurrent.futures import ThreadPoolExecutor
+
+    games = data.read_processed("games")
+    ids = [str(g) for g in games[games.season == season].game_id]
+    LINES_DIR.mkdir(parents=True, exist_ok=True)
+    todo = [g for g in ids if force or not (LINES_DIR / f"{g}.json").exists()]
+
+    def one(gid: str) -> int:
+        lines = espn.prop_lines(gid)
+        rows = [{"athleteId": a, "stat": st, **v} for (a, st), v in lines.items()]
+        (LINES_DIR / f"{gid}.json").write_text(json.dumps({"gameId": gid, "lines": rows}, separators=(",", ":")), encoding="utf-8")
+        return len(rows)
+
+    with ThreadPoolExecutor(max_workers=workers) as ex:
+        counts = list(ex.map(one, todo))
+    have = [json.loads((LINES_DIR / f"{g}.json").read_text(encoding="utf-8"))["lines"] for g in ids if (LINES_DIR / f"{g}.json").exists()]
+    return {"games": len(ids), "fetched": len(todo), "withLines": sum(1 for h in have if h), "lines": sum(len(h) for h in have)}
+
+
+def load_prop_lines(game_id: str) -> dict[tuple[str, str], dict]:
+    """The cached lines for a game: {(athlete id, stat): {"line": ..., "odds": [...]}}; empty if none."""
+    path = LINES_DIR / f"{game_id}.json"
+    if not path.exists():
+        return {}
+    return {(r["athleteId"], r["stat"]): {"line": r["line"], "odds": r["odds"]} for r in json.loads(path.read_text(encoding="utf-8"))["lines"]}
+
+
 def backfill_props(season: int, out_dir: Path = WEB_DATA) -> dict:
     """Replay a past season's props: projected with models trained only on earlier seasons and graded from the box scores.
     Flagged as a replay. Never replaces a live props file. Files are written compact because there are about 1,300 of them."""
@@ -645,8 +688,10 @@ def backfill_props(season: int, out_dir: Path = WEB_DATA) -> dict:
     pt = props.build_player_table(pg, feats)
     stats = [s for s in props.STATS if s in published or s in props.PRA_PARTS]
     fitted = props.train_before(pt, season, stats)
-    rows = props.replay_season_rows(pt, season, fitted, published)
     games = data.read_processed("games").set_index("game_id")
+    lines = {gid: load_prop_lines(gid) for gid in games[games.season == season].index}
+    lines = {gid: per for gid, per in lines.items() if per}  # only games the book posted lines for
+    rows = props.replay_season_rows(pt, season, fitted, published, lines)
     by_game: dict[str, list[dict]] = {}
     for r in rows:
         by_game.setdefault(r["gameId"], []).append(r)
@@ -660,9 +705,15 @@ def backfill_props(season: int, out_dir: Path = WEB_DATA) -> dict:
         doc = props.build_props_doc(g.id, mine, f"backfill_{season}", iso(pd.Timestamp(g.tipoff) - pd.Timedelta(minutes=1)), backfill=True)
         write_json(path, doc, compact=True)
         written += 1
+    with_lines = [r for r in rows if r.get("line") is not None]
+    if with_lines:
+        write_json(
+            out_dir / "seasons" / str(season) / "props_vs_book.json",
+            {"season": season, "source": "DraftKings via ESPN", "games": len(lines), "lines": len(with_lines), "updatedAt": iso(utcnow()), "stats": props_book.compare(with_lines)},
+        )
     current = max(int(data.read_processed("schedule").season.max()), int(data.read_processed("games").season.max()))
     refresh_aggregates(current, out_dir, data.read_processed("games"), full=True)
-    return {"games": written, "skippedLive": skipped, "rows": len(rows)}
+    return {"games": written, "skippedLive": skipped, "rows": len(rows), "gamesWithLines": len(lines), "rowsWithLines": len(with_lines)}
 
 
 def main() -> None:
@@ -676,6 +727,8 @@ def main() -> None:
     b.add_argument("--to", dest="end", required=True)
     pb = sub.add_parser("props-backfill", help="replay a past season's player props (out-of-sample, flagged)")
     pb.add_argument("--season", type=int, required=True)
+    pl = sub.add_parser("pull-lines", help="download a season's sportsbook player prop lines from ESPN into the local cache")
+    pl.add_argument("--season", type=int, required=True)
     a = ap.parse_args()
 
     if a.cmd == "run":
@@ -687,6 +740,8 @@ def main() -> None:
         write_json(WEB_DATA / "model.json", mj)
         write_props_model_json(WEB_DATA)
         print(f"wrote model.json for {mj['champion']}")
+    elif a.cmd == "pull-lines":
+        print(pull_prop_lines(a.season))
     elif a.cmd == "props-backfill":
         print(backfill_props(a.season))
     else:

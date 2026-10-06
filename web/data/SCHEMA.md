@@ -87,6 +87,7 @@ first) who are shown at the average for their position and marked `"basis": "pos
       "stat": "pts",                    // min | pts | reb | ast | pra (fg3m is trained but not published)
       "projection": 27.4,               // expected value given he plays
       "basis": "model",                 // model | position average (rookie or new player, no usable history)
+      "line": 24.5,                     // the sportsbook's over/under line (DraftKings via ESPN), only when one was posted (pts, reb, ast, pra)
       "actual": null,                   // set once the box score is published
       "grade": null }                   // null | "hit" | "miss" | "void"
   ]
@@ -118,6 +119,20 @@ void). They are flagged and counted separately from live props.
   "rookie": { "n": 1871, "mae": { "pts": 4.44 }, "baselineMae": { "pts": 5.79 }, "reachRate": { "pts": 0.436 } },
   "stats": { "pts": { "n": 257525, "model": {"mae": 4.759, "rmse": 6.094}, "baseline": {"mae": 4.849, "rmse": 6.218},
                       "maeGain": 0.019, "reachRate": 0.455, "publish": true } } }
+```
+
+## `seasons/{season}/props_vs_book.json`
+
+Where the book posted player lines, how the model's projections compare. DraftKings lines via ESPN's `propBets` feed: one snapshot per
+game; ESPN has them for playoff games and almost none for the regular season, and none for upcoming games until shortly before.
+
+```jsonc
+{ "season": 2026, "source": "DraftKings via ESPN", "games": 94, "lines": 5067, "updatedAt": "...",
+  "stats": { "pts": { "n": 1402, "maeModel": 4.95, "maeBook": 4.68,   // average miss of our projection / of the line vs the actual
+                      "bookOverRate": 0.463, "modelLeansOver": 0.61,   // share of decided lines that went over / where our projection is above the line
+                      "sideAccuracy": 0.486, "sideGames": 1365,        // how often the side we favor won (pushes left out)
+                      "bigGapAccuracy": 0.469, "bigGapGames": 450 },   // same, where we differ from the line by 10% of it or more
+             "all": { "n": 5067, "sideAccuracy": 0.521, "sideGames": 4821 } } }
 ```
 
 ## `seasons.json` and `seasons/{season}/`

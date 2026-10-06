@@ -230,6 +230,13 @@ export default async function GamePage({ params }: { params: Promise<{ id: strin
               </>
             )}
           </p>
+          {props.props.some((p) => p.line != null) && (
+            <p className="-mt-2 mb-4 text-sm leading-6 text-muted">
+              &quot;Book&quot; is the over/under line DraftKings posted for that player and stat (via ESPN). A line is the sportsbook&apos;s own forecast, set so
+              the over and under are about equally likely, so it is a tougher yardstick than the player&apos;s average. Where the model and the line disagree
+              is summarized on the Model page.
+            </p>
+          )}
           {props.props.some((p) => p.basis === "position average") && (
             <p className="-mt-2 mb-4 text-sm leading-6 text-muted">
               Rookies and new players with no usable history are shown at the average for their position (guard, forward or center) and are marked

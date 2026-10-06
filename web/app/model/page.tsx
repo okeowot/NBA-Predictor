@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getModel, getPropsModel, getPropsRecord, getRecord, getSeasons } from "@/lib/data";
+import { getModel, getPropsModel, getPropsRecord, getPropsVsBook, getRecord, getSeasons } from "@/lib/data";
 import { KINDS, STAT_LABELS } from "@/lib/games";
 import { pct, tallyPct, tallyText } from "@/lib/format";
 import { CalibrationChart } from "@/components/CalibrationChart";
@@ -31,6 +31,7 @@ export default function ModelPage() {
   const seasonsDoc = getSeasons();
   const lastSeason = seasonsDoc?.seasons.find((x) => x.season !== seasonsDoc.current && x.gameDays > 0);
   const replay = lastSeason ? getPropsRecord(lastSeason.season) : null;
+  const vsBook = lastSeason ? getPropsVsBook(lastSeason.season) : null;
   if (!m) return <p className="text-muted">Model details aren&apos;t published yet.</p>;
   const bt = m.backtest;
   const bookYears = "2020 on";
@@ -225,6 +226,57 @@ export default function ModelPage() {
               {pm.rookie.reachRate?.pts != null ? `${pct(pm.rookie.reachRate.pts)} of the time for points` : ""}.
             </div>
           )}
+        </>
+      )}
+
+      {vsBook && lastSeason && (
+        <>
+          <SectionTitle>Player projections against the sportsbook&apos;s lines</SectionTitle>
+          <p className="mb-3 max-w-2xl text-sm leading-6 text-muted">
+            ESPN publishes DraftKings&apos; player over/under lines for last season&apos;s playoffs and almost none for the regular season, so this compares the
+            replayed {lastSeason.label} projections with {vsBook.lines.toLocaleString()} real lines from {vsBook.games} games. A line is the book&apos;s own
+            forecast, set so the over and under are about equally likely. Two questions: is our projection closer to what happened than the line is, and
+            when we disagree with the line, does the side we favor win?
+          </p>
+          <div className="overflow-x-auto rounded-xl border border-line bg-surface">
+            <table className="tnum w-full min-w-[38rem] text-left text-sm">
+              <thead className="bg-surface-2 text-xs uppercase tracking-wide text-muted">
+                <tr>
+                  <th scope="col" className="px-3 py-2 font-medium">Stat</th>
+                  <th scope="col" className="px-3 py-2 text-right font-medium">Lines</th>
+                  <th scope="col" className="px-3 py-2 text-right font-medium">Our miss</th>
+                  <th scope="col" className="px-3 py-2 text-right font-medium">Book&apos;s miss</th>
+                  <th scope="col" className="px-3 py-2 text-right font-medium">Our side wins</th>
+                  <th scope="col" className="px-3 py-2 text-right font-medium">Big disagreements</th>
+                </tr>
+              </thead>
+              <tbody>
+                {(["pts", "reb", "ast", "pra"] as const)
+                  .filter((k) => vsBook.stats[k])
+                  .map((k) => {
+                    const v = vsBook.stats[k];
+                    return (
+                      <tr key={k} className="border-t border-line">
+                        <th scope="row" className="px-3 py-2 font-medium">{STAT_LABELS[k]}</th>
+                        <td className="px-3 py-2 text-right text-muted">{v.n.toLocaleString()}</td>
+                        <td className="px-3 py-2 text-right font-semibold">{v.maeModel.toFixed(2)}</td>
+                        <td className="px-3 py-2 text-right">{v.maeBook.toFixed(2)}</td>
+                        <td className="px-3 py-2 text-right">{v.sideAccuracy != null ? `${pct(v.sideAccuracy, 1)} (${v.sideGames.toLocaleString()})` : "-"}</td>
+                        <td className="px-3 py-2 text-right">{v.bigGapAccuracy != null ? `${pct(v.bigGapAccuracy, 1)} (${v.bigGapGames.toLocaleString()})` : "-"}</td>
+                      </tr>
+                    );
+                  })}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-2 max-w-2xl text-xs leading-5 text-muted">
+            Miss is the average gap between the projection (or line) and the player&apos;s actual stat; lower is better. &quot;Our side&quot; is over when our
+            projection is above the line and under when it is below; pushes are left out. A big disagreement is a gap of at least 10% of the line. Sportsbooks
+            need about 52.4% to break even at standard prices, so anything near 50% is no edge. Lines are one DraftKings snapshot per game, the sample is
+            one playoff run, and the model never sees the lines.
+            {vsBook.stats.pts && ` Our projection is an average while a line sits closer to a typical game, and big nights pull an average up, so we lean over more often than the book does: on ${pct(vsBook.stats.pts.modelLeansOver)} of points lines, while only ${pct(vsBook.stats.pts.bookOverRate)} of them actually went over.`}
+            {vsBook.stats.all?.sideAccuracy != null && ` Across all four stats our side won ${pct(vsBook.stats.all.sideAccuracy, 1)} of ${vsBook.stats.all.sideGames.toLocaleString()} decided lines.`}
+          </p>
         </>
       )}
 

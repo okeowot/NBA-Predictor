@@ -1,0 +1,58 @@
+{
+ "season": 2026,
+ "source": "DraftKings via ESPN",
+ "games": 94,
+ "lines": 5067,
+ "updatedAt": "2026-10-06T04:51:36Z",
+ "stats": {
+  "pts": {
+   "n": 1402,
+   "maeModel": 4.954065620542083,
+   "maeBook": 4.676890156918687,
+   "bookOverRate": 0.4629101283880171,
+   "modelLeansOver": 0.6087912087912087,
+   "sideAccuracy": 0.4857142857142857,
+   "sideGames": 1365,
+   "bigGapAccuracy": 0.4688888888888889,
+   "bigGapGames": 450
+  },
+  "reb": {
+   "n": 1325,
+   "maeModel": 2.0633962264150942,
+   "maeBook": 2.050188679245283,
+   "bookOverRate": 0.4950943396226415,
+   "modelLeansOver": 0.6234817813765182,
+   "sideAccuracy": 0.5481781376518219,
+   "sideGames": 1235,
+   "bigGapAccuracy": 0.5611940298507463,
+   "bigGapGames": 335
+  },
+  "ast": {
+   "n": 1159,
+   "maeModel": 1.5004314063848145,
+   "maeBook": 1.5241587575496118,
+   "bookOverRate": 0.453839516824849,
+   "modelLeansOver": 0.5510777881911902,
+   "sideAccuracy": 0.5595126522961574,
+   "sideGames": 1067,
+   "bigGapAccuracy": 0.5633802816901409,
+   "bigGapGames": 142
+  },
+  "pra": {
+   "n": 1181,
+   "maeModel": 6.484335309060119,
+   "maeBook": 6.264606265876376,
+   "bookOverRate": 0.4572396274343776,
+   "modelLeansOver": 0.49220103986135183,
+   "sideAccuracy": 0.49913344887348354,
+   "sideGames": 1154,
+   "bigGapAccuracy": 0.4935897435897436,
+   "bigGapGames": 312
+  },
+  "all": {
+   "n": 5067,
+   "sideAccuracy": 0.5212611491391828,
+   "sideGames": 4821
+  }
+ }
+}

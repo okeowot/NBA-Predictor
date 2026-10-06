@@ -1,6 +1,6 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
-import type { Game, GamesDoc, MetaDoc, ModelDoc, PropsDoc, PropsModelDoc, PropsRecordDoc, RecordDoc, ScheduleDoc, SeasonsDoc, StandingsDoc, TeamsDoc } from "./types";
+import type { Game, GamesDoc, MetaDoc, ModelDoc, PropsDoc, PropsModelDoc, PropsRecordDoc, PropsVsBookDoc, RecordDoc, ScheduleDoc, SeasonsDoc, StandingsDoc, TeamsDoc } from "./types";
 import { todayET } from "./format";
 
 // The web app only reads JSON that the pipeline wrote under web/data; it never runs Python.
@@ -37,6 +37,7 @@ const bySeason = <T,>(file: string) => (season?: number): T | null => {
 };
 export const getRecord = bySeason<RecordDoc>("record.json");
 export const getPropsRecord = bySeason<PropsRecordDoc>("props_record.json");
+export const getPropsVsBook = bySeason<PropsVsBookDoc>("props_vs_book.json");
 export const getStandings = bySeason<StandingsDoc>("standings.json");
 export const getSchedule = bySeason<ScheduleDoc>("schedule.json");
 
