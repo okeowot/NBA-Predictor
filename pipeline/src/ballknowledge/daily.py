@@ -122,7 +122,10 @@ def book_snapshot(g: dict) -> dict | None:
     b = g.get("book")
     if not b or (b.get("homeWinProb") is None and b.get("spreadHome") is None and b.get("total") is None):
         return None
-    return {"homeWinProb": _num(b.get("homeWinProb")), "spreadHome": b.get("spreadHome"), "total": b.get("total")}
+    snap = {"homeWinProb": _num(b.get("homeWinProb")), "spreadHome": b.get("spreadHome"), "total": b.get("total")}
+    if b.get("provider"):
+        snap["provider"] = b["provider"]  # which book ESPN quoted (e.g. DraftKings), kept so the site can name it
+    return snap
 
 
 # ---------------------------------------------------------------------------------------------------- game merge and lock

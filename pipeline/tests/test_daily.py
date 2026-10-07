@@ -35,6 +35,16 @@ def test_make_prediction_uses_the_home_line_sign_convention():
     assert daily.make_prediction("NY", "BOS", 0.6, 4, 226, None, "v1", "t")["spread"] is None
 
 
+def test_book_snapshot_keeps_the_provider_name_when_there_is_one():
+    live = {"book": {"provider": "DraftKings", "spreadHome": -2.5, "total": 224.5, "homeWinProb": 0.55}}
+    assert daily.book_snapshot(live)["provider"] == "DraftKings"
+    assert "provider" not in daily.book_snapshot({"book": {"spreadHome": -2.5, "total": None, "homeWinProb": None}})  # older shape, no provider
+    first = daily.merge_game(None, {**_slate(), **live}, OUT, NOW_BEFORE, "v1")
+    assert first["book"]["provider"] == "DraftKings"
+    locked = daily.merge_game(first, {**_slate("live"), "book": {"provider": "Other", "spreadHome": 9.0, "total": 1.0, "homeWinProb": 0.1}}, OUT, NOW_AFTER, "v2")
+    assert locked["book"]["provider"] == "DraftKings"  # frozen at tip-off with the line
+
+
 def test_grade_hit_miss_push():
     pred = daily.make_prediction("NY", "BOS", 0.62, 4.0, 226.0, {"spreadHome": -2.5, "total": 224.5}, "v1", "t")
     assert daily.grade(pred, "NY", "BOS", 110, 100) == {"winner": "hit", "spread": "hit", "total": "miss"}  # total 210 < 224.5

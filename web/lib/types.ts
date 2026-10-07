@@ -19,6 +19,7 @@ export interface BookSnapshot {
   homeWinProb: number | null;
   spreadHome: number | null;
   total: number | null;
+  provider?: string; // the book ESPN quoted when the line was saved (e.g. DraftKings); absent on older games and 2020+ replays
   asOf: string;
 }
 

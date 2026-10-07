@@ -37,6 +37,7 @@ There are no ties and no weeks. Games are grouped by **date**, the US Eastern ca
         "homeWinProb": 0.55,              // no-vig implied, may be null
         "spreadHome": -2.5,               // home team's quoted line: -2.5 = home favored
         "total": 224.5,
+        "provider": "DraftKings",         // the book ESPN quoted; only on games saved from this field on, absent on older games and replays
         "asOf": "2026-10-22T21:30:00Z"
       },
       "result": null,                     // set once final
