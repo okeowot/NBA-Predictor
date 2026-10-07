@@ -231,10 +231,10 @@ export default function ModelPage() {
 
       {vsBook && lastSeason && (
         <>
-          <SectionTitle>Player projections against the sportsbook&apos;s lines</SectionTitle>
+          <SectionTitle>Player projections against DraftKings&apos; lines</SectionTitle>
           <p className="mb-3 max-w-2xl text-sm leading-6 text-muted">
             ESPN publishes DraftKings&apos; player over/under lines for last season&apos;s playoffs and almost none for the regular season, so this compares the
-            replayed {lastSeason.label} projections with {vsBook.lines.toLocaleString()} real lines from {vsBook.games} games. A line is the book&apos;s own
+            replayed {lastSeason.label} projections with {vsBook.lines.toLocaleString()} real lines from {vsBook.games} games. A line is DraftKings&apos; own
             forecast, set so the over and under are about equally likely. Two questions: is our projection closer to what happened than the line is, and
             when we disagree with the line, does the side we favor win?
           </p>
@@ -245,7 +245,7 @@ export default function ModelPage() {
                   <th scope="col" className="px-3 py-2 font-medium">Stat</th>
                   <th scope="col" className="px-3 py-2 text-right font-medium">Lines</th>
                   <th scope="col" className="px-3 py-2 text-right font-medium">Our miss</th>
-                  <th scope="col" className="px-3 py-2 text-right font-medium">Book&apos;s miss</th>
+                  <th scope="col" className="px-3 py-2 text-right font-medium">DraftKings&apos; miss</th>
                   <th scope="col" className="px-3 py-2 text-right font-medium">Our side wins</th>
                   <th scope="col" className="px-3 py-2 text-right font-medium">Big disagreements</th>
                 </tr>
@@ -274,7 +274,7 @@ export default function ModelPage() {
             projection is above the line and under when it is below; pushes are left out. A big disagreement is a gap of at least 10% of the line. Sportsbooks
             need about 52.4% to break even at standard prices, so anything near 50% is no edge. Lines are one DraftKings snapshot per game, the sample is
             one playoff run, and the model never sees the lines.
-            {vsBook.stats.pts && ` Our projection is an average while a line sits closer to a typical game, and big nights pull an average up, so we lean over more often than the book does: on ${pct(vsBook.stats.pts.modelLeansOver)} of points lines, while only ${pct(vsBook.stats.pts.bookOverRate)} of them actually went over.`}
+            {vsBook.stats.pts && ` Our projection is an average while a line sits closer to a typical game, and big nights pull an average up, so we lean over more often than DraftKings does: on ${pct(vsBook.stats.pts.modelLeansOver)} of points lines, while only ${pct(vsBook.stats.pts.bookOverRate)} of them actually went over.`}
             {vsBook.stats.all?.sideAccuracy != null && ` Across all four stats our side won ${pct(vsBook.stats.all.sideAccuracy, 1)} of ${vsBook.stats.all.sideGames.toLocaleString()} decided lines.`}
           </p>
         </>
