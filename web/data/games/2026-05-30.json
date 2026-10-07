@@ -1,0 +1,53 @@
+{
+ "season": 2026,
+ "date": "2026-05-30",
+ "generatedAt": "2026-10-05T20:34:37Z",
+ "games": [
+  {
+   "id": "2026-05-30_SA_OKC",
+   "tipoff": "2026-05-31T00:00:00Z",
+   "seasonType": "playoffs",
+   "away": "SA",
+   "home": "OKC",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2026-05-30T23:59:00Z",
+    "homeWinProb": 0.4828,
+    "projectedScore": {
+     "away": 110.9,
+     "home": 111.5
+    },
+    "spread": {
+     "pick": "SA",
+     "line": 3.5,
+     "prob": 0.5882
+    },
+    "total": {
+     "pick": "over",
+     "line": 212.0,
+     "prob": 0.7118
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -3.5,
+    "total": 212.0,
+    "asOf": "2026-05-31T00:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 111,
+     "home": 103
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "hit",
+     "total": "hit"
+    }
+   },
+   "injuries": []
+  }
+ ]
+}

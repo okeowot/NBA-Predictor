@@ -19,6 +19,7 @@ export interface BookSnapshot {
   homeWinProb: number | null;
   spreadHome: number | null;
   total: number | null;
+  provider?: string; // the book ESPN quoted when the line was saved (e.g. DraftKings); absent on older games and 2020+ replays
   asOf: string;
 }
 
@@ -192,6 +193,7 @@ export interface PropRow {
   stat: PropStat;
   projection: number;
   basis?: "model" | "position average"; // position average = a rookie or new player with no usable history
+  line?: number; // the sportsbook's posted over/under line (DraftKings via ESPN), when there is one
   actual: number | null;
   grade: PropGrade | null;
 }
@@ -199,20 +201,44 @@ export interface PropsDoc {
   gameId: string;
   modelVersion: string;
   frozenAt: string;
-  tolerance: Partial<Record<PropStat, number>>;
-  toleranceNew?: Partial<Record<PropStat, number>>; // wider tolerance for position-average rows
+  backfill?: boolean; // a replay: projected after the fact by a model trained only on earlier seasons
   props: PropRow[];
 }
 
 export interface PropsModelDoc {
   version: string;
   published: string[];
-  rookie?: { n: number; mae: Record<string, number>; baselineMae: Record<string, number>; tolerance: Record<string, number> };
-  stats: Record<string, { n: number; model: { mae: number; rmse: number }; baseline: { mae: number; rmse: number }; maeGain: number; tolerance: number; publish: boolean }>;
+  rookie?: { n: number; mae: Record<string, number>; baselineMae: Record<string, number>; reachRate: Record<string, number> };
+  stats: Record<string, { n: number; model: { mae: number; rmse: number }; baseline: { mae: number; rmse: number }; maeGain: number; reachRate: number; publish: boolean }>;
 }
 export interface PropsRecordDoc {
   updatedAt: string;
   season: number;
   byStat: Record<string, { hit: number; miss: number; void: number; hitRate: number | null; mae: number | null }>;
   byStatNew?: Record<string, { hit: number; miss: number; void: number; hitRate: number | null; mae: number | null }>;
+}
+
+export interface SeasonsDoc {
+  current: number;
+  seasons: { season: number; label: string; gameDays: number }[];
+}
+
+export interface PropsVsBookStat {
+  n: number;
+  maeModel: number;
+  maeBook: number;
+  bookOverRate: number;
+  modelLeansOver: number;
+  sideAccuracy: number | null;
+  sideGames: number;
+  bigGapAccuracy: number | null;
+  bigGapGames: number;
+}
+export interface PropsVsBookDoc {
+  season: number;
+  source: string;
+  games: number;
+  lines: number;
+  updatedAt: string;
+  stats: Record<string, PropsVsBookStat> & { all?: { n: number; sideAccuracy: number | null; sideGames: number } };
 }

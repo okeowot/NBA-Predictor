@@ -1,0 +1,513 @@
+{
+ "season": 2026,
+ "date": "2025-11-07",
+ "generatedAt": "2026-10-05T20:34:37Z",
+ "games": [
+  {
+   "id": "2025-11-07_BOS_ORL",
+   "tipoff": "2025-11-08T00:00:00Z",
+   "seasonType": "regular",
+   "away": "BOS",
+   "home": "ORL",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2025-11-07T23:59:00Z",
+    "homeWinProb": 0.4793,
+    "projectedScore": {
+     "away": 110.5,
+     "home": 110.5
+    },
+    "spread": {
+     "pick": "BOS",
+     "line": 4.0,
+     "prob": 0.6215
+    },
+    "total": {
+     "pick": "under",
+     "line": 226.5,
+     "prob": 0.6162
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -4.0,
+    "total": 226.5,
+    "asOf": "2025-11-08T00:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 110,
+     "home": 123
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "miss",
+     "total": "miss"
+    }
+   },
+   "injuries": []
+  },
+  {
+   "id": "2025-11-07_CLE_WSH",
+   "tipoff": "2025-11-08T00:00:00Z",
+   "seasonType": "regular",
+   "away": "CLE",
+   "home": "WSH",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2025-11-07T23:59:00Z",
+    "homeWinProb": 0.1152,
+    "projectedScore": {
+     "away": 124.2,
+     "home": 109.7
+    },
+    "spread": {
+     "pick": "CLE",
+     "line": -13.5,
+     "prob": 0.5299
+    },
+    "total": {
+     "pick": "under",
+     "line": 241.0,
+     "prob": 0.6496
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": 13.5,
+    "total": 241.0,
+    "asOf": "2025-11-08T00:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 148,
+     "home": 115
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "hit",
+     "total": "miss"
+    }
+   },
+   "injuries": []
+  },
+  {
+   "id": "2025-11-07_DET_BKN",
+   "tipoff": "2025-11-08T00:30:00Z",
+   "seasonType": "regular",
+   "away": "DET",
+   "home": "BKN",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2025-11-08T00:29:00Z",
+    "homeWinProb": 0.203,
+    "projectedScore": {
+     "away": 117.6,
+     "home": 108.4
+    },
+    "spread": {
+     "pick": "BKN",
+     "line": 10.5,
+     "prob": 0.5422
+    },
+    "total": {
+     "pick": "under",
+     "line": 227.5,
+     "prob": 0.5321
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": 10.5,
+    "total": 227.5,
+    "asOf": "2025-11-08T00:30:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 125,
+     "home": 107
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "miss",
+     "total": "miss"
+    }
+   },
+   "injuries": []
+  },
+  {
+   "id": "2025-11-07_HOU_SA",
+   "tipoff": "2025-11-08T00:30:00Z",
+   "seasonType": "regular",
+   "away": "HOU",
+   "home": "SA",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2025-11-08T00:29:00Z",
+    "homeWinProb": 0.3914,
+    "projectedScore": {
+     "away": 115.9,
+     "home": 113.5
+    },
+    "spread": {
+     "pick": "SA",
+     "line": 4.0,
+     "prob": 0.5496
+    },
+    "total": {
+     "pick": "over",
+     "line": 224.5,
+     "prob": 0.605
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": 4.0,
+    "total": 224.5,
+    "asOf": "2025-11-08T00:30:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 110,
+     "home": 121
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "hit",
+     "total": "hit"
+    }
+   },
+   "injuries": []
+  },
+  {
+   "id": "2025-11-07_TOR_ATL",
+   "tipoff": "2025-11-08T00:30:00Z",
+   "seasonType": "regular",
+   "away": "TOR",
+   "home": "ATL",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2025-11-08T00:29:00Z",
+    "homeWinProb": 0.4741,
+    "projectedScore": {
+     "away": 117.4,
+     "home": 117.3
+    },
+    "spread": {
+     "pick": "TOR",
+     "line": 2.5,
+     "prob": 0.5776
+    },
+    "total": {
+     "pick": "under",
+     "line": 235.0,
+     "prob": 0.5077
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -2.5,
+    "total": 235.0,
+    "asOf": "2025-11-08T00:30:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 109,
+     "home": 97
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "hit",
+     "total": "hit"
+    }
+   },
+   "injuries": []
+  },
+  {
+   "id": "2025-11-07_CHA_MIA",
+   "tipoff": "2025-11-08T01:00:00Z",
+   "seasonType": "regular",
+   "away": "CHA",
+   "home": "MIA",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2025-11-08T00:59:00Z",
+    "homeWinProb": 0.7355,
+    "projectedScore": {
+     "away": 109.7,
+     "home": 117.3
+    },
+    "spread": {
+     "pick": "MIA",
+     "line": -7.0,
+     "prob": 0.5194
+    },
+    "total": {
+     "pick": "under",
+     "line": 235.5,
+     "prob": 0.6765
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -7.0,
+    "total": 235.5,
+    "asOf": "2025-11-08T01:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 108,
+     "home": 126
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "hit",
+     "total": "hit"
+    }
+   },
+   "injuries": []
+  },
+  {
+   "id": "2025-11-07_CHI_MIL",
+   "tipoff": "2025-11-08T01:00:00Z",
+   "seasonType": "regular",
+   "away": "CHI",
+   "home": "MIL",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2025-11-08T00:59:00Z",
+    "homeWinProb": 0.5562,
+    "projectedScore": {
+     "away": 117.9,
+     "home": 119.3
+    },
+    "spread": {
+     "pick": "CHI",
+     "line": 4.5,
+     "prob": 0.5945
+    },
+    "total": {
+     "pick": "under",
+     "line": 240.0,
+     "prob": 0.5609
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -4.5,
+    "total": 240.0,
+    "asOf": "2025-11-08T01:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 110,
+     "home": 126
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "miss",
+     "total": "hit"
+    }
+   },
+   "injuries": []
+  },
+  {
+   "id": "2025-11-07_DAL_MEM",
+   "tipoff": "2025-11-08T01:00:00Z",
+   "seasonType": "regular",
+   "away": "DAL",
+   "home": "MEM",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2025-11-08T00:59:00Z",
+    "homeWinProb": 0.6962,
+    "projectedScore": {
+     "away": 111.7,
+     "home": 117.4
+    },
+    "spread": {
+     "pick": "MEM",
+     "line": -4.5,
+     "prob": 0.536
+    },
+    "total": {
+     "pick": "under",
+     "line": 232.5,
+     "prob": 0.571
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -4.5,
+    "total": 232.5,
+    "asOf": "2025-11-08T01:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 104,
+     "home": 118
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "hit",
+     "total": "hit"
+    }
+   },
+   "injuries": []
+  },
+  {
+   "id": "2025-11-07_UTAH_MIN",
+   "tipoff": "2025-11-08T01:00:00Z",
+   "seasonType": "regular",
+   "away": "UTAH",
+   "home": "MIN",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2025-11-08T00:59:00Z",
+    "homeWinProb": 0.8649,
+    "projectedScore": {
+     "away": 108.1,
+     "home": 121.0
+    },
+    "spread": {
+     "pick": "MIN",
+     "line": -12.5,
+     "prob": 0.5127
+    },
+    "total": {
+     "pick": "under",
+     "line": 233.0,
+     "prob": 0.5828
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -12.5,
+    "total": 233.0,
+    "asOf": "2025-11-08T01:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 97,
+     "home": 137
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "hit",
+     "total": "miss"
+    }
+   },
+   "injuries": []
+  },
+  {
+   "id": "2025-11-07_GS_DEN",
+   "tipoff": "2025-11-08T03:00:00Z",
+   "seasonType": "regular",
+   "away": "GS",
+   "home": "DEN",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2025-11-08T02:59:00Z",
+    "homeWinProb": 0.7233,
+    "projectedScore": {
+     "away": 110.4,
+     "home": 117.6
+    },
+    "spread": {
+     "pick": "GS",
+     "line": 9.5,
+     "prob": 0.5694
+    },
+    "total": {
+     "pick": "under",
+     "line": 230.5,
+     "prob": 0.5544
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -9.5,
+    "total": 230.5,
+    "asOf": "2025-11-08T03:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 104,
+     "home": 129
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "miss",
+     "total": "miss"
+    }
+   },
+   "injuries": []
+  },
+  {
+   "id": "2025-11-07_OKC_SAC",
+   "tipoff": "2025-11-08T03:00:00Z",
+   "seasonType": "regular",
+   "away": "OKC",
+   "home": "SAC",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2025-11-08T02:59:00Z",
+    "homeWinProb": 0.2075,
+    "projectedScore": {
+     "away": 119.7,
+     "home": 110.5
+    },
+    "spread": {
+     "pick": "SAC",
+     "line": 11.5,
+     "prob": 0.5711
+    },
+    "total": {
+     "pick": "under",
+     "line": 234.5,
+     "prob": 0.5913
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": 11.5,
+    "total": 234.5,
+    "asOf": "2025-11-08T03:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 132,
+     "home": 101
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "miss",
+     "total": "hit"
+    }
+   },
+   "injuries": []
+  }
+ ]
+}

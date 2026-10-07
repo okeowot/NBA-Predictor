@@ -2,7 +2,7 @@ import Link from "next/link";
 import { DayView } from "@/components/DayView";
 import { IntroTrigger } from "@/components/IntroTrigger";
 import { TeamBadge } from "@/components/ui";
-import { getFocusDate, getModel, getNextScheduled } from "@/lib/data";
+import { currentSeason, getFocusDate, getModel, getNextScheduled, getSeasons, listGameDates } from "@/lib/data";
 import { pct, tipoffET } from "@/lib/format";
 import { SITE_TAGLINE } from "@/lib/site";
 import { teamName } from "@/lib/teams";
@@ -14,6 +14,8 @@ export default function Home() {
   // Before the season (or before the first pipeline run) there is nothing to grade: say so, and show what is coming.
   const next = getNextScheduled();
   const bt = getModel()?.backtest;
+  const cur = currentSeason();
+  const past = (getSeasons()?.seasons ?? []).filter((x) => x.season !== cur && listGameDates(x.season).length > 0);
   return (
     <div className="grid gap-6">
       <section className="grid gap-4 pt-2">
@@ -36,6 +38,30 @@ export default function Home() {
           </Link>
         </div>
       </section>
+
+      {past.length > 0 && (
+        <section aria-labelledby="past" className="rounded-2xl border border-line bg-surface p-5">
+          <h2 id="past" className="text-lg font-bold tracking-[-0.01em]">
+            Browse last season
+          </h2>
+          <p className="mt-1 text-sm text-muted">
+            Every {past[0].label} game with the model&apos;s replayed picks: predicted after the fact by a model trained only on earlier seasons, and labeled as
+            replays. Switch between a day, a few days, a week, a month or the whole season.
+          </p>
+          <div className="mt-3 flex flex-wrap gap-2">
+            {past.map((x) => (
+              <Link key={x.season} prefetch={false} href={`/picks/${x.season}`} className="press inline-flex min-h-11 items-center rounded-lg bg-accent px-4 text-sm font-semibold text-accent-fg hover:opacity-90">
+                Picks, {x.label}
+              </Link>
+            ))}
+            {past.map((x) => (
+              <Link key={`s${x.season}`} prefetch={false} href={`/standings/${x.season}`} className="press inline-flex min-h-11 items-center rounded-lg border border-line bg-surface px-4 text-sm font-medium hover:bg-surface-2">
+                Standings, {x.label}
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
 
       <section aria-labelledby="soon" className="rounded-2xl border border-line bg-surface p-5 shadow-[var(--shadow)]">
         <h2 id="soon" className="text-lg font-bold tracking-[-0.01em]">

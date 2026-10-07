@@ -25,10 +25,12 @@ export function DayView({ date, hero = false }: { date: string; hero?: boolean }
   const doc = getGamesForDate(date);
   if (!doc) notFound();
 
-  const record = getRecord();
+  // Everything on the page belongs to the date's own season (a replayed 2025-26 day is not shown beside 2026-27 dates).
+  const record = getRecord(doc.season);
   const model = getModel();
-  const published = listGameDates();
-  const scheduled = [...new Set((getSchedule()?.games ?? []).map((g) => g.date))];
+  const published = listGameDates(doc.season);
+  const seasonSchedule = getSchedule(doc.season);
+  const scheduled = [...new Set((seasonSchedule?.games ?? []).map((g) => g.date))];
 
   const games = [...doc.games].sort((a, b) => a.tipoff.localeCompare(b.tipoff) || a.id.localeCompare(b.id));
   const next = games.find((g) => g.status === "scheduled" && g.prediction);
@@ -37,7 +39,7 @@ export function DayView({ date, hero = false }: { date: string; hero?: boolean }
   const bt = model?.backtest;
 
   // The first two weeks of a regular season lean on last season's ratings: totals run low and picks differ from the book more.
-  const regular = (getSchedule()?.games ?? []).filter((g) => g.seasonType === "regular").map((g) => g.date).sort();
+  const regular = (seasonSchedule?.games ?? []).filter((g) => g.seasonType === "regular").map((g) => g.date).sort();
   const opener = regular[0];
   const early = opener != null && date >= opener && (Date.parse(date) - Date.parse(opener)) / 86_400_000 < 14;
 

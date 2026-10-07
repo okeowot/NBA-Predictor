@@ -170,6 +170,7 @@ def _summarize(d: pd.DataFrame, actual: pd.Series, pred: pd.Series, base: pd.Ser
     return {
         "n": int(len(d)), "model": model, "baseline": baseline, "maeGain": float(1 - model["mae"] / baseline["mae"]),
         "tolerance": float(err.median()),
+        "reachRate": float((actual >= pred.round(1)).mean()),  # share of projections the player reached (a hit under the grading rule)
         "publish": bool(model["mae"] < 0.99 * baseline["mae"] and model["rmse"] <= baseline["rmse"]),
         "bySeason": [
             {"season": int(s), "n": int(len(g)), "maeModel": float((actual[g.index] - pred[g.index]).abs().mean()), "maeBaseline": float((actual[g.index] - base[g.index]).abs().mean())}
@@ -271,6 +272,7 @@ def evaluate_rookie_prior(pg: pd.DataFrame, seasons=range(FIRST_TEST, LAST_TEST 
     played = pg[(~pg.did_not_play) & (pg.minutes >= ROOKIE_MIN)].copy()
     played["group"] = played.athlete_position_abbreviation.map(position_group)
     err = {s: {"prior": [], "baseline": []} for s in (*POSITION_AVG_STATS, "pra")}
+    reach = {s: [] for s in err}
     for season in seasons:
         priors = rookie_priors(pg, before_season=season)
         base = played[played.season < season].groupby("group")[[STATS[s]["col"] for s in POSITION_AVG_STATS]].mean()
@@ -282,15 +284,17 @@ def evaluate_rookie_prior(pg: pd.DataFrame, seasons=range(FIRST_TEST, LAST_TEST 
                 actual = getattr(r, STATS[stat]["col"])
                 err[stat]["prior"].append(abs(actual - priors[r.group][stat]))
                 err[stat]["baseline"].append(abs(actual - base.loc[r.group, STATS[stat]["col"]]))
+                reach[stat].append(actual >= round(priors[r.group][stat], 1))
             cols = [STATS[x]["col"] for x in PRA_PARTS]
             err["pra"]["prior"].append(abs(sum(getattr(r, c) for c in cols) - sum(priors[r.group][x] for x in PRA_PARTS)))
             err["pra"]["baseline"].append(abs(sum(getattr(r, c) for c in cols) - sum(base.loc[r.group, c] for c in cols)))
+            reach["pra"].append(sum(getattr(r, c) for c in cols) >= round(sum(priors[r.group][x] for x in PRA_PARTS), 1))
     n = len(err["pts"]["prior"])
     return {
         "n": n,
         "mae": {s: float(np.mean(err[s]["prior"])) for s in err if n},
         "baselineMae": {s: float(np.mean(err[s]["baseline"])) for s in err if n},
-        "tolerance": {s: float(np.median(err[s]["prior"])) for s in err if n},  # median miss, used to grade rookie projections
+        "reachRate": {s: float(np.mean(reach[s])) for s in reach if n},  # share of rookie projections the player reached
     }
 
 
@@ -344,13 +348,16 @@ def pick_fillers(fut: pd.DataFrame, picked: pd.DataFrame) -> tuple[pd.DataFrame,
     return (pd.concat(vets) if vets else empty), (pd.concat(new) if new else empty)
 
 
-def project_players(fut: pd.DataFrame, fitted: dict[str, PropModel], published: list[str] | None = None, priors: dict | None = None) -> list[dict]:
+def project_players(fut: pd.DataFrame, fitted: dict[str, PropModel], published: list[str] | None = None, priors: dict | None = None, extra: pd.DataFrame | None = None) -> list[dict]:
     """Prop rows (without freeze metadata) for the key players in `fut`. PRA is the sum of the three projections.
 
     Proven rotation players come first, projected by the model. If `priors` is given (and `fut` has a `salary` column),
-    open slots are filled as described in pick_fillers, and rookies get the position average (basis "position average")."""
+    open slots are filled as described in pick_fillers, and rookies get the position average (basis "position average").
+    `extra` adds players beyond the top few (used to cover everyone the sportsbook posts a line for)."""
     published = published if published is not None else list(fitted)
     picked = pick_candidates(fut)
+    if extra is not None and len(extra):
+        picked = pd.concat([picked, extra[~extra.index.isin(picked.index)]])
     modeled = picked
     new = fut.iloc[0:0]
     if priors is not None and "salary" in fut:
@@ -391,24 +398,64 @@ def actual_for(stat: str, played_row: pd.Series | None) -> float | None:
     return float(played_row[STATS[stat]["col"]])
 
 
-def grade_prop(prop: dict, actual: float | None, tolerance: float) -> tuple[float | None, str | None]:
-    """hit = actual within `tolerance` of the projection; void = the player did not play."""
+def grade_prop(prop: dict, actual: float | None) -> tuple[float | None, str | None]:
+    """A prop is a hit when the actual is equal to or higher than the projection (the player reaches it); a miss when he
+    falls short; void when he did not play."""
     if actual is None:
         return None, "void"
-    return actual, "hit" if abs(actual - prop["projection"]) <= tolerance else "miss"
+    return actual, "hit" if actual >= prop["projection"] else "miss"
 
 
-def build_props_doc(game_id: str, rows: list[dict], version: str, frozen_at: str, tolerance: dict, tolerance_new: dict | None = None) -> dict:
+def build_props_doc(game_id: str, rows: list[dict], version: str, frozen_at: str, backfill: bool = False) -> dict:
     order = {s: i for i, s in enumerate(ALL_STATS)}
     rows = sorted(rows, key=lambda r: (r["team"], r["player"], order[r["stat"]]))
     doc = {
         "gameId": game_id, "modelVersion": version, "frozenAt": frozen_at,
-        "tolerance": {k: round(v, 2) for k, v in tolerance.items()},
         "props": [{k: v for k, v in r.items() if k != "gameId"} for r in rows],
     }
-    if tolerance_new and any(r.get("basis") == "position average" for r in rows):
-        doc["toleranceNew"] = {k: round(v, 2) for k, v in tolerance_new.items()}  # wider: rookies are harder to project
+    if backfill:
+        doc["backfill"] = True  # a replay: projected after the fact by a model trained only on earlier seasons
     return doc
+
+
+# ---------------------------------------------------------------------------------------------------- replay
+
+
+def train_before(pt: pd.DataFrame, season: int, stats: list[str]) -> dict[str, PropModel]:
+    """Prop models trained only on seasons before `season`, so a replay of that season is out-of-sample."""
+    rows = training_rows(pt)
+    rows = rows[rows.season < season]
+    return {stat: PropModel(FEATS).fit(rows, rows[STATS[stat]["col"]]) for stat in stats}
+
+
+LINE_STATS = ("pts", "reb", "ast", "pra")  # the stats sportsbooks post over/under lines for (minutes have none)
+
+
+def replay_season_rows(pt: pd.DataFrame, season: int, fitted: dict[str, PropModel], published: list[str], lines: dict | None = None) -> list[dict]:
+    """Props for a past season as they would have been projected before each game, with the actuals and grades filled in.
+
+    Features are the prior-only ones from the player table. The players are each team's top rotation players by expected
+    minutes among those who played, so a replay never contains a void (live props do, when a projected player sits).
+
+    `lines` ({game id: {(athlete id, stat): {"line": ...}}}) are sportsbook lines. Where a game has them, every rotation
+    player with a line is projected too (not only the top few), and each prop row carries the book's `line`."""
+    d = pt[(~pt.future) & (pt.season == season)]
+    extra = None
+    if lines:
+        domain = d[(d.ew_minutes >= MIN_EW_MINUTES) & (d.n_prior >= MIN_PRIOR_GAMES)]
+        keys = {(gid, aid) for gid, per in lines.items() for (aid, _stat) in per}
+        extra = domain[[(g, a) in keys for g, a in zip(domain.game_id, domain.athlete_id)]]
+    rows = project_players(d, fitted, published, extra=extra)
+    actual = d.set_index(["game_id", "athlete_id"])
+    for r in rows:
+        aid = r["playerId"].split(":")[-1]
+        a = actual.loc[(r["gameId"], aid)]
+        value = float(sum(a[STATS[p]["col"]] for p in PRA_PARTS)) if r["stat"] == "pra" else float(a[STATS[r["stat"]]["col"]])
+        r["actual"], r["grade"] = grade_prop(r, value)
+        book = (lines or {}).get(r["gameId"], {}).get((aid, r["stat"])) if r["stat"] in LINE_STATS else None
+        if book:
+            r["line"] = book["line"]
+    return rows
 
 
 # ---------------------------------------------------------------------------------------------------- CLI

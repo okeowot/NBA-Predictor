@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getAllGames, getGame, getProps } from "@/lib/data";
 import { dateLabel, line, num, pct, stampET, tipoffET } from "@/lib/format";
-import { differsFromBook, OUT_STATUSES, STAT_LABELS, winnerPick } from "@/lib/games";
+import { bookName, differsFromBook, OUT_STATUSES, winnerPick } from "@/lib/games";
 import { team, teamName } from "@/lib/teams";
 import { GradeChip, SectionTitle, StatusTag, TeamBadge, WinBar } from "@/components/ui";
 import { PropsTable } from "@/components/PropsTable";
@@ -62,6 +62,7 @@ export default async function GamePage({ params }: { params: Promise<{ id: strin
   const away = team(g.away);
   const home = team(g.home);
   const bookHome = g.book?.homeWinProb ?? null;
+  const book = bookName(g.book);
   const date = g.id.slice(0, 10);
   const injuries = g.injuries ?? [];
   const uncertain = injuries.some((i) => !OUT_STATUSES.includes(i.status));
@@ -112,7 +113,7 @@ export default async function GamePage({ params }: { params: Promise<{ id: strin
         <>
           <SectionTitle>Win probability</SectionTitle>
           <div className="rounded-2xl border border-line bg-surface p-4 sm:p-5">
-            <WinBar away={g.away} home={g.home} homeProb={p.homeWinProb} bookHomeProb={bookHome} />
+            <WinBar away={g.away} home={g.home} homeProb={p.homeWinProb} bookHomeProb={bookHome} book={book} />
             <table className="tnum mt-3 w-full text-left text-sm">
               <thead className="text-xs uppercase tracking-wide text-muted">
                 <tr>
@@ -131,7 +132,7 @@ export default async function GamePage({ params }: { params: Promise<{ id: strin
                 </tr>
                 {bookHome != null && (
                   <tr className="border-t border-line">
-                    <th scope="row" className="py-2 font-medium text-muted">Sportsbook</th>
+                    <th scope="row" className="py-2 font-medium text-muted">{book}</th>
                     <td className="py-2 text-right text-muted">{pct(1 - bookHome, 1)}</td>
                     <td className="py-2 text-right text-muted">{pct(bookHome, 1)}</td>
                   </tr>
@@ -139,7 +140,7 @@ export default async function GamePage({ params }: { params: Promise<{ id: strin
               </tbody>
             </table>
             {differsFromBook(g) && (
-              <p className="mt-2 rounded-lg bg-accent-soft px-3 py-2 text-sm text-accent">The model and the sportsbook disagree here. The model never sees the book&apos;s line.</p>
+              <p className="mt-2 rounded-lg bg-accent-soft px-3 py-2 text-sm text-accent">The model and {book === "Sportsbook" ? "the sportsbook" : book} disagree here. The model never sees the book&apos;s line.</p>
             )}
             <p className="tnum mt-3 text-sm text-muted">
               Projected score: {g.away} {num(p.projectedScore.away)}, {g.home} {num(p.projectedScore.home)}
@@ -153,14 +154,14 @@ export default async function GamePage({ params }: { params: Promise<{ id: strin
               label="Spread"
               pick={p.spread ? `${p.spread.pick} ${line(p.spread.line)}` : null}
               prob={p.spread ? `${pct(p.spread.prob)} to cover` : null}
-              lockedLine={g.book?.spreadHome != null ? `Line: ${g.home} ${line(g.book.spreadHome)}` : null}
+              lockedLine={g.book?.spreadHome != null ? `${g.book.provider ? `${g.book.provider} line` : "Line"}: ${g.home} ${line(g.book.spreadHome)}` : null}
               grade={gr?.spread}
             />
             <PickCard
               label="Total"
               pick={p.total ? `${p.total.pick === "over" ? "Over" : "Under"} ${p.total.line}` : null}
               prob={p.total ? `${pct(p.total.prob)} to hit` : null}
-              lockedLine={g.book?.total != null ? `Line: ${g.book.total}` : null}
+              lockedLine={g.book?.total != null ? `${g.book.provider ? `${g.book.provider} line` : "Line"}: ${g.book.total}` : null}
               grade={gr?.total}
             />
           </div>
@@ -217,21 +218,30 @@ export default async function GamePage({ params }: { params: Promise<{ id: strin
         <>
           <SectionTitle>Player projections</SectionTitle>
           <p className="mb-4 text-sm leading-6 text-muted">
-            Expected stat lines for key players, assuming they play. There are no market prop lines here: a projection counts as a hit when the actual
-            lands within the typical miss for that stat (
-            {Object.entries(props.tolerance)
-              .map(([k, v]) => `${k === "pra" ? "PRA" : STAT_LABELS[k]?.toLowerCase() ?? k} ±${v}`)
-              .join(", ")}
-            ). A player who doesn&apos;t play is marked void. PRA is points plus rebounds plus assists.
+            Expected stat lines for key players, assuming they play. A projection is a <strong className="text-fg">hit when the player reaches it</strong>: his
+            actual is equal to or higher than the projection. Falling short is a miss, and a player who doesn&apos;t play is void. Because a projection is an
+            expected value and big games are rarer than quiet ones, players reach theirs a bit less than half the time. PRA is points plus rebounds plus
+            assists. There are no market prop lines here.
+            {props.backfill && (
+              <>
+                {" "}
+                <strong className="text-fg">Replay.</strong> This game was played before these projections existed. They were made afterward by a model
+                trained only on earlier seasons, using what was known before the game, for the top rotation players who played. That is a fair test, not a live
+                record.
+              </>
+            )}
           </p>
-          {props.toleranceNew && (
+          {props.props.some((p) => p.line != null) && (
+            <p className="-mt-2 mb-4 text-sm leading-6 text-muted">
+              &quot;DraftKings&quot; is the over/under line DraftKings posted for that player and stat (via ESPN). A line is the sportsbook&apos;s own forecast, set so
+              the over and under are about equally likely, so it is a tougher yardstick than the player&apos;s average. Where the model and the line disagree
+              is summarized on the Model page.
+            </p>
+          )}
+          {props.props.some((p) => p.basis === "position average") && (
             <p className="-mt-2 mb-4 text-sm leading-6 text-muted">
               Rookies and new players with no usable history are shown at the average for their position (guard, forward or center) and are marked
-              &quot;position average&quot;. They are harder to project, so they are graded against a wider miss (
-              {Object.entries(props.toleranceNew)
-                .map(([k, v]) => `${k === "pra" ? "PRA" : STAT_LABELS[k]?.toLowerCase() ?? k} ±${v}`)
-                .join(", ")}
-              ).
+              &quot;position average&quot;. They are graded the same way.
             </p>
           )}
           <PropsTable doc={props} teams={[g.away, g.home]} />

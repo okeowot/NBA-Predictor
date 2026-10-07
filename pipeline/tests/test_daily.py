@@ -35,6 +35,16 @@ def test_make_prediction_uses_the_home_line_sign_convention():
     assert daily.make_prediction("NY", "BOS", 0.6, 4, 226, None, "v1", "t")["spread"] is None
 
 
+def test_book_snapshot_keeps_the_provider_name_when_there_is_one():
+    live = {"book": {"provider": "DraftKings", "spreadHome": -2.5, "total": 224.5, "homeWinProb": 0.55}}
+    assert daily.book_snapshot(live)["provider"] == "DraftKings"
+    assert "provider" not in daily.book_snapshot({"book": {"spreadHome": -2.5, "total": None, "homeWinProb": None}})  # older shape, no provider
+    first = daily.merge_game(None, {**_slate(), **live}, OUT, NOW_BEFORE, "v1")
+    assert first["book"]["provider"] == "DraftKings"
+    locked = daily.merge_game(first, {**_slate("live"), "book": {"provider": "Other", "spreadHome": 9.0, "total": 1.0, "homeWinProb": 0.1}}, OUT, NOW_AFTER, "v2")
+    assert locked["book"]["provider"] == "DraftKings"  # frozen at tip-off with the line
+
+
 def test_grade_hit_miss_push():
     pred = daily.make_prediction("NY", "BOS", 0.62, 4.0, 226.0, {"spreadHome": -2.5, "total": 224.5}, "v1", "t")
     assert daily.grade(pred, "NY", "BOS", 110, 100) == {"winner": "hit", "spread": "hit", "total": "miss"}  # total 210 < 224.5
@@ -208,3 +218,11 @@ def test_standings_list_every_team_even_before_the_season_has_games():
     assert s["season"] == 2027 and len(s["teams"]) == 30
     assert all(t["w"] == 0 and t["l"] == 0 and t["pf"] == 0 for t in s["teams"])
     assert {t["conference"] for t in s["teams"]} == {"East", "West"}
+
+
+def test_season_labels_and_index(tmp_path):
+    assert daily.season_label(2026) == "2025-26" and daily.season_label(2027) == "2026-27"
+    (tmp_path / "games").mkdir()
+    for date, season in (("2026-04-01", 2026), ("2026-04-02", 2026), ("2026-10-22", 2027)):
+        (tmp_path / "games" / f"{date}.json").write_text(json.dumps({"season": season, "date": date, "games": []}))
+    assert daily.published_seasons(tmp_path / "games") == {2026: 2, 2027: 1}

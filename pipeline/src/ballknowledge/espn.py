@@ -184,6 +184,79 @@ def save_injury_snapshot(players: list[dict], now: datetime | None = None, out_d
     return path
 
 
+# ---------------------------------------------------------------------------------------------------- player prop lines
+
+CORE = "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba"
+# ESPN's prop type names -> our stat keys. Only the "Total ..." over/under lines; milestones, first basket and the like are ignored.
+PROP_TYPES = {
+    "Total Points": "pts",
+    "Total Rebounds": "reb",
+    "Total Assists": "ast",
+    "Total Points, Rebounds, and Assists": "pra",
+    "Total 3-Point Field Goals": "fg3m",
+}
+
+
+def parse_prop_lines(items: list[dict]) -> dict[tuple[str, str], dict]:
+    """{(athlete id, stat): {"line": 24.5, "odds": ["-115", "-105"]}} from ESPN's propBets items.
+
+    Every over/under prop has two entries (one per side) that share the line. If a player has several lines for a stat
+    (alternate lines), the one whose two sides are priced closest to even is the main line."""
+    grouped: dict[tuple[str, str], dict[float, list[str]]] = {}
+    for it in items:
+        stat = PROP_TYPES.get((it.get("type") or {}).get("name"))
+        ref = (it.get("athlete") or {}).get("$ref")
+        if not stat or not ref:
+            continue
+        try:
+            line = float(it["odds"]["total"]["value"])
+            odds = str(it["odds"]["american"]["value"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        aid = ref.split("/")[-1].split("?")[0]
+        grouped.setdefault((aid, stat), {}).setdefault(line, []).append(odds)
+
+    def imbalance(odds: list[str]) -> float:
+        probs = [p for p in (american_to_prob(o) for o in odds) if p is not None]
+        return abs(sum(probs) / len(probs) - 0.5) if probs else 1.0
+
+    out = {}
+    for key, lines in grouped.items():
+        line, odds = min(lines.items(), key=lambda kv: (len(kv[1]) != 2, imbalance(kv[1])))
+        out[key] = {"line": line, "odds": odds}
+    return out
+
+
+def prop_lines(game_id: str, provider: int = 100) -> dict[tuple[str, str], dict]:
+    """Sportsbook player prop lines (DraftKings, provider 100) for a game, or {} if ESPN has none for it.
+
+    ESPN serves them for playoff games and for some other games, and not at all until shortly before a game; a 404 just
+    means no lines. Any other failure raises."""
+    base = f"{CORE}/events/{game_id}/competitions/{game_id}/odds/{provider}/propBets"
+    items: list[dict] = []
+    page = 1
+    while True:
+        last: Exception | None = None
+        for attempt in range(4):
+            try:
+                r = requests.get(base, params={"page": page, "limit": 100}, timeout=40)
+                if r.status_code == 404:
+                    return parse_prop_lines(items) if items else {}
+                r.raise_for_status()
+                doc = r.json()
+                break
+            except (requests.RequestException, ValueError) as e:
+                last = e
+                time.sleep(2**attempt)
+        else:
+            raise ESPNError(f"ESPN propBets for {game_id} failed: {last}")
+        _require(doc, "items", "pageCount", where="propBets")
+        items += doc["items"]
+        if page >= doc["pageCount"]:
+            return parse_prop_lines(items)
+        page += 1
+
+
 # ---------------------------------------------------------------------------------------------------- rosters
 
 

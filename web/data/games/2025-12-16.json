@@ -1,0 +1,53 @@
+{
+ "season": 2026,
+ "date": "2025-12-16",
+ "generatedAt": "2026-10-05T20:34:37Z",
+ "games": [
+  {
+   "id": "2025-12-16_SA_NY",
+   "tipoff": "2025-12-17T01:30:00Z",
+   "seasonType": "regular",
+   "away": "SA",
+   "home": "NY",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2025-12-17T01:29:00Z",
+    "homeWinProb": 0.5359,
+    "projectedScore": {
+     "away": 116.1,
+     "home": 117.8
+    },
+    "spread": {
+     "pick": "SA",
+     "line": 2.5,
+     "prob": 0.5226
+    },
+    "total": {
+     "pick": "over",
+     "line": 233.5,
+     "prob": 0.5092
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -2.5,
+    "total": 233.5,
+    "asOf": "2025-12-17T01:30:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 113,
+     "home": 124
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "miss",
+     "total": "hit"
+    }
+   },
+   "injuries": []
+  }
+ ]
+}

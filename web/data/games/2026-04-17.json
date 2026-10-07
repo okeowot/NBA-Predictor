@@ -1,0 +1,99 @@
+{
+ "season": 2026,
+ "date": "2026-04-17",
+ "generatedAt": "2026-10-05T20:34:37Z",
+ "games": [
+  {
+   "id": "2026-04-17_CHA_ORL",
+   "tipoff": "2026-04-17T23:30:00Z",
+   "seasonType": "playin",
+   "away": "CHA",
+   "home": "ORL",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2026-04-17T23:29:00Z",
+    "homeWinProb": 0.4396,
+    "projectedScore": {
+     "away": 111.8,
+     "home": 110.8
+    },
+    "spread": {
+     "pick": "ORL",
+     "line": 2.5,
+     "prob": 0.5455
+    },
+    "total": {
+     "pick": "over",
+     "line": 218.0,
+     "prob": 0.5994
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": 2.5,
+    "total": 218.0,
+    "asOf": "2026-04-17T23:30:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 90,
+     "home": 121
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "hit",
+     "total": "miss"
+    }
+   },
+   "injuries": []
+  },
+  {
+   "id": "2026-04-17_GS_PHX",
+   "tipoff": "2026-04-18T02:00:00Z",
+   "seasonType": "playin",
+   "away": "GS",
+   "home": "PHX",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2026-04-18T01:59:00Z",
+    "homeWinProb": 0.6119,
+    "projectedScore": {
+     "away": 109.1,
+     "home": 113.6
+    },
+    "spread": {
+     "pick": "PHX",
+     "line": -3.0,
+     "prob": 0.5453
+    },
+    "total": {
+     "pick": "over",
+     "line": 219.5,
+     "prob": 0.5693
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -3.0,
+    "total": 219.5,
+    "asOf": "2026-04-18T02:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 96,
+     "home": 111
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "hit",
+     "total": "miss"
+    }
+   },
+   "injuries": []
+  }
+ ]
+}

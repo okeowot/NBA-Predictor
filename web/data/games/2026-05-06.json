@@ -1,0 +1,99 @@
+{
+ "season": 2026,
+ "date": "2026-05-06",
+ "generatedAt": "2026-10-05T20:34:37Z",
+ "games": [
+  {
+   "id": "2026-05-06_PHI_NY",
+   "tipoff": "2026-05-06T23:00:00Z",
+   "seasonType": "playoffs",
+   "away": "PHI",
+   "home": "NY",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2026-05-06T22:59:00Z",
+    "homeWinProb": 0.8562,
+    "projectedScore": {
+     "away": 100.3,
+     "home": 114.2
+    },
+    "spread": {
+     "pick": "NY",
+     "line": -10.5,
+     "prob": 0.6018
+    },
+    "total": {
+     "pick": "over",
+     "line": 214.0,
+     "prob": 0.5106
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -10.5,
+    "total": 214.0,
+    "asOf": "2026-05-06T23:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 102,
+     "home": 108
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "miss",
+     "total": "miss"
+    }
+   },
+   "injuries": []
+  },
+  {
+   "id": "2026-05-06_MIN_SA",
+   "tipoff": "2026-05-07T01:30:00Z",
+   "seasonType": "playoffs",
+   "away": "MIN",
+   "home": "SA",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2026-05-07T01:29:00Z",
+    "homeWinProb": 0.7996,
+    "projectedScore": {
+     "away": 106.7,
+     "home": 117.4
+    },
+    "spread": {
+     "pick": "SA",
+     "line": -10.5,
+     "prob": 0.5054
+    },
+    "total": {
+     "pick": "over",
+     "line": 217.5,
+     "prob": 0.6389
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -10.5,
+    "total": 217.5,
+    "asOf": "2026-05-07T01:30:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 95,
+     "home": 133
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "hit",
+     "total": "hit"
+    }
+   },
+   "injuries": []
+  }
+ ]
+}

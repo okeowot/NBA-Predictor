@@ -1,0 +1,99 @@
+{
+ "season": 2026,
+ "date": "2025-12-13",
+ "generatedAt": "2026-10-05T20:34:37Z",
+ "games": [
+  {
+   "id": "2025-12-13_NY_ORL",
+   "tipoff": "2025-12-13T22:30:00Z",
+   "seasonType": "regular",
+   "away": "NY",
+   "home": "ORL",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2025-12-13T22:29:00Z",
+    "homeWinProb": 0.3389,
+    "projectedScore": {
+     "away": 114.6,
+     "home": 110.2
+    },
+    "spread": {
+     "pick": "ORL",
+     "line": 4.5,
+     "prob": 0.5019
+    },
+    "total": {
+     "pick": "under",
+     "line": 225.0,
+     "prob": 0.5033
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": 4.5,
+    "total": 225.0,
+    "asOf": "2025-12-13T22:30:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 132,
+     "home": 120
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "miss",
+     "total": "miss"
+    }
+   },
+   "injuries": []
+  },
+  {
+   "id": "2025-12-13_SA_OKC",
+   "tipoff": "2025-12-14T02:00:00Z",
+   "seasonType": "regular",
+   "away": "SA",
+   "home": "OKC",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2025-12-14T01:59:00Z",
+    "homeWinProb": 0.8454,
+    "projectedScore": {
+     "away": 111.3,
+     "home": 121.8
+    },
+    "spread": {
+     "pick": "SA",
+     "line": 11.0,
+     "prob": 0.5162
+    },
+    "total": {
+     "pick": "under",
+     "line": 233.5,
+     "prob": 0.5094
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -11.0,
+    "total": 233.5,
+    "asOf": "2025-12-14T02:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 111,
+     "home": 109
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "hit",
+     "total": "hit"
+    }
+   },
+   "injuries": []
+  }
+ ]
+}

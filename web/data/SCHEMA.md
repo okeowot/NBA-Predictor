@@ -37,6 +37,7 @@ There are no ties and no weeks. Games are grouped by **date**, the US Eastern ca
         "homeWinProb": 0.55,              // no-vig implied, may be null
         "spreadHome": -2.5,               // home team's quoted line: -2.5 = home favored
         "total": 224.5,
+        "provider": "DraftKings",         // the book ESPN quoted; only on games saved from this field on, absent on older games and replays
         "asOf": "2026-10-22T21:30:00Z"
       },
       "result": null,                     // set once final
@@ -81,41 +82,75 @@ first) who are shown at the average for their position and marked `"basis": "pos
   "gameId": "2026-10-22_BOS_NYK",
   "modelVersion": "20261022_120000",
   "frozenAt": "2026-10-22T21:30:00Z",
-  "tolerance": { "min": 3.84, "pts": 3.95, "reb": 1.6, "ast": 1.07, "pra": 5.16 },   // backtest median absolute error
-  "toleranceNew": { "min": 4.79, "pts": 3.71, "reb": 1.65, "ast": 1.09, "pra": 5.0 }, // only if the game has position-average rows
+  "backfill": true,                     // only on replays (see below)
   "props": [
     { "player": "Jalen Brunson", "playerId": "espn:3934672", "team": "NY", "position": "G",
       "stat": "pts",                    // min | pts | reb | ast | pra (fg3m is trained but not published)
       "projection": 27.4,               // expected value given he plays
       "basis": "model",                 // model | position average (rookie or new player, no usable history)
+      "line": 24.5,                     // the sportsbook's over/under line (DraftKings via ESPN), only when one was posted (pts, reb, ast, pra)
       "actual": null,                   // set once the box score is published
       "grade": null }                   // null | "hit" | "miss" | "void"
   ]
 }
 ```
 
-There are no market prop lines in our data. Grading is transparent: `hit` when `|actual - projection| <= tolerance[stat]`,
-where the tolerance is the backtest's median absolute error for that stat, so a well-calibrated model hits about 50%.
-`void` means the player has no box-score row (did not play). PRA is the sum of the points, rebounds and assists
-projections, never modeled separately. A stat is published only if its walk-forward MAE beats the naive recent-average
-baseline by at least 1% and its RMSE is no worse; PRA also needs all three parts published.
+**Grading rule:** a prop is a **hit when the actual is equal to or higher than the projection** (the player reaches it), a
+miss when it falls short, and void when the player has no box-score row (did not play). There are no market prop lines in
+our data. Projections are expected values and stat lines are right-skewed, so players reach theirs somewhat less than half
+the time (the walk-forward backtest records the rate per stat as `reachRate`: points 45.5%, rebounds 45.5%, assists 44%,
+minutes 51%). PRA is the sum of the points, rebounds and assists projections, never modeled separately. A stat is published only
+if its walk-forward MAE beats the naive recent-average baseline by at least 1% and its RMSE is no worse; PRA also needs
+all three parts published.
 
-## `props_record.json` and `props_model.json`
+**Replays (`"backfill": true`).** Past seasons' props are replayed with models trained only on earlier seasons, using
+each player-game's prior-only features, for each team's top rotation players *who played* (so a replay never contains a
+void). They are flagged and counted separately from live props.
+
+## `seasons/{season}/props_record.json` and `props_model.json`
 
 ```jsonc
-// props_record.json: graded live props for the season, per stat
+// seasons/{season}/props_record.json: graded props for that season, per stat
 { "updatedAt": "...", "season": 2027,
   "byStat": { "pts": { "hit": 40, "miss": 38, "void": 5, "hitRate": 0.51, "mae": 4.6 } },
-  "byStatNew": {} }   // same shape, for position-average rows only, graded against toleranceNew
+  "byStatNew": {} }   // same shape, for position-average rows only
 
 // props_model.json: walk-forward 2015-2026 backtest vs. the naive recent-average baseline
-{ "version": "20261005_120000", "published": ["ast", "min", "pra", "pts", "reb"],
-  "rookie": { "n": 1871, "mae": { "pts": 4.44 }, "baselineMae": { "pts": 5.79 }, "tolerance": { "pts": 3.71 } },
+{ "version": "20261006_042936", "published": ["ast", "min", "pra", "pts", "reb"],
+  "rookie": { "n": 1871, "mae": { "pts": 4.44 }, "baselineMae": { "pts": 5.79 }, "reachRate": { "pts": 0.436 } },
   "stats": { "pts": { "n": 257525, "model": {"mae": 4.759, "rmse": 6.094}, "baseline": {"mae": 4.849, "rmse": 6.218},
-                      "maeGain": 0.019, "tolerance": 3.95, "publish": true } } }
+                      "maeGain": 0.019, "reachRate": 0.455, "publish": true } } }
 ```
 
-## `record.json`
+## `seasons/{season}/props_vs_book.json`
+
+Where the book posted player lines, how the model's projections compare. DraftKings lines via ESPN's `propBets` feed: one snapshot per
+game; ESPN has them for playoff games and almost none for the regular season, and none for upcoming games until shortly before.
+
+```jsonc
+{ "season": 2026, "source": "DraftKings via ESPN", "games": 94, "lines": 5067, "updatedAt": "...",
+  "stats": { "pts": { "n": 1402, "maeModel": 4.95, "maeBook": 4.68,   // average miss of our projection / of the line vs the actual
+                      "bookOverRate": 0.463, "modelLeansOver": 0.61,   // share of decided lines that went over / where our projection is above the line
+                      "sideAccuracy": 0.486, "sideGames": 1365,        // how often the side we favor won (pushes left out)
+                      "bigGapAccuracy": 0.469, "bigGapGames": 450 },   // same, where we differ from the line by 10% of it or more
+             "all": { "n": 5067, "sideAccuracy": 0.521, "sideGames": 4821 } } }
+```
+
+## `seasons.json` and `seasons/{season}/`
+
+Per-season files live under `seasons/{season}/` (the season is the ending year: 2026 is 2025-26): `record.json`, `standings.json`,
+`schedule.json` and `teams.json`. `seasons.json` is the index the site uses for its season toggle.
+
+```jsonc
+{ "current": 2027, "seasons": [ { "season": 2027, "label": "2026-27", "gameDays": 0 }, { "season": 2026, "label": "2025-26", "gameDays": 212 } ] }
+```
+
+The current season is the one the record and standings describe, even before it has games (every team 0-0). A past season
+appears once its games are published; last season's are replays (see `backfill` in the pipeline). `teams.json` exists only for seasons
+with regular-season games, so before the new season starts the site shows the latest season that has ratings and says so.
+The shapes below are unchanged; only the paths moved.
+
+## `seasons/{season}/record.json`
 
 ```jsonc
 {
@@ -129,7 +164,7 @@ baseline by at least 1% and its RMSE is no worse; PRA also needs all three parts
 
 Regular-season games only; playoffs and play-in are tracked in a separate `postseason` block of the same shape.
 
-## `standings.json`
+## `seasons/{season}/standings.json`
 
 ```jsonc
 { "season": 2027, "updatedAt": "...", "teams": [ { "team": "BOS", "conference": "East", "w": 3, "l": 0, "pf": 340, "pa": 301 } ] }
@@ -156,7 +191,7 @@ Copied from the champion model's metadata after each retrain.
 }
 ```
 
-## `schedule.json`
+## `seasons/{season}/schedule.json`
 
 Every game of the season (played and upcoming) in compact form, for team pages and the date strip. The id matches the
 game's `games/{date}.json` entry when a prediction file exists.
@@ -169,7 +204,7 @@ game's `games/{date}.json` entry when a prediction file exists.
                "score": null } ] }            // { "away": 108, "home": 111 } once final
 ```
 
-## `teams.json`
+## `seasons/{season}/teams.json`
 
 Season-to-date team ratings for the latest season with games (regular season only). Ranks are among the 30 teams,
 1 = best. Ratings are per 100 possessions. Offense stats are the team's own; `d_*` are what opponents did against it.

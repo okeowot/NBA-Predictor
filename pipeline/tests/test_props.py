@@ -109,25 +109,27 @@ def test_pra_is_the_sum_of_its_parts_and_only_published_stats_appear():
     assert {r["stat"] for r in partial} == {"pts", "reb"}
 
 
-def test_grade_prop_within_tolerance_is_a_hit_and_a_missing_player_is_void():
+def test_a_prop_is_a_hit_when_the_actual_equals_or_beats_the_projection():
     prop = {"projection": 20.0}
-    assert props.grade_prop(prop, 24.0, 5.0) == (24.0, "hit")
-    assert props.grade_prop(prop, 26.0, 5.0) == (26.0, "miss")
-    assert props.grade_prop(prop, 25.0, 5.0) == (25.0, "hit")  # exactly at the tolerance counts
-    assert props.grade_prop(prop, None, 5.0) == (None, "void")
+    assert props.grade_prop(prop, 24.0) == (24.0, "hit")
+    assert props.grade_prop(prop, 20.0) == (20.0, "hit")  # equal counts
+    assert props.grade_prop(prop, 19.9) == (19.9, "miss")
+    assert props.grade_prop(prop, 0.0) == (0.0, "miss")  # played but fell short
+    assert props.grade_prop(prop, None) == (None, "void")  # did not play
     row = pd.Series({"minutes": 30.0, "points": 20.0, "rebounds": 6.0, "assists": 5.0, "three_point_field_goals_made": 2.0})
     assert props.actual_for("pra", row) == 31.0 and props.actual_for("fg3m", row) == 2.0 and props.actual_for("pts", None) is None
 
 
-def test_props_doc_is_sorted_and_carries_tolerances():
+def test_props_doc_is_sorted_and_flags_replays():
     rows = [
         {"gameId": "x", "player": "B", "team": "NY", "stat": "pra", "projection": 30.0},
         {"gameId": "x", "player": "B", "team": "NY", "stat": "pts", "projection": 20.0},
         {"gameId": "x", "player": "A", "team": "BOS", "stat": "pts", "projection": 10.0},
     ]
-    doc = props.build_props_doc("x", rows, "v1", "t", {"pts": 5.8312, "pra": 7.0})
+    doc = props.build_props_doc("x", rows, "v1", "t")
     assert [(p["team"], p["stat"]) for p in doc["props"]] == [("BOS", "pts"), ("NY", "pts"), ("NY", "pra")]
-    assert doc["tolerance"] == {"pts": 5.83, "pra": 7.0} and "gameId" not in doc["props"][0]
+    assert "tolerance" not in doc and "backfill" not in doc and "gameId" not in doc["props"][0]
+    assert props.build_props_doc("x", rows, "v1", "t", backfill=True)["backfill"] is True
 
 
 def test_daily_grades_props_from_the_box_score_and_builds_the_record(tmp_path, monkeypatch):
@@ -140,14 +142,14 @@ def test_daily_grades_props_from_the_box_score_and_builds_the_record(tmp_path, m
     monkeypatch.setattr(data, "read_processed", lambda name: pg)
     gid = "2026-10-22_BOS_NY"
     doc = {
-        "gameId": gid, "modelVersion": "v", "frozenAt": "t", "tolerance": {"pts": 5.0, "pra": 7.0},
+        "gameId": gid, "modelVersion": "v", "frozenAt": "t",
         "props": [
             {"player": "A", "playerId": "espn:1", "team": "NY", "position": "G", "stat": "pts", "projection": 20.0, "actual": None, "grade": None},
             {"player": "A", "playerId": "espn:1", "team": "NY", "position": "G", "stat": "pra", "projection": 41.0, "actual": None, "grade": None},
             {"player": "B", "playerId": "espn:2", "team": "NY", "position": "F", "stat": "pts", "projection": 12.0, "actual": None, "grade": None},
             {"player": "R", "playerId": "espn:1", "team": "NY", "position": "G", "stat": "pts", "projection": 14.0, "basis": "position average", "actual": None, "grade": None},
+            {"player": "E", "playerId": "espn:1", "team": "NY", "position": "G", "stat": "reb", "projection": 6.0, "actual": None, "grade": None},
         ],
-        "toleranceNew": {"pts": 9.0},
     }
     (tmp_path / "props").mkdir()
     (tmp_path / "games").mkdir()
@@ -156,10 +158,28 @@ def test_daily_grades_props_from_the_box_score_and_builds_the_record(tmp_path, m
     final = {"id": gid, "gameId": "401"}
     assert daily.grade_props([final], tmp_path) == 1
     got = json.loads((tmp_path / "props" / f"{gid}.json").read_text())["props"]
-    assert [(p["stat"], p["actual"], p["grade"]) for p in got] == [("pts", 22.0, "hit"), ("pra", 33.0, "miss"), ("pts", None, "void"), ("pts", 22.0, "hit")]
-    # The rookie row: 22 against a 14 projection misses the veteran tolerance (5) but is inside the rookie tolerance (9).
+    assert [(p["stat"], p["actual"], p["grade"]) for p in got] == [("pts", 22.0, "hit"), ("pra", 33.0, "miss"), ("pts", None, "void"), ("pts", 22.0, "hit"), ("reb", 6.0, "hit")]
+    # 22 >= 20 hit; 33 < 41 miss; the player who did not play is void; the rookie's 22 >= 14 hit; 6 reb equals the 6.0 projection, which counts.
     assert daily.grade_props([final], tmp_path) == 0  # already graded, nothing to redo
     rec = daily.build_props_record(2027, tmp_path / "games", tmp_path / "props")["byStat"]
     assert rec["pts"] == {"hit": 1, "miss": 0, "void": 1, "hitRate": 1.0, "mae": 2.0}  # rookie rows are counted separately
+    assert rec["reb"]["hit"] == 1
     assert daily.build_props_record(2027, tmp_path / "games", tmp_path / "props")["byStatNew"]["pts"]["hit"] == 1
     assert rec["pra"]["miss"] == 1 and rec["pra"]["mae"] == 8.0
+
+
+def test_replay_projects_from_prior_games_and_grades_against_the_actuals():
+    pg = _pg([10, 12, 14, 16, 18, 20, 22, 24])  # one player, eight games in season 2026, minutes 30 each
+    pt = props.build_player_table(pg, _feats(pg.game_id))
+    fitted = {"pts": _Const(20.0), "reb": _Const(6.0), "ast": _Const(4.0), "min": _Const(31.0)}
+    rows = props.replay_season_rows(pt, 2026, fitted, ["min", "pts", "reb", "ast", "pra"])
+    pts = {r["gameId"]: r for r in rows if r["stat"] == "pts"}
+    assert set(pts) == {"g5", "g6", "g7"}  # a rolling average needs 5 prior games, so the first replayed game is the sixth
+    assert pts["g5"]["actual"] == 20.0 and pts["g5"]["grade"] == "hit"  # 20 >= 20: equal counts
+    assert pts["g6"]["actual"] == 22.0 and pts["g6"]["grade"] == "hit"
+    reb = next(r for r in rows if r["stat"] == "reb" and r["gameId"] == "g5")
+    assert reb["actual"] == 5.0 and reb["grade"] == "miss"  # 5 < 6
+    pra = next(r for r in rows if r["stat"] == "pra" and r["gameId"] == "g5")
+    assert pra["projection"] == 30.0 and pra["actual"] == 29.0 and pra["grade"] == "miss"  # 20 + 6 + 4 vs 20 + 5 + 4
+    assert all(r["grade"] in ("hit", "miss") for r in rows)  # replays only contain players who played, so there is no void
+    assert props.replay_season_rows(pt, 2025, fitted, ["pts"]) == []  # a different season has none

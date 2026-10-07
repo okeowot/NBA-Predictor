@@ -1,0 +1,375 @@
+{
+ "season": 2026,
+ "date": "2026-01-05",
+ "generatedAt": "2026-10-05T20:34:37Z",
+ "games": [
+  {
+   "id": "2026-01-05_NY_DET",
+   "tipoff": "2026-01-06T00:00:00Z",
+   "seasonType": "regular",
+   "away": "NY",
+   "home": "DET",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2026-01-05T23:59:00Z",
+    "homeWinProb": 0.5075,
+    "projectedScore": {
+     "away": 115.6,
+     "home": 116.7
+    },
+    "spread": {
+     "pick": "DET",
+     "line": 1.5,
+     "prob": 0.5811
+    },
+    "total": {
+     "pick": "under",
+     "line": 233.0,
+     "prob": 0.5147
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": 1.5,
+    "total": 233.0,
+    "asOf": "2026-01-06T00:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 90,
+     "home": 121
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "hit",
+     "total": "hit"
+    }
+   },
+   "injuries": []
+  },
+  {
+   "id": "2026-01-05_ATL_TOR",
+   "tipoff": "2026-01-06T00:30:00Z",
+   "seasonType": "regular",
+   "away": "ATL",
+   "home": "TOR",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2026-01-06T00:29:00Z",
+    "homeWinProb": 0.6086,
+    "projectedScore": {
+     "away": 115.0,
+     "home": 119.3
+    },
+    "spread": {
+     "pick": "TOR",
+     "line": -2.5,
+     "prob": 0.5536
+    },
+    "total": {
+     "pick": "under",
+     "line": 236.5,
+     "prob": 0.5476
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -2.5,
+    "total": 236.5,
+    "asOf": "2026-01-06T00:30:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 100,
+     "home": 118
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "hit",
+     "total": "hit"
+    }
+   },
+   "injuries": []
+  },
+  {
+   "id": "2026-01-05_CHI_BOS",
+   "tipoff": "2026-01-06T00:30:00Z",
+   "seasonType": "regular",
+   "away": "CHI",
+   "home": "BOS",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2026-01-06T00:29:00Z",
+    "homeWinProb": 0.8756,
+    "projectedScore": {
+     "away": 108.9,
+     "home": 123.1
+    },
+    "spread": {
+     "pick": "BOS",
+     "line": -10.5,
+     "prob": 0.6096
+    },
+    "total": {
+     "pick": "under",
+     "line": 236.5,
+     "prob": 0.5958
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -10.5,
+    "total": 236.5,
+    "asOf": "2026-01-06T00:30:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 101,
+     "home": 115
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "hit",
+     "total": "hit"
+    }
+   },
+   "injuries": []
+  },
+  {
+   "id": "2026-01-05_CHA_OKC",
+   "tipoff": "2026-01-06T01:00:00Z",
+   "seasonType": "regular",
+   "away": "CHA",
+   "home": "OKC",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2026-01-06T00:59:00Z",
+    "homeWinProb": 0.8811,
+    "projectedScore": {
+     "away": 110.0,
+     "home": 122.0
+    },
+    "spread": {
+     "pick": "CHA",
+     "line": 15.5,
+     "prob": 0.6059
+    },
+    "total": {
+     "pick": "under",
+     "line": 235.5,
+     "prob": 0.5757
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -15.5,
+    "total": 235.5,
+    "asOf": "2026-01-06T01:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 124,
+     "home": 97
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "hit",
+     "total": "hit"
+    }
+   },
+   "injuries": []
+  },
+  {
+   "id": "2026-01-05_PHX_HOU",
+   "tipoff": "2026-01-06T01:00:00Z",
+   "seasonType": "regular",
+   "away": "PHX",
+   "home": "HOU",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2026-01-06T00:59:00Z",
+    "homeWinProb": 0.6937,
+    "projectedScore": {
+     "away": 108.6,
+     "home": 115.6
+    },
+    "spread": {
+     "pick": "PHX",
+     "line": 8.5,
+     "prob": 0.5469
+    },
+    "total": {
+     "pick": "over",
+     "line": 222.5,
+     "prob": 0.5368
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -8.5,
+    "total": 222.5,
+    "asOf": "2026-01-06T01:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 97,
+     "home": 100
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "hit",
+     "total": "miss"
+    }
+   },
+   "injuries": []
+  },
+  {
+   "id": "2026-01-05_DEN_PHI",
+   "tipoff": "2026-01-06T01:30:00Z",
+   "seasonType": "regular",
+   "away": "DEN",
+   "home": "PHI",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2026-01-06T01:29:00Z",
+    "homeWinProb": 0.7393,
+    "projectedScore": {
+     "away": 112.8,
+     "home": 121.7
+    },
+    "spread": {
+     "pick": "DEN",
+     "line": 15.0,
+     "prob": 0.6803
+    },
+    "total": {
+     "pick": "over",
+     "line": 228.5,
+     "prob": 0.6259
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -15.0,
+    "total": 228.5,
+    "asOf": "2026-01-06T01:30:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 125,
+     "home": 124
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "hit",
+     "total": "hit"
+    }
+   },
+   "injuries": []
+  },
+  {
+   "id": "2026-01-05_GS_LAC",
+   "tipoff": "2026-01-06T03:00:00Z",
+   "seasonType": "regular",
+   "away": "GS",
+   "home": "LAC",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2026-01-06T02:59:00Z",
+    "homeWinProb": 0.4084,
+    "projectedScore": {
+     "away": 116.2,
+     "home": 114.0
+    },
+    "spread": {
+     "pick": "LAC",
+     "line": 3.5,
+     "prob": 0.5389
+    },
+    "total": {
+     "pick": "over",
+     "line": 222.0,
+     "prob": 0.6699
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": 3.5,
+    "total": 222.0,
+    "asOf": "2026-01-06T03:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 102,
+     "home": 103
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "hit",
+     "total": "miss"
+    }
+   },
+   "injuries": []
+  },
+  {
+   "id": "2026-01-05_UTAH_POR",
+   "tipoff": "2026-01-06T03:00:00Z",
+   "seasonType": "regular",
+   "away": "UTAH",
+   "home": "POR",
+   "status": "final",
+   "prediction": {
+    "modelVersion": "backfill_2026",
+    "frozenAt": "2026-01-06T02:59:00Z",
+    "homeWinProb": 0.6287,
+    "projectedScore": {
+     "away": 116.2,
+     "home": 121.7
+    },
+    "spread": {
+     "pick": "UTAH",
+     "line": 6.0,
+     "prob": 0.5141
+    },
+    "total": {
+     "pick": "under",
+     "line": 242.0,
+     "prob": 0.5862
+    },
+    "backfill": true
+   },
+   "book": {
+    "homeWinProb": null,
+    "spreadHome": -6.0,
+    "total": 242.0,
+    "asOf": "2026-01-06T03:00:00Z"
+   },
+   "result": {
+    "score": {
+     "away": 117,
+     "home": 137
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "miss",
+     "total": "miss"
+    }
+   },
+   "injuries": []
+  }
+ ]
+}

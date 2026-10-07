@@ -23,7 +23,7 @@ from zoneinfo import ZoneInfo
 import numpy as np
 import pandas as pd
 
-from . import backtest, data, espn, features, models, props
+from . import backtest, data, espn, features, models, props, props_book
 from .teams import NBA_TEAMS, conference
 
 WEB_DATA = Path(__file__).resolve().parents[3] / "web" / "data"
@@ -122,7 +122,10 @@ def book_snapshot(g: dict) -> dict | None:
     b = g.get("book")
     if not b or (b.get("homeWinProb") is None and b.get("spreadHome") is None and b.get("total") is None):
         return None
-    return {"homeWinProb": _num(b.get("homeWinProb")), "spreadHome": b.get("spreadHome"), "total": b.get("total")}
+    snap = {"homeWinProb": _num(b.get("homeWinProb")), "spreadHome": b.get("spreadHome"), "total": b.get("total")}
+    if b.get("provider"):
+        snap["provider"] = b["provider"]  # which book ESPN quoted (e.g. DraftKings), kept so the site can name it
+    return snap
 
 
 # ---------------------------------------------------------------------------------------------------- game merge and lock
@@ -294,10 +297,11 @@ def build_model_json() -> dict | None:
 # ---------------------------------------------------------------------------------------------------- I/O
 
 
-def write_json(path: Path, obj) -> None:
+def write_json(path: Path, obj, compact: bool = False) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_suffix(".tmp")
-    tmp.write_text(json.dumps(obj, indent=1, allow_nan=False) + "\n", encoding="utf-8")
+    text = json.dumps(obj, separators=(",", ":"), allow_nan=False) if compact else json.dumps(obj, indent=1, allow_nan=False)
+    tmp.write_text(text + "\n", encoding="utf-8")
     tmp.replace(path)
 
 
@@ -403,8 +407,6 @@ def write_props(slate_all: dict[str, dict], open_ids: set[str], ctx: dict, injur
         return 0
     fitted, meta = props.load_props_model()
     published = meta["published"]
-    tol = {s: meta["stats"][s]["tolerance"] for s in published}
-    tol_new = {s: v for s, v in (meta.get("rookie") or {}).get("tolerance", {}).items() if s in published}
     pg = data.read_processed("player_games")
     roster = roster if roster is not None else espn.rosters()
     open_slate = [g for g in slate_all.values() if g["gameId"] in open_ids]
@@ -415,9 +417,18 @@ def write_props(slate_all: dict[str, dict], open_ids: set[str], ctx: dict, injur
     by_game: dict[str, list[dict]] = {}
     for r in rows:
         by_game.setdefault(r["gameId"], []).append(r)
+    for espn_id, mine in by_game.items():
+        try:
+            lines = espn.prop_lines(espn_id)  # empty until (and unless) ESPN posts sportsbook lines for the game
+        except espn.ESPNError:
+            continue
+        for r in mine:
+            book = lines.get((r["playerId"].split(":")[-1], r["stat"])) if r["stat"] in props.LINE_STATS else None
+            if book:
+                r["line"] = book["line"]
     written = 0
     for espn_id, mine in by_game.items():
-        doc = props.build_props_doc(slate_all[espn_id]["id"], mine, meta["version"], iso(now), tol, tol_new)
+        doc = props.build_props_doc(slate_all[espn_id]["id"], mine, meta["version"], iso(now))
         write_json(out_dir / "props" / f"{doc['gameId']}.json", doc)
         written += 1
     return written
@@ -439,8 +450,7 @@ def grade_props(finals: list[dict], out_dir: Path) -> int:
         for p in doc["props"]:
             aid = p["playerId"].split(":")[-1]
             actual = props.actual_for(p["stat"], by_player.loc[aid] if aid in by_player.index else None)
-            tol = doc.get("toleranceNew", {}) if p.get("basis") == "position average" else doc["tolerance"]
-            p["actual"], p["grade"] = props.grade_prop(p, actual, tol[p["stat"]])
+            p["actual"], p["grade"] = props.grade_prop(p, actual)
         write_json(path, doc)
         graded += 1
     return graded
@@ -480,28 +490,60 @@ def write_props_model_json(out_dir: Path) -> None:
     if not (props.PROPS_DIR / "meta.json").exists():
         return
     pm = json.loads((props.PROPS_DIR / "meta.json").read_text(encoding="utf-8"))
-    keep = ("n", "model", "baseline", "maeGain", "tolerance", "publish")
+    keep = ("n", "model", "baseline", "maeGain", "reachRate", "publish")
     doc = {"version": pm["version"], "published": pm["published"], "stats": {k: {kk: v[kk] for kk in keep} for k, v in pm["stats"].items()}}
     if pm.get("rookie"):
         r = pm["rookie"]
-        doc["rookie"] = {"n": r["n"], "mae": r["mae"], "baselineMae": r["baselineMae"], "tolerance": r["tolerance"]}
+        doc["rookie"] = {"n": r["n"], "mae": r["mae"], "baselineMae": r["baselineMae"], "reachRate": r.get("reachRate", {})}
     write_json(out_dir / "props_model.json", doc)
 
 
 # ---------------------------------------------------------------------------------------------------- run
 
 
-def refresh_aggregates(season: int, out_dir: Path, games: pd.DataFrame | None = None, full: bool = False) -> None:
-    write_json(out_dir / "record.json", build_record(season, out_dir / "games"))
-    if games is not None:
-        write_json(out_dir / "standings.json", build_standings(games, season))
-    if full and games is not None:
-        schedule = data.read_processed("schedule")
-        write_json(out_dir / "schedule.json", build_schedule(int(schedule.season.max()), schedule, games))
-        last = int(games[(games.season_type == 2)].season.max())  # team stats describe the latest season with games
-        write_json(out_dir / "teams.json", build_teams(last, data.read_processed("team_games"), data.read_processed("player_games")))
+def season_label(season: int) -> str:
+    """2026 -> "2025-26" (seasons are named by the year they end)."""
+    return f"{season - 1}-{str(season)[2:]}"
+
+
+def published_seasons(games_dir: Path) -> dict[int, int]:
+    """{season: number of published game files} from the games folder."""
+    out: dict[int, int] = {}
+    for f in games_dir.glob("*.json"):
+        season = json.loads(f.read_text(encoding="utf-8"))["season"]
+        out[season] = out.get(season, 0) + 1
+    return out
+
+
+def write_season_files(season: int, out_dir: Path, games: pd.DataFrame, schedule: pd.DataFrame | None, team_games: pd.DataFrame | None, player_games: pd.DataFrame | None, current: bool) -> None:
+    """Everything the site shows for one season, under seasons/{season}/: record, standings, schedule and team ratings."""
+    d = out_dir / "seasons" / str(season)
+    write_json(d / "record.json", build_record(season, out_dir / "games"))
+    write_json(d / "standings.json", build_standings(games, season))
+    if schedule is not None and (schedule.season == season).any():
+        write_json(d / "schedule.json", build_schedule(season, schedule, games))
+    if team_games is not None and player_games is not None and ((games.season == season) & (games.season_type == 2)).any():
+        write_json(d / "teams.json", build_teams(season, team_games, player_games))
     if (out_dir / "props").exists():
-        write_json(out_dir / "props_record.json", build_props_record(season, out_dir / "games", out_dir / "props"))
+        write_json(d / "props_record.json", build_props_record(season, out_dir / "games", out_dir / "props"))
+
+
+def refresh_aggregates(season: int, out_dir: Path, games: pd.DataFrame | None = None, full: bool = False) -> None:
+    """Publish the per-season files (the current season, every season that has published games, and the latest season
+    with regular-season games so team ratings exist before the new season starts), the season index and the model files.
+
+    `season` is the current season: the one the record and standings describe even before it has games."""
+    have = published_seasons(out_dir / "games")
+    if games is not None and full:
+        schedule = data.read_processed("schedule")
+        team_games, player_games = data.read_processed("team_games"), data.read_processed("player_games")
+        last = int(games[games.season_type == 2].season.max())
+        for s in sorted({season, last, *have}):
+            write_season_files(s, out_dir, games, schedule, team_games, player_games, s == season)
+    elif games is not None:
+        write_season_files(season, out_dir, games, None, None, None, True)
+    seasons = sorted({season, *have}, reverse=True)
+    write_json(out_dir / "seasons.json", {"current": season, "seasons": [{"season": s, "label": season_label(s), "gameDays": have.get(s, 0)} for s in seasons]})
     write_props_model_json(out_dir)
     mj = build_model_json()
     if mj:
@@ -600,8 +642,81 @@ def backfill(start: str, end: str, out_dir: Path = WEB_DATA, model_for=None, now
             write_day(date, int(season), slate, preds, versions, now, out_dir, backfill=True)
             counts["days"] += 1
             counts["games"] += len(slate)
-    refresh_aggregates(int(window.season.max()), out_dir, data.read_processed("games"))
+    games = data.read_processed("games")
+    current = max(int(data.read_processed("schedule").season.max()), int(games.season.max()))
+    refresh_aggregates(current, out_dir, games, full=True)
     return counts
+
+
+LINES_DIR = data.CACHE_DIR / "props_lines"
+
+
+def pull_prop_lines(season: int, workers: int = 4, force: bool = False) -> dict:
+    """Download DraftKings player prop lines from ESPN for every game of a season into the local cache (one small file per
+    game; games ESPN has no lines for get an empty file so they are not asked again). ESPN has them for playoff games and
+    almost none for the regular season, so most requests are a single quick 404."""
+    from concurrent.futures import ThreadPoolExecutor
+
+    games = data.read_processed("games")
+    ids = [str(g) for g in games[games.season == season].game_id]
+    LINES_DIR.mkdir(parents=True, exist_ok=True)
+    todo = [g for g in ids if force or not (LINES_DIR / f"{g}.json").exists()]
+
+    def one(gid: str) -> int:
+        lines = espn.prop_lines(gid)
+        rows = [{"athleteId": a, "stat": st, **v} for (a, st), v in lines.items()]
+        (LINES_DIR / f"{gid}.json").write_text(json.dumps({"gameId": gid, "lines": rows}, separators=(",", ":")), encoding="utf-8")
+        return len(rows)
+
+    with ThreadPoolExecutor(max_workers=workers) as ex:
+        counts = list(ex.map(one, todo))
+    have = [json.loads((LINES_DIR / f"{g}.json").read_text(encoding="utf-8"))["lines"] for g in ids if (LINES_DIR / f"{g}.json").exists()]
+    return {"games": len(ids), "fetched": len(todo), "withLines": sum(1 for h in have if h), "lines": sum(len(h) for h in have)}
+
+
+def load_prop_lines(game_id: str) -> dict[tuple[str, str], dict]:
+    """The cached lines for a game: {(athlete id, stat): {"line": ..., "odds": [...]}}; empty if none."""
+    path = LINES_DIR / f"{game_id}.json"
+    if not path.exists():
+        return {}
+    return {(r["athleteId"], r["stat"]): {"line": r["line"], "odds": r["odds"]} for r in json.loads(path.read_text(encoding="utf-8"))["lines"]}
+
+
+def backfill_props(season: int, out_dir: Path = WEB_DATA) -> dict:
+    """Replay a past season's props: projected with models trained only on earlier seasons and graded from the box scores.
+    Flagged as a replay. Never replaces a live props file. Files are written compact because there are about 1,300 of them."""
+    published = props.load_props_model()[1]["published"]
+    pg = data.read_processed("player_games")
+    feats = backtest.load_frame(False, "report")
+    pt = props.build_player_table(pg, feats)
+    stats = [s for s in props.STATS if s in published or s in props.PRA_PARTS]
+    fitted = props.train_before(pt, season, stats)
+    games = data.read_processed("games").set_index("game_id")
+    lines = {gid: load_prop_lines(gid) for gid in games[games.season == season].index}
+    lines = {gid: per for gid, per in lines.items() if per}  # only games the book posted lines for
+    rows = props.replay_season_rows(pt, season, fitted, published, lines)
+    by_game: dict[str, list[dict]] = {}
+    for r in rows:
+        by_game.setdefault(r["gameId"], []).append(r)
+    written = skipped = 0
+    for espn_id, mine in by_game.items():
+        g = games.loc[espn_id]
+        path = out_dir / "props" / f"{g.id}.json"
+        if path.exists() and not json.loads(path.read_text(encoding="utf-8")).get("backfill"):
+            skipped += 1  # a live props file is never replaced
+            continue
+        doc = props.build_props_doc(g.id, mine, f"backfill_{season}", iso(pd.Timestamp(g.tipoff) - pd.Timedelta(minutes=1)), backfill=True)
+        write_json(path, doc, compact=True)
+        written += 1
+    with_lines = [r for r in rows if r.get("line") is not None]
+    if with_lines:
+        write_json(
+            out_dir / "seasons" / str(season) / "props_vs_book.json",
+            {"season": season, "source": "DraftKings via ESPN", "games": len(lines), "lines": len(with_lines), "updatedAt": iso(utcnow()), "stats": props_book.compare(with_lines)},
+        )
+    current = max(int(data.read_processed("schedule").season.max()), int(data.read_processed("games").season.max()))
+    refresh_aggregates(current, out_dir, data.read_processed("games"), full=True)
+    return {"games": written, "skippedLive": skipped, "rows": len(rows), "gamesWithLines": len(lines), "rowsWithLines": len(with_lines)}
 
 
 def main() -> None:
@@ -613,6 +728,10 @@ def main() -> None:
     b = sub.add_parser("backfill", help="flagged out-of-sample replay of finished games")
     b.add_argument("--from", dest="start", required=True)
     b.add_argument("--to", dest="end", required=True)
+    pb = sub.add_parser("props-backfill", help="replay a past season's player props (out-of-sample, flagged)")
+    pb.add_argument("--season", type=int, required=True)
+    pl = sub.add_parser("pull-lines", help="download a season's sportsbook player prop lines from ESPN into the local cache")
+    pl.add_argument("--season", type=int, required=True)
     a = ap.parse_args()
 
     if a.cmd == "run":
@@ -624,6 +743,10 @@ def main() -> None:
         write_json(WEB_DATA / "model.json", mj)
         write_props_model_json(WEB_DATA)
         print(f"wrote model.json for {mj['champion']}")
+    elif a.cmd == "pull-lines":
+        print(pull_prop_lines(a.season))
+    elif a.cmd == "props-backfill":
+        print(backfill_props(a.season))
     else:
         print(backfill(a.start, a.end))
 

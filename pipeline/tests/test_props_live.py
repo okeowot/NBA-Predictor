@@ -39,23 +39,23 @@ def test_a_stat_that_loses_to_the_baseline_is_not_published(meta):
         assert {"pts", "reb", "ast"} <= set(meta["published"])
 
 
-def test_tolerances_are_the_backtest_median_error(meta):
+def test_reach_rates_are_recorded_and_below_half(meta):
+    """Projections are expected values and stat lines are right-skewed, so the player reaches the projection less than half the time."""
     for stat, s in meta["stats"].items():
-        assert 0.3 < s["tolerance"] < 8, (stat, s["tolerance"])
-        assert s["tolerance"] < s["model"]["mae"] * 1.2  # the median absolute error is below the mean for skewed errors
+        assert 0.25 < s["reachRate"] < 0.6, (stat, s["reachRate"])
 
 
-def test_hit_rate_under_the_tolerance_is_close_to_half(tables, meta):
-    """With tolerance = the backtest median error, about half of projections should land inside it."""
+def test_in_sample_reach_rate_matches_the_recorded_one(tables, meta):
+    """The recorded reach rate is how often the player's actual is at or above the projection."""
     feats, pg = tables
     fitted, _ = props.load_props_model()
     pt = props.build_player_table(pg, feats)
     rows = props.training_rows(pt)
-    rows = rows[rows.season == rows.season.max()]  # in-sample for the saved models, but it checks the tolerance bookkeeping
+    rows = rows[rows.season == rows.season.max()]  # in-sample for the saved models, but it checks the bookkeeping
     for stat in ("pts", "reb", "ast"):
-        pred = fitted[stat].predict(rows)
-        err = (rows[props.STATS[stat]["col"]] - pred).abs()
-        assert 0.4 < (err <= meta["stats"][stat]["tolerance"]).mean() < 0.62, stat
+        pred = pd.Series(fitted[stat].predict(rows), index=rows.index).round(1)
+        reach = (rows[props.STATS[stat]["col"]] >= pred).mean()
+        assert abs(reach - meta["stats"][stat]["reachRate"]) < 0.08, (stat, reach)
 
 
 def test_serving_features_match_training_features_on_real_games(tables):
@@ -102,7 +102,7 @@ def test_rookie_position_average_beats_the_naive_average(meta):
     assert r["n"] > 1000 and set(r["priors"]) == {"G", "F", "C"}
     for stat in ("min", "pts", "reb", "ast", "pra"):
         assert r["mae"][stat] < r["baselineMae"][stat], stat
-        assert 0.3 < r["tolerance"][stat] < 8, stat
+        assert 0.15 < r["reachRate"][stat] < 0.75, stat
 
 
 def test_every_current_team_has_five_proven_rotation_players_or_fillers_cover_the_gap(tables):

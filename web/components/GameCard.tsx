@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Game } from "@/lib/types";
-import { differsFromBook, winnerPick } from "@/lib/games";
+import { bookName, differsFromBook, winnerPick } from "@/lib/games";
 import { line, num, pct, tipoffET } from "@/lib/format";
 import { team } from "@/lib/teams";
 import { GradeChip, TeamBadge, WinBar } from "./ui";
@@ -71,14 +71,14 @@ export function GameCard({ game }: { game: Game }) {
       {p ? (
         <>
           <div>
-            <WinBar away={game.away} home={game.home} homeProb={p.homeWinProb} bookHomeProb={game.book?.homeWinProb} />
+            <WinBar away={game.away} home={game.home} homeProb={p.homeWinProb} bookHomeProb={game.book?.homeWinProb} book={bookName(game.book)} />
             <div className="mt-1 flex flex-wrap items-center justify-between gap-x-4 text-[0.8125rem] text-muted">
               <span className="tnum">
                 Projected {game.away} {num(p.projectedScore.away)}, {game.home} {num(p.projectedScore.home)}
               </span>
               {bookFav && bookFavProb != null && (
                 <span className="tnum">
-                  Sportsbook: {bookFav} {pct(bookFavProb)}
+                  {bookName(game.book)}: {bookFav} {pct(bookFavProb)}
                 </span>
               )}
             </div>
