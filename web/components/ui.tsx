@@ -2,7 +2,7 @@ import type { Grade, PropGrade } from "@/lib/types";
 import { TeamLogo } from "./TeamLogo";
 import { pct } from "@/lib/format";
 
-const LOGO_SIZE = { sm: 28, md: 36, lg: 48, xl: 84 } as const;
+const LOGO_SIZE = { sm: 35, md: 45, lg: 60, xl: 105 } as const;
 
 /** A team's badge: its logo if logo files were added, otherwise a colored disc with the team code. */
 export function TeamBadge({ code, size = "md" }: { code: string; size?: keyof typeof LOGO_SIZE }) {
