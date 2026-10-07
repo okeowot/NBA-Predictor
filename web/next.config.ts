@@ -9,8 +9,8 @@ const ext = ["png", "svg", "webp"].find((e) => fs.existsSync(path.join(dir, `BOS
 
 const nextConfig: NextConfig = {
   images: {
-    // Next.js 16 only serves image qualities that are listed here. 90 keeps small logos crisp.
-    qualities: [75, 90],
+    // Next.js 16 only serves image qualities that are listed here. 100 keeps the small logos crisp.
+    qualities: [75, 90, 100],
   },
   env: {
     NEXT_PUBLIC_LOGO_BASE: ext ? "/logos" : "",

@@ -36,7 +36,7 @@ export function TeamLogo({ code, size }: { code: string; size: number }) {
   }
   // next/image serves a resized, compressed copy (the source files are ~2400px wide), so pages stay light.
   // `sizes` claims a slot twice as wide as it is drawn, so the browser picks a source with ~2x the pixels
-  // (sharp on high-density screens); quality 90 avoids visible compression on the small logos.
+  // (sharp on high-density screens); quality 100 avoids visible compression on the small logos.
   // No backing disc: the logo sits directly on the page. In dark mode a hairline light outline keeps dark logos visible.
   const inner = size;
   return (
@@ -46,7 +46,7 @@ export function TeamLogo({ code, size }: { code: string; size: number }) {
         alt=""
         width={inner}
         height={inner}
-        quality={90}
+        quality={100}
         sizes={`${inner * 2}px`}
         onError={() => setFailed(true)}
         className="object-contain [filter:var(--logo-filter)]"
