@@ -1,6 +1,6 @@
 import { LOGO_BASE, LOGO_EXT } from "./site";
 
-// Static team info keyed by the ESPN abbreviations the pipeline uses. No logos: just names and colors.
+// Static team info keyed by the ESPN abbreviations the pipeline uses. Names and colors; logo files, if present, are looked up by code (see logoUrl).
 export interface Team {
   code: string;
   city: string;
