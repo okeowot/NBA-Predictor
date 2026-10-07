@@ -43,11 +43,11 @@ export function GradeChip({
 }
 
 /** Two-tone probability bar; the tick marks where the sportsbook has it. */
-export function WinBar({ away, home, homeProb, bookHomeProb }: { away: string; home: string; homeProb: number; bookHomeProb?: number | null }) {
+export function WinBar({ away, home, homeProb, bookHomeProb, book = "Sportsbook" }: { away: string; home: string; homeProb: number; bookHomeProb?: number | null; book?: string }) {
   const awayProb = 1 - homeProb;
   const label =
     `Model: ${away} ${pct(awayProb)}, ${home} ${pct(homeProb)}.` +
-    (bookHomeProb != null ? ` Sportsbook: ${away} ${pct(1 - bookHomeProb)}, ${home} ${pct(bookHomeProb)}.` : "");
+    (bookHomeProb != null ? ` ${book}: ${away} ${pct(1 - bookHomeProb)}, ${home} ${pct(bookHomeProb)}.` : "");
   return (
     <div role="img" aria-label={label} className="relative py-1">
       <div className="flex h-3 overflow-hidden rounded-full bg-surface-2">
@@ -58,7 +58,7 @@ export function WinBar({ away, home, homeProb, bookHomeProb }: { away: string; h
         <span
           className="absolute inset-y-0 w-0.5 rounded bg-fg"
           style={{ left: `calc(${(1 - bookHomeProb) * 100}% - 1px)` }}
-          title={`Sportsbook: ${away} ${pct(1 - bookHomeProb)}`}
+          title={`${book}: ${away} ${pct(1 - bookHomeProb)}`}
         />
       )}
     </div>

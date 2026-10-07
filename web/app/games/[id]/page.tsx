@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getAllGames, getGame, getProps } from "@/lib/data";
 import { dateLabel, line, num, pct, stampET, tipoffET } from "@/lib/format";
-import { differsFromBook, OUT_STATUSES, winnerPick } from "@/lib/games";
+import { bookName, differsFromBook, OUT_STATUSES, winnerPick } from "@/lib/games";
 import { team, teamName } from "@/lib/teams";
 import { GradeChip, SectionTitle, StatusTag, TeamBadge, WinBar } from "@/components/ui";
 import { PropsTable } from "@/components/PropsTable";
@@ -62,6 +62,7 @@ export default async function GamePage({ params }: { params: Promise<{ id: strin
   const away = team(g.away);
   const home = team(g.home);
   const bookHome = g.book?.homeWinProb ?? null;
+  const book = bookName(g.book);
   const date = g.id.slice(0, 10);
   const injuries = g.injuries ?? [];
   const uncertain = injuries.some((i) => !OUT_STATUSES.includes(i.status));
@@ -112,7 +113,7 @@ export default async function GamePage({ params }: { params: Promise<{ id: strin
         <>
           <SectionTitle>Win probability</SectionTitle>
           <div className="rounded-2xl border border-line bg-surface p-4 sm:p-5">
-            <WinBar away={g.away} home={g.home} homeProb={p.homeWinProb} bookHomeProb={bookHome} />
+            <WinBar away={g.away} home={g.home} homeProb={p.homeWinProb} bookHomeProb={bookHome} book={book} />
             <table className="tnum mt-3 w-full text-left text-sm">
               <thead className="text-xs uppercase tracking-wide text-muted">
                 <tr>
@@ -131,7 +132,7 @@ export default async function GamePage({ params }: { params: Promise<{ id: strin
                 </tr>
                 {bookHome != null && (
                   <tr className="border-t border-line">
-                    <th scope="row" className="py-2 font-medium text-muted">Sportsbook</th>
+                    <th scope="row" className="py-2 font-medium text-muted">{book}</th>
                     <td className="py-2 text-right text-muted">{pct(1 - bookHome, 1)}</td>
                     <td className="py-2 text-right text-muted">{pct(bookHome, 1)}</td>
                   </tr>
@@ -139,7 +140,7 @@ export default async function GamePage({ params }: { params: Promise<{ id: strin
               </tbody>
             </table>
             {differsFromBook(g) && (
-              <p className="mt-2 rounded-lg bg-accent-soft px-3 py-2 text-sm text-accent">The model and the sportsbook disagree here. The model never sees the book&apos;s line.</p>
+              <p className="mt-2 rounded-lg bg-accent-soft px-3 py-2 text-sm text-accent">The model and {book === "Sportsbook" ? "the sportsbook" : book} disagree here. The model never sees the book&apos;s line.</p>
             )}
             <p className="tnum mt-3 text-sm text-muted">
               Projected score: {g.away} {num(p.projectedScore.away)}, {g.home} {num(p.projectedScore.home)}
@@ -153,14 +154,14 @@ export default async function GamePage({ params }: { params: Promise<{ id: strin
               label="Spread"
               pick={p.spread ? `${p.spread.pick} ${line(p.spread.line)}` : null}
               prob={p.spread ? `${pct(p.spread.prob)} to cover` : null}
-              lockedLine={g.book?.spreadHome != null ? `Line: ${g.home} ${line(g.book.spreadHome)}` : null}
+              lockedLine={g.book?.spreadHome != null ? `${g.book.provider ? `${g.book.provider} line` : "Line"}: ${g.home} ${line(g.book.spreadHome)}` : null}
               grade={gr?.spread}
             />
             <PickCard
               label="Total"
               pick={p.total ? `${p.total.pick === "over" ? "Over" : "Under"} ${p.total.line}` : null}
               prob={p.total ? `${pct(p.total.prob)} to hit` : null}
-              lockedLine={g.book?.total != null ? `Line: ${g.book.total}` : null}
+              lockedLine={g.book?.total != null ? `${g.book.provider ? `${g.book.provider} line` : "Line"}: ${g.book.total}` : null}
               grade={gr?.total}
             />
           </div>

@@ -1,4 +1,9 @@
-import type { Game, Tallies } from "./types";
+import type { BookSnapshot, Game, Tallies } from "./types";
+
+/** The book's name for labels: the provider saved with the line (e.g. DraftKings), or "Sportsbook" when it was not recorded. */
+export function bookName(book?: BookSnapshot | null): string {
+  return book?.provider || "Sportsbook";
+}
 
 /** The model's straight-up pick and its probability. */
 export function winnerPick(g: Game): { team: string; prob: number } | null {
