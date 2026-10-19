@@ -1,7 +1,7 @@
 name: Retrain model
 
 # Walk-forward backtest, then the new model becomes champion unless its log loss is worse than the best ever recorded
-# by more than the tolerance (see ballknowledge.models.promote_if_better).
+# by more than the tolerance (see ballknowledge.models.promote_if_better). Runs from main only.
 on:
   schedule:
     - cron: "0 9 * * 1" # Monday morning, after the weekend's games are graded
