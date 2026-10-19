@@ -1,7 +1,17 @@
 {
  "date": "2026-10-19",
- "capturedAt": "2026-10-19T19:24:48Z",
+ "capturedAt": "2026-10-19T21:02:27Z",
  "players": [
+  {
+   "team": "ATL",
+   "playerId": "espn:None",
+   "player": "Mouhamed Gueye",
+   "position": "F",
+   "status": "Out",
+   "note": "Gueye underwent surgery Tuesday to repair a fractured left foot that he suffered during a workout last week, Brad Rowland of the Locked On Podcast Network reports.",
+   "returnDate": "2026-11-20",
+   "updated": "2026-10-19T19:38Z"
+  },
   {
    "team": "ATL",
    "playerId": "espn:None",
@@ -11,16 +21,6 @@
    "note": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
    "returnDate": "2027-07-01",
    "updated": "2026-09-21T19:50Z"
-  },
-  {
-   "team": "ATL",
-   "playerId": "espn:None",
-   "player": "Mouhamed Gueye",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Gueye underwent surgery Tuesday to repair a fractured left foot that he suffered during a workout last week, Brad Rowland of the Locked On Podcast Network reports.",
-   "returnDate": "2026-10-21",
-   "updated": "2026-07-19T00:14Z"
   },
   {
    "team": "BOS",
@@ -235,11 +235,21 @@
   {
    "team": "GS",
    "playerId": "espn:None",
+   "player": "Stephen Curry",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Curry (ankle) is expected to play in Wednesday's season opener against the Lakers, per Kenzo Fukuda of ClutchPoints.com.",
+   "returnDate": "2026-10-21",
+   "updated": "2026-10-19T19:10Z"
+  },
+  {
+   "team": "GS",
+   "playerId": "espn:None",
    "player": "Kristaps Porzingis",
    "position": "C",
    "status": "Out",
    "note": "Porzingis (undisclosed) won't travel with the Warriors and remains out indefinitely, Luca Evans of the San Francisco Chronicle reports.",
-   "returnDate": "2026-11-09",
+   "returnDate": "2026-12-01",
    "updated": "2026-10-19T19:09Z"
   },
   {
@@ -261,16 +271,6 @@
    "note": "Podziemski (back) is questionable for Wednesday's season opener against the Lakers, per Dalton Johnson of NBC Sports Bay Area.",
    "returnDate": "2026-10-21",
    "updated": "2026-10-19T19:05Z"
-  },
-  {
-   "team": "GS",
-   "playerId": "espn:None",
-   "player": "Stephen Curry",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Curry sustained a right ankle injury during Sunday's practice but is expected to be fine, Dalton Johnson of NBC Sports Bay Area reports.",
-   "returnDate": "2026-10-21",
-   "updated": "2026-10-18T23:45Z"
   },
   {
    "team": "GS",
@@ -385,12 +385,12 @@
   {
    "team": "LAL",
    "playerId": "espn:None",
-   "player": "Jarred Vanderbilt",
-   "position": "F",
+   "player": "Bronny James",
+   "position": "G",
    "status": "Day-To-Day",
-   "note": "Vanderbilt (undisclosed) isn't expected to play in Friday's preseason game against the Nuggets, Thuc Nhi Nguyen of the Los Angeles Times reports.",
+   "note": "James (illness) was excused from practice Monday, per Jovan Buha of The Athletic.",
    "returnDate": "2026-10-21",
-   "updated": "2026-10-17T02:52Z"
+   "updated": "2026-10-19T19:51Z"
   },
   {
    "team": "LAL",
@@ -398,19 +398,9 @@
    "player": "Cameron Carr",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Carr (undisclosed) has been ruled out for Friday's preseason game against Denver, Benjamin Royer of The Orange County Register reports.",
+   "note": "Carr (undisclosed) didn't practice Monday, per Thuc Nhi Nguyen of the Los Angeles Times.",
    "returnDate": "2026-10-21",
-   "updated": "2026-10-17T00:59Z"
-  },
-  {
-   "team": "LAL",
-   "playerId": "espn:None",
-   "player": "Collin Sexton",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Sexton (lower leg) has been ruled out for Friday's preseason game against the Nuggets, Law Murray of The Athletic reports.",
-   "returnDate": "2026-10-21",
-   "updated": "2026-10-17T00:57Z"
+   "updated": "2026-10-19T19:49Z"
   },
   {
    "team": "LAL",
@@ -418,9 +408,29 @@
    "player": "Adou Thiero",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Thiero (undisclosed) is out for Friday's preseason finale versus the Nuggets, Benjamin Royer of The Orange County Register reports.",
+   "note": "Thiero (undisclosed) didn't practice Monday, per Thuc Nhi Nguyen of the Los Angeles Times.",
    "returnDate": "2026-10-21",
-   "updated": "2026-10-17T00:56Z"
+   "updated": "2026-10-19T19:48Z"
+  },
+  {
+   "team": "LAL",
+   "playerId": "espn:None",
+   "player": "Collin Sexton",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Sexton (lower leg) fully practiced Monday, per Dan Woike of The Athletic.",
+   "returnDate": "2026-10-21",
+   "updated": "2026-10-19T19:46Z"
+  },
+  {
+   "team": "LAL",
+   "playerId": "espn:None",
+   "player": "Jarred Vanderbilt",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Vanderbilt (undisclosed) isn't expected to play in Friday's preseason game against the Nuggets, Thuc Nhi Nguyen of the Los Angeles Times reports.",
+   "returnDate": "2026-10-21",
+   "updated": "2026-10-17T02:52Z"
   },
   {
    "team": "MEM",
@@ -730,7 +740,7 @@
    "status": "Day-To-Day",
    "note": "Kennard (knee) has been ruled out for the Suns' final game of the preseason Friday against Utah, John Gambadoro of Arizona Sports 98.7 FM reports.",
    "returnDate": "2026-10-21",
-   "updated": "2026-10-19T19:10Z"
+   "updated": "2026-10-19T20:56Z"
   },
   {
    "team": "PHX",
