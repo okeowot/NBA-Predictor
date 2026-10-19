@@ -2,7 +2,7 @@ name: Refresh predictions
 
 # Predicts games that have not tipped off, locks the ones that have, grades finals and republishes the JSON.
 # Predictions are refreshed until tip-off, so runs cluster just before each wave of tip-offs. Times are UTC.
-# Scheduled workflows only run from the default branch.
+# Scheduled workflows only run from the default branch (main).
 on:
   schedule:
     - cron: "30 13 * * *" # daily sweep after the hoopR data refresh (about 12:10): lines, injuries, the day's games
