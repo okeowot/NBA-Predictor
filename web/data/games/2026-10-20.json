@@ -1,0 +1,115 @@
+{
+ "season": 2027,
+ "date": "2026-10-20",
+ "generatedAt": "2026-10-19T13:49:50Z",
+ "games": [
+  {
+   "id": "2026-10-20_BOS_DET",
+   "tipoff": "2026-10-20T19:00Z",
+   "seasonType": "regular",
+   "away": "BOS",
+   "home": "DET",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261001_094720",
+    "frozenAt": "2026-10-19T13:49:50Z",
+    "homeWinProb": 0.5331,
+    "projectedScore": {
+     "away": 105.8,
+     "home": 106.3
+    },
+    "spread": {
+     "pick": "DET",
+     "line": 1.5,
+     "prob": 0.5616
+    },
+    "total": {
+     "pick": "under",
+     "line": 222.5,
+     "prob": 0.711
+    }
+   },
+   "book": {
+    "homeWinProb": 0.4957,
+    "spreadHome": 1.5,
+    "total": 222.5,
+    "provider": "DraftKings",
+    "asOf": "2026-10-19T13:49:50Z"
+   },
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-10-20_PHI_NY",
+   "tipoff": "2026-10-20T23:00Z",
+   "seasonType": "regular",
+   "away": "PHI",
+   "home": "NY",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261001_094720",
+    "frozenAt": "2026-10-19T13:49:50Z",
+    "homeWinProb": 0.771,
+    "projectedScore": {
+     "away": 103.2,
+     "home": 112.3
+    },
+    "spread": {
+     "pick": "NY",
+     "line": -4.5,
+     "prob": 0.6375
+    },
+    "total": {
+     "pick": "under",
+     "line": 231.5,
+     "prob": 0.8063
+    }
+   },
+   "book": {
+    "homeWinProb": 0.6225,
+    "spreadHome": -4.5,
+    "total": 231.5,
+    "provider": "DraftKings",
+    "asOf": "2026-10-19T13:49:50Z"
+   },
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-10-20_OKC_SA",
+   "tipoff": "2026-10-21T01:30Z",
+   "seasonType": "regular",
+   "away": "OKC",
+   "home": "SA",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261001_094720",
+    "frozenAt": "2026-10-19T13:49:50Z",
+    "homeWinProb": 0.5967,
+    "projectedScore": {
+     "away": 108.2,
+     "home": 110.9
+    },
+    "spread": {
+     "pick": "SA",
+     "line": -2.5,
+     "prob": 0.5034
+    },
+    "total": {
+     "pick": "under",
+     "line": 231.5,
+     "prob": 0.7476
+    }
+   },
+   "book": {
+    "homeWinProb": 0.5514,
+    "spreadHome": -2.5,
+    "total": 231.5,
+    "provider": "DraftKings",
+    "asOf": "2026-10-19T13:49:50Z"
+   },
+   "result": null,
+   "injuries": []
+  }
+ ]
+}
