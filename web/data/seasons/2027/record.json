@@ -1,25 +1,43 @@
 {
- "updatedAt": "2026-10-20T20:00:41Z",
+ "updatedAt": "2026-10-20T22:44:24Z",
  "season": 2027,
  "backfilledGames": 0,
  "overall": {
   "winner": {
-   "hit": 0,
+   "hit": 1,
    "miss": 0,
    "push": 0
   },
   "spread": {
-   "hit": 0,
+   "hit": 1,
    "miss": 0,
    "push": 0
   },
   "total": {
    "hit": 0,
-   "miss": 0,
+   "miss": 1,
    "push": 0
   }
  },
- "byMonth": {},
+ "byMonth": {
+  "2026-10": {
+   "winner": {
+    "hit": 1,
+    "miss": 0,
+    "push": 0
+   },
+   "spread": {
+    "hit": 1,
+    "miss": 0,
+    "push": 0
+   },
+   "total": {
+    "hit": 0,
+    "miss": 1,
+    "push": 0
+   }
+  }
+ },
  "postseason": {
   "winner": {
    "hit": 0,

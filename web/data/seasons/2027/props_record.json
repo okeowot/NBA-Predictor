@@ -1,6 +1,42 @@
 {
- "updatedAt": "2026-10-20T20:00:41Z",
+ "updatedAt": "2026-10-20T22:44:24Z",
  "season": 2027,
- "byStat": {},
+ "byStat": {
+  "min": {
+   "hit": 7,
+   "miss": 2,
+   "void": 1,
+   "hitRate": 0.7778,
+   "mae": 3.122
+  },
+  "pts": {
+   "hit": 8,
+   "miss": 1,
+   "void": 1,
+   "hitRate": 0.8889,
+   "mae": 7.411
+  },
+  "reb": {
+   "hit": 5,
+   "miss": 4,
+   "void": 1,
+   "hitRate": 0.5556,
+   "mae": 1.778
+  },
+  "ast": {
+   "hit": 5,
+   "miss": 4,
+   "void": 1,
+   "hitRate": 0.5556,
+   "mae": 2.011
+  },
+  "pra": {
+   "hit": 8,
+   "miss": 1,
+   "void": 1,
+   "hitRate": 0.8889,
+   "mae": 8.022
+  }
+ },
  "byStatNew": {}
 }

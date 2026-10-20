@@ -1,0 +1,206 @@
+{
+ "season": 2027,
+ "updatedAt": "2026-10-20T22:44:24Z",
+ "teams": {
+  "BOS": {
+   "gp": 1,
+   "w": 0,
+   "l": 1,
+   "pts": 113.0,
+   "oppPts": 121.0,
+   "ortg": 111.7,
+   "drtg": 119.6,
+   "pace": 101.2,
+   "efg": 0.5511,
+   "tov": 0.1259,
+   "orb": 0.2553,
+   "ftr": 0.2386,
+   "fg3p": 0.4048,
+   "fg3r": 0.4773,
+   "d_efg": 0.5407,
+   "d_tov": 0.1452,
+   "d_orb": 0.3415,
+   "d_ftr": 0.3721,
+   "d_fg3p": 0.375,
+   "d_fg3r": 0.4651,
+   "net": -7.9,
+   "ranks": {
+    "ortg": 2,
+    "drtg": 2,
+    "efg": 1,
+    "tov": 1,
+    "orb": 2,
+    "ftr": 2,
+    "fg3p": 1,
+    "d_efg": 1,
+    "d_tov": 1,
+    "d_orb": 2,
+    "d_ftr": 2,
+    "d_fg3p": 1,
+    "net": 2
+   },
+   "leaders": {
+    "pts": [
+     {
+      "player": "Paul George",
+      "playerId": "espn:4251",
+      "value": 38.0,
+      "gp": 1
+     },
+     {
+      "player": "Derrick White",
+      "playerId": "espn:3078576",
+      "value": 17.0,
+      "gp": 1
+     },
+     {
+      "player": "Payton Pritchard",
+      "playerId": "espn:4066354",
+      "value": 17.0,
+      "gp": 1
+     }
+    ],
+    "reb": [
+     {
+      "player": "Jordan Walsh",
+      "playerId": "espn:4683689",
+      "value": 6.0,
+      "gp": 1
+     },
+     {
+      "player": "Paul George",
+      "playerId": "espn:4251",
+      "value": 5.0,
+      "gp": 1
+     },
+     {
+      "player": "Jayson Tatum",
+      "playerId": "espn:4065648",
+      "value": 4.0,
+      "gp": 1
+     }
+    ],
+    "ast": [
+     {
+      "player": "Jayson Tatum",
+      "playerId": "espn:4065648",
+      "value": 11.0,
+      "gp": 1
+     },
+     {
+      "player": "Derrick White",
+      "playerId": "espn:3078576",
+      "value": 8.0,
+      "gp": 1
+     },
+     {
+      "player": "Paul George",
+      "playerId": "espn:4251",
+      "value": 3.0,
+      "gp": 1
+     }
+    ]
+   }
+  },
+  "DET": {
+   "gp": 1,
+   "w": 1,
+   "l": 0,
+   "pts": 121.0,
+   "oppPts": 113.0,
+   "ortg": 119.6,
+   "drtg": 111.7,
+   "pace": 101.2,
+   "efg": 0.5407,
+   "tov": 0.1452,
+   "orb": 0.3415,
+   "ftr": 0.3721,
+   "fg3p": 0.375,
+   "fg3r": 0.4651,
+   "d_efg": 0.5511,
+   "d_tov": 0.1259,
+   "d_orb": 0.2553,
+   "d_ftr": 0.2386,
+   "d_fg3p": 0.4048,
+   "d_fg3r": 0.4773,
+   "net": 7.9,
+   "ranks": {
+    "ortg": 1,
+    "drtg": 1,
+    "efg": 2,
+    "tov": 2,
+    "orb": 1,
+    "ftr": 1,
+    "fg3p": 2,
+    "d_efg": 2,
+    "d_tov": 2,
+    "d_orb": 1,
+    "d_ftr": 1,
+    "d_fg3p": 2,
+    "net": 1
+   },
+   "leaders": {
+    "pts": [
+     {
+      "player": "Cade Cunningham",
+      "playerId": "espn:4432166",
+      "value": 22.0,
+      "gp": 1
+     },
+     {
+      "player": "Jalen Duren",
+      "playerId": "espn:4433621",
+      "value": 22.0,
+      "gp": 1
+     },
+     {
+      "player": "Duncan Robinson",
+      "playerId": "espn:3157465",
+      "value": 21.0,
+      "gp": 1
+     }
+    ],
+    "reb": [
+     {
+      "player": "Ausar Thompson",
+      "playerId": "espn:4684742",
+      "value": 11.0,
+      "gp": 1
+     },
+     {
+      "player": "Jalen Duren",
+      "playerId": "espn:4433621",
+      "value": 9.0,
+      "gp": 1
+     },
+     {
+      "player": "Paul Reed",
+      "playerId": "espn:4278562",
+      "value": 6.0,
+      "gp": 1
+     }
+    ],
+    "ast": [
+     {
+      "player": "Cade Cunningham",
+      "playerId": "espn:4432166",
+      "value": 8.0,
+      "gp": 1
+     },
+     {
+      "player": "Ausar Thompson",
+      "playerId": "espn:4684742",
+      "value": 5.0,
+      "gp": 1
+     },
+     {
+      "player": "Daniss Jenkins",
+      "playerId": "espn:5107199",
+      "value": 3.0,
+      "gp": 1
+     }
+    ]
+   }
+  }
+ }
+}

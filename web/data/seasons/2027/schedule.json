@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-10-20T20:00:41Z",
+ "updatedAt": "2026-10-20T22:44:24Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -9,8 +9,11 @@
    "away": "BOS",
    "home": "DET",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 113,
+    "home": 121
+   }
   },
   {
    "id": "2026-10-20_PHI_NY",

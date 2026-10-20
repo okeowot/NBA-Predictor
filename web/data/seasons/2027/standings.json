@@ -1,7 +1,15 @@
 {
  "season": 2027,
- "updatedAt": "2026-10-20T20:00:41Z",
+ "updatedAt": "2026-10-20T22:44:24Z",
  "teams": [
+  {
+   "team": "DET",
+   "conference": "East",
+   "w": 1,
+   "l": 0,
+   "pf": 121,
+   "pa": 113
+  },
   {
    "team": "ATL",
    "conference": "East",
@@ -12,14 +20,6 @@
   },
   {
    "team": "BKN",
-   "conference": "East",
-   "w": 0,
-   "l": 0,
-   "pf": 0,
-   "pa": 0
-  },
-  {
-   "team": "BOS",
    "conference": "East",
    "w": 0,
    "l": 0,
@@ -61,14 +61,6 @@
   {
    "team": "DEN",
    "conference": "West",
-   "w": 0,
-   "l": 0,
-   "pf": 0,
-   "pa": 0
-  },
-  {
-   "team": "DET",
-   "conference": "East",
    "w": 0,
    "l": 0,
    "pf": 0,
@@ -241,6 +233,14 @@
    "l": 0,
    "pf": 0,
    "pa": 0
+  },
+  {
+   "team": "BOS",
+   "conference": "East",
+   "w": 0,
+   "l": 1,
+   "pf": 113,
+   "pa": 121
   }
  ]
 }
