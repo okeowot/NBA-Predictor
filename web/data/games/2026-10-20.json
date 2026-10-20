@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-10-20",
- "generatedAt": "2026-10-20T01:46:28Z",
+ "generatedAt": "2026-10-20T04:52:25Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -12,7 +12,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261019_162006",
-    "frozenAt": "2026-10-20T01:46:28Z",
+    "frozenAt": "2026-10-20T04:52:25Z",
     "homeWinProb": 0.5331,
     "projectedScore": {
      "away": 105.8,
@@ -25,16 +25,16 @@
     },
     "total": {
      "pick": "under",
-     "line": 222.5,
-     "prob": 0.711
+     "line": 221.5,
+     "prob": 0.6924
     }
    },
    "book": {
     "homeWinProb": 0.4783,
     "spreadHome": 1.5,
-    "total": 222.5,
-    "provider": "Draft Kings",
-    "asOf": "2026-10-20T01:46:28Z"
+    "total": 221.5,
+    "provider": "DraftKings",
+    "asOf": "2026-10-20T04:52:25Z"
    },
    "result": null,
    "injuries": []
@@ -48,7 +48,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261019_162006",
-    "frozenAt": "2026-10-20T01:46:28Z",
+    "frozenAt": "2026-10-20T04:52:25Z",
     "homeWinProb": 0.771,
     "projectedScore": {
      "away": 103.2,
@@ -69,8 +69,8 @@
     "homeWinProb": 0.6164,
     "spreadHome": -4.5,
     "total": 232.5,
-    "provider": "Draft Kings",
-    "asOf": "2026-10-20T01:46:28Z"
+    "provider": "DraftKings",
+    "asOf": "2026-10-20T04:52:25Z"
    },
    "result": null,
    "injuries": []
@@ -84,7 +84,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261019_162006",
-    "frozenAt": "2026-10-20T01:46:28Z",
+    "frozenAt": "2026-10-20T04:52:25Z",
     "homeWinProb": 0.5967,
     "projectedScore": {
      "away": 108.2,
@@ -92,8 +92,8 @@
     },
     "spread": {
      "pick": "SA",
-     "line": -2.5,
-     "prob": 0.5034
+     "line": -1.5,
+     "prob": 0.5338
     },
     "total": {
      "pick": "under",
@@ -102,11 +102,11 @@
     }
    },
    "book": {
-    "homeWinProb": 0.5325,
-    "spreadHome": -2.5,
+    "homeWinProb": 0.5261,
+    "spreadHome": -1.5,
     "total": 231.5,
-    "provider": "Draft Kings",
-    "asOf": "2026-10-20T01:46:28Z"
+    "provider": "DraftKings",
+    "asOf": "2026-10-20T04:52:25Z"
    },
    "result": null,
    "injuries": []
