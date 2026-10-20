@@ -122,6 +122,11 @@ def _read_all(kind: str, cols: list[str]) -> pd.DataFrame:
     return pd.concat(frames, ignore_index=True)
 
 
+# hoopR stores these four team box columns as text ("13"); ESPN box scores (the patch) give integers. Left alone, the two
+# make a mixed-type column that parquet refuses to write, so every source is made numeric before they are combined.
+TEXT_NUMERIC_COLS = ("fast_break_points", "points_in_paint", "turnover_points", "largest_lead")
+
+
 def _normalize_columns(df: pd.DataFrame, cols: list[str], name: str) -> pd.DataFrame:
     for c in cols:
         if c not in df.columns:
@@ -129,7 +134,11 @@ def _normalize_columns(df: pd.DataFrame, cols: list[str], name: str) -> pd.DataF
                 df[c] = pd.NA
             else:
                 raise DataError(f"{name} is missing column {c!r}")
-    return df[cols]
+    out = df[cols].copy()
+    for c in TEXT_NUMERIC_COLS:
+        if c in out.columns:
+            out[c] = pd.to_numeric(out[c], errors="coerce")
+    return out
 
 
 def known_game_ids() -> set[str]:
