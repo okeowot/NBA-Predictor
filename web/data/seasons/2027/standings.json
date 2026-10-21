@@ -1,7 +1,15 @@
 {
  "season": 2027,
- "updatedAt": "2026-10-21T01:32:45Z",
+ "updatedAt": "2026-10-21T04:49:46Z",
  "teams": [
+  {
+   "team": "OKC",
+   "conference": "West",
+   "w": 1,
+   "l": 0,
+   "pf": 116,
+   "pa": 104
+  },
   {
    "team": "DET",
    "conference": "East",
@@ -9,6 +17,14 @@
    "l": 0,
    "pf": 121,
    "pa": 113
+  },
+  {
+   "team": "PHI",
+   "conference": "East",
+   "w": 1,
+   "l": 0,
+   "pf": 106,
+   "pa": 100
   },
   {
    "team": "ATL",
@@ -147,31 +163,7 @@
    "pa": 0
   },
   {
-   "team": "NY",
-   "conference": "East",
-   "w": 0,
-   "l": 0,
-   "pf": 0,
-   "pa": 0
-  },
-  {
-   "team": "OKC",
-   "conference": "West",
-   "w": 0,
-   "l": 0,
-   "pf": 0,
-   "pa": 0
-  },
-  {
    "team": "ORL",
-   "conference": "East",
-   "w": 0,
-   "l": 0,
-   "pf": 0,
-   "pa": 0
-  },
-  {
-   "team": "PHI",
    "conference": "East",
    "w": 0,
    "l": 0,
@@ -188,14 +180,6 @@
   },
   {
    "team": "POR",
-   "conference": "West",
-   "w": 0,
-   "l": 0,
-   "pf": 0,
-   "pa": 0
-  },
-  {
-   "team": "SA",
    "conference": "West",
    "w": 0,
    "l": 0,
@@ -235,12 +219,28 @@
    "pa": 0
   },
   {
+   "team": "NY",
+   "conference": "East",
+   "w": 0,
+   "l": 1,
+   "pf": 100,
+   "pa": 106
+  },
+  {
    "team": "BOS",
    "conference": "East",
    "w": 0,
    "l": 1,
    "pf": 113,
    "pa": 121
+  },
+  {
+   "team": "SA",
+   "conference": "West",
+   "w": 0,
+   "l": 1,
+   "pf": 104,
+   "pa": 116
   }
  ]
 }

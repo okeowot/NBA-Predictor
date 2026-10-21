@@ -1,0 +1,79 @@
+{
+ "season": 2027,
+ "date": "2026-10-22",
+ "generatedAt": "2026-10-21T04:48:48Z",
+ "games": [
+  {
+   "id": "2026-10-22_CLE_PHI",
+   "tipoff": "2026-10-22T23:00Z",
+   "seasonType": "regular",
+   "away": "CLE",
+   "home": "PHI",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261019_162006",
+    "frozenAt": "2026-10-21T04:48:48Z",
+    "homeWinProb": 0.4935,
+    "projectedScore": {
+     "away": 111.2,
+     "home": 110.8
+    },
+    "spread": {
+     "pick": "CLE",
+     "line": 2.5,
+     "prob": 0.5879
+    },
+    "total": {
+     "pick": "under",
+     "line": 235.5,
+     "prob": 0.7668
+    }
+   },
+   "book": {
+    "homeWinProb": 0.5635,
+    "spreadHome": -2.5,
+    "total": 235.5,
+    "provider": "DraftKings",
+    "asOf": "2026-10-21T04:48:48Z"
+   },
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-10-22_DEN_OKC",
+   "tipoff": "2026-10-23T01:30Z",
+   "seasonType": "regular",
+   "away": "DEN",
+   "home": "OKC",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261019_162006",
+    "frozenAt": "2026-10-21T04:48:48Z",
+    "homeWinProb": 0.7293,
+    "projectedScore": {
+     "away": 109.6,
+     "home": 116.4
+    },
+    "spread": {
+     "pick": "DEN",
+     "line": 8.5,
+     "prob": 0.5522
+    },
+    "total": {
+     "pick": "under",
+     "line": 234.5,
+     "prob": 0.6764
+    }
+   },
+   "book": {
+    "homeWinProb": 0.718,
+    "spreadHome": -8.5,
+    "total": 234.5,
+    "provider": "DraftKings",
+    "asOf": "2026-10-21T04:48:48Z"
+   },
+   "result": null,
+   "injuries": []
+  }
+ ]
+}

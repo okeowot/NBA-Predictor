@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-10-20",
- "generatedAt": "2026-10-21T01:31:40Z",
+ "generatedAt": "2026-10-21T04:48:48Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -55,7 +55,7 @@
    "seasonType": "regular",
    "away": "PHI",
    "home": "NY",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261019_162006",
     "frozenAt": "2026-10-20T22:43:27Z",
@@ -82,16 +82,26 @@
     "provider": "DraftKings",
     "asOf": "2026-10-20T22:43:27Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 106,
+     "home": 100
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "miss",
+     "total": "hit"
+    }
+   },
    "injuries": []
   },
   {
    "id": "2026-10-20_OKC_SA",
-   "tipoff": "2026-10-21T01:30Z",
+   "tipoff": "2026-10-21T01:50Z",
    "seasonType": "regular",
    "away": "OKC",
    "home": "SA",
-   "status": "scheduled",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261019_162006",
     "frozenAt": "2026-10-21T00:36:09Z",
@@ -118,7 +128,17 @@
     "provider": "DraftKings",
     "asOf": "2026-10-21T00:36:09Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 116,
+     "home": 104
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "miss",
+     "total": "hit"
+    }
+   },
    "injuries": []
   }
  ]
