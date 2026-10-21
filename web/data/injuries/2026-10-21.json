@@ -1,6 +1,6 @@
 {
  "date": "2026-10-21",
- "capturedAt": "2026-10-21T12:13:25Z",
+ "capturedAt": "2026-10-21T18:09:46Z",
  "players": [
   {
    "team": "ATL",
@@ -85,6 +85,16 @@
   {
    "team": "CHI",
    "playerId": "espn:None",
+   "player": "Jordan Hawkins",
+   "position": "G",
+   "status": "Out",
+   "note": "Hawkins (illness) is out for Wednesday's game against the Raptors, K.C. Johnson of Chicago Sports Network reports.",
+   "returnDate": "2026-10-23",
+   "updated": "2026-10-21T18:03Z"
+  },
+  {
+   "team": "CHI",
+   "playerId": "espn:None",
    "player": "Leonard Miller",
    "position": "F",
    "status": "Day-To-Day",
@@ -135,16 +145,6 @@
   {
    "team": "CHI",
    "playerId": "espn:None",
-   "player": "Jordan Hawkins",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Hawkins (illness) is out for Wednesday's game against the Raptors, K.C. Johnson of Chicago Sports Network reports.",
-   "returnDate": "2026-10-21",
-   "updated": "2026-10-20T18:33Z"
-  },
-  {
-   "team": "CHI",
-   "playerId": "espn:None",
    "player": "Nic Claxton",
    "position": "C",
    "status": "Out",
@@ -188,9 +188,9 @@
    "player": "Jett Howard",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Howard (calf) is listed as questionable for Wednesday's game against the Rockets.",
+   "note": "Howard (calf) is now doubtful for Wednesday against the Rockets.",
    "returnDate": "2026-10-21",
-   "updated": "2026-10-21T00:37Z"
+   "updated": "2026-10-21T17:18Z"
   },
   {
    "team": "DAL",
@@ -257,10 +257,10 @@
    "playerId": "espn:None",
    "player": "Taurean Prince",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Prince (personal) is out for Tuesday's game against the Celtics.",
    "returnDate": "2026-10-23",
-   "updated": "2026-10-20T14:17Z"
+   "updated": "2026-10-21T14:05Z"
   },
   {
    "team": "GS",
@@ -497,20 +497,20 @@
    "playerId": "espn:None",
    "player": "Thomas Sorber",
    "position": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Sorber (knee) won't play in Tuesday's season opener against the Spurs, Justin Martinez of The Oklahoman reports.",
    "returnDate": "2026-10-22",
-   "updated": "2026-10-19T22:11Z"
+   "updated": "2026-10-21T14:05Z"
   },
   {
    "team": "OKC",
    "playerId": "espn:None",
    "player": "Nikola Topic",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Topic (back) won't play in Tuesday's season opener against the Spurs, Justin Martinez of The Oklahoman reports.",
    "returnDate": "2026-10-22",
-   "updated": "2026-10-19T22:09Z"
+   "updated": "2026-10-21T14:04Z"
   },
   {
    "team": "OKC",
@@ -565,22 +565,22 @@
   {
    "team": "PHI",
    "playerId": "espn:None",
+   "player": "Tacko Fall",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Fall (hip) is out for Tuesday's regular-season opener against the Knicks, Adam Aaronson of PhillyVoice.com reports.",
+   "returnDate": "2026-10-22",
+   "updated": "2026-10-21T14:04Z"
+  },
+  {
+   "team": "PHI",
+   "playerId": "espn:None",
    "player": "Dean Wade",
    "position": "F",
    "status": "Day-To-Day",
    "note": "Wade (ankle) is out for Tuesday's game against the Knicks.",
    "returnDate": "2026-10-22",
    "updated": "2026-10-21T02:29Z"
-  },
-  {
-   "team": "PHI",
-   "playerId": "espn:None",
-   "player": "Tacko Fall",
-   "position": "C",
-   "status": "Out",
-   "note": "Fall (hip) is out for Tuesday's regular-season opener against the Knicks, Adam Aaronson of PhillyVoice.com reports.",
-   "returnDate": "2026-10-22",
-   "updated": "2026-10-19T21:10Z"
   },
   {
    "team": "PHI",
@@ -610,7 +610,7 @@
    "status": "Day-To-Day",
    "note": "Kennard (knee) is listed as questionable for Wednesday's game against Portland.",
    "returnDate": "2026-10-21",
-   "updated": "2026-10-21T12:00Z"
+   "updated": "2026-10-21T18:03Z"
   },
   {
    "team": "PHX",
@@ -717,10 +717,10 @@
    "playerId": "espn:None",
    "player": "Tobias Harris",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Harris (calf) will not be ready for the season opener Wednesday against the Thunder, Matt Guzman of SI.com reports.",
    "returnDate": "2026-10-23",
-   "updated": "2026-10-19T17:51Z"
+   "updated": "2026-10-21T14:05Z"
   },
   {
    "team": "SA",
@@ -741,16 +741,6 @@
    "note": "Bittle (foot) is out for Wednesday's season opener against the Bulls.",
    "returnDate": "2026-10-28",
    "updated": "2026-10-20T18:05Z"
-  },
-  {
-   "team": "UTAH",
-   "playerId": "espn:None",
-   "player": "Blake Hinson",
-   "position": "F",
-   "status": "Out",
-   "note": "Hinson (hamstring) is out for Wednesday's game against the Grizzlies.",
-   "returnDate": "2026-10-23",
-   "updated": "2026-10-20T22:11Z"
   },
   {
    "team": "UTAH",
