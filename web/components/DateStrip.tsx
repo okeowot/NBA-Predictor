@@ -5,7 +5,7 @@ const WINDOW = 4; // game days shown on each side of the current one
 
 /** A strip of game days around `current`. Days with published predictions are links; days that only exist on the schedule
  *  are shown dimmed. Prev and next jump to the nearest day outside the strip. */
-export function DateStrip({ current, published, scheduled }: { current: string; published: string[]; scheduled: string[] }) {
+export function DateStrip({ current, published, scheduled, basePath = "/day" }: { current: string; published: string[]; scheduled: string[]; basePath?: string }) {
   const days = [...new Set([...published, ...scheduled, current])].sort();
   const i = days.indexOf(current);
   const from = Math.max(0, i - WINDOW);
@@ -19,7 +19,7 @@ export function DateStrip({ current, published, scheduled }: { current: string; 
   return (
     <nav aria-label="Game days" className="-mx-1 flex items-center gap-1 overflow-x-auto pb-1 [scrollbar-width:none]">
       {prev && pub.has(prev) && (
-        <Link prefetch={false} href={`/day/${prev}`} aria-label={`Earlier: ${dateLabel(prev)}`} className="press grid h-16 min-w-11 place-items-center rounded-lg border border-line bg-surface text-muted hover:bg-surface-2 hover:text-fg">
+        <Link prefetch={false} href={`${basePath}/${prev}`} aria-label={`Earlier: ${dateLabel(prev)}`} className="press grid h-16 min-w-11 place-items-center rounded-lg border border-line bg-surface text-muted hover:bg-surface-2 hover:text-fg">
           <span aria-hidden>‹</span>
         </Link>
       )}
@@ -39,7 +39,7 @@ export function DateStrip({ current, published, scheduled }: { current: string; 
             <li key={d}>
               {pub.has(d) ? (
                 <Link prefetch={false}
-                  href={`/day/${d}`}
+                  href={`${basePath}/${d}`}
                   aria-current={on ? "date" : undefined}
                   aria-label={dateLabel(d)}
                   className={`press ${base} ${on ? "bg-accent text-accent-fg" : "border border-line bg-surface text-muted hover:bg-surface-2 hover:text-fg"}`}
@@ -56,7 +56,7 @@ export function DateStrip({ current, published, scheduled }: { current: string; 
         })}
       </ol>
       {next && pub.has(next) && (
-        <Link prefetch={false} href={`/day/${next}`} aria-label={`Later: ${dateLabel(next)}`} className="press grid h-16 min-w-11 place-items-center rounded-lg border border-line bg-surface text-muted hover:bg-surface-2 hover:text-fg">
+        <Link prefetch={false} href={`${basePath}/${next}`} aria-label={`Later: ${dateLabel(next)}`} className="press grid h-16 min-w-11 place-items-center rounded-lg border border-line bg-surface text-muted hover:bg-surface-2 hover:text-fg">
           <span aria-hidden>›</span>
         </Link>
       )}

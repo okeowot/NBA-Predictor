@@ -1,12 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getAllGames, getGame, getProps } from "@/lib/data";
+import { getAllGames, getGame } from "@/lib/data";
 import { dateLabel, line, num, pct, stampET, tipoffET } from "@/lib/format";
 import { bookName, differsFromBook, OUT_STATUSES, winnerPick } from "@/lib/games";
 import { team, teamName } from "@/lib/teams";
 import { GradeChip, SectionTitle, StatusTag, TeamBadge, WinBar } from "@/components/ui";
-import { PropsTable } from "@/components/PropsTable";
 
 export const dynamicParams = false;
 
@@ -58,7 +57,6 @@ export default async function GamePage({ params }: { params: Promise<{ id: strin
   const p = g.prediction;
   const w = winnerPick(g);
   const gr = g.result?.grades;
-  const props = getProps(g.id);
   const away = team(g.away);
   const home = team(g.home);
   const bookHome = g.book?.homeWinProb ?? null;
@@ -211,40 +209,6 @@ export default async function GamePage({ params }: { params: Promise<{ id: strin
           ) : (
             <p className="rounded-2xl bg-surface-2 p-4 text-sm text-muted">No rotation players were on the injury report for this game.</p>
           )}
-        </>
-      )}
-
-      {props && props.props.length > 0 && (
-        <>
-          <SectionTitle>Player projections</SectionTitle>
-          <p className="mb-4 text-sm leading-6 text-muted">
-            Expected stat lines for key players, assuming they play. A projection is a <strong className="text-fg">hit when the player reaches it</strong>: his
-            actual is equal to or higher than the projection. Falling short is a miss, and a player who doesn&apos;t play is void. Because a projection is an
-            expected value and big games are rarer than quiet ones, players reach theirs a bit less than half the time. PRA is points plus rebounds plus
-            assists. There are no market prop lines here.
-            {props.backfill && (
-              <>
-                {" "}
-                <strong className="text-fg">Replay.</strong> This game was played before these projections existed. They were made afterward by a model
-                trained only on earlier seasons, using what was known before the game, for the top rotation players who played. That is a fair test, not a live
-                record.
-              </>
-            )}
-          </p>
-          {props.props.some((p) => p.line != null) && (
-            <p className="-mt-2 mb-4 text-sm leading-6 text-muted">
-              &quot;DraftKings&quot; is the over/under line DraftKings posted for that player and stat (via ESPN). A line is the sportsbook&apos;s own forecast, set so
-              the over and under are about equally likely, so it is a tougher yardstick than the player&apos;s average. Where the model and the line disagree
-              is summarized on the Model page.
-            </p>
-          )}
-          {props.props.some((p) => p.basis === "position average") && (
-            <p className="-mt-2 mb-4 text-sm leading-6 text-muted">
-              Rookies and new players with no usable history are shown at the average for their position (guard, forward or center) and are marked
-              &quot;position average&quot;. They are graded the same way.
-            </p>
-          )}
-          <PropsTable doc={props} teams={[g.away, g.home]} />
         </>
       )}
     </div>
