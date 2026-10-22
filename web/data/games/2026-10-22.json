@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-10-22",
- "generatedAt": "2026-10-22T12:16:32Z",
+ "generatedAt": "2026-10-22T18:05:59Z",
  "games": [
   {
    "id": "2026-10-22_CLE_PHI",
@@ -12,7 +12,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261019_162006",
-    "frozenAt": "2026-10-22T12:16:32Z",
+    "frozenAt": "2026-10-22T18:05:59Z",
     "homeWinProb": 0.4935,
     "projectedScore": {
      "away": 111.2,
@@ -20,21 +20,21 @@
     },
     "spread": {
      "pick": "CLE",
-     "line": 3.5,
-     "prob": 0.6174
+     "line": 2.5,
+     "prob": 0.5879
     },
     "total": {
      "pick": "under",
-     "line": 235.5,
-     "prob": 0.7668
+     "line": 236.5,
+     "prob": 0.7829
     }
    },
    "book": {
-    "homeWinProb": 0.5721,
-    "spreadHome": -3.5,
-    "total": 235.5,
-    "provider": "Draft Kings",
-    "asOf": "2026-10-22T12:16:32Z"
+    "homeWinProb": 0.5635,
+    "spreadHome": -2.5,
+    "total": 236.5,
+    "provider": "DraftKings",
+    "asOf": "2026-10-22T18:05:59Z"
    },
    "result": null,
    "injuries": []
@@ -48,7 +48,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261019_162006",
-    "frozenAt": "2026-10-22T12:16:32Z",
+    "frozenAt": "2026-10-22T18:05:59Z",
     "homeWinProb": 0.7293,
     "projectedScore": {
      "away": 109.6,
@@ -61,16 +61,16 @@
     },
     "total": {
      "pick": "under",
-     "line": 235.5,
-     "prob": 0.6954
+     "line": 236.5,
+     "prob": 0.714
     }
    },
    "book": {
     "homeWinProb": 0.7409,
     "spreadHome": -8.5,
-    "total": 235.5,
-    "provider": "Draft Kings",
-    "asOf": "2026-10-22T12:16:32Z"
+    "total": 236.5,
+    "provider": "DraftKings",
+    "asOf": "2026-10-22T18:05:59Z"
    },
    "result": null,
    "injuries": []

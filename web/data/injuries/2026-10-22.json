@@ -1,6 +1,6 @@
 {
  "date": "2026-10-22",
- "capturedAt": "2026-10-22T12:16:32Z",
+ "capturedAt": "2026-10-22T18:05:59Z",
  "players": [
   {
    "team": "ATL",
@@ -45,6 +45,26 @@
   {
    "team": "CHA",
    "playerId": "espn:None",
+   "player": "Grant Williams",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Williams (hamstring) is out for Wednesday's season opener versus the Nets.",
+   "returnDate": "2026-10-23",
+   "updated": "2026-10-22T14:05Z"
+  },
+  {
+   "team": "CHA",
+   "playerId": "espn:None",
+   "player": "Coby White",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "White (calf) is out for Wednesday's season opener against the Nets.",
+   "returnDate": "2026-10-23",
+   "updated": "2026-10-22T14:05Z"
+  },
+  {
+   "team": "CHA",
+   "playerId": "espn:None",
    "player": "Kon Knueppel",
    "position": "G",
    "status": "Day-To-Day",
@@ -63,33 +83,13 @@
    "updated": "2026-10-20T20:55Z"
   },
   {
-   "team": "CHA",
-   "playerId": "espn:None",
-   "player": "Grant Williams",
-   "position": "F",
-   "status": "Out",
-   "note": "Williams (hamstring) is out for Wednesday's season opener versus the Nets.",
-   "returnDate": "2026-10-23",
-   "updated": "2026-10-20T20:30Z"
-  },
-  {
-   "team": "CHA",
-   "playerId": "espn:None",
-   "player": "Coby White",
-   "position": "G",
-   "status": "Out",
-   "note": "White (calf) is out for Wednesday's season opener against the Nets.",
-   "returnDate": "2026-10-23",
-   "updated": "2026-10-20T20:28Z"
-  },
-  {
    "team": "CHI",
    "playerId": "espn:None",
    "player": "Dailyn Swain",
    "position": "G",
    "status": "Day-To-Day",
    "note": "Swain is out for Wednesday's season opener against Toronto with an illness.",
-   "returnDate": "2026-10-24",
+   "returnDate": "2026-10-23",
    "updated": "2026-10-22T03:41Z"
   },
   {
@@ -99,7 +99,7 @@
    "position": "G",
    "status": "Day-To-Day",
    "note": "Hawkins is out for Wednesday's season opener against Toronto with an illness.",
-   "returnDate": "2026-10-24",
+   "returnDate": "2026-10-23",
    "updated": "2026-10-22T03:41Z"
   },
   {
@@ -115,21 +115,21 @@
   {
    "team": "CLE",
    "playerId": "espn:None",
+   "player": "Jarrett Allen",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Allen (knee) said he expects to play Thursday against the 76ers, Chris Fedor of The Cleveland Plain Dealer reports.",
+   "returnDate": "2026-10-22",
+   "updated": "2026-10-22T15:08Z"
+  },
+  {
+   "team": "CLE",
+   "playerId": "espn:None",
    "player": "Khalifa Diop",
    "position": "C",
    "status": "Out",
    "note": "Diop (knee) has been ruled out for Thursday's game against the 76ers.",
    "returnDate": "2026-10-24",
-   "updated": "2026-10-21T21:07Z"
-  },
-  {
-   "team": "CLE",
-   "playerId": "espn:None",
-   "player": "Jarrett Allen",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Allen (knee) is questionable for Thursday's game against the 76ers.",
-   "returnDate": "2026-10-22",
    "updated": "2026-10-21T21:07Z"
   },
   {
@@ -141,6 +141,16 @@
    "note": "Tomlin is set to miss several weeks with a lower back stress reaction, Chris Fedor of The Cleveland Plain Dealer reports.",
    "returnDate": "2026-11-16",
    "updated": "2026-10-20T15:11Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
+   "player": "Dereck Lively II",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Lively (foot) has been ruled out for Wednesday's game against Houston.",
+   "returnDate": "2026-10-23",
+   "updated": "2026-10-22T14:06Z"
   },
   {
    "team": "DAL",
@@ -181,16 +191,6 @@
    "note": "Aldama (knee) has been ruled out for Wednesday's game against the Rockets.",
    "returnDate": "2026-10-23",
    "updated": "2026-10-22T03:45Z"
-  },
-  {
-   "team": "DAL",
-   "playerId": "espn:None",
-   "player": "Dereck Lively II",
-   "position": "C",
-   "status": "Out",
-   "note": "Lively (foot) has been ruled out for Wednesday's game against Houston.",
-   "returnDate": "2026-10-23",
-   "updated": "2026-10-20T22:12Z"
   },
   {
    "team": "DEN",
@@ -365,6 +365,16 @@
   {
    "team": "LAL",
    "playerId": "espn:None",
+   "player": "Jake LaRavia",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "LaRavia logged 10 points (4-5 FG, 2-3 3Pt), two rebounds, two assists and one steal in 18 minutes during Wednesday's 127-105 win over the Warriors.",
+   "returnDate": "2026-10-23",
+   "updated": "2026-10-22T17:23Z"
+  },
+  {
+   "team": "LAL",
+   "playerId": "espn:None",
    "player": "Adou Thiero",
    "position": "F",
    "status": "Day-To-Day",
@@ -485,22 +495,22 @@
   {
    "team": "PHI",
    "playerId": "espn:None",
+   "player": "Dean Wade",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Wade (ankle) participated in Thursday's morning shootaround, Adam Aaronson of PhillyVoice.com reports.",
+   "returnDate": "2026-10-22",
+   "updated": "2026-10-22T15:06Z"
+  },
+  {
+   "team": "PHI",
+   "playerId": "espn:None",
    "player": "Tacko Fall",
    "position": "C",
    "status": "Out",
    "note": "Fall (quadriceps) is out for Thursday's game against Cleveland.",
    "returnDate": "2026-10-24",
    "updated": "2026-10-21T21:07Z"
-  },
-  {
-   "team": "PHI",
-   "playerId": "espn:None",
-   "player": "Dean Wade",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Wade (ankle) is questionable for Thursday's game against Cleveland.",
-   "returnDate": "2026-10-22",
-   "updated": "2026-10-21T21:05Z"
   },
   {
    "team": "PHI",
@@ -530,7 +540,7 @@
    "status": "Day-To-Day",
    "note": "Kennard (knee) won't play Wednesday versus Portland, Duane Rankin of The Arizona Republic reports.",
    "returnDate": "2026-10-24",
-   "updated": "2026-10-22T12:01Z"
+   "updated": "2026-10-22T17:24Z"
   },
   {
    "team": "PHX",
@@ -555,22 +565,22 @@
   {
    "team": "POR",
    "playerId": "espn:None",
+   "player": "Branden Carlson",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Carlson (concussion) has been ruled out for Wednesday's game against the Suns.",
+   "returnDate": "2026-10-23",
+   "updated": "2026-10-22T14:08Z"
+  },
+  {
+   "team": "POR",
+   "playerId": "espn:None",
    "player": "Chris Youngblood",
    "position": "G",
    "status": "Day-To-Day",
    "note": "Youngblood is out for Wednesday's regular-season opener against Phoenix due to left ankle soreness.",
    "returnDate": "2026-10-23",
    "updated": "2026-10-22T04:57Z"
-  },
-  {
-   "team": "POR",
-   "playerId": "espn:None",
-   "player": "Branden Carlson",
-   "position": "C",
-   "status": "Out",
-   "note": "Carlson (concussion) has been ruled out for Wednesday's game against the Suns.",
-   "returnDate": "2026-10-23",
-   "updated": "2026-10-20T23:41Z"
   },
   {
    "team": "POR",
@@ -687,10 +697,10 @@
    "playerId": "espn:None",
    "player": "AJ Dybantsa",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Dybantsa (ankle) will not debut Wednesday against the Bucks, Josh Robbins of The Athletic reports.",
-   "returnDate": "2026-10-23",
-   "updated": "2026-10-22T03:38Z"
+   "status": "Out",
+   "note": "Dybantsa (ankle) is out for Friday's game against the Raptors, Josh Robbins of The Athletic reports.",
+   "returnDate": "2026-10-24",
+   "updated": "2026-10-22T16:22Z"
   },
   {
    "team": "WSH",
