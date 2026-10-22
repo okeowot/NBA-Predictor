@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-10-22T04:47:47Z",
+ "updatedAt": "2026-10-22T06:07:51Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -178,8 +178,11 @@
    "away": "SAC",
    "home": "LAC",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 96,
+    "home": 121
+   }
   },
   {
    "id": "2026-10-22_CLE_PHI",

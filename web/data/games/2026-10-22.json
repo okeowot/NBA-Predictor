@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-10-22",
- "generatedAt": "2026-10-22T04:46:59Z",
+ "generatedAt": "2026-10-22T06:07:11Z",
  "games": [
   {
    "id": "2026-10-22_CLE_PHI",
@@ -12,7 +12,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261019_162006",
-    "frozenAt": "2026-10-22T04:46:59Z",
+    "frozenAt": "2026-10-22T06:07:11Z",
     "homeWinProb": 0.4935,
     "projectedScore": {
      "away": 111.2,
@@ -30,11 +30,11 @@
     }
    },
    "book": {
-    "homeWinProb": 0.5934,
+    "homeWinProb": 0.5721,
     "spreadHome": -2.5,
     "total": 235.5,
     "provider": "DraftKings",
-    "asOf": "2026-10-22T04:46:59Z"
+    "asOf": "2026-10-22T06:07:11Z"
    },
    "result": null,
    "injuries": []
@@ -48,7 +48,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261019_162006",
-    "frozenAt": "2026-10-22T04:46:59Z",
+    "frozenAt": "2026-10-22T06:07:11Z",
     "homeWinProb": 0.7293,
     "projectedScore": {
      "away": 109.6,
@@ -56,8 +56,8 @@
     },
     "spread": {
      "pick": "DEN",
-     "line": 7.5,
-     "prob": 0.5219
+     "line": 8.5,
+     "prob": 0.5522
     },
     "total": {
      "pick": "under",
@@ -66,11 +66,11 @@
     }
    },
    "book": {
-    "homeWinProb": 0.7238,
-    "spreadHome": -7.5,
+    "homeWinProb": 0.7409,
+    "spreadHome": -8.5,
     "total": 235.5,
     "provider": "DraftKings",
-    "asOf": "2026-10-22T04:46:59Z"
+    "asOf": "2026-10-22T06:07:11Z"
    },
    "result": null,
    "injuries": []

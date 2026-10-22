@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-10-22T04:47:47Z",
+ "updatedAt": "2026-10-22T06:07:51Z",
  "teams": [
   {
    "team": "TOR",
@@ -17,6 +17,14 @@
    "l": 0,
    "pf": 124,
    "pa": 83
+  },
+  {
+   "team": "LAC",
+   "conference": "West",
+   "w": 1,
+   "l": 0,
+   "pf": 121,
+   "pa": 96
   },
   {
    "team": "MIN",
@@ -123,22 +131,6 @@
    "pa": 0
   },
   {
-   "team": "LAC",
-   "conference": "West",
-   "w": 0,
-   "l": 0,
-   "pf": 0,
-   "pa": 0
-  },
-  {
-   "team": "SAC",
-   "conference": "West",
-   "w": 0,
-   "l": 0,
-   "pf": 0,
-   "pa": 0
-  },
-  {
    "team": "NO",
    "conference": "West",
    "w": 0,
@@ -225,6 +217,14 @@
    "l": 1,
    "pf": 106,
    "pa": 131
+  },
+  {
+   "team": "SAC",
+   "conference": "West",
+   "w": 0,
+   "l": 1,
+   "pf": 96,
+   "pa": 121
   },
   {
    "team": "PHX",
