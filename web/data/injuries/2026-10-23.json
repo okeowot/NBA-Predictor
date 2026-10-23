@@ -1,6 +1,6 @@
 {
  "date": "2026-10-23",
- "capturedAt": "2026-10-23T19:57:04Z",
+ "capturedAt": "2026-10-23T22:13:17Z",
  "players": [
   {
    "team": "ATL",
@@ -37,10 +37,10 @@
    "playerId": "espn:None",
    "player": "Tyler Bilodeau",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Bilodeau will miss the season opener against the Hornets on Wednesday due to a shoulder sprain, Sharif Phillips-Keaton of USA Today reports.",
-   "returnDate": "2026-10-24",
-   "updated": "2026-10-22T03:39Z"
+   "status": "Out",
+   "note": "Bilodeau (shoulder) has been ruled out for Saturday's game in Cleveland.",
+   "returnDate": "2026-10-25",
+   "updated": "2026-10-23T21:08Z"
   },
   {
    "team": "CHA",
@@ -97,10 +97,10 @@
    "playerId": "espn:None",
    "player": "Jett Howard",
    "position": "G",
-   "status": "Day-To-Day",
+   "status": "Out",
    "note": "Howard (calf) is listed as doubtful for Friday's game against the Pacers.",
-   "returnDate": "2026-10-23",
-   "updated": "2026-10-22T20:15Z"
+   "returnDate": "2026-10-24",
+   "updated": "2026-10-23T22:02Z"
   },
   {
    "team": "DAL",
@@ -177,10 +177,10 @@
    "playerId": "espn:None",
    "player": "Charles Bassey",
    "position": "C",
-   "status": "Day-To-Day",
-   "note": "Bassey (knee) is listed as questionable for Friday's game against Memphis.",
-   "returnDate": "2026-10-23",
-   "updated": "2026-10-23T00:12Z"
+   "status": "Out",
+   "note": "Bassey (knee) is out for Friday's game versus the Grizzlies.",
+   "returnDate": "2026-10-24",
+   "updated": "2026-10-23T20:04Z"
   },
   {
    "team": "GS",
@@ -188,9 +188,9 @@
    "player": "Brandin Podziemski",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Podziemski (back) is questionable for Friday's game against the Grizzlies.",
+   "note": "Podziemski (back) is probable for Friday's game against the Grizzlies.",
    "returnDate": "2026-10-23",
-   "updated": "2026-10-23T00:04Z"
+   "updated": "2026-10-23T19:54Z"
   },
   {
    "team": "GS",
@@ -247,20 +247,10 @@
    "playerId": "espn:None",
    "player": "Ben Sheppard",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Sheppard (knee) is listed as questionable for Friday's game against the Mavericks.",
-   "returnDate": "2026-10-23",
-   "updated": "2026-10-22T20:54Z"
-  },
-  {
-   "team": "IND",
-   "playerId": "espn:None",
-   "player": "Aaron Nesmith",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Nesmith (hamstring) is listed as questionable for Friday's game against the Mavericks.",
-   "returnDate": "2026-10-23",
-   "updated": "2026-10-22T20:50Z"
+   "status": "Out",
+   "note": "Sheppard (knee) is out for Friday's game against the Mavericks and there's no timetable for his return, according to head coach Rick Carlisle per Alex Golden of SI.com.",
+   "returnDate": "2026-10-28",
+   "updated": "2026-10-23T21:27Z"
   },
   {
    "team": "IND",
@@ -335,6 +325,16 @@
   {
    "team": "LAL",
    "playerId": "espn:None",
+   "player": "Jake LaRavia",
+   "position": "F",
+   "status": "Out",
+   "note": "LaRavia (ankle) has been ruled out for Friday's game against the Clippers, Mark Medina of TheSportingTribune.com reports.",
+   "returnDate": "2026-10-25",
+   "updated": "2026-10-23T20:05Z"
+  },
+  {
+   "team": "LAL",
+   "playerId": "espn:None",
    "player": "Adou Thiero",
    "position": "F",
    "status": "Out",
@@ -350,16 +350,6 @@
    "status": "Out",
    "note": "Carr (oblique) is out for Friday's game against the Clippers.",
    "returnDate": "2026-10-25",
-   "updated": "2026-10-23T00:10Z"
-  },
-  {
-   "team": "LAL",
-   "playerId": "espn:None",
-   "player": "Jake LaRavia",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "LaRavia (ankle) is listed as questionable for Friday's game against the Clippers.",
-   "returnDate": "2026-10-23",
    "updated": "2026-10-23T00:10Z"
   },
   {
@@ -465,22 +455,12 @@
   {
    "team": "PHI",
    "playerId": "espn:None",
-   "player": "Joel Embiid",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Embiid recorded 24 points (8-16 FG, 1-4 3Pt, 7-9 FT), seven rebounds and one assist in 34 minutes during Thursday's 114-106 win over the Cavaliers.",
-   "returnDate": "2026-10-24",
-   "updated": "2026-10-23T14:03Z"
-  },
-  {
-   "team": "PHI",
-   "playerId": "espn:None",
    "player": "Tacko Fall",
    "position": "C",
-   "status": "Day-To-Day",
-   "note": "Fall (quadriceps) is out for Thursday's game against Cleveland.",
-   "returnDate": "2026-10-24",
-   "updated": "2026-10-23T05:21Z"
+   "status": "Out",
+   "note": "Fall (quadriceps) is out for Saturday's game against the Bucks.",
+   "returnDate": "2026-10-25",
+   "updated": "2026-10-23T21:10Z"
   },
   {
    "team": "PHI",
@@ -488,9 +468,19 @@
    "player": "Dean Wade",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Wade (ankle) is out for Thursday's game against the Cavaliers.",
+   "note": "Wade is listed as questionable for Saturday's game against the Bucks due to a left ankle sprain.",
    "returnDate": "2026-10-24",
-   "updated": "2026-10-23T05:20Z"
+   "updated": "2026-10-23T21:07Z"
+  },
+  {
+   "team": "PHI",
+   "playerId": "espn:None",
+   "player": "LeBron James",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "James (back) is questionable for Saturday's game against the Bucks.",
+   "returnDate": "2026-10-24",
+   "updated": "2026-10-23T21:03Z"
   },
   {
    "team": "PHI",
@@ -518,19 +508,19 @@
    "player": "Luke Kennard",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Kennard (knee) won't play Wednesday versus Portland, Duane Rankin of The Arizona Republic reports.",
+   "note": "Kennard (knee) practiced Friday, Duane Rankin of The Arizona Republic reports.",
    "returnDate": "2026-10-24",
-   "updated": "2026-10-23T19:00Z"
+   "updated": "2026-10-23T22:02Z"
   },
   {
    "team": "PHX",
    "playerId": "espn:None",
    "player": "Oso Ighodaro",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Ighodaro (hip) didn't return to Wednesday's 124-83 loss to Portland, Duane Rankin reports. He finished with eight points (4-7 FG, 0-2 FT), three rebounds and three assists over 15 minutes.",
-   "returnDate": "2026-10-24",
-   "updated": "2026-10-22T04:52Z"
+   "status": "Out",
+   "note": "Ighodaro has been ruled out for Saturday's game against the Warriors due to an oblique strain, Duane Rankin of The Arizona Republic reports.",
+   "returnDate": "2026-10-26",
+   "updated": "2026-10-23T20:43Z"
   },
   {
    "team": "PHX",
@@ -671,16 +661,6 @@
    "note": "Nurkic will miss at least the next four weeks due to a partial plantar plate tear of second toe in right foot, Chris Haynes of NBA TV reports.",
    "returnDate": "2026-11-04",
    "updated": "2026-10-07T23:07Z"
-  },
-  {
-   "team": "WSH",
-   "playerId": "espn:None",
-   "player": "Felix Okpara",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Okpara (illness) is questionable for Friday's game against Toronto.",
-   "returnDate": "2026-10-23",
-   "updated": "2026-10-22T20:48Z"
   },
   {
    "team": "WSH",
