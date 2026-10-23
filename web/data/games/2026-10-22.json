@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-10-22",
- "generatedAt": "2026-10-22T22:22:14Z",
+ "generatedAt": "2026-10-23T00:38:13Z",
  "games": [
   {
    "id": "2026-10-22_CLE_PHI",
@@ -9,7 +9,7 @@
    "seasonType": "regular",
    "away": "CLE",
    "home": "PHI",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261019_162006",
     "frozenAt": "2026-10-22T22:22:14Z",
@@ -48,7 +48,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261019_162006",
-    "frozenAt": "2026-10-22T22:22:14Z",
+    "frozenAt": "2026-10-23T00:38:13Z",
     "homeWinProb": 0.7293,
     "projectedScore": {
      "away": 109.6,
@@ -56,8 +56,8 @@
     },
     "spread": {
      "pick": "DEN",
-     "line": 8.5,
-     "prob": 0.5522
+     "line": 7.5,
+     "prob": 0.5219
     },
     "total": {
      "pick": "under",
@@ -67,10 +67,10 @@
    },
    "book": {
     "homeWinProb": 0.7409,
-    "spreadHome": -8.5,
+    "spreadHome": -7.5,
     "total": 236.5,
-    "provider": "DraftKings",
-    "asOf": "2026-10-22T22:22:14Z"
+    "provider": "Draft Kings",
+    "asOf": "2026-10-23T00:38:13Z"
    },
    "result": null,
    "injuries": []
