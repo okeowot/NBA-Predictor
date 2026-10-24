@@ -1,6 +1,6 @@
 {
  "date": "2026-10-24",
- "capturedAt": "2026-10-24T18:46:43Z",
+ "capturedAt": "2026-10-24T21:38:03Z",
  "players": [
   {
    "team": "ATL",
@@ -49,18 +49,8 @@
    "position": "F",
    "status": "Out",
    "note": "Williams (hamstring) has been ruled out for Saturday's game against the Heat.",
-   "returnDate": "2026-10-26",
+   "returnDate": "2026-10-30",
    "updated": "2026-10-24T17:26Z"
-  },
-  {
-   "team": "CHA",
-   "playerId": "espn:None",
-   "player": "Christian Anderson",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Anderson (ankle) is probable for Saturday's game against the Heat.",
-   "returnDate": "2026-10-24",
-   "updated": "2026-10-24T17:24Z"
   },
   {
    "team": "CHA",
@@ -98,9 +88,19 @@
    "player": "Noa Essengue",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Essengue (head) is probable for Saturday's game against the Wizards, Joel Lorenzi of The Athletic reports.",
+   "note": "Essengue (head) has been downgraded to questionable for Saturday's game against the Wizards.",
    "returnDate": "2026-10-24",
-   "updated": "2026-10-24T16:58Z"
+   "updated": "2026-10-24T21:19Z"
+  },
+  {
+   "team": "CHI",
+   "playerId": "espn:None",
+   "player": "Patrick Williams",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Williams (groin) is listed as questionable for Saturday's game against the Wizards.",
+   "returnDate": "2026-10-24",
+   "updated": "2026-10-24T21:17Z"
   },
   {
    "team": "CHI",
@@ -258,19 +258,59 @@
    "player": "Ausar Thompson",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Thompson exited Friday's game with an undisclosed injury and did not return, finishing with four points (2-5 FG, 0-1 3Pt), three rebounds, four assists, one steal, one block and three turnovers across 19 minutes in a 128-111 win over the Heat.",
+   "note": "Thompson (ankle) is listed as questionable for Sunday's game against Philadelphia.",
    "returnDate": "2026-10-25",
-   "updated": "2026-10-24T03:06Z"
+   "updated": "2026-10-24T20:14Z"
   },
   {
    "team": "DET",
    "playerId": "espn:None",
    "player": "Jalen Duren",
    "position": "C",
+   "status": "Out",
+   "note": "Duren has been ruled out for Sunday's game against the 76ers due to a right hamstring strain, Eric Vincent of ClutchPoints.com reports.",
+   "returnDate": "2026-10-27",
+   "updated": "2026-10-24T20:08Z"
+  },
+  {
+   "team": "GS",
+   "playerId": "espn:None",
+   "player": "Charles Bassey",
+   "position": "C",
    "status": "Day-To-Day",
-   "note": "Duren (thigh) exited Friday's 128-111 win over the Heat in the second quarter and did not return, finishing with four points (2-4 FG), six rebounds, three assists, one steal and one block across 10 minutes.",
-   "returnDate": "2026-10-25",
-   "updated": "2026-10-24T02:40Z"
+   "note": "Bassey (knee) is listed as questionable for Saturday's game against the Suns.",
+   "returnDate": "2026-10-24",
+   "updated": "2026-10-24T20:22Z"
+  },
+  {
+   "team": "GS",
+   "playerId": "espn:None",
+   "player": "Al Horford",
+   "position": "C",
+   "status": "Out",
+   "note": "Horford (back) has been ruled out for Saturday's game against the Suns.",
+   "returnDate": "2026-10-26",
+   "updated": "2026-10-24T20:20Z"
+  },
+  {
+   "team": "GS",
+   "playerId": "espn:None",
+   "player": "Draymond Green",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Green is doubtful to play Saturday against the Suns due to bilateral low back soreness.",
+   "returnDate": "2026-10-24",
+   "updated": "2026-10-24T20:17Z"
+  },
+  {
+   "team": "GS",
+   "playerId": "espn:None",
+   "player": "Stephen Curry",
+   "position": "G",
+   "status": "Out",
+   "note": "Curry (rest) won't play Saturday against the Suns.",
+   "returnDate": "2026-10-26",
+   "updated": "2026-10-24T20:08Z"
   },
   {
    "team": "GS",
@@ -281,26 +321,6 @@
    "note": "Podziemski (back) told reporters Friday that he will not play in the second leg of the Warriors' back-to-back set Saturday against the Suns, Nick Friedell of The Athletic reports.",
    "returnDate": "2026-10-26",
    "updated": "2026-10-24T14:11Z"
-  },
-  {
-   "team": "GS",
-   "playerId": "espn:None",
-   "player": "Stephen Curry",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Curry told reporters after Friday's loss to the Grizzlies that he will \"probably not\" play against the Suns on Saturday, Nick Friedell of The Athletic reports.",
-   "returnDate": "2026-10-24",
-   "updated": "2026-10-24T14:07Z"
-  },
-  {
-   "team": "GS",
-   "playerId": "espn:None",
-   "player": "Charles Bassey",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Bassey (knee) is out for Friday's game versus the Grizzlies.",
-   "returnDate": "2026-10-24",
-   "updated": "2026-10-24T13:46Z"
   },
   {
    "team": "GS",
@@ -335,6 +355,16 @@
   {
    "team": "HOU",
    "playerId": "espn:None",
+   "player": "Marcus Smart",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Smart (forearm) is listed as questionable for Saturday's game against the Hawks.",
+   "returnDate": "2026-10-24",
+   "updated": "2026-10-24T19:34Z"
+  },
+  {
+   "team": "HOU",
+   "playerId": "espn:None",
    "player": "Steven Adams",
    "position": "C",
    "status": "Out",
@@ -365,12 +395,22 @@
   {
    "team": "IND",
    "playerId": "espn:None",
-   "player": "T.J. McConnell",
+   "player": "Aaron Nesmith",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "McConnell (hamstring) is out for Friday's game against Dallas.",
+   "note": "Nesmith (hamstring) is listed as probable for Sunday's game against Brooklyn.",
    "returnDate": "2026-10-25",
-   "updated": "2026-10-24T03:07Z"
+   "updated": "2026-10-24T21:05Z"
+  },
+  {
+   "team": "IND",
+   "playerId": "espn:None",
+   "player": "T.J. McConnell",
+   "position": "G",
+   "status": "Out",
+   "note": "McConnell (hamstring) is out for Sunday's game against the Nets.",
+   "returnDate": "2026-10-26",
+   "updated": "2026-10-24T21:03Z"
   },
   {
    "team": "IND",
@@ -489,7 +529,7 @@
    "position": "G",
    "status": "Day-To-Day",
    "note": "Larsson (finger) is listed as probable for Saturday's game against Charlotte.",
-   "returnDate": "2026-10-24",
+   "returnDate": null,
    "updated": "2026-10-24T17:13Z"
   },
   {
@@ -507,10 +547,10 @@
    "playerId": "espn:None",
    "player": "Yves Missi",
    "position": "C",
-   "status": "Day-To-Day",
-   "note": "Missi won't return to Friday's game against the Jazz due to a left knee injury.",
-   "returnDate": "2026-10-24",
-   "updated": "2026-10-24T02:46Z"
+   "status": "Out",
+   "note": "Missi (knee) has been ruled out for Saturday's game against the Nuggets.",
+   "returnDate": "2026-10-28",
+   "updated": "2026-10-24T19:05Z"
   },
   {
    "team": "OKC",
@@ -650,17 +690,17 @@
    "status": "Day-To-Day",
    "note": "Kennard (knee) is questionable to play Saturday against the Warriors.",
    "returnDate": "2026-10-24",
-   "updated": "2026-10-24T18:33Z"
+   "updated": "2026-10-24T21:31Z"
   },
   {
    "team": "PHX",
    "playerId": "espn:None",
    "player": "Oso Ighodaro",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Ighodaro (oblique) is listed as doubtful for Saturday's game against Golden State.",
-   "returnDate": "2026-10-24",
-   "updated": "2026-10-24T00:24Z"
+   "status": "Out",
+   "note": "Ighodaro (oblique) has been ruled out for Saturday's game against the Warriors, Duane Rankin of The Arizona Republic reports.",
+   "returnDate": "2026-10-26",
+   "updated": "2026-10-24T20:24Z"
   },
   {
    "team": "PHX",
