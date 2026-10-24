@@ -17,6 +17,14 @@ def _pair(v: str) -> tuple[int, int]:
     return int(made), int(att)
 
 
+def _has_minutes(stats: dict) -> bool:
+    try:
+        float(stats["minutes"])
+        return True
+    except (KeyError, TypeError, ValueError):
+        return False
+
+
 def _utc(iso: str) -> pd.Timestamp:
     return pd.Timestamp(iso.replace("Z", "+00:00")).tz_convert("UTC")
 
@@ -67,6 +75,10 @@ def summary_to_box(doc: dict) -> tuple[list[dict], list[dict]]:
                     "starter": bool(a.get("starter")), "did_not_play": bool(a.get("didNotPlay")), "reason": a.get("reason"),
                 }
                 stats = dict(zip(keys, a.get("stats") or []))
+                if stats and not _has_minutes(stats):
+                    # Listed with every stat shown as "--" (a scratch or a player who never checked in): he did not play.
+                    stats = {}
+                    row["did_not_play"] = True
                 if stats:
                     fgm, fga = _pair(stats["fieldGoalsMade-fieldGoalsAttempted"])
                     tpm, tpa = _pair(stats["threePointFieldGoalsMade-threePointFieldGoalsAttempted"])
