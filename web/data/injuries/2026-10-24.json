@@ -1,6 +1,6 @@
 {
  "date": "2026-10-24",
- "capturedAt": "2026-10-24T16:46:40Z",
+ "capturedAt": "2026-10-24T18:46:43Z",
  "players": [
   {
    "team": "ATL",
@@ -47,30 +47,40 @@
    "playerId": "espn:None",
    "player": "Grant Williams",
    "position": "F",
+   "status": "Out",
+   "note": "Williams (hamstring) has been ruled out for Saturday's game against the Heat.",
+   "returnDate": "2026-10-26",
+   "updated": "2026-10-24T17:26Z"
+  },
+  {
+   "team": "CHA",
+   "playerId": "espn:None",
+   "player": "Christian Anderson",
+   "position": "G",
    "status": "Day-To-Day",
-   "note": "Williams (hamstring) is out for Friday's game against the Hawks.",
+   "note": "Anderson (ankle) is probable for Saturday's game against the Heat.",
    "returnDate": "2026-10-24",
-   "updated": "2026-10-24T03:10Z"
+   "updated": "2026-10-24T17:24Z"
   },
   {
    "team": "CHA",
    "playerId": "espn:None",
    "player": "Coby White",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "White (calf) is out for Friday's game against the Hawks.",
-   "returnDate": "2026-10-24",
-   "updated": "2026-10-24T03:10Z"
+   "status": "Out",
+   "note": "White (calf) has been ruled out for Saturday's game against Miami.",
+   "returnDate": "2026-10-26",
+   "updated": "2026-10-24T17:23Z"
   },
   {
    "team": "CHA",
    "playerId": "espn:None",
    "player": "Kon Knueppel",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Knueppel (hamstring) is out for Friday's game against the Hawks.",
-   "returnDate": "2026-10-24",
-   "updated": "2026-10-24T03:10Z"
+   "status": "Out",
+   "note": "Knueppel (hamstring) has been ruled out for Saturday's game against the Heat.",
+   "returnDate": "2026-10-26",
+   "updated": "2026-10-24T17:09Z"
   },
   {
    "team": "CHA",
@@ -85,6 +95,16 @@
   {
    "team": "CHI",
    "playerId": "espn:None",
+   "player": "Noa Essengue",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Essengue (head) is probable for Saturday's game against the Wizards, Joel Lorenzi of The Athletic reports.",
+   "returnDate": "2026-10-24",
+   "updated": "2026-10-24T16:58Z"
+  },
+  {
+   "team": "CHI",
+   "playerId": "espn:None",
    "player": "Nic Claxton",
    "position": "C",
    "status": "Out",
@@ -95,52 +115,82 @@
   {
    "team": "DAL",
    "playerId": "espn:None",
-   "player": "Kyrie Irving",
-   "position": "G",
+   "player": "Zaccharie Risacher",
+   "position": "F",
    "status": "Day-To-Day",
-   "note": "Irving posted 24 points (8-15 FG, 5-10 3Pt, 3-3 FT), one rebound, three assists, one block and one steal over 25 minutes before fouling out of Friday's 121-105 win over Indiana.",
+   "note": "Risacher is questionable for Saturday's game against the Spurs due to right hip soreness.",
    "returnDate": "2026-10-24",
-   "updated": "2026-10-24T14:25Z"
+   "updated": "2026-10-24T18:31Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
+   "player": "Morez Johnson Jr.",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Johnson (shin) is listed as questionable for Saturday's game against the Spurs.",
+   "returnDate": "2026-10-24",
+   "updated": "2026-10-24T18:29Z"
   },
   {
    "team": "DAL",
    "playerId": "espn:None",
    "player": "Caleb Martin",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Martin (thumb) has been ruled out for Fridays' game against the Pacers.",
-   "returnDate": "2026-10-24",
-   "updated": "2026-10-24T03:06Z"
+   "status": "Out",
+   "note": "Martin (thumb) has been ruled out against San Antonio on Saturday.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-10-24T18:29Z"
   },
   {
    "team": "DAL",
    "playerId": "espn:None",
    "player": "Jett Howard",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Howard (calf) is out for Friday's game in Indiana.",
+   "status": "Out",
+   "note": "Howard (calf) is listed as doubtful against the Spurs on Saturday.",
    "returnDate": "2026-10-24",
-   "updated": "2026-10-24T03:06Z"
+   "updated": "2026-10-24T18:27Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
+   "player": "Kyrie Irving",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Irving (knee) is listed as questionable for Saturday's game against San Antonio.",
+   "returnDate": "2026-10-24",
+   "updated": "2026-10-24T18:26Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
+   "player": "Max Christie",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Christie (shin) is questionable for Saturday's game against the Spurs.",
+   "returnDate": "2026-10-24",
+   "updated": "2026-10-24T18:25Z"
   },
   {
    "team": "DAL",
    "playerId": "espn:None",
    "player": "Tarik Biberovic",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Biberovic (heel) is out for Friday's game against Indiana.",
-   "returnDate": "2026-10-24",
-   "updated": "2026-10-24T03:06Z"
+   "status": "Out",
+   "note": "Biberovic (heel) has been ruled out for Saturday's game against San Antonio.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-10-24T18:21Z"
   },
   {
    "team": "DAL",
    "playerId": "espn:None",
    "player": "Santi Aldama",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Aldama (knee) has been ruled out for Friday's game against the Pacers.",
-   "returnDate": "2026-10-24",
-   "updated": "2026-10-24T03:06Z"
+   "status": "Out",
+   "note": "Aldama (knee) has been ruled out for Saturday's game against the Spurs.",
+   "returnDate": "2026-10-28",
+   "updated": "2026-10-24T18:18Z"
   },
   {
    "team": "DAL",
@@ -148,9 +198,9 @@
    "player": "Cooper Flagg",
    "position": "F",
    "status": "Out",
-   "note": "Head coach Dusty May said Flagg (shoulder) will be evaluated in the next couple of days, Mike Curtis of The Dallas Morning News reports.",
-   "returnDate": "2026-10-26",
-   "updated": "2026-10-24T02:18Z"
+   "note": "The Mavericks diagnosed Flagg with a mild left shoulder sprain, and the second-year forward will be re-evaluated by medical staff next week, Brett Siegel of ClutchPoints.com reports.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-10-24T17:52Z"
   },
   {
    "team": "DAL",
@@ -159,7 +209,7 @@
    "position": "C",
    "status": "Out",
    "note": "Lively (foot) has been ruled out for Friday's game against the Pacers.",
-   "returnDate": "2026-10-26",
+   "returnDate": "2026-10-28",
    "updated": "2026-10-22T20:10Z"
   },
   {
@@ -287,20 +337,10 @@
    "playerId": "espn:None",
    "player": "Steven Adams",
    "position": "C",
-   "status": "Day-To-Day",
-   "note": "Adams (rest) will likely be sidelined for Saturday's game against the Hawks.",
-   "returnDate": "2026-10-24",
-   "updated": "2026-10-24T15:16Z"
-  },
-  {
-   "team": "HOU",
-   "playerId": "espn:None",
-   "player": "Fred VanVleet",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "VanVleet (rest) is unlikely to play in the second leg of the Rockets' back-to-back set Saturday against the Hawks.",
-   "returnDate": "2026-10-24",
-   "updated": "2026-10-24T15:13Z"
+   "status": "Out",
+   "note": "Adams (ankle) has been ruled out for Saturday's game against the Hawks.",
+   "returnDate": "2026-10-26",
+   "updated": "2026-10-24T17:20Z"
   },
   {
    "team": "HOU",
@@ -308,9 +348,19 @@
    "player": "Reed Sheppard",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Sheppard (knee) is out for Friday's game in San Antonio.",
+   "note": "Sheppard (knee) is listed as questionable for Saturday's game against the Hawks.",
    "returnDate": "2026-10-24",
-   "updated": "2026-10-24T13:45Z"
+   "updated": "2026-10-24T17:18Z"
+  },
+  {
+   "team": "HOU",
+   "playerId": "espn:None",
+   "player": "Fred VanVleet",
+   "position": "G",
+   "status": "Out",
+   "note": "VanVleet (knee) has been ruled out for Saturday's game against the Hawks.",
+   "returnDate": "2026-10-26",
+   "updated": "2026-10-24T17:16Z"
   },
   {
    "team": "IND",
@@ -433,6 +483,16 @@
    "updated": "2026-10-24T13:45Z"
   },
   {
+   "team": "MIA",
+   "playerId": "espn:None",
+   "player": "Pelle Larsson",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Larsson (finger) is listed as probable for Saturday's game against Charlotte.",
+   "returnDate": "2026-10-24",
+   "updated": "2026-10-24T17:13Z"
+  },
+  {
    "team": "MIN",
    "playerId": "espn:None",
    "player": "Donte DiVincenzo",
@@ -485,22 +545,12 @@
   {
    "team": "ORL",
    "playerId": "espn:None",
-   "player": "Paolo Banchero",
-   "position": "F",
-   "status": "Out",
-   "note": "Banchero didn't check back in during the fourth quarter of Friday's 115-93 loss to the Timberwolves after being deemed doubtful to return. He finished with 14 points (5-11 FG, 0-2 3Pt, 2-4 FT), six rebounds, five assists and one steal across 26 minutes.",
-   "returnDate": "2026-11-22",
-   "updated": "2026-10-24T16:44Z"
-  },
-  {
-   "team": "ORL",
-   "playerId": "espn:None",
    "player": "Jonathan Isaac",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Isaac (knee) is out for Friday's game against Minnesota.",
-   "returnDate": "2026-10-25",
-   "updated": "2026-10-24T03:07Z"
+   "status": "Out",
+   "note": "Isaac (knee) has been ruled out ahead of Sunday's game against the Knicks.",
+   "returnDate": "2026-10-28",
+   "updated": "2026-10-24T17:29Z"
   },
   {
    "team": "ORL",
@@ -508,9 +558,19 @@
    "player": "Anthony Black",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Black (ankle) has been ruled out for Friday's game against Minnesota but participated in shootaround and has experienced no setbacks in his recovery, Jason Beede of the Orlando Sentinel reports.",
+   "note": "Black (ankle) is listed as questionable for Sunday's game against the Knicks.",
    "returnDate": "2026-10-25",
-   "updated": "2026-10-24T03:07Z"
+   "updated": "2026-10-24T17:28Z"
+  },
+  {
+   "team": "ORL",
+   "playerId": "espn:None",
+   "player": "Paolo Banchero",
+   "position": "F",
+   "status": "Out",
+   "note": "Banchero is expected to be sidelined for the next four-to-six weeks due to a right high-ankle sprain, Shams Charania of ESPN reports.",
+   "returnDate": "2026-11-22",
+   "updated": "2026-10-24T16:47Z"
   },
   {
    "team": "ORL",
@@ -535,6 +595,16 @@
   {
    "team": "PHI",
    "playerId": "espn:None",
+   "player": "LeBron James",
+   "position": "F",
+   "status": "Out",
+   "note": "James (back) has been ruled out for Saturday's game against the Bucks, Adam Aaronson of PhillyVoice.com reports.",
+   "returnDate": "2026-10-25",
+   "updated": "2026-10-24T17:06Z"
+  },
+  {
+   "team": "PHI",
+   "playerId": "espn:None",
    "player": "Tacko Fall",
    "position": "C",
    "status": "Out",
@@ -551,16 +621,6 @@
    "note": "Wade is listed as questionable for Saturday's game against the Bucks due to a left ankle sprain.",
    "returnDate": "2026-10-24",
    "updated": "2026-10-23T21:07Z"
-  },
-  {
-   "team": "PHI",
-   "playerId": "espn:None",
-   "player": "LeBron James",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "James (back) is questionable for Saturday's game against the Bucks.",
-   "returnDate": "2026-10-24",
-   "updated": "2026-10-23T21:03Z"
   },
   {
    "team": "PHI",
@@ -590,7 +650,7 @@
    "status": "Day-To-Day",
    "note": "Kennard (knee) is questionable to play Saturday against the Warriors.",
    "returnDate": "2026-10-24",
-   "updated": "2026-10-24T16:00Z"
+   "updated": "2026-10-24T18:33Z"
   },
   {
    "team": "PHX",
@@ -677,10 +737,10 @@
    "playerId": "espn:None",
    "player": "Tobias Harris",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Harris (calf) is out for Friday's game against the Rockets.",
-   "returnDate": "2026-10-24",
-   "updated": "2026-10-24T13:45Z"
+   "status": "Out",
+   "note": "Harris (calf) is out for Saturday's game against the Mavericks.",
+   "returnDate": "2026-10-27",
+   "updated": "2026-10-24T18:32Z"
   },
   {
    "team": "SA",
@@ -727,10 +787,10 @@
    "playerId": "espn:None",
    "player": "AJ Dybantsa",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Dybantsa (ankle) is out for Friday's game against the Raptors, Josh Robbins of The Athletic reports.",
-   "returnDate": "2026-10-24",
-   "updated": "2026-10-24T03:11Z"
+   "status": "Out",
+   "note": "Dybantsa (ankle) has been ruled out for Saturday's game against the Bulls.",
+   "returnDate": "2026-10-26",
+   "updated": "2026-10-24T17:54Z"
   },
   {
    "team": "WSH",
