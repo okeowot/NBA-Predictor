@@ -1,6 +1,6 @@
 {
  "date": "2026-10-24",
- "capturedAt": "2026-10-24T11:27:28Z",
+ "capturedAt": "2026-10-24T16:46:40Z",
  "players": [
   {
    "team": "ATL",
@@ -91,6 +91,16 @@
    "note": "Claxton (hamstring) will be re-evaluated in two weeks, K.C. Johnson of Chicago Sports Network reports.",
    "returnDate": "2026-11-04",
    "updated": "2026-10-19T17:38Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
+   "player": "Kyrie Irving",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Irving posted 24 points (8-15 FG, 5-10 3Pt, 3-3 FT), one rebound, three assists, one block and one steal over 25 minutes before fouling out of Friday's 121-105 win over Indiana.",
+   "returnDate": "2026-10-24",
+   "updated": "2026-10-24T14:25Z"
   },
   {
    "team": "DAL",
@@ -215,12 +225,32 @@
   {
    "team": "GS",
    "playerId": "espn:None",
+   "player": "Brandin Podziemski",
+   "position": "G",
+   "status": "Out",
+   "note": "Podziemski (back) told reporters Friday that he will not play in the second leg of the Warriors' back-to-back set Saturday against the Suns, Nick Friedell of The Athletic reports.",
+   "returnDate": "2026-10-26",
+   "updated": "2026-10-24T14:11Z"
+  },
+  {
+   "team": "GS",
+   "playerId": "espn:None",
+   "player": "Stephen Curry",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Curry told reporters after Friday's loss to the Grizzlies that he will \"probably not\" play against the Suns on Saturday, Nick Friedell of The Athletic reports.",
+   "returnDate": "2026-10-24",
+   "updated": "2026-10-24T14:07Z"
+  },
+  {
+   "team": "GS",
+   "playerId": "espn:None",
    "player": "Charles Bassey",
    "position": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Bassey (knee) is out for Friday's game versus the Grizzlies.",
    "returnDate": "2026-10-24",
-   "updated": "2026-10-23T20:04Z"
+   "updated": "2026-10-24T13:46Z"
   },
   {
    "team": "GS",
@@ -255,12 +285,32 @@
   {
    "team": "HOU",
    "playerId": "espn:None",
+   "player": "Steven Adams",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Adams (rest) will likely be sidelined for Saturday's game against the Hawks.",
+   "returnDate": "2026-10-24",
+   "updated": "2026-10-24T15:16Z"
+  },
+  {
+   "team": "HOU",
+   "playerId": "espn:None",
+   "player": "Fred VanVleet",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "VanVleet (rest) is unlikely to play in the second leg of the Rockets' back-to-back set Saturday against the Hawks.",
+   "returnDate": "2026-10-24",
+   "updated": "2026-10-24T15:13Z"
+  },
+  {
+   "team": "HOU",
+   "playerId": "espn:None",
    "player": "Reed Sheppard",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Sheppard (knee) is out for Friday's game in San Antonio.",
    "returnDate": "2026-10-24",
-   "updated": "2026-10-24T00:21Z"
+   "updated": "2026-10-24T13:45Z"
   },
   {
    "team": "IND",
@@ -345,42 +395,42 @@
   {
    "team": "LAL",
    "playerId": "espn:None",
-   "player": "Jake LaRavia",
+   "player": "Adou Thiero",
    "position": "F",
-   "status": "Out",
-   "note": "LaRavia (ankle) has been ruled out for Friday's game against the Clippers, Mark Medina of TheSportingTribune.com reports.",
+   "status": "Day-To-Day",
+   "note": "Thiero (knee) is out for Friday's game against the Clippers.",
    "returnDate": "2026-10-25",
-   "updated": "2026-10-23T20:05Z"
+   "updated": "2026-10-24T13:46Z"
   },
   {
    "team": "LAL",
    "playerId": "espn:None",
-   "player": "Adou Thiero",
+   "player": "Jake LaRavia",
    "position": "F",
-   "status": "Out",
-   "note": "Thiero (knee) is out for Friday's game against the Clippers.",
+   "status": "Day-To-Day",
+   "note": "LaRavia (ankle) has been ruled out for Friday's game against the Clippers, Mark Medina of TheSportingTribune.com reports.",
    "returnDate": "2026-10-25",
-   "updated": "2026-10-23T00:10Z"
+   "updated": "2026-10-24T13:46Z"
   },
   {
    "team": "LAL",
    "playerId": "espn:None",
    "player": "Cameron Carr",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Carr (oblique) is out for Friday's game against the Clippers.",
    "returnDate": "2026-10-25",
-   "updated": "2026-10-23T00:10Z"
+   "updated": "2026-10-24T13:46Z"
   },
   {
    "team": "MEM",
    "playerId": "espn:None",
    "player": "Cedric Coward",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Coward (wrist) has been ruled out for Friday's game against the Warriors.",
    "returnDate": "2026-10-25",
-   "updated": "2026-10-24T01:36Z"
+   "updated": "2026-10-24T13:45Z"
   },
   {
    "team": "MIN",
@@ -435,6 +485,16 @@
   {
    "team": "ORL",
    "playerId": "espn:None",
+   "player": "Paolo Banchero",
+   "position": "F",
+   "status": "Out",
+   "note": "Banchero didn't check back in during the fourth quarter of Friday's 115-93 loss to the Timberwolves after being deemed doubtful to return. He finished with 14 points (5-11 FG, 0-2 3Pt, 2-4 FT), six rebounds, five assists and one steal across 26 minutes.",
+   "returnDate": "2026-11-22",
+   "updated": "2026-10-24T16:44Z"
+  },
+  {
+   "team": "ORL",
+   "playerId": "espn:None",
    "player": "Jonathan Isaac",
    "position": "F",
    "status": "Day-To-Day",
@@ -451,16 +511,6 @@
    "note": "Black (ankle) has been ruled out for Friday's game against Minnesota but participated in shootaround and has experienced no setbacks in his recovery, Jason Beede of the Orlando Sentinel reports.",
    "returnDate": "2026-10-25",
    "updated": "2026-10-24T03:07Z"
-  },
-  {
-   "team": "ORL",
-   "playerId": "espn:None",
-   "player": "Paolo Banchero",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Banchero didn't check back in during the fourth quarter of Friday's 115-93 loss to the Timberwolves after being deemed doubtful to return. He finished with 14 points (5-11 FG, 0-2 3Pt, 2-4 FT), six rebounds, five assists and one steal across 26 minutes.",
-   "returnDate": "2026-10-25",
-   "updated": "2026-10-24T01:55Z"
   },
   {
    "team": "ORL",
@@ -540,7 +590,7 @@
    "status": "Day-To-Day",
    "note": "Kennard (knee) is questionable to play Saturday against the Warriors.",
    "returnDate": "2026-10-24",
-   "updated": "2026-10-24T11:00Z"
+   "updated": "2026-10-24T16:00Z"
   },
   {
    "team": "PHX",
@@ -565,22 +615,22 @@
   {
    "team": "POR",
    "playerId": "espn:None",
-   "player": "Branden Carlson",
-   "position": "C",
-   "status": "Out",
-   "note": "Carlson (concussion) has been ruled out for Friday's game against Sacramento.",
+   "player": "Chris Youngblood",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Youngblood (ankle) is out for Friday's game against the Kings.",
    "returnDate": "2026-10-27",
-   "updated": "2026-10-22T23:48Z"
+   "updated": "2026-10-24T13:46Z"
   },
   {
    "team": "POR",
    "playerId": "espn:None",
-   "player": "Chris Youngblood",
-   "position": "G",
-   "status": "Out",
-   "note": "Youngblood (ankle) is out for Friday's game against the Kings.",
+   "player": "Branden Carlson",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Carlson (concussion) has been ruled out for Friday's game against Sacramento.",
    "returnDate": "2026-10-27",
-   "updated": "2026-10-22T23:48Z"
+   "updated": "2026-10-24T13:46Z"
   },
   {
    "team": "POR",
@@ -627,10 +677,10 @@
    "playerId": "espn:None",
    "player": "Tobias Harris",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Harris (calf) is out for Friday's game against the Rockets.",
    "returnDate": "2026-10-24",
-   "updated": "2026-10-22T22:03Z"
+   "updated": "2026-10-24T13:45Z"
   },
   {
    "team": "SA",
@@ -657,10 +707,10 @@
    "playerId": "espn:None",
    "player": "Trey Alexander",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Alexander won't play Wednesday against the Grizzlies due to a left knee bone bruise.",
    "returnDate": "2026-10-25",
-   "updated": "2026-10-22T23:02Z"
+   "updated": "2026-10-24T13:45Z"
   },
   {
    "team": "UTAH",
