@@ -1,7 +1,15 @@
 {
  "season": 2027,
- "updatedAt": "2026-10-24T00:38:33Z",
+ "updatedAt": "2026-10-24T01:33:21Z",
  "teams": [
+  {
+   "team": "ATL",
+   "conference": "East",
+   "w": 2,
+   "l": 0,
+   "pf": 260,
+   "pa": 206
+  },
   {
    "team": "TOR",
    "conference": "East",
@@ -91,22 +99,6 @@
    "pa": 113
   },
   {
-   "team": "ATL",
-   "conference": "East",
-   "w": 1,
-   "l": 0,
-   "pf": 132,
-   "pa": 125
-  },
-  {
-   "team": "CHA",
-   "conference": "East",
-   "w": 1,
-   "l": 0,
-   "pf": 110,
-   "pa": 103
-  },
-  {
    "team": "IND",
    "conference": "East",
    "w": 1,
@@ -121,6 +113,14 @@
    "l": 1,
    "pf": 224,
    "pa": 260
+  },
+  {
+   "team": "CHA",
+   "conference": "East",
+   "w": 1,
+   "l": 1,
+   "pf": 191,
+   "pa": 231
   },
   {
    "team": "NO",

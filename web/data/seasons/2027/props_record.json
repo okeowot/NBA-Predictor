@@ -1,41 +1,41 @@
 {
- "updatedAt": "2026-10-24T00:38:33Z",
+ "updatedAt": "2026-10-24T01:33:21Z",
  "season": 2027,
  "byStat": {
   "min": {
    "hit": 93,
-   "miss": 59,
-   "void": 18,
-   "hitRate": 0.6118,
-   "mae": 4.253
+   "miss": 68,
+   "void": 19,
+   "hitRate": 0.5776,
+   "mae": 4.383
   },
   "pts": {
-   "hit": 80,
-   "miss": 72,
-   "void": 18,
-   "hitRate": 0.5263,
-   "mae": 5.741
+   "hit": 81,
+   "miss": 80,
+   "void": 19,
+   "hitRate": 0.5031,
+   "mae": 5.664
   },
   "reb": {
-   "hit": 68,
-   "miss": 84,
-   "void": 18,
-   "hitRate": 0.4474,
-   "mae": 1.942
+   "hit": 69,
+   "miss": 92,
+   "void": 19,
+   "hitRate": 0.4286,
+   "mae": 1.937
   },
   "ast": {
-   "hit": 63,
-   "miss": 89,
-   "void": 18,
-   "hitRate": 0.4145,
-   "mae": 1.813
+   "hit": 65,
+   "miss": 96,
+   "void": 19,
+   "hitRate": 0.4037,
+   "mae": 1.799
   },
   "pra": {
-   "hit": 81,
-   "miss": 71,
-   "void": 18,
-   "hitRate": 0.5329,
-   "mae": 6.682
+   "hit": 82,
+   "miss": 79,
+   "void": 19,
+   "hitRate": 0.5093,
+   "mae": 6.644
   }
  },
  "byStatNew": {}
