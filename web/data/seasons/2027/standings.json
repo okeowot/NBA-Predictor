@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-10-23T22:14:17Z",
+ "updatedAt": "2026-10-24T00:38:33Z",
  "teams": [
   {
    "team": "TOR",
@@ -115,6 +115,14 @@
    "pa": 120
   },
   {
+   "team": "CHI",
+   "conference": "East",
+   "w": 1,
+   "l": 1,
+   "pf": 224,
+   "pa": 260
+  },
+  {
    "team": "NO",
    "conference": "West",
    "w": 0,
@@ -171,14 +179,6 @@
    "pa": 96
   },
   {
-   "team": "MIL",
-   "conference": "East",
-   "w": 0,
-   "l": 1,
-   "pf": 116,
-   "pa": 128
-  },
-  {
    "team": "SA",
    "conference": "West",
    "w": 0,
@@ -193,6 +193,14 @@
    "l": 1,
    "pf": 110,
    "pa": 128
+  },
+  {
+   "team": "MIL",
+   "conference": "East",
+   "w": 0,
+   "l": 2,
+   "pf": 241,
+   "pa": 260
   },
   {
    "team": "UTAH",
@@ -233,14 +241,6 @@
    "l": 1,
    "pf": 83,
    "pa": 124
-  },
-  {
-   "team": "CHI",
-   "conference": "East",
-   "w": 0,
-   "l": 1,
-   "pf": 92,
-   "pa": 135
   }
  ]
 }

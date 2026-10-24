@@ -1,6 +1,6 @@
 {
  "date": "2026-10-23",
- "capturedAt": "2026-10-23T22:13:17Z",
+ "capturedAt": "2026-10-24T00:37:53Z",
  "players": [
   {
    "team": "ATL",
@@ -95,10 +95,20 @@
   {
    "team": "DAL",
    "playerId": "espn:None",
+   "player": "Cooper Flagg",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Flagg exited to the locker room in the second quarter of Friday's game against Indiana due to an apparent left shoulder injury, Grant Afseth of DallasHoopsJournal.com reports.",
+   "returnDate": "2026-10-23",
+   "updated": "2026-10-24T00:28Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
    "player": "Jett Howard",
    "position": "G",
    "status": "Out",
-   "note": "Howard (calf) is listed as doubtful for Friday's game against the Pacers.",
+   "note": "Howard (calf) is out for Friday's game in Indiana.",
    "returnDate": "2026-10-24",
    "updated": "2026-10-23T22:02Z"
   },
@@ -147,20 +157,30 @@
    "playerId": "espn:None",
    "player": "Spencer Jones",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Jones (hamstring) has been ruled out for Thursday's game against Oklahoma City, Justin Martinez of The Oklahoman reports.",
-   "returnDate": "2026-10-24",
-   "updated": "2026-10-23T05:19Z"
+   "status": "Out",
+   "note": "Jones (hamstring) is out for Saturday's game against the Pelicans.",
+   "returnDate": "2026-10-26",
+   "updated": "2026-10-23T23:09Z"
   },
   {
    "team": "DEN",
    "playerId": "espn:None",
    "player": "Cameron Johnson",
    "position": "F",
+   "status": "Out",
+   "note": "Johnson (ankle) has been ruled out for Saturday's game against New Orleans.",
+   "returnDate": "2026-10-26",
+   "updated": "2026-10-23T23:08Z"
+  },
+  {
+   "team": "DEN",
+   "playerId": "espn:None",
+   "player": "Alpha Diallo",
+   "position": "F",
    "status": "Day-To-Day",
-   "note": "Johnson (ankle) didn't return to Thursday's game against Oklahoma City. He ended with five points (2-3 FG, 1-1 3Pt), two rebounds and one assist in 11 minutes.",
+   "note": "Diallo is questionable for Saturday's game versus the Pelicans due to a right wrist sprain.",
    "returnDate": "2026-10-24",
-   "updated": "2026-10-23T04:24Z"
+   "updated": "2026-10-23T23:06Z"
   },
   {
    "team": "DEN",
@@ -181,16 +201,6 @@
    "note": "Bassey (knee) is out for Friday's game versus the Grizzlies.",
    "returnDate": "2026-10-24",
    "updated": "2026-10-23T20:04Z"
-  },
-  {
-   "team": "GS",
-   "playerId": "espn:None",
-   "player": "Brandin Podziemski",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Podziemski (back) is probable for Friday's game against the Grizzlies.",
-   "returnDate": "2026-10-23",
-   "updated": "2026-10-23T19:54Z"
   },
   {
    "team": "GS",
@@ -225,6 +235,16 @@
   {
    "team": "HOU",
    "playerId": "espn:None",
+   "player": "Reed Sheppard",
+   "position": "G",
+   "status": "Out",
+   "note": "Sheppard (knee) is out for Friday's game in San Antonio.",
+   "returnDate": "2026-10-24",
+   "updated": "2026-10-24T00:21Z"
+  },
+  {
+   "team": "HOU",
+   "playerId": "espn:None",
    "player": "Steven Adams",
    "position": "C",
    "status": "Day-To-Day",
@@ -233,24 +253,14 @@
    "updated": "2026-10-22T21:12Z"
   },
   {
-   "team": "HOU",
-   "playerId": "espn:None",
-   "player": "Reed Sheppard",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Sheppard (knee) is listed as questionable for Friday's game against the Spurs.",
-   "returnDate": "2026-10-23",
-   "updated": "2026-10-22T21:09Z"
-  },
-  {
    "team": "IND",
    "playerId": "espn:None",
    "player": "Ben Sheppard",
    "position": "G",
    "status": "Out",
-   "note": "Sheppard (knee) is out for Friday's game against the Mavericks and there's no timetable for his return, according to head coach Rick Carlisle per Alex Golden of SI.com.",
-   "returnDate": "2026-10-28",
-   "updated": "2026-10-23T21:27Z"
+   "note": "Sheppard has been diagnosed with a torn meniscus in his left knee and is without a timetable for a return to game action, Scott Agness of FieldhouseFiles.com reports.",
+   "returnDate": "2026-12-01",
+   "updated": "2026-10-23T22:53Z"
   },
   {
    "team": "IND",
@@ -508,19 +518,19 @@
    "player": "Luke Kennard",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Kennard (knee) practiced Friday, Duane Rankin of The Arizona Republic reports.",
+   "note": "Kennard (knee) is questionable to play Saturday against the Warriors.",
    "returnDate": "2026-10-24",
-   "updated": "2026-10-23T22:02Z"
+   "updated": "2026-10-24T00:26Z"
   },
   {
    "team": "PHX",
    "playerId": "espn:None",
    "player": "Oso Ighodaro",
    "position": "F",
-   "status": "Out",
-   "note": "Ighodaro has been ruled out for Saturday's game against the Warriors due to an oblique strain, Duane Rankin of The Arizona Republic reports.",
-   "returnDate": "2026-10-26",
-   "updated": "2026-10-23T20:43Z"
+   "status": "Day-To-Day",
+   "note": "Ighodaro (oblique) is listed as doubtful for Saturday's game against Golden State.",
+   "returnDate": "2026-10-24",
+   "updated": "2026-10-24T00:24Z"
   },
   {
    "team": "PHX",
@@ -591,26 +601,6 @@
    "note": "Raynaud (knee) is expected to miss at least the first five or six games of the regular season, and potentially longer, Frankie Cartoscelli of KHTK Sactown Sports 1140 reports.",
    "returnDate": "2026-11-02",
    "updated": "2026-10-15T14:36Z"
-  },
-  {
-   "team": "SA",
-   "playerId": "espn:None",
-   "player": "Keldon Johnson",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Johnson (mouth) participated in shooting drills after Friday's morning shootaround, per Tom Orsborn of the San Antonio Express-News.",
-   "returnDate": "2026-10-23",
-   "updated": "2026-10-23T17:38Z"
-  },
-  {
-   "team": "SA",
-   "playerId": "espn:None",
-   "player": "De'Aaron Fox",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Fox (wrist) participated in Friday's morning shootaround, Tom Orsborn of the San Antonio Express-News reports.",
-   "returnDate": "2026-10-23",
-   "updated": "2026-10-23T17:37Z"
   },
   {
    "team": "SA",

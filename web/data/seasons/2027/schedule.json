@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-10-23T22:14:17Z",
+ "updatedAt": "2026-10-24T00:38:33Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -217,8 +217,11 @@
    "away": "CHI",
    "home": "MIL",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 132,
+    "home": 125
+   }
   },
   {
    "id": "2026-10-23_TOR_WSH",

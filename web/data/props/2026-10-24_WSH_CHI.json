@@ -1,7 +1,7 @@
 {
  "gameId": "2026-10-24_WSH_CHI",
  "modelVersion": "20261019_163449",
- "frozenAt": "2026-10-23T22:13:17Z",
+ "frozenAt": "2026-10-24T00:37:53Z",
  "props": [
   {
    "player": "Isaac Okoro",
@@ -9,7 +9,7 @@
    "team": "CHI",
    "position": "F",
    "stat": "min",
-   "projection": 22.3,
+   "projection": 25.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -20,7 +20,7 @@
    "team": "CHI",
    "position": "F",
    "stat": "pts",
-   "projection": 8.2,
+   "projection": 9.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -31,7 +31,7 @@
    "team": "CHI",
    "position": "F",
    "stat": "reb",
-   "projection": 2.5,
+   "projection": 2.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -53,7 +53,7 @@
    "team": "CHI",
    "position": "F",
    "stat": "pra",
-   "projection": 12.5,
+   "projection": 14.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -64,82 +64,27 @@
    "team": "CHI",
    "position": "G",
    "stat": "min",
-   "projection": 28.2,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Josh Giddey",
-   "playerId": "espn:4871145",
-   "team": "CHI",
-   "position": "G",
-   "stat": "pts",
-   "projection": 12.3,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Josh Giddey",
-   "playerId": "espn:4871145",
-   "team": "CHI",
-   "position": "G",
-   "stat": "reb",
-   "projection": 7.3,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Josh Giddey",
-   "playerId": "espn:4871145",
-   "team": "CHI",
-   "position": "G",
-   "stat": "ast",
-   "projection": 8.4,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Josh Giddey",
-   "playerId": "espn:4871145",
-   "team": "CHI",
-   "position": "G",
-   "stat": "pra",
    "projection": 28.0,
    "basis": "model",
    "actual": null,
    "grade": null
   },
   {
-   "player": "Matas Buzelis",
-   "playerId": "espn:4711294",
+   "player": "Josh Giddey",
+   "playerId": "espn:4871145",
    "team": "CHI",
-   "position": "F",
-   "stat": "min",
-   "projection": 27.9,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Matas Buzelis",
-   "playerId": "espn:4711294",
-   "team": "CHI",
-   "position": "F",
+   "position": "G",
    "stat": "pts",
-   "projection": 18.5,
+   "projection": 12.1,
    "basis": "model",
    "actual": null,
    "grade": null
   },
   {
-   "player": "Matas Buzelis",
-   "playerId": "espn:4711294",
+   "player": "Josh Giddey",
+   "playerId": "espn:4871145",
    "team": "CHI",
-   "position": "F",
+   "position": "G",
    "stat": "reb",
    "projection": 6.8,
    "basis": "model",
@@ -147,12 +92,23 @@
    "grade": null
   },
   {
-   "player": "Matas Buzelis",
-   "playerId": "espn:4711294",
+   "player": "Josh Giddey",
+   "playerId": "espn:4871145",
    "team": "CHI",
-   "position": "F",
+   "position": "G",
    "stat": "ast",
-   "projection": 1.8,
+   "projection": 8.8,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Josh Giddey",
+   "playerId": "espn:4871145",
+   "team": "CHI",
+   "position": "G",
+   "stat": "pra",
+   "projection": 27.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -162,28 +118,17 @@
    "playerId": "espn:4711294",
    "team": "CHI",
    "position": "F",
-   "stat": "pra",
-   "projection": 27.2,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Norman Powell",
-   "playerId": "espn:2595516",
-   "team": "CHI",
-   "position": "G",
    "stat": "min",
-   "projection": 24.3,
+   "projection": 26.4,
    "basis": "model",
    "actual": null,
    "grade": null
   },
   {
-   "player": "Norman Powell",
-   "playerId": "espn:2595516",
+   "player": "Matas Buzelis",
+   "playerId": "espn:4711294",
    "team": "CHI",
-   "position": "G",
+   "position": "F",
    "stat": "pts",
    "projection": 17.0,
    "basis": "model",
@@ -191,12 +136,67 @@
    "grade": null
   },
   {
+   "player": "Matas Buzelis",
+   "playerId": "espn:4711294",
+   "team": "CHI",
+   "position": "F",
+   "stat": "reb",
+   "projection": 6.6,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Matas Buzelis",
+   "playerId": "espn:4711294",
+   "team": "CHI",
+   "position": "F",
+   "stat": "ast",
+   "projection": 2.1,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Matas Buzelis",
+   "playerId": "espn:4711294",
+   "team": "CHI",
+   "position": "F",
+   "stat": "pra",
+   "projection": 25.7,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Norman Powell",
+   "playerId": "espn:2595516",
+   "team": "CHI",
+   "position": "G",
+   "stat": "min",
+   "projection": 25.6,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Norman Powell",
+   "playerId": "espn:2595516",
+   "team": "CHI",
+   "position": "G",
+   "stat": "pts",
+   "projection": 18.8,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
    "player": "Norman Powell",
    "playerId": "espn:2595516",
    "team": "CHI",
    "position": "G",
    "stat": "reb",
-   "projection": 3.5,
+   "projection": 3.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -207,7 +207,7 @@
    "team": "CHI",
    "position": "G",
    "stat": "ast",
-   "projection": 2.0,
+   "projection": 1.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -218,7 +218,7 @@
    "team": "CHI",
    "position": "G",
    "stat": "pra",
-   "projection": 22.5,
+   "projection": 24.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -229,7 +229,7 @@
    "team": "CHI",
    "position": "G",
    "stat": "min",
-   "projection": 19.3,
+   "projection": 23.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -240,7 +240,7 @@
    "team": "CHI",
    "position": "G",
    "stat": "pts",
-   "projection": 15.4,
+   "projection": 15.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -262,7 +262,7 @@
    "team": "CHI",
    "position": "G",
    "stat": "ast",
-   "projection": 3.7,
+   "projection": 4.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -273,7 +273,7 @@
    "team": "CHI",
    "position": "G",
    "stat": "pra",
-   "projection": 22.5,
+   "projection": 23.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -284,7 +284,7 @@
    "team": "WSH",
    "position": "F",
    "stat": "min",
-   "projection": 31.7,
+   "projection": 31.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -306,7 +306,7 @@
    "team": "WSH",
    "position": "F",
    "stat": "reb",
-   "projection": 11.1,
+   "projection": 11.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -317,7 +317,7 @@
    "team": "WSH",
    "position": "F",
    "stat": "ast",
-   "projection": 3.2,
+   "projection": 3.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -328,7 +328,7 @@
    "team": "WSH",
    "position": "F",
    "stat": "pra",
-   "projection": 38.8,
+   "projection": 39.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -339,7 +339,7 @@
    "team": "WSH",
    "position": "F",
    "stat": "min",
-   "projection": 20.2,
+   "projection": 20.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -350,7 +350,7 @@
    "team": "WSH",
    "position": "F",
    "stat": "pts",
-   "projection": 7.4,
+   "projection": 7.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -361,7 +361,7 @@
    "team": "WSH",
    "position": "F",
    "stat": "reb",
-   "projection": 3.5,
+   "projection": 3.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -372,7 +372,7 @@
    "team": "WSH",
    "position": "F",
    "stat": "ast",
-   "projection": 1.5,
+   "projection": 1.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -383,7 +383,7 @@
    "team": "WSH",
    "position": "F",
    "stat": "pra",
-   "projection": 12.5,
+   "projection": 12.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -394,7 +394,7 @@
    "team": "WSH",
    "position": "G",
    "stat": "min",
-   "projection": 23.3,
+   "projection": 23.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -405,7 +405,7 @@
    "team": "WSH",
    "position": "G",
    "stat": "pts",
-   "projection": 11.5,
+   "projection": 11.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -438,7 +438,7 @@
    "team": "WSH",
    "position": "G",
    "stat": "pra",
-   "projection": 18.4,
+   "projection": 18.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -449,7 +449,7 @@
    "team": "WSH",
    "position": "G",
    "stat": "min",
-   "projection": 29.8,
+   "projection": 29.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -471,7 +471,7 @@
    "team": "WSH",
    "position": "G",
    "stat": "reb",
-   "projection": 2.2,
+   "projection": 2.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -482,7 +482,7 @@
    "team": "WSH",
    "position": "G",
    "stat": "ast",
-   "projection": 9.4,
+   "projection": 9.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -493,7 +493,7 @@
    "team": "WSH",
    "position": "G",
    "stat": "pra",
-   "projection": 31.7,
+   "projection": 31.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -504,7 +504,7 @@
    "team": "WSH",
    "position": "G",
    "stat": "min",
-   "projection": 24.6,
+   "projection": 24.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -515,7 +515,7 @@
    "team": "WSH",
    "position": "G",
    "stat": "pts",
-   "projection": 13.6,
+   "projection": 13.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -526,7 +526,7 @@
    "team": "WSH",
    "position": "G",
    "stat": "reb",
-   "projection": 3.3,
+   "projection": 3.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -548,7 +548,7 @@
    "team": "WSH",
    "position": "G",
    "stat": "pra",
-   "projection": 19.5,
+   "projection": 19.7,
    "basis": "model",
    "actual": null,
    "grade": null
