@@ -12,7 +12,7 @@
    "projection": 26.6,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Brandon Ingram",
@@ -23,7 +23,7 @@
    "projection": 14.9,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Brandon Ingram",
@@ -34,7 +34,7 @@
    "projection": 4.0,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Brandon Ingram",
@@ -45,7 +45,7 @@
    "projection": 2.4,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Brandon Ingram",
@@ -56,7 +56,7 @@
    "projection": 21.3,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Brook Lopez",
@@ -66,8 +66,8 @@
    "stat": "min",
    "projection": 26.6,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 20.0,
+   "grade": "miss"
   },
   {
    "player": "Brook Lopez",
@@ -77,8 +77,8 @@
    "stat": "pts",
    "projection": 12.3,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 22.0,
+   "grade": "hit",
    "line": 9.5
   },
   {
@@ -89,8 +89,8 @@
    "stat": "reb",
    "projection": 6.8,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 4.0,
+   "grade": "miss",
    "line": 4.5
   },
   {
@@ -101,8 +101,8 @@
    "stat": "ast",
    "projection": 1.4,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 0.0,
+   "grade": "miss"
   },
   {
    "player": "Brook Lopez",
@@ -112,8 +112,8 @@
    "stat": "pra",
    "projection": 20.5,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 26.0,
+   "grade": "hit"
   },
   {
    "player": "Darius Garland",
@@ -123,8 +123,8 @@
    "stat": "min",
    "projection": 30.5,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 37.0,
+   "grade": "hit"
   },
   {
    "player": "Darius Garland",
@@ -134,8 +134,8 @@
    "stat": "pts",
    "projection": 21.3,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 26.0,
+   "grade": "hit",
    "line": 23.5
   },
   {
@@ -146,8 +146,8 @@
    "stat": "reb",
    "projection": 2.4,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 0.0,
+   "grade": "miss",
    "line": 2.5
   },
   {
@@ -158,8 +158,8 @@
    "stat": "ast",
    "projection": 5.6,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 6.0,
+   "grade": "hit",
    "line": 7.5
   },
   {
@@ -170,8 +170,8 @@
    "stat": "pra",
    "projection": 29.3,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 32.0,
+   "grade": "hit",
    "line": 33.5
   },
   {
@@ -183,7 +183,7 @@
    "projection": 20.8,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Max Strus",
@@ -194,7 +194,7 @@
    "projection": 7.7,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Max Strus",
@@ -205,7 +205,7 @@
    "projection": 3.6,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Max Strus",
@@ -216,7 +216,7 @@
    "projection": 1.9,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Max Strus",
@@ -227,7 +227,7 @@
    "projection": 13.2,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Rui Hachimura",
@@ -237,8 +237,8 @@
    "stat": "min",
    "projection": 32.9,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 33.0,
+   "grade": "hit"
   },
   {
    "player": "Rui Hachimura",
@@ -248,8 +248,8 @@
    "stat": "pts",
    "projection": 13.0,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 16.0,
+   "grade": "hit",
    "line": 18.5
   },
   {
@@ -260,8 +260,8 @@
    "stat": "reb",
    "projection": 4.9,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 6.0,
+   "grade": "hit",
    "line": 5.5
   },
   {
@@ -272,8 +272,8 @@
    "stat": "ast",
    "projection": 1.6,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 1.0,
+   "grade": "miss"
   },
   {
    "player": "Rui Hachimura",
@@ -283,8 +283,8 @@
    "stat": "pra",
    "projection": 19.6,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 23.0,
+   "grade": "hit",
    "line": 25.5
   },
   {
@@ -295,8 +295,8 @@
    "stat": "min",
    "projection": 34.2,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 38.0,
+   "grade": "hit"
   },
   {
    "player": "Austin Reaves",
@@ -306,8 +306,8 @@
    "stat": "pts",
    "projection": 21.6,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 28.0,
+   "grade": "hit",
    "line": 22.5
   },
   {
@@ -318,8 +318,8 @@
    "stat": "reb",
    "projection": 4.4,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 2.0,
+   "grade": "miss",
    "line": 4.5
   },
   {
@@ -330,8 +330,8 @@
    "stat": "ast",
    "projection": 5.9,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 9.0,
+   "grade": "hit",
    "line": 4.5
   },
   {
@@ -342,8 +342,8 @@
    "stat": "pra",
    "projection": 31.8,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 39.0,
+   "grade": "hit",
    "line": 32.5
   },
   {
@@ -354,8 +354,8 @@
    "stat": "min",
    "projection": 21.7,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 16.0,
+   "grade": "miss"
   },
   {
    "player": "Collin Sexton",
@@ -365,8 +365,8 @@
    "stat": "pts",
    "projection": 14.2,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 5.0,
+   "grade": "miss",
    "line": 9.5
   },
   {
@@ -377,8 +377,8 @@
    "stat": "reb",
    "projection": 2.7,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 1.0,
+   "grade": "miss"
   },
   {
    "player": "Collin Sexton",
@@ -388,8 +388,8 @@
    "stat": "ast",
    "projection": 2.5,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 2.0,
+   "grade": "miss"
   },
   {
    "player": "Collin Sexton",
@@ -399,8 +399,8 @@
    "stat": "pra",
    "projection": 19.5,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 8.0,
+   "grade": "miss"
   },
   {
    "player": "Luka Doncic",
@@ -410,8 +410,8 @@
    "stat": "min",
    "projection": 34.9,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 37.0,
+   "grade": "hit"
   },
   {
    "player": "Luka Doncic",
@@ -421,8 +421,8 @@
    "stat": "pts",
    "projection": 31.6,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 23.0,
+   "grade": "miss",
    "line": 32.5
   },
   {
@@ -433,8 +433,8 @@
    "stat": "reb",
    "projection": 7.2,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 6.0,
+   "grade": "miss",
    "line": 7.5
   },
   {
@@ -445,8 +445,8 @@
    "stat": "ast",
    "projection": 7.7,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 7.0,
+   "grade": "miss",
    "line": 7.5
   },
   {
@@ -457,8 +457,8 @@
    "stat": "pra",
    "projection": 46.6,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 36.0,
+   "grade": "miss",
    "line": 47.5
   },
   {
@@ -469,8 +469,8 @@
    "stat": "min",
    "projection": 23.9,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 31.0,
+   "grade": "hit"
   },
   {
    "player": "Quentin Grimes",
@@ -480,8 +480,8 @@
    "stat": "pts",
    "projection": 9.4,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 13.0,
+   "grade": "hit",
    "line": 9.5
   },
   {
@@ -492,8 +492,8 @@
    "stat": "reb",
    "projection": 2.6,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 8.0,
+   "grade": "hit",
    "line": 2.5
   },
   {
@@ -504,8 +504,8 @@
    "stat": "ast",
    "projection": 2.8,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 4.0,
+   "grade": "hit",
    "line": 2.5
   },
   {
@@ -516,8 +516,8 @@
    "stat": "pra",
    "projection": 14.8,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 25.0,
+   "grade": "hit",
    "line": 15.5
   },
   {
@@ -528,8 +528,8 @@
    "stat": "min",
    "projection": 29.7,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 35.0,
+   "grade": "hit"
   },
   {
    "player": "Walker Kessler",
@@ -539,8 +539,8 @@
    "stat": "pts",
    "projection": 15.0,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 22.0,
+   "grade": "hit",
    "line": 13.5
   },
   {
@@ -551,8 +551,8 @@
    "stat": "reb",
    "projection": 10.9,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 8.0,
+   "grade": "miss",
    "line": 10.5
   },
   {
@@ -563,8 +563,8 @@
    "stat": "ast",
    "projection": 2.0,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 3.0,
+   "grade": "hit",
    "line": 1.5
   },
   {
@@ -575,8 +575,8 @@
    "stat": "pra",
    "projection": 28.0,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 33.0,
+   "grade": "hit",
    "line": 26.5
   }
  ]

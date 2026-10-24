@@ -1,7 +1,7 @@
 {
  "gameId": "2026-10-24_MIA_CHA",
  "modelVersion": "20261019_163449",
- "frozenAt": "2026-10-24T01:32:46Z",
+ "frozenAt": "2026-10-24T11:27:28Z",
  "props": [
   {
    "player": "Brandon Miller",
@@ -23,7 +23,8 @@
    "projection": 17.3,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 22.5
   },
   {
    "player": "Brandon Miller",
@@ -31,10 +32,11 @@
    "team": "CHA",
    "position": "F",
    "stat": "reb",
-   "projection": 4.1,
+   "projection": 4.2,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 5.5
   },
   {
    "player": "Brandon Miller",
@@ -42,10 +44,11 @@
    "team": "CHA",
    "position": "F",
    "stat": "ast",
-   "projection": 2.2,
+   "projection": 2.3,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 3.5
   },
   {
    "player": "Brandon Miller",
@@ -53,10 +56,11 @@
    "team": "CHA",
    "position": "F",
    "stat": "pra",
-   "projection": 23.6,
+   "projection": 23.7,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 31.5
   },
   {
    "player": "Grayson Allen",
@@ -108,7 +112,7 @@
    "team": "CHA",
    "position": "G",
    "stat": "pra",
-   "projection": 20.6,
+   "projection": 20.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -119,7 +123,7 @@
    "team": "CHA",
    "position": "G",
    "stat": "min",
-   "projection": 24.1,
+   "projection": 24.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -163,7 +167,7 @@
    "team": "CHA",
    "position": "G",
    "stat": "pra",
-   "projection": 19.4,
+   "projection": 19.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -188,7 +192,8 @@
    "projection": 8.7,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 9.5
   },
   {
    "player": "Moussa Diabate",
@@ -199,7 +204,8 @@
    "projection": 8.8,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 9.5
   },
   {
    "player": "Moussa Diabate",
@@ -207,7 +213,7 @@
    "team": "CHA",
    "position": "F",
    "stat": "ast",
-   "projection": 2.2,
+   "projection": 2.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -218,7 +224,7 @@
    "team": "CHA",
    "position": "F",
    "stat": "pra",
-   "projection": 19.7,
+   "projection": 19.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -229,7 +235,7 @@
    "team": "CHA",
    "position": "C",
    "stat": "min",
-   "projection": 27.0,
+   "projection": 26.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -240,10 +246,11 @@
    "team": "CHA",
    "position": "C",
    "stat": "pts",
-   "projection": 14.9,
+   "projection": 15.0,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 17.5
   },
   {
    "player": "Naz Reid",
@@ -254,7 +261,8 @@
    "projection": 7.3,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 7.5
   },
   {
    "player": "Naz Reid",
@@ -265,7 +273,8 @@
    "projection": 2.9,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 3.5
   },
   {
    "player": "Naz Reid",
@@ -273,10 +282,11 @@
    "team": "CHA",
    "position": "C",
    "stat": "pra",
-   "projection": 25.0,
+   "projection": 25.1,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 28.5
   },
   {
    "player": "Andrew Wiggins",
@@ -284,7 +294,7 @@
    "team": "MIA",
    "position": "F",
    "stat": "min",
-   "projection": 28.4,
+   "projection": 28.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -295,10 +305,11 @@
    "team": "MIA",
    "position": "F",
    "stat": "pts",
-   "projection": 13.0,
+   "projection": 12.3,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 12.5
   },
   {
    "player": "Andrew Wiggins",
@@ -306,10 +317,11 @@
    "team": "MIA",
    "position": "F",
    "stat": "reb",
-   "projection": 3.9,
+   "projection": 4.6,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 4.5
   },
   {
    "player": "Andrew Wiggins",
@@ -339,7 +351,7 @@
    "team": "MIA",
    "position": "C",
    "stat": "min",
-   "projection": 31.9,
+   "projection": 30.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -350,10 +362,11 @@
    "team": "MIA",
    "position": "C",
    "stat": "pts",
-   "projection": 19.0,
+   "projection": 16.8,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 16.5
   },
   {
    "player": "Bam Adebayo",
@@ -361,10 +374,11 @@
    "team": "MIA",
    "position": "C",
    "stat": "reb",
-   "projection": 8.8,
+   "projection": 8.3,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 9.5
   },
   {
    "player": "Bam Adebayo",
@@ -372,10 +386,11 @@
    "team": "MIA",
    "position": "C",
    "stat": "ast",
-   "projection": 3.7,
+   "projection": 3.5,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 3.5
   },
   {
    "player": "Bam Adebayo",
@@ -383,10 +398,11 @@
    "team": "MIA",
    "position": "C",
    "stat": "pra",
-   "projection": 31.5,
+   "projection": 28.7,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 30.5
   },
   {
    "player": "Davion Mitchell",
@@ -394,7 +410,7 @@
    "team": "MIA",
    "position": "G",
    "stat": "min",
-   "projection": 30.5,
+   "projection": 30.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -405,10 +421,11 @@
    "team": "MIA",
    "position": "G",
    "stat": "pts",
-   "projection": 11.5,
+   "projection": 12.3,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 10.5
   },
   {
    "player": "Davion Mitchell",
@@ -419,7 +436,8 @@
    "projection": 2.4,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 2.5
   },
   {
    "player": "Davion Mitchell",
@@ -427,10 +445,11 @@
    "team": "MIA",
    "position": "G",
    "stat": "ast",
-   "projection": 6.8,
+   "projection": 6.0,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 6.5
   },
   {
    "player": "Davion Mitchell",
@@ -438,10 +457,11 @@
    "team": "MIA",
    "position": "G",
    "stat": "pra",
-   "projection": 20.6,
+   "projection": 20.7,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 19.5
   },
   {
    "player": "Giannis Antetokounmpo",
@@ -449,7 +469,7 @@
    "team": "MIA",
    "position": "F",
    "stat": "min",
-   "projection": 29.0,
+   "projection": 29.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -460,10 +480,11 @@
    "team": "MIA",
    "position": "F",
    "stat": "pts",
-   "projection": 27.4,
+   "projection": 27.8,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 28.5
   },
   {
    "player": "Giannis Antetokounmpo",
@@ -471,10 +492,11 @@
    "team": "MIA",
    "position": "F",
    "stat": "reb",
-   "projection": 8.4,
+   "projection": 9.1,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 10.5
   },
   {
    "player": "Giannis Antetokounmpo",
@@ -482,10 +504,11 @@
    "team": "MIA",
    "position": "F",
    "stat": "ast",
-   "projection": 4.0,
+   "projection": 4.4,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 5.5
   },
   {
    "player": "Giannis Antetokounmpo",
@@ -493,10 +516,11 @@
    "team": "MIA",
    "position": "F",
    "stat": "pra",
-   "projection": 39.8,
+   "projection": 41.2,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 45.5
   },
   {
    "player": "Pelle Larsson",
@@ -504,7 +528,7 @@
    "team": "MIA",
    "position": "G",
    "stat": "min",
-   "projection": 26.8,
+   "projection": 27.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -515,7 +539,7 @@
    "team": "MIA",
    "position": "G",
    "stat": "pts",
-   "projection": 9.9,
+   "projection": 10.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -526,7 +550,7 @@
    "team": "MIA",
    "position": "G",
    "stat": "reb",
-   "projection": 3.4,
+   "projection": 3.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -537,7 +561,7 @@
    "team": "MIA",
    "position": "G",
    "stat": "ast",
-   "projection": 3.2,
+   "projection": 2.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -548,7 +572,7 @@
    "team": "MIA",
    "position": "G",
    "stat": "pra",
-   "projection": 16.6,
+   "projection": 16.3,
    "basis": "model",
    "actual": null,
    "grade": null

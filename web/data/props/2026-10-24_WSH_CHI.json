@@ -1,7 +1,7 @@
 {
  "gameId": "2026-10-24_WSH_CHI",
  "modelVersion": "20261019_163449",
- "frozenAt": "2026-10-24T01:32:46Z",
+ "frozenAt": "2026-10-24T11:27:28Z",
  "props": [
   {
    "player": "Isaac Okoro",
@@ -53,7 +53,7 @@
    "team": "CHI",
    "position": "F",
    "stat": "pra",
-   "projection": 14.2,
+   "projection": 14.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -75,10 +75,11 @@
    "team": "CHI",
    "position": "G",
    "stat": "pts",
-   "projection": 12.1,
+   "projection": 12.2,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 12.5
   },
   {
    "player": "Josh Giddey",
@@ -89,7 +90,8 @@
    "projection": 6.8,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 6.5
   },
   {
    "player": "Josh Giddey",
@@ -97,10 +99,11 @@
    "team": "CHI",
    "position": "G",
    "stat": "ast",
-   "projection": 8.8,
+   "projection": 8.9,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 9.5
   },
   {
    "player": "Josh Giddey",
@@ -108,10 +111,11 @@
    "team": "CHI",
    "position": "G",
    "stat": "pra",
-   "projection": 27.8,
+   "projection": 27.9,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 29.5
   },
   {
    "player": "Matas Buzelis",
@@ -119,7 +123,7 @@
    "team": "CHI",
    "position": "F",
    "stat": "min",
-   "projection": 26.4,
+   "projection": 26.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -133,7 +137,8 @@
    "projection": 17.0,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 14.5
   },
   {
    "player": "Matas Buzelis",
@@ -144,7 +149,8 @@
    "projection": 6.6,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 5.5
   },
   {
    "player": "Matas Buzelis",
@@ -188,7 +194,8 @@
    "projection": 18.8,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 20.5
   },
   {
    "player": "Norman Powell",
@@ -218,7 +225,7 @@
    "team": "CHI",
    "position": "G",
    "stat": "pra",
-   "projection": 24.1,
+   "projection": 24.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -284,7 +291,7 @@
    "team": "WSH",
    "position": "F",
    "stat": "min",
-   "projection": 31.8,
+   "projection": 31.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -295,10 +302,11 @@
    "team": "WSH",
    "position": "F",
    "stat": "pts",
-   "projection": 24.4,
+   "projection": 21.3,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 23.5
   },
   {
    "player": "Anthony Davis",
@@ -306,236 +314,17 @@
    "team": "WSH",
    "position": "F",
    "stat": "reb",
-   "projection": 11.2,
+   "projection": 10.7,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 11.5
   },
   {
    "player": "Anthony Davis",
    "playerId": "espn:6583",
    "team": "WSH",
    "position": "F",
-   "stat": "ast",
-   "projection": 3.3,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Anthony Davis",
-   "playerId": "espn:6583",
-   "team": "WSH",
-   "position": "F",
-   "stat": "pra",
-   "projection": 39.0,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Anthony Gill",
-   "playerId": "espn:2581184",
-   "team": "WSH",
-   "position": "F",
-   "stat": "min",
-   "projection": 20.4,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Anthony Gill",
-   "playerId": "espn:2581184",
-   "team": "WSH",
-   "position": "F",
-   "stat": "pts",
-   "projection": 7.6,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Anthony Gill",
-   "playerId": "espn:2581184",
-   "team": "WSH",
-   "position": "F",
-   "stat": "reb",
-   "projection": 3.6,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Anthony Gill",
-   "playerId": "espn:2581184",
-   "team": "WSH",
-   "position": "F",
-   "stat": "ast",
-   "projection": 1.6,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Anthony Gill",
-   "playerId": "espn:2581184",
-   "team": "WSH",
-   "position": "F",
-   "stat": "pra",
-   "projection": 12.7,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Bub Carrington",
-   "playerId": "espn:4845374",
-   "team": "WSH",
-   "position": "G",
-   "stat": "min",
-   "projection": 23.7,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Bub Carrington",
-   "playerId": "espn:4845374",
-   "team": "WSH",
-   "position": "G",
-   "stat": "pts",
-   "projection": 11.6,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Bub Carrington",
-   "playerId": "espn:4845374",
-   "team": "WSH",
-   "position": "G",
-   "stat": "reb",
-   "projection": 2.3,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Bub Carrington",
-   "playerId": "espn:4845374",
-   "team": "WSH",
-   "position": "G",
-   "stat": "ast",
-   "projection": 4.6,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Bub Carrington",
-   "playerId": "espn:4845374",
-   "team": "WSH",
-   "position": "G",
-   "stat": "pra",
-   "projection": 18.6,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Trae Young",
-   "playerId": "espn:4277905",
-   "team": "WSH",
-   "position": "G",
-   "stat": "min",
-   "projection": 29.9,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Trae Young",
-   "playerId": "espn:4277905",
-   "team": "WSH",
-   "position": "G",
-   "stat": "pts",
-   "projection": 20.1,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Trae Young",
-   "playerId": "espn:4277905",
-   "team": "WSH",
-   "position": "G",
-   "stat": "reb",
-   "projection": 2.3,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Trae Young",
-   "playerId": "espn:4277905",
-   "team": "WSH",
-   "position": "G",
-   "stat": "ast",
-   "projection": 9.5,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Trae Young",
-   "playerId": "espn:4277905",
-   "team": "WSH",
-   "position": "G",
-   "stat": "pra",
-   "projection": 31.9,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Will Riley",
-   "playerId": "espn:5144126",
-   "team": "WSH",
-   "position": "G",
-   "stat": "min",
-   "projection": 24.8,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Will Riley",
-   "playerId": "espn:5144126",
-   "team": "WSH",
-   "position": "G",
-   "stat": "pts",
-   "projection": 13.7,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Will Riley",
-   "playerId": "espn:5144126",
-   "team": "WSH",
-   "position": "G",
-   "stat": "reb",
-   "projection": 3.4,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Will Riley",
-   "playerId": "espn:5144126",
-   "team": "WSH",
-   "position": "G",
    "stat": "ast",
    "projection": 2.6,
    "basis": "model",
@@ -543,12 +332,234 @@
    "grade": null
   },
   {
+   "player": "Anthony Davis",
+   "playerId": "espn:6583",
+   "team": "WSH",
+   "position": "F",
+   "stat": "pra",
+   "projection": 34.6,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Bilal Coulibaly",
+   "playerId": "espn:5104155",
+   "team": "WSH",
+   "position": "G",
+   "stat": "min",
+   "projection": 25.8,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Bilal Coulibaly",
+   "playerId": "espn:5104155",
+   "team": "WSH",
+   "position": "G",
+   "stat": "pts",
+   "projection": 13.5,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Bilal Coulibaly",
+   "playerId": "espn:5104155",
+   "team": "WSH",
+   "position": "G",
+   "stat": "reb",
+   "projection": 4.4,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Bilal Coulibaly",
+   "playerId": "espn:5104155",
+   "team": "WSH",
+   "position": "G",
+   "stat": "ast",
+   "projection": 2.0,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Bilal Coulibaly",
+   "playerId": "espn:5104155",
+   "team": "WSH",
+   "position": "G",
+   "stat": "pra",
+   "projection": 19.9,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Bub Carrington",
+   "playerId": "espn:4845374",
+   "team": "WSH",
+   "position": "G",
+   "stat": "min",
+   "projection": 19.6,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Bub Carrington",
+   "playerId": "espn:4845374",
+   "team": "WSH",
+   "position": "G",
+   "stat": "pts",
+   "projection": 10.0,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Bub Carrington",
+   "playerId": "espn:4845374",
+   "team": "WSH",
+   "position": "G",
+   "stat": "reb",
+   "projection": 2.1,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Bub Carrington",
+   "playerId": "espn:4845374",
+   "team": "WSH",
+   "position": "G",
+   "stat": "ast",
+   "projection": 3.8,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Bub Carrington",
+   "playerId": "espn:4845374",
+   "team": "WSH",
+   "position": "G",
+   "stat": "pra",
+   "projection": 15.9,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Trae Young",
+   "playerId": "espn:4277905",
+   "team": "WSH",
+   "position": "G",
+   "stat": "min",
+   "projection": 30.4,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Trae Young",
+   "playerId": "espn:4277905",
+   "team": "WSH",
+   "position": "G",
+   "stat": "pts",
+   "projection": 20.3,
+   "basis": "model",
+   "actual": null,
+   "grade": null,
+   "line": 21.5
+  },
+  {
+   "player": "Trae Young",
+   "playerId": "espn:4277905",
+   "team": "WSH",
+   "position": "G",
+   "stat": "reb",
+   "projection": 2.3,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Trae Young",
+   "playerId": "espn:4277905",
+   "team": "WSH",
+   "position": "G",
+   "stat": "ast",
+   "projection": 9.7,
+   "basis": "model",
+   "actual": null,
+   "grade": null,
+   "line": 11.5
+  },
+  {
+   "player": "Trae Young",
+   "playerId": "espn:4277905",
+   "team": "WSH",
+   "position": "G",
+   "stat": "pra",
+   "projection": 32.2,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Will Riley",
+   "playerId": "espn:5144126",
+   "team": "WSH",
+   "position": "G",
+   "stat": "min",
+   "projection": 17.3,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Will Riley",
+   "playerId": "espn:5144126",
+   "team": "WSH",
+   "position": "G",
+   "stat": "pts",
+   "projection": 10.2,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Will Riley",
+   "playerId": "espn:5144126",
+   "team": "WSH",
+   "position": "G",
+   "stat": "reb",
+   "projection": 2.4,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Will Riley",
+   "playerId": "espn:5144126",
+   "team": "WSH",
+   "position": "G",
+   "stat": "ast",
+   "projection": 2.0,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
    "player": "Will Riley",
    "playerId": "espn:5144126",
    "team": "WSH",
    "position": "G",
    "stat": "pra",
-   "projection": 19.7,
+   "projection": 14.7,
    "basis": "model",
    "actual": null,
    "grade": null

@@ -1,7 +1,7 @@
 {
  "gameId": "2026-10-24_NO_DEN",
  "modelVersion": "20261019_163449",
- "frozenAt": "2026-10-24T01:32:46Z",
+ "frozenAt": "2026-10-24T11:27:28Z",
  "props": [
   {
    "player": "Aaron Gordon",
@@ -9,7 +9,7 @@
    "team": "DEN",
    "position": "F",
    "stat": "min",
-   "projection": 28.0,
+   "projection": 27.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -23,7 +23,8 @@
    "projection": 15.5,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 17.5
   },
   {
    "player": "Aaron Gordon",
@@ -34,7 +35,8 @@
    "projection": 5.7,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 6.5
   },
   {
    "player": "Aaron Gordon",
@@ -45,7 +47,8 @@
    "projection": 2.5,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 2.5
   },
   {
    "player": "Aaron Gordon",
@@ -53,10 +56,11 @@
    "team": "DEN",
    "position": "F",
    "stat": "pra",
-   "projection": 23.6,
+   "projection": 23.7,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 26.5
   },
   {
    "player": "Cameron Johnson",
@@ -108,7 +112,7 @@
    "team": "DEN",
    "position": "F",
    "stat": "pra",
-   "projection": 16.4,
+   "projection": 16.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -133,7 +137,8 @@
    "projection": 11.0,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 12.5
   },
   {
    "player": "Christian Braun",
@@ -144,7 +149,8 @@
    "projection": 4.7,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 4.5
   },
   {
    "player": "Christian Braun",
@@ -163,10 +169,11 @@
    "team": "DEN",
    "position": "G",
    "stat": "pra",
-   "projection": 17.7,
+   "projection": 17.8,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 19.5
   },
   {
    "player": "Jamal Murray",
@@ -174,7 +181,7 @@
    "team": "DEN",
    "position": "G",
    "stat": "min",
-   "projection": 36.3,
+   "projection": 36.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -188,7 +195,8 @@
    "projection": 20.6,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 23.5
   },
   {
    "player": "Jamal Murray",
@@ -199,7 +207,8 @@
    "projection": 6.1,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 4.5
   },
   {
    "player": "Jamal Murray",
@@ -210,7 +219,8 @@
    "projection": 5.4,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 7.5
   },
   {
    "player": "Jamal Murray",
@@ -218,10 +228,11 @@
    "team": "DEN",
    "position": "G",
    "stat": "pra",
-   "projection": 32.1,
+   "projection": 32.2,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 35.5
   },
   {
    "player": "Nikola Jokic",
@@ -243,7 +254,8 @@
    "projection": 23.4,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 26.5
   },
   {
    "player": "Nikola Jokic",
@@ -254,7 +266,8 @@
    "projection": 11.5,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 12.5
   },
   {
    "player": "Nikola Jokic",
@@ -265,7 +278,8 @@
    "projection": 8.8,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 10.5
   },
   {
    "player": "Nikola Jokic",
@@ -273,10 +287,11 @@
    "team": "DEN",
    "position": "C",
    "stat": "pra",
-   "projection": 43.6,
+   "projection": 43.7,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 51.5
   },
   {
    "player": "Dejounte Murray",
@@ -284,7 +299,7 @@
    "team": "NO",
    "position": "G",
    "stat": "min",
-   "projection": 30.5,
+   "projection": 29.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -295,10 +310,11 @@
    "team": "NO",
    "position": "G",
    "stat": "pts",
-   "projection": 18.5,
+   "projection": 17.6,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 17.5
   },
   {
    "player": "Dejounte Murray",
@@ -306,10 +322,11 @@
    "team": "NO",
    "position": "G",
    "stat": "reb",
-   "projection": 4.8,
+   "projection": 5.0,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 5.5
   },
   {
    "player": "Dejounte Murray",
@@ -317,10 +334,11 @@
    "team": "NO",
    "position": "G",
    "stat": "ast",
-   "projection": 6.6,
+   "projection": 6.4,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 5.5
   },
   {
    "player": "Dejounte Murray",
@@ -328,10 +346,11 @@
    "team": "NO",
    "position": "G",
    "stat": "pra",
-   "projection": 29.8,
+   "projection": 29.0,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 28.5
   },
   {
    "player": "Julian Reese",
@@ -339,7 +358,7 @@
    "team": "NO",
    "position": "F",
    "stat": "min",
-   "projection": 24.9,
+   "projection": 24.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -361,7 +380,7 @@
    "team": "NO",
    "position": "F",
    "stat": "reb",
-   "projection": 8.3,
+   "projection": 8.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -383,7 +402,7 @@
    "team": "NO",
    "position": "F",
    "stat": "pra",
-   "projection": 19.7,
+   "projection": 19.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -394,7 +413,7 @@
    "team": "NO",
    "position": "G",
    "stat": "min",
-   "projection": 29.7,
+   "projection": 28.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -405,7 +424,7 @@
    "team": "NO",
    "position": "G",
    "stat": "pts",
-   "projection": 16.6,
+   "projection": 17.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -416,7 +435,7 @@
    "team": "NO",
    "position": "G",
    "stat": "reb",
-   "projection": 4.5,
+   "projection": 4.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -438,7 +457,7 @@
    "team": "NO",
    "position": "G",
    "stat": "pra",
-   "projection": 23.0,
+   "projection": 23.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -449,7 +468,7 @@
    "team": "NO",
    "position": "F",
    "stat": "min",
-   "projection": 33.9,
+   "projection": 33.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -460,10 +479,11 @@
    "team": "NO",
    "position": "F",
    "stat": "pts",
-   "projection": 17.0,
+   "projection": 16.2,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 15.5
   },
   {
    "player": "Trey Murphy III",
@@ -471,10 +491,11 @@
    "team": "NO",
    "position": "F",
    "stat": "reb",
-   "projection": 5.0,
+   "projection": 5.1,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 4.5
   },
   {
    "player": "Trey Murphy III",
@@ -482,10 +503,11 @@
    "team": "NO",
    "position": "F",
    "stat": "ast",
-   "projection": 2.8,
+   "projection": 3.0,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 2.5
   },
   {
    "player": "Trey Murphy III",
@@ -493,10 +515,11 @@
    "team": "NO",
    "position": "F",
    "stat": "pra",
-   "projection": 24.8,
+   "projection": 24.3,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 23.5
   },
   {
    "player": "Zion Williamson",
@@ -504,7 +527,7 @@
    "team": "NO",
    "position": "F",
    "stat": "min",
-   "projection": 30.5,
+   "projection": 30.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -515,10 +538,11 @@
    "team": "NO",
    "position": "F",
    "stat": "pts",
-   "projection": 19.1,
+   "projection": 19.3,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 19.5
   },
   {
    "player": "Zion Williamson",
@@ -526,10 +550,11 @@
    "team": "NO",
    "position": "F",
    "stat": "reb",
-   "projection": 5.0,
+   "projection": 5.2,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 5.5
   },
   {
    "player": "Zion Williamson",
@@ -537,10 +562,11 @@
    "team": "NO",
    "position": "F",
    "stat": "ast",
-   "projection": 2.9,
+   "projection": 2.7,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 2.5
   },
   {
    "player": "Zion Williamson",
@@ -548,10 +574,11 @@
    "team": "NO",
    "position": "F",
    "stat": "pra",
-   "projection": 26.9,
+   "projection": 27.2,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 28.5
   }
  ]
 }
