@@ -115,3 +115,16 @@ def test_patch_adds_only_missing_games_and_prefers_the_source_files(raw_dir):
 def test_athlete_ids_become_plain_digit_strings():
     out = data.athlete_ids(pd.Series([3934719.0, 12.0, float("nan")]))
     assert list(out[:2]) == ["3934719", "12"]
+
+
+def test_a_player_listed_with_dashes_is_recorded_as_not_playing():
+    # ESPN sometimes lists a scratched player with stats ["--", "--", ...] instead of an empty list; it crashed the refresh.
+    doc = _doc()
+    doc["boxscore"]["players"][0]["statistics"][0]["athletes"].append(
+        {"athlete": {"id": "299", "displayName": "Dashes", "position": {"abbreviation": "C"}}, "starter": False, "didNotPlay": False,
+         "reason": "", "stats": ["--"] * len(KEYS)}
+    )
+    _, players = summary_to_box(doc)
+    dashes = next(p for p in players if p["athlete_id"] == "299")
+    assert dashes["did_not_play"] is True and "minutes" not in dashes
+    assert any(p["athlete_display_name"] == "Starter" and p["minutes"] == 34 for p in players)  # the rest still parse
