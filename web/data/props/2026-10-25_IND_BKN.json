@@ -1,7 +1,7 @@
 {
  "gameId": "2026-10-25_IND_BKN",
  "modelVersion": "20261019_163449",
- "frozenAt": "2026-10-25T01:05:50Z",
+ "frozenAt": "2026-10-25T04:42:25Z",
  "props": [
   {
    "player": "Ben Saraf",
@@ -9,7 +9,7 @@
    "team": "BKN",
    "position": "G",
    "stat": "min",
-   "projection": 18.9,
+   "projection": 17.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -20,106 +20,106 @@
    "team": "BKN",
    "position": "G",
    "stat": "pts",
+   "projection": 8.8,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Ben Saraf",
+   "playerId": "espn:5242502",
+   "team": "BKN",
+   "position": "G",
+   "stat": "reb",
+   "projection": 2.4,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Ben Saraf",
+   "playerId": "espn:5242502",
+   "team": "BKN",
+   "position": "G",
+   "stat": "ast",
+   "projection": 3.2,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Ben Saraf",
+   "playerId": "espn:5242502",
+   "team": "BKN",
+   "position": "G",
+   "stat": "pra",
+   "projection": 14.4,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Drake Powell",
+   "playerId": "espn:5037873",
+   "team": "BKN",
+   "position": "G",
+   "stat": "min",
+   "projection": 16.9,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Drake Powell",
+   "playerId": "espn:5037873",
+   "team": "BKN",
+   "position": "G",
+   "stat": "pts",
+   "projection": 6.3,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Drake Powell",
+   "playerId": "espn:5037873",
+   "team": "BKN",
+   "position": "G",
+   "stat": "reb",
+   "projection": 1.8,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Drake Powell",
+   "playerId": "espn:5037873",
+   "team": "BKN",
+   "position": "G",
+   "stat": "ast",
+   "projection": 1.1,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Drake Powell",
+   "playerId": "espn:5037873",
+   "team": "BKN",
+   "position": "G",
+   "stat": "pra",
    "projection": 9.2,
    "basis": "model",
    "actual": null,
    "grade": null
   },
   {
-   "player": "Ben Saraf",
-   "playerId": "espn:5242502",
-   "team": "BKN",
-   "position": "G",
-   "stat": "reb",
-   "projection": 2.7,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Ben Saraf",
-   "playerId": "espn:5242502",
-   "team": "BKN",
-   "position": "G",
-   "stat": "ast",
-   "projection": 3.3,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Ben Saraf",
-   "playerId": "espn:5242502",
-   "team": "BKN",
-   "position": "G",
-   "stat": "pra",
-   "projection": 15.1,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Drake Powell",
-   "playerId": "espn:5037873",
-   "team": "BKN",
-   "position": "G",
-   "stat": "min",
-   "projection": 18.0,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Drake Powell",
-   "playerId": "espn:5037873",
-   "team": "BKN",
-   "position": "G",
-   "stat": "pts",
-   "projection": 6.8,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Drake Powell",
-   "playerId": "espn:5037873",
-   "team": "BKN",
-   "position": "G",
-   "stat": "reb",
-   "projection": 2.0,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Drake Powell",
-   "playerId": "espn:5037873",
-   "team": "BKN",
-   "position": "G",
-   "stat": "ast",
-   "projection": 1.2,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Drake Powell",
-   "playerId": "espn:5037873",
-   "team": "BKN",
-   "position": "G",
-   "stat": "pra",
-   "projection": 10.0,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
    "player": "Egor Demin",
    "playerId": "espn:5175643",
    "team": "BKN",
    "position": "G",
    "stat": "min",
-   "projection": 25.1,
+   "projection": 26.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -130,7 +130,7 @@
    "team": "BKN",
    "position": "G",
    "stat": "pts",
-   "projection": 8.7,
+   "projection": 11.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -152,7 +152,7 @@
    "team": "BKN",
    "position": "G",
    "stat": "ast",
-   "projection": 2.9,
+   "projection": 3.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -163,7 +163,7 @@
    "team": "BKN",
    "position": "G",
    "stat": "pra",
-   "projection": 15.0,
+   "projection": 18.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -174,7 +174,7 @@
    "team": "BKN",
    "position": "F",
    "stat": "min",
-   "projection": 32.5,
+   "projection": 32.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -185,7 +185,7 @@
    "team": "BKN",
    "position": "F",
    "stat": "pts",
-   "projection": 21.4,
+   "projection": 20.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -193,61 +193,6 @@
   {
    "player": "Julius Randle",
    "playerId": "espn:3064514",
-   "team": "BKN",
-   "position": "F",
-   "stat": "reb",
-   "projection": 7.2,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Julius Randle",
-   "playerId": "espn:3064514",
-   "team": "BKN",
-   "position": "F",
-   "stat": "ast",
-   "projection": 4.4,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Julius Randle",
-   "playerId": "espn:3064514",
-   "team": "BKN",
-   "position": "F",
-   "stat": "pra",
-   "projection": 33.0,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Michael Porter Jr.",
-   "playerId": "espn:4278104",
-   "team": "BKN",
-   "position": "F",
-   "stat": "min",
-   "projection": 31.7,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Michael Porter Jr.",
-   "playerId": "espn:4278104",
-   "team": "BKN",
-   "position": "F",
-   "stat": "pts",
-   "projection": 23.7,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Michael Porter Jr.",
-   "playerId": "espn:4278104",
    "team": "BKN",
    "position": "F",
    "stat": "reb",
@@ -257,12 +202,67 @@
    "grade": null
   },
   {
+   "player": "Julius Randle",
+   "playerId": "espn:3064514",
+   "team": "BKN",
+   "position": "F",
+   "stat": "ast",
+   "projection": 4.2,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Julius Randle",
+   "playerId": "espn:3064514",
+   "team": "BKN",
+   "position": "F",
+   "stat": "pra",
+   "projection": 31.9,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Michael Porter Jr.",
+   "playerId": "espn:4278104",
+   "team": "BKN",
+   "position": "F",
+   "stat": "min",
+   "projection": 31.8,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Michael Porter Jr.",
+   "playerId": "espn:4278104",
+   "team": "BKN",
+   "position": "F",
+   "stat": "pts",
+   "projection": 24.0,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Michael Porter Jr.",
+   "playerId": "espn:4278104",
+   "team": "BKN",
+   "position": "F",
+   "stat": "reb",
+   "projection": 7.1,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
    "player": "Michael Porter Jr.",
    "playerId": "espn:4278104",
    "team": "BKN",
    "position": "F",
    "stat": "ast",
-   "projection": 2.4,
+   "projection": 2.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -273,7 +273,7 @@
    "team": "BKN",
    "position": "F",
    "stat": "pra",
-   "projection": 32.8,
+   "projection": 33.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -284,7 +284,7 @@
    "team": "IND",
    "position": "G",
    "stat": "min",
-   "projection": 25.3,
+   "projection": 25.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -328,7 +328,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pra",
-   "projection": 17.4,
+   "projection": 17.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -339,7 +339,7 @@
    "team": "IND",
    "position": "G",
    "stat": "min",
-   "projection": 31.0,
+   "projection": 30.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -383,7 +383,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pra",
-   "projection": 27.0,
+   "projection": 27.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -394,7 +394,7 @@
    "team": "IND",
    "position": "G",
    "stat": "min",
-   "projection": 27.5,
+   "projection": 27.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -438,7 +438,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pra",
-   "projection": 15.5,
+   "projection": 15.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -449,7 +449,7 @@
    "team": "IND",
    "position": "F",
    "stat": "min",
-   "projection": 31.2,
+   "projection": 31.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -493,7 +493,7 @@
    "team": "IND",
    "position": "F",
    "stat": "pra",
-   "projection": 34.0,
+   "projection": 34.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -504,7 +504,7 @@
    "team": "IND",
    "position": "G",
    "stat": "min",
-   "projection": 32.0,
+   "projection": 31.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -548,7 +548,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pra",
-   "projection": 30.9,
+   "projection": 31.0,
    "basis": "model",
    "actual": null,
    "grade": null
