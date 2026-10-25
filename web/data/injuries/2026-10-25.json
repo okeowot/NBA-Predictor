@@ -1,6 +1,6 @@
 {
  "date": "2026-10-25",
- "capturedAt": "2026-10-25T19:00:46Z",
+ "capturedAt": "2026-10-25T21:48:50Z",
  "players": [
   {
    "team": "ATL",
@@ -55,12 +55,12 @@
   {
    "team": "CHA",
    "playerId": "espn:None",
-   "player": "Grant Williams",
-   "position": "F",
+   "player": "Kon Knueppel",
+   "position": "G",
    "status": "Out",
-   "note": "Williams (hamstring) has been ruled out for Saturday's game against the Heat.",
-   "returnDate": "2026-10-30",
-   "updated": "2026-10-24T17:26Z"
+   "note": "Knueppel (hamstring) has been ruled out for Monday's game against the Wizards.",
+   "returnDate": "2026-10-28",
+   "updated": "2026-10-25T21:20Z"
   },
   {
    "team": "CHA",
@@ -68,19 +68,19 @@
    "player": "Coby White",
    "position": "G",
    "status": "Out",
-   "note": "White (calf) has been ruled out for Saturday's game against Miami.",
-   "returnDate": "2026-10-26",
-   "updated": "2026-10-24T17:23Z"
+   "note": "White (calf) is out for Monday's game against the Wizards.",
+   "returnDate": "2026-10-28",
+   "updated": "2026-10-25T20:59Z"
   },
   {
    "team": "CHA",
    "playerId": "espn:None",
-   "player": "Kon Knueppel",
-   "position": "G",
+   "player": "Grant Williams",
+   "position": "F",
    "status": "Out",
-   "note": "Knueppel (hamstring) has been ruled out for Saturday's game against the Heat.",
-   "returnDate": "2026-10-26",
-   "updated": "2026-10-24T17:09Z"
+   "note": "Williams (hamstring) has been ruled out for Saturday's game against the Heat.",
+   "returnDate": "2026-10-30",
+   "updated": "2026-10-24T17:26Z"
   },
   {
    "team": "CHA",
@@ -125,22 +125,32 @@
   {
    "team": "DAL",
    "playerId": "espn:None",
-   "player": "Kyrie Irving",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Irving is out for Saturday's game against the Spurs due to rest, Christian Clark of The Athletic reports.",
+   "player": "Caleb Martin",
+   "position": "F",
+   "status": "Out",
+   "note": "Martin (thumb) is listed as doubtful for Monday's game against the Heat.",
    "returnDate": "2026-10-26",
-   "updated": "2026-10-25T13:37Z"
+   "updated": "2026-10-25T20:28Z"
   },
   {
    "team": "DAL",
    "playerId": "espn:None",
-   "player": "Caleb Martin",
+   "player": "Cooper Flagg",
    "position": "F",
    "status": "Out",
-   "note": "Martin (thumb) has been ruled out against San Antonio on Saturday.",
-   "returnDate": "2026-11-02",
-   "updated": "2026-10-24T18:29Z"
+   "note": "Flagg (shoulder) is questionable to play Monday against the Heat.",
+   "returnDate": "2026-10-26",
+   "updated": "2026-10-25T20:26Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
+   "player": "Naji Marshall",
+   "position": "F",
+   "status": "Out",
+   "note": "Marshall (illness) has been ruled out for Monday's game against the Heat.",
+   "returnDate": "2026-10-28",
+   "updated": "2026-10-25T20:25Z"
   },
   {
    "team": "DAL",
@@ -161,16 +171,6 @@
    "note": "Aldama (knee) has been ruled out for Saturday's game against the Spurs.",
    "returnDate": "2026-10-28",
    "updated": "2026-10-24T18:18Z"
-  },
-  {
-   "team": "DAL",
-   "playerId": "espn:None",
-   "player": "Cooper Flagg",
-   "position": "F",
-   "status": "Out",
-   "note": "The Mavericks diagnosed Flagg with a mild left shoulder sprain, and the second-year forward will be re-evaluated by medical staff next week, Brett Siegel of ClutchPoints.com reports.",
-   "returnDate": "2026-11-02",
-   "updated": "2026-10-24T17:52Z"
   },
   {
    "team": "DAL",
@@ -245,52 +245,32 @@
   {
    "team": "GS",
    "playerId": "espn:None",
-   "player": "Brandin Podziemski",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Podziemski (back) told reporters Friday that he will not play in the second leg of the Warriors' back-to-back set Saturday against the Suns, Nick Friedell of The Athletic reports.",
-   "returnDate": "2026-10-26",
-   "updated": "2026-10-25T13:38Z"
-  },
-  {
-   "team": "GS",
-   "playerId": "espn:None",
-   "player": "Al Horford",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Horford (back) has been ruled out for Saturday's game against the Suns.",
-   "returnDate": "2026-10-26",
-   "updated": "2026-10-25T13:38Z"
-  },
-  {
-   "team": "GS",
-   "playerId": "espn:None",
-   "player": "Draymond Green",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Green (back) won't play Saturday in Phoenix.",
-   "returnDate": "2026-10-26",
-   "updated": "2026-10-25T13:38Z"
-  },
-  {
-   "team": "GS",
-   "playerId": "espn:None",
-   "player": "Stephen Curry",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Curry (rest) won't play Saturday against the Suns.",
-   "returnDate": "2026-10-26",
-   "updated": "2026-10-25T13:38Z"
-  },
-  {
-   "team": "GS",
-   "playerId": "espn:None",
    "player": "Gui Santos",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Santos exited Saturday's 131-122 loss to the Suns with an undisclosed injury and did not return, Anthony Slater of ESPN.com reports.",
+   "note": "Santos is questionable for Monday's game against the Nuggets due to left knee tendinitis.",
    "returnDate": "2026-10-26",
-   "updated": "2026-10-25T04:58Z"
+   "updated": "2026-10-25T21:22Z"
+  },
+  {
+   "team": "GS",
+   "playerId": "espn:None",
+   "player": "Brandon Williams",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Williams is probable for Monday's game against the Nuggets due to left lower back soreness.",
+   "returnDate": "2026-10-26",
+   "updated": "2026-10-25T21:20Z"
+  },
+  {
+   "team": "GS",
+   "playerId": "espn:None",
+   "player": "Charles Bassey",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Bassey is probable for Monday's game against the Nuggets due to right patellar tendinopathy.",
+   "returnDate": "2026-10-26",
+   "updated": "2026-10-25T21:13Z"
   },
   {
    "team": "GS",
@@ -325,42 +305,22 @@
   {
    "team": "HOU",
    "playerId": "espn:None",
-   "player": "Fred VanVleet",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "VanVleet (knee) has been ruled out for Saturday's game against the Hawks.",
-   "returnDate": "2026-10-26",
-   "updated": "2026-10-25T13:36Z"
-  },
-  {
-   "team": "HOU",
-   "playerId": "espn:None",
    "player": "Marcus Smart",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Smart (forearm) has been ruled out for Saturday's game against the Hawks, Varun Shankar of the Houston Chronicle reports.",
+   "note": "Smart (forearm) is listed as questionable for Monday's game against the Hawks.",
    "returnDate": "2026-10-26",
-   "updated": "2026-10-25T13:36Z"
+   "updated": "2026-10-25T21:26Z"
   },
   {
    "team": "HOU",
    "playerId": "espn:None",
    "player": "Steven Adams",
    "position": "C",
-   "status": "Day-To-Day",
-   "note": "Adams (ankle) has been ruled out for Saturday's game against the Hawks.",
-   "returnDate": "2026-10-26",
-   "updated": "2026-10-25T13:36Z"
-  },
-  {
-   "team": "IND",
-   "playerId": "espn:None",
-   "player": "Aaron Nesmith",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Nesmith (hamstring) is listed as probable for Sunday's game against Brooklyn.",
-   "returnDate": "2026-10-25",
-   "updated": "2026-10-24T21:05Z"
+   "status": "Out",
+   "note": "Adams has been ruled out for Monday's game against the Hawks due to a right soleus strain.",
+   "returnDate": "2026-10-28",
+   "updated": "2026-10-25T21:24Z"
   },
   {
    "team": "IND",
@@ -465,6 +425,16 @@
   {
    "team": "MEM",
    "playerId": "espn:None",
+   "player": "Karim Lopez",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Lopez (knee) is listed as questionable for Sunday's game against the Kings.",
+   "returnDate": "2026-10-25",
+   "updated": "2026-10-25T20:02Z"
+  },
+  {
+   "team": "MEM",
+   "playerId": "espn:None",
    "player": "Cedric Coward",
    "position": "F",
    "status": "Day-To-Day",
@@ -507,10 +477,10 @@
    "playerId": "espn:None",
    "player": "Jose Alvarado",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Alvarado is questionable for Sunday's game against Orlando due to a left ankle sprain.",
-   "returnDate": "2026-10-25",
-   "updated": "2026-10-24T21:34Z"
+   "status": "Out",
+   "note": "Alvarado (ankle) is out for Sunday's game against the Magic, James L. Edwards III of The Athletic reports.",
+   "returnDate": "2026-10-27",
+   "updated": "2026-10-25T21:25Z"
   },
   {
    "team": "OKC",
@@ -555,16 +525,6 @@
   {
    "team": "ORL",
    "playerId": "espn:None",
-   "player": "Anthony Black",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Black (ankle) is listed as questionable for Sunday's game against the Knicks.",
-   "returnDate": "2026-10-25",
-   "updated": "2026-10-24T17:28Z"
-  },
-  {
-   "team": "ORL",
-   "playerId": "espn:None",
    "player": "Paolo Banchero",
    "position": "F",
    "status": "Out",
@@ -591,6 +551,16 @@
    "note": "Team president Jeff Weltman said Monday that Nelson (ankle) remains about a month away from returning to the court after offseason surgery, per Philip Rossman-Reich of OrlandoMagicDaily.com.",
    "returnDate": "2026-11-18",
    "updated": "2026-09-28T21:33Z"
+  },
+  {
+   "team": "PHI",
+   "playerId": "espn:None",
+   "player": "VJ Edgecombe",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Edgecombe has been downgraded to questionable ahead of Sunday's game against the Pistons due to an abdominal contusion.",
+   "returnDate": "2026-10-25",
+   "updated": "2026-10-25T21:08Z"
   },
   {
    "team": "PHI",
@@ -788,9 +758,9 @@
    "player": "AJ Dybantsa",
    "position": "F",
    "status": "Out",
-   "note": "Dybantsa (ankle) has been ruled out for Saturday's game against the Bulls.",
-   "returnDate": "2026-10-26",
-   "updated": "2026-10-24T17:54Z"
+   "note": "Dybantsa (ankle) has been ruled out for Monday's game against the Hornets.",
+   "returnDate": "2026-10-28",
+   "updated": "2026-10-25T20:52Z"
   },
   {
    "team": "WSH",
