@@ -1,6 +1,6 @@
 {
  "date": "2026-10-24",
- "capturedAt": "2026-10-25T00:19:14Z",
+ "capturedAt": "2026-10-25T01:05:50Z",
  "players": [
   {
    "team": "ATL",
@@ -235,6 +235,16 @@
   {
    "team": "GS",
    "playerId": "espn:None",
+   "player": "Draymond Green",
+   "position": "F",
+   "status": "Out",
+   "note": "Green (back) won't play Saturday in Phoenix.",
+   "returnDate": "2026-10-26",
+   "updated": "2026-10-25T00:33Z"
+  },
+  {
+   "team": "GS",
+   "playerId": "espn:None",
    "player": "Charles Bassey",
    "position": "C",
    "status": "Day-To-Day",
@@ -251,16 +261,6 @@
    "note": "Horford (back) has been ruled out for Saturday's game against the Suns.",
    "returnDate": "2026-10-26",
    "updated": "2026-10-24T20:20Z"
-  },
-  {
-   "team": "GS",
-   "playerId": "espn:None",
-   "player": "Draymond Green",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Green is doubtful to play Saturday against the Suns due to bilateral low back soreness.",
-   "returnDate": "2026-10-24",
-   "updated": "2026-10-24T20:17Z"
   },
   {
    "team": "GS",
@@ -455,22 +455,22 @@
   {
    "team": "MEM",
    "playerId": "espn:None",
-   "player": "Zach Edey",
-   "position": "C",
-   "status": "Out",
-   "note": "Edey posted eight points (4-6 FG, 0-1 FT), 10 rebounds, three assists, two blocks and one steal over 22 minutes during Friday's 111-108 victory over the Warriors.",
-   "returnDate": "2026-10-26",
-   "updated": "2026-10-25T00:09Z"
+   "player": "Cedric Coward",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Coward (wrist) is questionable for Sunday's game in Sacramento.",
+   "returnDate": "2026-10-25",
+   "updated": "2026-10-25T00:12Z"
   },
   {
    "team": "MEM",
    "playerId": "espn:None",
-   "player": "Cedric Coward",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Coward (wrist) has been ruled out for Friday's game against the Warriors.",
-   "returnDate": "2026-10-25",
-   "updated": "2026-10-24T13:45Z"
+   "player": "Zach Edey",
+   "position": "C",
+   "status": "Out",
+   "note": "Edey has been ruled out for Sunday's game against Sacramento due to left ankle injury management.",
+   "returnDate": "2026-10-26",
+   "updated": "2026-10-25T00:12Z"
   },
   {
    "team": "MIN",
@@ -585,16 +585,6 @@
   {
    "team": "PHI",
    "playerId": "espn:None",
-   "player": "VJ Edgecombe",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Edgecombe exited to the locker room in the first quarter of Saturday's game against the Bucks due to an apparent groin injury, Tony Jones of The Athletic reports.",
-   "returnDate": "2026-10-24",
-   "updated": "2026-10-24T23:59Z"
-  },
-  {
-   "team": "PHI",
-   "playerId": "espn:None",
    "player": "LeBron James",
    "position": "F",
    "status": "Out",
@@ -631,16 +621,6 @@
    "note": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
    "returnDate": "2027-10-01",
    "updated": "2026-10-06T19:17Z"
-  },
-  {
-   "team": "PHX",
-   "playerId": "espn:None",
-   "player": "Luke Kennard",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Kennard (knee) is questionable to play Saturday against the Warriors.",
-   "returnDate": "2026-10-24",
-   "updated": "2026-10-25T00:09Z"
   },
   {
    "team": "PHX",
@@ -691,6 +671,16 @@
    "note": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",
    "returnDate": "2027-03-02",
    "updated": "2026-08-24T20:23Z"
+  },
+  {
+   "team": "SAC",
+   "playerId": "espn:None",
+   "player": "Keegan Murray",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Murray is questionable to play Sunday against the Grizzlies due to left ankle capsulitis.",
+   "returnDate": "2026-10-25",
+   "updated": "2026-10-25T00:18Z"
   },
   {
    "team": "SAC",

@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-10-25T00:20:19Z",
+ "updatedAt": "2026-10-25T01:06:35Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -373,8 +373,11 @@
    "away": "MIA",
    "home": "CHA",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 110,
+    "home": 115
+   }
   },
   {
    "id": "2026-10-24_BKN_CLE",

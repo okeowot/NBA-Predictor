@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-10-25T00:20:19Z",
+ "updatedAt": "2026-10-25T01:06:35Z",
  "teams": [
   {
    "team": "ATL",
@@ -83,6 +83,14 @@
    "pa": 206
   },
   {
+   "team": "CHA",
+   "conference": "East",
+   "w": 2,
+   "l": 1,
+   "pf": 306,
+   "pa": 341
+  },
+  {
    "team": "LAC",
    "conference": "West",
    "w": 1,
@@ -137,14 +145,6 @@
    "l": 1,
    "pf": 224,
    "pa": 260
-  },
-  {
-   "team": "CHA",
-   "conference": "East",
-   "w": 1,
-   "l": 1,
-   "pf": 191,
-   "pa": 231
   },
   {
    "team": "NO",
@@ -238,9 +238,9 @@
    "team": "MIA",
    "conference": "East",
    "w": 0,
-   "l": 2,
-   "pf": 217,
-   "pa": 259
+   "l": 3,
+   "pf": 327,
+   "pa": 374
   }
  ]
 }
