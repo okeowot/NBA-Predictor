@@ -1,7 +1,7 @@
 {
  "gameId": "2026-10-25_DET_PHI",
  "modelVersion": "20261019_163449",
- "frozenAt": "2026-10-24T21:38:03Z",
+ "frozenAt": "2026-10-25T00:19:14Z",
  "props": [
   {
    "player": "Ausar Thompson",
@@ -9,7 +9,7 @@
    "team": "DET",
    "position": "G",
    "stat": "min",
-   "projection": 27.4,
+   "projection": 27.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -20,7 +20,7 @@
    "team": "DET",
    "position": "G",
    "stat": "pts",
-   "projection": 8.6,
+   "projection": 8.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -53,7 +53,7 @@
    "team": "DET",
    "position": "G",
    "stat": "pra",
-   "projection": 19.2,
+   "projection": 19.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -75,7 +75,7 @@
    "team": "DET",
    "position": "G",
    "stat": "pts",
-   "projection": 22.7,
+   "projection": 22.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -86,7 +86,7 @@
    "team": "DET",
    "position": "G",
    "stat": "reb",
-   "projection": 4.4,
+   "projection": 4.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -108,7 +108,7 @@
    "team": "DET",
    "position": "G",
    "stat": "pra",
-   "projection": 35.2,
+   "projection": 35.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -185,7 +185,7 @@
    "team": "DET",
    "position": "C",
    "stat": "pts",
-   "projection": 12.6,
+   "projection": 12.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -218,7 +218,7 @@
    "team": "DET",
    "position": "C",
    "stat": "pra",
-   "projection": 23.1,
+   "projection": 23.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -229,7 +229,7 @@
    "team": "DET",
    "position": "F",
    "stat": "min",
-   "projection": 19.5,
+   "projection": 19.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -284,7 +284,7 @@
    "team": "PHI",
    "position": "G",
    "stat": "min",
-   "projection": 34.0,
+   "projection": 35.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -295,7 +295,7 @@
    "team": "PHI",
    "position": "G",
    "stat": "pts",
-   "projection": 23.0,
+   "projection": 24.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -306,7 +306,7 @@
    "team": "PHI",
    "position": "G",
    "stat": "reb",
-   "projection": 6.3,
+   "projection": 6.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -317,7 +317,7 @@
    "team": "PHI",
    "position": "G",
    "stat": "ast",
-   "projection": 4.4,
+   "projection": 4.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -328,7 +328,7 @@
    "team": "PHI",
    "position": "G",
    "stat": "pra",
-   "projection": 33.7,
+   "projection": 35.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -339,7 +339,7 @@
    "team": "PHI",
    "position": "C",
    "stat": "min",
-   "projection": 31.8,
+   "projection": 33.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -350,7 +350,7 @@
    "team": "PHI",
    "position": "C",
    "stat": "pts",
-   "projection": 22.4,
+   "projection": 23.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -361,7 +361,7 @@
    "team": "PHI",
    "position": "C",
    "stat": "reb",
-   "projection": 8.0,
+   "projection": 8.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -371,6 +371,171 @@
    "playerId": "espn:3059318",
    "team": "PHI",
    "position": "C",
+   "stat": "ast",
+   "projection": 4.2,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Joel Embiid",
+   "playerId": "espn:3059318",
+   "team": "PHI",
+   "position": "C",
+   "stat": "pra",
+   "projection": 35.9,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "LeBron James",
+   "playerId": "espn:1966",
+   "team": "PHI",
+   "position": "F",
+   "stat": "min",
+   "projection": 33.6,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "LeBron James",
+   "playerId": "espn:1966",
+   "team": "PHI",
+   "position": "F",
+   "stat": "pts",
+   "projection": 19.2,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "LeBron James",
+   "playerId": "espn:1966",
+   "team": "PHI",
+   "position": "F",
+   "stat": "reb",
+   "projection": 7.3,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "LeBron James",
+   "playerId": "espn:1966",
+   "team": "PHI",
+   "position": "F",
+   "stat": "ast",
+   "projection": 6.7,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "LeBron James",
+   "playerId": "espn:1966",
+   "team": "PHI",
+   "position": "F",
+   "stat": "pra",
+   "projection": 33.3,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Tyrese Maxey",
+   "playerId": "espn:4431678",
+   "team": "PHI",
+   "position": "G",
+   "stat": "min",
+   "projection": 38.6,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Tyrese Maxey",
+   "playerId": "espn:4431678",
+   "team": "PHI",
+   "position": "G",
+   "stat": "pts",
+   "projection": 25.8,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Tyrese Maxey",
+   "playerId": "espn:4431678",
+   "team": "PHI",
+   "position": "G",
+   "stat": "reb",
+   "projection": 3.9,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Tyrese Maxey",
+   "playerId": "espn:4431678",
+   "team": "PHI",
+   "position": "G",
+   "stat": "ast",
+   "projection": 5.7,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Tyrese Maxey",
+   "playerId": "espn:4431678",
+   "team": "PHI",
+   "position": "G",
+   "stat": "pra",
+   "projection": 35.4,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "VJ Edgecombe",
+   "playerId": "espn:5124612",
+   "team": "PHI",
+   "position": "G",
+   "stat": "min",
+   "projection": 34.4,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "VJ Edgecombe",
+   "playerId": "espn:5124612",
+   "team": "PHI",
+   "position": "G",
+   "stat": "pts",
+   "projection": 13.7,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "VJ Edgecombe",
+   "playerId": "espn:5124612",
+   "team": "PHI",
+   "position": "G",
+   "stat": "reb",
+   "projection": 5.5,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "VJ Edgecombe",
+   "playerId": "espn:5124612",
+   "team": "PHI",
+   "position": "G",
    "stat": "ast",
    "projection": 3.8,
    "basis": "model",
@@ -378,177 +543,12 @@
    "grade": null
   },
   {
-   "player": "Joel Embiid",
-   "playerId": "espn:3059318",
-   "team": "PHI",
-   "position": "C",
-   "stat": "pra",
-   "projection": 34.2,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "LeBron James",
-   "playerId": "espn:1966",
-   "team": "PHI",
-   "position": "F",
-   "stat": "min",
-   "projection": 32.5,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "LeBron James",
-   "playerId": "espn:1966",
-   "team": "PHI",
-   "position": "F",
-   "stat": "pts",
-   "projection": 18.2,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "LeBron James",
-   "playerId": "espn:1966",
-   "team": "PHI",
-   "position": "F",
-   "stat": "reb",
-   "projection": 7.0,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "LeBron James",
-   "playerId": "espn:1966",
-   "team": "PHI",
-   "position": "F",
-   "stat": "ast",
-   "projection": 6.4,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "LeBron James",
-   "playerId": "espn:1966",
-   "team": "PHI",
-   "position": "F",
-   "stat": "pra",
-   "projection": 31.6,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Tyrese Maxey",
-   "playerId": "espn:4431678",
-   "team": "PHI",
-   "position": "G",
-   "stat": "min",
-   "projection": 37.4,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Tyrese Maxey",
-   "playerId": "espn:4431678",
-   "team": "PHI",
-   "position": "G",
-   "stat": "pts",
-   "projection": 24.7,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Tyrese Maxey",
-   "playerId": "espn:4431678",
-   "team": "PHI",
-   "position": "G",
-   "stat": "reb",
-   "projection": 3.6,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Tyrese Maxey",
-   "playerId": "espn:4431678",
-   "team": "PHI",
-   "position": "G",
-   "stat": "ast",
-   "projection": 5.3,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Tyrese Maxey",
-   "playerId": "espn:4431678",
-   "team": "PHI",
-   "position": "G",
-   "stat": "pra",
-   "projection": 33.7,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "VJ Edgecombe",
-   "playerId": "espn:5124612",
-   "team": "PHI",
-   "position": "G",
-   "stat": "min",
-   "projection": 33.1,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "VJ Edgecombe",
-   "playerId": "espn:5124612",
-   "team": "PHI",
-   "position": "G",
-   "stat": "pts",
-   "projection": 12.5,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "VJ Edgecombe",
-   "playerId": "espn:5124612",
-   "team": "PHI",
-   "position": "G",
-   "stat": "reb",
-   "projection": 5.2,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "VJ Edgecombe",
-   "playerId": "espn:5124612",
-   "team": "PHI",
-   "position": "G",
-   "stat": "ast",
-   "projection": 3.4,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
    "player": "VJ Edgecombe",
    "playerId": "espn:5124612",
    "team": "PHI",
    "position": "G",
    "stat": "pra",
-   "projection": 21.1,
+   "projection": 23.0,
    "basis": "model",
    "actual": null,
    "grade": null
