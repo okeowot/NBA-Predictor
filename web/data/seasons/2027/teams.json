@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-10-25T11:56:29Z",
+ "updatedAt": "2026-10-25T17:09:14Z",
  "teams": {
   "ATL": {
    "gp": 3,
@@ -111,12 +111,12 @@
    "ortg": 104.5,
    "drtg": 109.7,
    "pace": 107.0,
-   "efg": 0.5151,
-   "tov": 0.1749,
+   "efg": 0.5125,
+   "tov": 0.1711,
    "orb": 0.3042,
-   "ftr": 0.2954,
+   "ftr": 0.294,
    "fg3p": 0.3976,
-   "fg3r": 0.4463,
+   "fg3r": 0.4437,
    "d_efg": 0.5646,
    "d_tov": 0.1839,
    "d_orb": 0.294,
@@ -128,9 +128,9 @@
     "ortg": 22,
     "drtg": 16,
     "efg": 19,
-    "tov": 26,
+    "tov": 25,
     "orb": 12,
-    "ftr": 18,
+    "ftr": 19,
     "fg3p": 6,
     "d_efg": 25,
     "d_tov": 2,
@@ -517,12 +517,12 @@
    "ftr": 0.4014,
    "fg3p": 0.3312,
    "fg3r": 0.4072,
-   "d_efg": 0.4999,
-   "d_tov": 0.1471,
+   "d_efg": 0.4973,
+   "d_tov": 0.1433,
    "d_orb": 0.2667,
-   "d_ftr": 0.3022,
+   "d_ftr": 0.3008,
    "d_fg3p": 0.3291,
-   "d_fg3r": 0.4048,
+   "d_fg3r": 0.4022,
    "net": -1.8,
    "ranks": {
     "ortg": 23,
@@ -532,10 +532,10 @@
     "orb": 26,
     "ftr": 3,
     "fg3p": 17,
-    "d_efg": 7,
-    "d_tov": 13,
+    "d_efg": 5,
+    "d_tov": 14,
     "d_orb": 10,
-    "d_ftr": 17,
+    "d_ftr": 16,
     "d_fg3p": 12,
     "net": 14
    },
@@ -732,7 +732,7 @@
     "orb": 5,
     "ftr": 10,
     "fg3p": 23,
-    "d_efg": 5,
+    "d_efg": 6,
     "d_tov": 23,
     "d_orb": 22,
     "d_ftr": 1,
@@ -890,7 +890,7 @@
      {
       "player": "Ausar Thompson",
       "playerId": "espn:4684742",
-      "value": 4.5,
+      "value": 5.0,
       "gp": 2
      },
      {
@@ -1033,7 +1033,7 @@
     "ftr": 15,
     "fg3p": 4,
     "d_efg": 18,
-    "d_tov": 14,
+    "d_tov": 13,
     "d_orb": 11,
     "d_ftr": 12,
     "d_fg3p": 7,
@@ -1219,7 +1219,7 @@
    "fg3r": 0.4363,
    "d_efg": 0.5707,
    "d_tov": 0.1689,
-   "d_orb": 0.2413,
+   "d_orb": 0.2372,
    "d_ftr": 0.3229,
    "d_fg3p": 0.3616,
    "d_fg3r": 0.3672,
@@ -1313,7 +1313,7 @@
    "pace": 104.4,
    "efg": 0.6533,
    "tov": 0.1758,
-   "orb": 0.2903,
+   "orb": 0.2863,
    "ftr": 0.3249,
    "fg3p": 0.4152,
    "fg3r": 0.3754,
@@ -1428,7 +1428,7 @@
     "ortg": 8,
     "drtg": 7,
     "efg": 12,
-    "tov": 25,
+    "tov": 26,
     "orb": 1,
     "ftr": 22,
     "fg3p": 8,
@@ -1530,7 +1530,7 @@
     "efg": 22,
     "tov": 9,
     "orb": 28,
-    "ftr": 19,
+    "ftr": 18,
     "fg3p": 21,
     "d_efg": 28,
     "d_tov": 15,
@@ -1784,7 +1784,7 @@
      {
       "player": "Ayo Dosunmu",
       "playerId": "espn:4397002",
-      "value": 6.0,
+      "value": 6.5,
       "gp": 2
      },
      {
@@ -2435,7 +2435,7 @@
     "d_efg": 3,
     "d_tov": 19,
     "d_orb": 5,
-    "d_ftr": 16,
+    "d_ftr": 17,
     "d_fg3p": 2,
     "net": 1
    },
@@ -2462,6 +2462,12 @@
     ],
     "reb": [
      {
+      "player": "Deni Avdija",
+      "playerId": "espn:4683021",
+      "value": 8.5,
+      "gp": 2
+     },
+     {
       "player": "Donovan Clingan",
       "playerId": "espn:5105565",
       "value": 8.5,
@@ -2470,12 +2476,6 @@
      {
       "player": "Robert Williams III",
       "playerId": "espn:4066211",
-      "value": 8.0,
-      "gp": 2
-     },
-     {
-      "player": "Deni Avdija",
-      "playerId": "espn:4683021",
       "value": 8.0,
       "gp": 2
      }
@@ -2932,7 +2932,7 @@
     "orb": 25,
     "ftr": 2,
     "fg3p": 25,
-    "d_efg": 6,
+    "d_efg": 7,
     "d_tov": 22,
     "d_orb": 17,
     "d_ftr": 6,

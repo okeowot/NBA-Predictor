@@ -1,7 +1,7 @@
 {
  "gameId": "2026-10-25_LAC_OKC",
  "modelVersion": "20261019_163449",
- "frozenAt": "2026-10-25T11:55:35Z",
+ "frozenAt": "2026-10-25T17:08:35Z",
  "props": [
   {
    "player": "Brandon Ingram",
@@ -78,7 +78,8 @@
    "projection": 12.6,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 9.5
   },
   {
    "player": "Brook Lopez",
@@ -170,7 +171,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 29.5
+   "line": 30.5
   },
   {
    "player": "Kris Dunn",
@@ -201,7 +202,7 @@
    "team": "LAC",
    "position": "G",
    "stat": "reb",
-   "projection": 3.6,
+   "projection": 3.7,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -225,7 +226,7 @@
    "team": "LAC",
    "position": "G",
    "stat": "pra",
-   "projection": 14.2,
+   "projection": 14.3,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -286,8 +287,7 @@
    "projection": 19.4,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 23.5
+   "grade": null
   },
   {
    "player": "Ajay Mitchell",
@@ -310,7 +310,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 10.5
+   "line": 11.5
   },
   {
    "player": "Ajay Mitchell",
@@ -346,7 +346,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 16.5
+   "line": 17.5
   },
   {
    "player": "Cason Wallace",
@@ -428,7 +428,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 14.5
+   "line": 13.5
   },
   {
    "player": "Chet Holmgren",
@@ -464,7 +464,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 24.5
+   "line": 23.5
   },
   {
    "player": "Jalen Williams",
@@ -487,7 +487,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 17.5
+   "line": 18.5
   },
   {
    "player": "Jalen Williams",
@@ -523,7 +523,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 26.5
+   "line": 27.5
   },
   {
    "player": "Shai Gilgeous-Alexander",
@@ -582,7 +582,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 39.5
+   "line": 38.5
   }
  ]
 }
