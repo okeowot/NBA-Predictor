@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-10-25T21:49:30Z",
+ "updatedAt": "2026-10-26T00:18:51Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -477,8 +477,11 @@
    "away": "LAL",
    "home": "UTAH",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 132,
+    "home": 123
+   }
   },
   {
    "id": "2026-10-25_IND_BKN",

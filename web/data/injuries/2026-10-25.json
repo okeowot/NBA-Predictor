@@ -1,6 +1,6 @@
 {
  "date": "2026-10-25",
- "capturedAt": "2026-10-25T21:48:50Z",
+ "capturedAt": "2026-10-26T00:18:14Z",
  "players": [
   {
    "team": "ATL",
@@ -185,12 +185,12 @@
   {
    "team": "DEN",
    "playerId": "espn:None",
-   "player": "Spencer Jones",
+   "player": "Alpha Diallo",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Jones (hamstring) is out for Saturday's game against the Pelicans.",
+   "note": "Diallo (wrist) is doubtful for Monday's game against the Warriors.",
    "returnDate": "2026-10-26",
-   "updated": "2026-10-25T13:38Z"
+   "updated": "2026-10-25T22:43Z"
   },
   {
    "team": "DEN",
@@ -198,19 +198,19 @@
    "player": "Cameron Johnson",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Head coach David Aldeman said that Johnson is \"day-to-day\" due to his sprained right ankle, Vinny Benedetto of The Denver Gazette reports.",
+   "note": "Johnson (ankle) is doubtful to play Monday against the Warriors.",
    "returnDate": "2026-10-26",
-   "updated": "2026-10-25T13:38Z"
+   "updated": "2026-10-25T22:41Z"
   },
   {
    "team": "DEN",
    "playerId": "espn:None",
-   "player": "Alpha Diallo",
+   "player": "Spencer Jones",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Diallo (wrist) won't play Saturday against the Pelicans.",
-   "returnDate": "2026-10-26",
-   "updated": "2026-10-25T13:38Z"
+   "status": "Out",
+   "note": "Jones (hamstring) is out for Monday's matchup with the Warriors.",
+   "returnDate": "2026-10-28",
+   "updated": "2026-10-25T22:37Z"
   },
   {
    "team": "DEN",
@@ -227,10 +227,10 @@
    "playerId": "espn:None",
    "player": "Ausar Thompson",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Thompson (ankle) did not participate in Sunday morning's shootaround, Coty M. Davis of The Detroit News reports.",
-   "returnDate": "2026-10-25",
-   "updated": "2026-10-25T15:48Z"
+   "status": "Out",
+   "note": "Thompson (ankle) is out for Sunday's game against the 76ers, Hunter Patterson of The Athletic reports.",
+   "returnDate": "2026-10-27",
+   "updated": "2026-10-25T22:07Z"
   },
   {
    "team": "DET",
@@ -321,6 +321,16 @@
    "note": "Adams has been ruled out for Monday's game against the Hawks due to a right soleus strain.",
    "returnDate": "2026-10-28",
    "updated": "2026-10-25T21:24Z"
+  },
+  {
+   "team": "IND",
+   "playerId": "espn:None",
+   "player": "Ivica Zubac",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Zubac (ankle) will not return to Sunday's game against the Nets.",
+   "returnDate": "2026-10-26",
+   "updated": "2026-10-25T23:35Z"
   },
   {
    "team": "IND",
@@ -439,7 +449,7 @@
    "position": "F",
    "status": "Day-To-Day",
    "note": "Coward (wrist) is questionable for Sunday's game in Sacramento.",
-   "returnDate": "2026-10-25",
+   "returnDate": null,
    "updated": "2026-10-25T00:12Z"
   },
   {
@@ -481,6 +491,16 @@
    "note": "Alvarado (ankle) is out for Sunday's game against the Magic, James L. Edwards III of The Athletic reports.",
    "returnDate": "2026-10-27",
    "updated": "2026-10-25T21:25Z"
+  },
+  {
+   "team": "OKC",
+   "playerId": "espn:None",
+   "player": "Cason Wallace",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Wallace went back to the locker room with an apparent shoulder injury during Sunday's game against the Clippers, Justin Martinez of The Oklahoman",
+   "returnDate": "2026-10-25",
+   "updated": "2026-10-25T23:33Z"
   },
   {
    "team": "OKC",
@@ -557,10 +577,10 @@
    "playerId": "espn:None",
    "player": "VJ Edgecombe",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Edgecombe has been downgraded to questionable ahead of Sunday's game against the Pistons due to an abdominal contusion.",
-   "returnDate": "2026-10-25",
-   "updated": "2026-10-25T21:08Z"
+   "status": "Out",
+   "note": "Edgecombe (abdomen) is out for Sunday's game against the Pistons, Adam Aaronson of PhillyVoice.com reports.",
+   "returnDate": "2026-10-28",
+   "updated": "2026-10-25T22:50Z"
   },
   {
    "team": "PHI",
@@ -618,9 +638,9 @@
    "player": "Oso Ighodaro",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Ighodaro (oblique) has been ruled out for Saturday's game against the Warriors, Duane Rankin of The Arizona Republic reports.",
+   "note": "Ighodaro (oblique) is doubtful for Monday's matchup with the Thunder, Duane Rankin of The Arizona Republic reports.",
    "returnDate": "2026-10-26",
-   "updated": "2026-10-25T13:39Z"
+   "updated": "2026-10-25T22:25Z"
   },
   {
    "team": "PHX",
@@ -667,10 +687,10 @@
    "playerId": "espn:None",
    "player": "Keegan Murray",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Murray (ankle) has been downgraded to doubtful for Sunday's game against Memphis.",
-   "returnDate": "2026-10-25",
-   "updated": "2026-10-25T18:37Z"
+   "status": "Out",
+   "note": "Murray (ankle) has been ruled out for Sunday's game against the Grizzlies.",
+   "returnDate": "2026-10-27",
+   "updated": "2026-10-25T23:05Z"
   },
   {
    "team": "SAC",
@@ -721,6 +741,16 @@
    "note": "Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports.",
    "returnDate": "2026-12-03",
    "updated": "2026-10-05T21:43Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
+   "player": "Kawhi Leonard",
+   "position": "F",
+   "status": "Out",
+   "note": "Leonard is out for Sunday's game against the Timberwolves due to left knee swelling, Blake Murphy of Sportsnet.ca reports.",
+   "returnDate": "2026-10-28",
+   "updated": "2026-10-25T22:03Z"
   },
   {
    "team": "TOR",
