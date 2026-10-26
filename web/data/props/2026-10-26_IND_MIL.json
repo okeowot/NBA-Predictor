@@ -1,7 +1,7 @@
 {
  "gameId": "2026-10-26_IND_MIL",
- "modelVersion": "20261019_163449",
- "frozenAt": "2026-10-26T13:28:21Z",
+ "modelVersion": "20261026_161327",
+ "frozenAt": "2026-10-26T19:28:32Z",
  "props": [
   {
    "player": "Aaron Nesmith",
@@ -9,7 +9,7 @@
    "team": "IND",
    "position": "G",
    "stat": "min",
-   "projection": 23.3,
+   "projection": 23.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -20,7 +20,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pts",
-   "projection": 11.4,
+   "projection": 11.2,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -55,7 +55,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pra",
-   "projection": 15.4,
+   "projection": 15.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -66,7 +66,7 @@
    "team": "IND",
    "position": "G",
    "stat": "min",
-   "projection": 29.7,
+   "projection": 29.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -77,7 +77,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pts",
-   "projection": 14.8,
+   "projection": 14.7,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -93,7 +93,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 2.5
+   "line": 3.5
   },
   {
    "player": "Andrew Nembhard",
@@ -113,7 +113,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pra",
-   "projection": 23.9,
+   "projection": 24.0,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -169,7 +169,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pra",
-   "projection": 14.1,
+   "projection": 14.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -195,7 +195,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 24.5
+   "line": 23.5
   },
   {
    "player": "Pascal Siakam",
@@ -207,7 +207,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 6.5
+   "line": 7.5
   },
   {
    "player": "Pascal Siakam",
@@ -227,7 +227,7 @@
    "team": "IND",
    "position": "F",
    "stat": "pra",
-   "projection": 32.2,
+   "projection": 32.3,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -239,7 +239,7 @@
    "team": "IND",
    "position": "G",
    "stat": "min",
-   "projection": 30.9,
+   "projection": 30.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -250,7 +250,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pts",
-   "projection": 17.4,
+   "projection": 17.3,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -286,7 +286,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pra",
-   "projection": 29.8,
+   "projection": 29.7,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -298,7 +298,7 @@
    "team": "MIL",
    "position": "G",
    "stat": "min",
-   "projection": 21.9,
+   "projection": 21.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -309,7 +309,7 @@
    "team": "MIL",
    "position": "G",
    "stat": "pts",
-   "projection": 9.9,
+   "projection": 9.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -320,7 +320,7 @@
    "team": "MIL",
    "position": "G",
    "stat": "reb",
-   "projection": 2.5,
+   "projection": 2.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -342,7 +342,7 @@
    "team": "MIL",
    "position": "G",
    "stat": "pra",
-   "projection": 13.8,
+   "projection": 13.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -353,7 +353,7 @@
    "team": "MIL",
    "position": "F",
    "stat": "min",
-   "projection": 28.2,
+   "projection": 28.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -364,7 +364,7 @@
    "team": "MIL",
    "position": "F",
    "stat": "pts",
-   "projection": 17.2,
+   "projection": 17.1,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -400,7 +400,7 @@
    "team": "MIL",
    "position": "F",
    "stat": "pra",
-   "projection": 27.5,
+   "projection": 27.4,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -412,7 +412,7 @@
    "team": "MIL",
    "position": "F",
    "stat": "min",
-   "projection": 20.7,
+   "projection": 21.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -423,7 +423,7 @@
    "team": "MIL",
    "position": "F",
    "stat": "pts",
-   "projection": 8.5,
+   "projection": 8.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -445,7 +445,7 @@
    "team": "MIL",
    "position": "F",
    "stat": "ast",
-   "projection": 3.3,
+   "projection": 3.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -456,7 +456,7 @@
    "team": "MIL",
    "position": "F",
    "stat": "pra",
-   "projection": 15.6,
+   "projection": 15.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -526,7 +526,7 @@
    "team": "MIL",
    "position": "G",
    "stat": "min",
-   "projection": 30.6,
+   "projection": 30.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -537,11 +537,11 @@
    "team": "MIL",
    "position": "G",
    "stat": "pts",
-   "projection": 20.3,
+   "projection": 20.5,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 23.5
+   "line": 22.5
   },
   {
    "player": "Tyler Herro",
@@ -549,7 +549,7 @@
    "team": "MIL",
    "position": "G",
    "stat": "reb",
-   "projection": 4.5,
+   "projection": 4.4,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -561,7 +561,7 @@
    "team": "MIL",
    "position": "G",
    "stat": "ast",
-   "projection": 5.0,
+   "projection": 5.1,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -573,11 +573,11 @@
    "team": "MIL",
    "position": "G",
    "stat": "pra",
-   "projection": 29.8,
+   "projection": 30.0,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 32.5
+   "line": 31.5
   }
  ]
 }

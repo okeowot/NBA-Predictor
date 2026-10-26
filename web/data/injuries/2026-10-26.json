@@ -1,6 +1,6 @@
 {
  "date": "2026-10-26",
- "capturedAt": "2026-10-26T13:28:21Z",
+ "capturedAt": "2026-10-26T19:28:32Z",
  "players": [
   {
    "team": "ATL",
@@ -35,6 +35,16 @@
   {
    "team": "BKN",
    "playerId": "espn:None",
+   "player": "Mikel Brown Jr.",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Head coach Jordi Fernandez said Brown (rest) will be held out of Sunday's game against the Pacers, Brian Lewis of the New York Post reports.",
+   "returnDate": "2026-10-27",
+   "updated": "2026-10-26T14:00Z"
+  },
+  {
+   "team": "BKN",
+   "playerId": "espn:None",
    "player": "Tyler Bilodeau",
    "position": "F",
    "status": "Out",
@@ -43,14 +53,14 @@
    "updated": "2026-10-25T17:19Z"
   },
   {
-   "team": "BKN",
+   "team": "CHA",
    "playerId": "espn:None",
-   "player": "Mikel Brown Jr.",
-   "position": "G",
-   "status": "Out",
-   "note": "Head coach Jordi Fernandez said Brown (rest) will be held out of Sunday's game against the Pacers, Brian Lewis of the New York Post reports.",
-   "returnDate": "2026-10-27",
-   "updated": "2026-10-25T13:40Z"
+   "player": "Naz Reid",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Reid is listed as probable for Monday's game against Washington, according to the NBA's official injury report.",
+   "returnDate": "2026-10-26",
+   "updated": "2026-10-26T15:18Z"
   },
   {
    "team": "CHA",
@@ -128,19 +138,19 @@
    "player": "Caleb Martin",
    "position": "F",
    "status": "Out",
-   "note": "Martin (thumb) is listed as doubtful for Monday's game against the Heat.",
-   "returnDate": "2026-10-26",
-   "updated": "2026-10-25T20:28Z"
+   "note": "Martin (thumb) is out for Monday's game against the Heat, Mike Curtis of The Dallas Morning News reports.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-10-26T17:09Z"
   },
   {
    "team": "DAL",
    "playerId": "espn:None",
    "player": "Cooper Flagg",
    "position": "F",
-   "status": "Out",
-   "note": "Flagg (shoulder) is questionable to play Monday against the Heat.",
+   "status": "Day-To-Day",
+   "note": "Flagg (shoulder) has been upgraded to probable for Monday against the Heat, Mike Curtis of The Dallas Morning News reports.",
    "returnDate": "2026-10-26",
-   "updated": "2026-10-25T20:26Z"
+   "updated": "2026-10-26T17:05Z"
   },
   {
    "team": "DAL",
@@ -169,7 +179,7 @@
    "position": "F",
    "status": "Out",
    "note": "Aldama (knee) has been ruled out for Saturday's game against the Spurs.",
-   "returnDate": "2026-10-28",
+   "returnDate": "2026-11-02",
    "updated": "2026-10-24T18:18Z"
   },
   {
@@ -179,7 +189,7 @@
    "position": "C",
    "status": "Out",
    "note": "Lively (foot) has been ruled out for Friday's game against the Pacers.",
-   "returnDate": "2026-10-28",
+   "returnDate": "2026-11-02",
    "updated": "2026-10-22T20:10Z"
   },
   {
@@ -187,10 +197,10 @@
    "playerId": "espn:None",
    "player": "Alpha Diallo",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Diallo (wrist) is doubtful for Monday's game against the Warriors.",
-   "returnDate": "2026-10-26",
-   "updated": "2026-10-25T22:43Z"
+   "status": "Out",
+   "note": "Diallo (wrist) is out for Monday's game against the Warriors.",
+   "returnDate": "2026-10-28",
+   "updated": "2026-10-26T19:03Z"
   },
   {
    "team": "DEN",
@@ -225,22 +235,22 @@
   {
    "team": "DET",
    "playerId": "espn:None",
+   "player": "Ausar Thompson",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Thompson (ankle) is out for Sunday's game against the 76ers, Hunter Patterson of The Athletic reports.",
+   "returnDate": "2026-10-27",
+   "updated": "2026-10-26T14:04Z"
+  },
+  {
+   "team": "DET",
+   "playerId": "espn:None",
    "player": "Isaiah Joe",
    "position": "G",
    "status": "Day-To-Day",
    "note": "Joe (hip) will not return to Sunday's game against the 76ers, Hunter Patterson of The Athletic reports.",
    "returnDate": "2026-10-27",
    "updated": "2026-10-26T00:58Z"
-  },
-  {
-   "team": "DET",
-   "playerId": "espn:None",
-   "player": "Ausar Thompson",
-   "position": "G",
-   "status": "Out",
-   "note": "Thompson (ankle) is out for Sunday's game against the 76ers, Hunter Patterson of The Athletic reports.",
-   "returnDate": "2026-10-27",
-   "updated": "2026-10-25T22:07Z"
   },
   {
    "team": "DET",
@@ -317,10 +327,10 @@
    "playerId": "espn:None",
    "player": "Marcus Smart",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Smart (forearm) is listed as questionable for Monday's game against the Hawks.",
-   "returnDate": "2026-10-26",
-   "updated": "2026-10-25T21:26Z"
+   "status": "Out",
+   "note": "Smart (arm) is out for Monday's game against the Hawks.",
+   "returnDate": "2026-10-28",
+   "updated": "2026-10-26T16:20Z"
   },
   {
    "team": "HOU",
@@ -335,12 +345,12 @@
   {
    "team": "IND",
    "playerId": "espn:None",
-   "player": "Ivica Zubac",
-   "position": "C",
+   "player": "Andrew Nembhard",
+   "position": "G",
    "status": "Day-To-Day",
-   "note": "Head coach Rick Carlisle said that X-rays on Zubac's sprained left ankle came back negative, but he's got some swelling and is unlikely to play Monday in Milwaukee, Scott Agness of FieldhouseFiles.com reports.",
+   "note": "Nembhard (neck) is questionable for Monday's game against the Bucks.",
    "returnDate": "2026-10-26",
-   "updated": "2026-10-26T01:03Z"
+   "updated": "2026-10-26T18:34Z"
   },
   {
    "team": "IND",
@@ -348,9 +358,29 @@
    "player": "T.J. McConnell",
    "position": "G",
    "status": "Out",
-   "note": "McConnell (hamstring) is out for Sunday's game against the Nets.",
+   "note": "McConnell (hamstring) is out for Monday's game against the Bucks.",
+   "returnDate": "2026-10-28",
+   "updated": "2026-10-26T18:26Z"
+  },
+  {
+   "team": "IND",
+   "playerId": "espn:None",
+   "player": "Aaron Nesmith",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Nesmith (hamstring) is probable for Monday's game against the Bucks.",
    "returnDate": "2026-10-26",
-   "updated": "2026-10-24T21:03Z"
+   "updated": "2026-10-26T18:22Z"
+  },
+  {
+   "team": "IND",
+   "playerId": "espn:None",
+   "player": "Ivica Zubac",
+   "position": "C",
+   "status": "Out",
+   "note": "Zubac (ankle) is out for Monday's game against the Bucks.",
+   "returnDate": "2026-10-28",
+   "updated": "2026-10-26T18:20Z"
   },
   {
    "team": "IND",
@@ -447,20 +477,20 @@
    "playerId": "espn:None",
    "player": "Karim Lopez",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Lopez (knee) is out for Sunday's game in Sacramento.",
    "returnDate": "2026-10-26",
-   "updated": "2026-10-26T00:15Z"
+   "updated": "2026-10-26T14:06Z"
   },
   {
-   "team": "MEM",
+   "team": "MIN",
    "playerId": "espn:None",
-   "player": "Zach Edey",
-   "position": "C",
-   "status": "Out",
-   "note": "Edey has been ruled out for Sunday's game against Sacramento due to left ankle injury management.",
+   "player": "Anthony Edwards",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Edwards (knee) is questionable for Monday's game against Cleveland.",
    "returnDate": "2026-10-26",
-   "updated": "2026-10-25T00:12Z"
+   "updated": "2026-10-26T17:06Z"
   },
   {
    "team": "MIN",
@@ -487,40 +517,60 @@
    "playerId": "espn:None",
    "player": "Jose Alvarado",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Alvarado (ankle) is out for Sunday's game against the Magic, James L. Edwards III of The Athletic reports.",
    "returnDate": "2026-10-27",
-   "updated": "2026-10-25T21:25Z"
+   "updated": "2026-10-26T14:01Z"
   },
   {
    "team": "OKC",
    "playerId": "espn:None",
-   "player": "Jalen Williams",
+   "player": "Nikola Topic",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Williams was stretchered off the floor during Sunday's game against the Clippers due to an apparent left ankle injury, NBA writer Justin Russo reports.",
-   "returnDate": "2026-11-02",
-   "updated": "2026-10-26T01:28Z"
+   "status": "Out",
+   "note": "Topic (back) won't play in Monday's game against the Suns, Andrew Schlecht of The Athletic reports.",
+   "returnDate": "2026-10-28",
+   "updated": "2026-10-26T19:24Z"
   },
   {
    "team": "OKC",
    "playerId": "espn:None",
-   "player": "Jaylin Williams",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Williams won't return to Sunday's game against the Clippers due to right wrist soreness, Nick Crain of SLAM reports.",
-   "returnDate": "2026-10-26",
-   "updated": "2026-10-26T01:06Z"
+   "player": "Thomas Sorber",
+   "position": "C",
+   "status": "Out",
+   "note": "Sorber (knee) is out for Monday's game versus the Suns, per Andrew Schlecht of The Athletic.",
+   "returnDate": "2026-10-28",
+   "updated": "2026-10-26T19:23Z"
   },
   {
    "team": "OKC",
    "playerId": "espn:None",
    "player": "Cason Wallace",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Wallace (shoulder) will not return to Sunday's game against the Clippers, Rylan Stiles of SI.com  reports.",
-   "returnDate": "2026-10-26",
-   "updated": "2026-10-26T00:19Z"
+   "status": "Out",
+   "note": "Wallace (shoulder) is out for Monday's game versus the Suns.",
+   "returnDate": "2026-10-28",
+   "updated": "2026-10-26T18:24Z"
+  },
+  {
+   "team": "OKC",
+   "playerId": "espn:None",
+   "player": "Chet Holmgren",
+   "position": "C",
+   "status": "Out",
+   "note": "Holmgren (knee) is out for Monday's game versus the Suns.",
+   "returnDate": "2026-10-28",
+   "updated": "2026-10-26T18:22Z"
+  },
+  {
+   "team": "OKC",
+   "playerId": "espn:None",
+   "player": "Jalen Williams",
+   "position": "G",
+   "status": "Out",
+   "note": "Williams was stretchered off the floor during Sunday's game against the Clippers due to an apparent left ankle injury, NBA writer Justin Russo reports.",
+   "returnDate": "2027-03-02",
+   "updated": "2026-10-26T14:03Z"
   },
   {
    "team": "OKC",
@@ -533,34 +583,14 @@
    "updated": "2026-10-23T18:52Z"
   },
   {
-   "team": "OKC",
-   "playerId": "espn:None",
-   "player": "Nikola Topic",
-   "position": "G",
-   "status": "Out",
-   "note": "Topic (back) won't play in Thursday's game against the Nuggets.",
-   "returnDate": "2026-10-26",
-   "updated": "2026-10-21T22:13Z"
-  },
-  {
-   "team": "OKC",
-   "playerId": "espn:None",
-   "player": "Thomas Sorber",
-   "position": "C",
-   "status": "Out",
-   "note": "Sorber (knee) is listed as out for Thursday's game against Denver.",
-   "returnDate": "2026-10-26",
-   "updated": "2026-10-21T22:08Z"
-  },
-  {
    "team": "ORL",
    "playerId": "espn:None",
    "player": "Jalen Suggs",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Suggs (knee) did not return to Sunday's game against the Knicks.",
-   "returnDate": "2026-10-28",
-   "updated": "2026-10-26T02:24Z"
+   "status": "Out",
+   "note": "Suggs has been diagnosed with a mild bone bruise in his right knee and will be re-evaluated in two weeks, Shams Charania of ESPN reports.",
+   "returnDate": "2026-11-10",
+   "updated": "2026-10-26T18:44Z"
   },
   {
    "team": "ORL",
@@ -605,12 +635,32 @@
   {
    "team": "PHI",
    "playerId": "espn:None",
+   "player": "Jabari Walker",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Walker has been ruled out for Sunday's game against the Pistons due to left knee soreness.",
+   "returnDate": "2026-10-28",
+   "updated": "2026-10-26T14:05Z"
+  },
+  {
+   "team": "PHI",
+   "playerId": "espn:None",
    "player": "VJ Edgecombe",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Edgecombe (abdomen) is out for Sunday's game against the Pistons, Adam Aaronson of PhillyVoice.com reports.",
    "returnDate": "2026-10-28",
-   "updated": "2026-10-25T22:50Z"
+   "updated": "2026-10-26T14:05Z"
+  },
+  {
+   "team": "PHI",
+   "playerId": "espn:None",
+   "player": "Joel Embiid",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Embiid has been ruled out for Sunday's game against Detroit due to right plantar fasciitis management.",
+   "returnDate": "2026-10-28",
+   "updated": "2026-10-26T14:04Z"
   },
   {
    "team": "PHI",
@@ -621,26 +671,6 @@
    "note": "Fall (quadriceps) has been ruled out for Sunday's game against Detroit.",
    "returnDate": "2026-10-28",
    "updated": "2026-10-25T17:13Z"
-  },
-  {
-   "team": "PHI",
-   "playerId": "espn:None",
-   "player": "Jabari Walker",
-   "position": "F",
-   "status": "Out",
-   "note": "Walker has been ruled out for Sunday's game against the Pistons due to left knee soreness.",
-   "returnDate": "2026-10-28",
-   "updated": "2026-10-25T17:11Z"
-  },
-  {
-   "team": "PHI",
-   "playerId": "espn:None",
-   "player": "Joel Embiid",
-   "position": "C",
-   "status": "Out",
-   "note": "Embiid has been ruled out for Sunday's game against Detroit due to right plantar fasciitis management.",
-   "returnDate": "2026-10-28",
-   "updated": "2026-10-25T17:08Z"
   },
   {
    "team": "PHI",
@@ -667,10 +697,10 @@
    "playerId": "espn:None",
    "player": "Oso Ighodaro",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Ighodaro (oblique) is doubtful for Monday's matchup with the Thunder, Duane Rankin of The Arizona Republic reports.",
-   "returnDate": "2026-10-26",
-   "updated": "2026-10-25T22:25Z"
+   "status": "Out",
+   "note": "Ighodaro (oblique) is out for Monday's matchup with the Thunder.",
+   "returnDate": "2026-10-30",
+   "updated": "2026-10-26T18:30Z"
   },
   {
    "team": "PHX",
@@ -717,10 +747,10 @@
    "playerId": "espn:None",
    "player": "Keegan Murray",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Murray (ankle) has been ruled out for Sunday's game against the Grizzlies.",
    "returnDate": "2026-10-27",
-   "updated": "2026-10-25T23:05Z"
+   "updated": "2026-10-26T14:22Z"
   },
   {
    "team": "SAC",
@@ -777,10 +807,10 @@
    "playerId": "espn:None",
    "player": "Kawhi Leonard",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Leonard is out for Sunday's game against the Timberwolves due to left knee swelling, Blake Murphy of Sportsnet.ca reports.",
    "returnDate": "2026-10-28",
-   "updated": "2026-10-25T22:03Z"
+   "updated": "2026-10-26T14:01Z"
   },
   {
    "team": "TOR",
@@ -795,11 +825,21 @@
   {
    "team": "UTAH",
    "playerId": "espn:None",
+   "player": "Jaxson Hayes",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Hayes is listed as questionable for Monday's game against the Grizzlies due to right shoulder soreness, Shreyas Laddha of The Salt Lake Tribune reports.",
+   "returnDate": "2026-10-26",
+   "updated": "2026-10-26T19:05Z"
+  },
+  {
+   "team": "UTAH",
+   "playerId": "espn:None",
    "player": "Trey Alexander",
    "position": "G",
    "status": "Out",
    "note": "Alexander won't play Wednesday against the Grizzlies due to a left knee bone bruise.",
-   "returnDate": "2026-10-26",
+   "returnDate": "2026-10-28",
    "updated": "2026-10-24T23:18Z"
   },
   {

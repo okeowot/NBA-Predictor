@@ -1,7 +1,7 @@
 {
  "gameId": "2026-10-26_CHI_BOS",
- "modelVersion": "20261019_163449",
- "frozenAt": "2026-10-26T13:28:21Z",
+ "modelVersion": "20261026_161327",
+ "frozenAt": "2026-10-26T19:28:32Z",
  "props": [
   {
    "player": "Derrick White",
@@ -9,7 +9,7 @@
    "team": "BOS",
    "position": "G",
    "stat": "min",
-   "projection": 33.0,
+   "projection": 33.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -60,7 +60,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 26.5
+   "line": 25.5
   },
   {
    "player": "Jayson Tatum",
@@ -68,7 +68,7 @@
    "team": "BOS",
    "position": "F",
    "stat": "min",
-   "projection": 35.1,
+   "projection": 35.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -79,7 +79,7 @@
    "team": "BOS",
    "position": "F",
    "stat": "pts",
-   "projection": 25.3,
+   "projection": 25.4,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -103,7 +103,7 @@
    "team": "BOS",
    "position": "F",
    "stat": "ast",
-   "projection": 7.2,
+   "projection": 7.3,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -115,11 +115,11 @@
    "team": "BOS",
    "position": "F",
    "stat": "pra",
-   "projection": 41.5,
+   "projection": 41.6,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 44.5
+   "line": 43.5
   },
   {
    "player": "Paul George",
@@ -138,7 +138,7 @@
    "team": "BOS",
    "position": "F",
    "stat": "pts",
-   "projection": 19.8,
+   "projection": 19.7,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -150,7 +150,7 @@
    "team": "BOS",
    "position": "F",
    "stat": "reb",
-   "projection": 5.3,
+   "projection": 5.2,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -174,7 +174,7 @@
    "team": "BOS",
    "position": "F",
    "stat": "pra",
-   "projection": 28.4,
+   "projection": 28.2,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -186,7 +186,7 @@
    "team": "BOS",
    "position": "G",
    "stat": "min",
-   "projection": 30.1,
+   "projection": 30.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -201,7 +201,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 15.5
+   "line": 16.5
   },
   {
    "player": "Payton Pritchard",
@@ -245,7 +245,7 @@
    "team": "BOS",
    "position": "F",
    "stat": "min",
-   "projection": 22.8,
+   "projection": 23.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -300,7 +300,7 @@
    "team": "CHI",
    "position": "F",
    "stat": "min",
-   "projection": 22.1,
+   "projection": 21.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -344,7 +344,7 @@
    "team": "CHI",
    "position": "F",
    "stat": "pra",
-   "projection": 9.1,
+   "projection": 9.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -366,7 +366,7 @@
    "team": "CHI",
    "position": "G",
    "stat": "pts",
-   "projection": 10.1,
+   "projection": 9.9,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -382,7 +382,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 7.5
+   "line": 6.5
   },
   {
    "player": "Josh Giddey",
@@ -425,7 +425,7 @@
    "team": "CHI",
    "position": "F",
    "stat": "pts",
-   "projection": 15.3,
+   "projection": 15.4,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -461,7 +461,7 @@
    "team": "CHI",
    "position": "F",
    "stat": "pra",
-   "projection": 22.8,
+   "projection": 22.9,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -484,7 +484,7 @@
    "team": "CHI",
    "position": "G",
    "stat": "pts",
-   "projection": 15.9,
+   "projection": 16.0,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -520,7 +520,7 @@
    "team": "CHI",
    "position": "G",
    "stat": "pra",
-   "projection": 20.2,
+   "projection": 20.3,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -543,7 +543,7 @@
    "team": "CHI",
    "position": "G",
    "stat": "pts",
-   "projection": 12.5,
+   "projection": 12.4,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -579,7 +579,7 @@
    "team": "CHI",
    "position": "G",
    "stat": "pra",
-   "projection": 19.1,
+   "projection": 19.0,
    "basis": "model",
    "actual": null,
    "grade": null,

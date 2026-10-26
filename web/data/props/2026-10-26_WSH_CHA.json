@@ -1,7 +1,7 @@
 {
  "gameId": "2026-10-26_WSH_CHA",
- "modelVersion": "20261019_163449",
- "frozenAt": "2026-10-26T13:28:21Z",
+ "modelVersion": "20261026_161327",
+ "frozenAt": "2026-10-26T19:28:32Z",
  "props": [
   {
    "player": "Brandon Miller",
@@ -9,7 +9,7 @@
    "team": "CHA",
    "position": "F",
    "stat": "min",
-   "projection": 30.1,
+   "projection": 30.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -20,7 +20,7 @@
    "team": "CHA",
    "position": "F",
    "stat": "pts",
-   "projection": 20.4,
+   "projection": 20.3,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -36,7 +36,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 4.5
+   "line": 5.5
   },
   {
    "player": "Brandon Miller",
@@ -56,11 +56,11 @@
    "team": "CHA",
    "position": "F",
    "stat": "pra",
-   "projection": 28.0,
+   "projection": 27.8,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 32.5
+   "line": 33.5
   },
   {
    "player": "Grayson Allen",
@@ -68,7 +68,7 @@
    "team": "CHA",
    "position": "G",
    "stat": "min",
-   "projection": 24.9,
+   "projection": 25.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -83,7 +83,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 15.5
+   "line": 16.5
   },
   {
    "player": "Grayson Allen",
@@ -115,7 +115,7 @@
    "team": "CHA",
    "position": "G",
    "stat": "pra",
-   "projection": 22.1,
+   "projection": 22.0,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -138,7 +138,7 @@
    "team": "CHA",
    "position": "G",
    "stat": "pts",
-   "projection": 12.8,
+   "projection": 12.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -160,7 +160,7 @@
    "team": "CHA",
    "position": "G",
    "stat": "ast",
-   "projection": 2.4,
+   "projection": 2.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -171,7 +171,7 @@
    "team": "CHA",
    "position": "G",
    "stat": "pra",
-   "projection": 18.6,
+   "projection": 18.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -182,7 +182,7 @@
    "team": "CHA",
    "position": "F",
    "stat": "min",
-   "projection": 25.3,
+   "projection": 25.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -193,7 +193,7 @@
    "team": "CHA",
    "position": "F",
    "stat": "pts",
-   "projection": 8.2,
+   "projection": 8.1,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -205,7 +205,7 @@
    "team": "CHA",
    "position": "F",
    "stat": "reb",
-   "projection": 8.3,
+   "projection": 8.2,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -220,7 +220,8 @@
    "projection": 2.4,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 1.5
   },
   {
    "player": "Moussa Diabate",
@@ -228,10 +229,11 @@
    "team": "CHA",
    "position": "F",
    "stat": "pra",
-   "projection": 18.9,
+   "projection": 18.8,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 19.5
   },
   {
    "player": "Naz Reid",
@@ -250,11 +252,11 @@
    "team": "CHA",
    "position": "C",
    "stat": "pts",
-   "projection": 16.2,
+   "projection": 16.1,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 18.5
+   "line": 17.5
   },
   {
    "player": "Naz Reid",
@@ -274,7 +276,7 @@
    "team": "CHA",
    "position": "C",
    "stat": "ast",
-   "projection": 2.6,
+   "projection": 2.5,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -286,7 +288,7 @@
    "team": "CHA",
    "position": "C",
    "stat": "pra",
-   "projection": 26.4,
+   "projection": 26.3,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -309,7 +311,7 @@
    "team": "WSH",
    "position": "F",
    "stat": "pts",
-   "projection": 19.3,
+   "projection": 19.2,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -333,7 +335,7 @@
    "team": "WSH",
    "position": "F",
    "stat": "ast",
-   "projection": 2.5,
+   "projection": 2.4,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -345,7 +347,7 @@
    "team": "WSH",
    "position": "F",
    "stat": "pra",
-   "projection": 31.2,
+   "projection": 31.1,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -357,7 +359,7 @@
    "team": "WSH",
    "position": "G",
    "stat": "min",
-   "projection": 20.9,
+   "projection": 20.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -368,7 +370,7 @@
    "team": "WSH",
    "position": "G",
    "stat": "pts",
-   "projection": 8.6,
+   "projection": 8.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -401,7 +403,7 @@
    "team": "WSH",
    "position": "G",
    "stat": "pra",
-   "projection": 13.3,
+   "projection": 13.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -412,7 +414,7 @@
    "team": "WSH",
    "position": "F",
    "stat": "min",
-   "projection": 25.4,
+   "projection": 25.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -423,11 +425,11 @@
    "team": "WSH",
    "position": "F",
    "stat": "pts",
-   "projection": 13.7,
+   "projection": 13.6,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 13.5
+   "line": 14.5
   },
   {
    "player": "Kyshawn George",
@@ -482,7 +484,7 @@
    "team": "WSH",
    "position": "G",
    "stat": "pts",
-   "projection": 19.0,
+   "projection": 18.9,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -506,7 +508,7 @@
    "team": "WSH",
    "position": "G",
    "stat": "ast",
-   "projection": 9.2,
+   "projection": 9.3,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -541,7 +543,7 @@
    "team": "WSH",
    "position": "G",
    "stat": "pts",
-   "projection": 8.0,
+   "projection": 7.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -563,7 +565,7 @@
    "team": "WSH",
    "position": "G",
    "stat": "ast",
-   "projection": 1.4,
+   "projection": 1.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -574,7 +576,7 @@
    "team": "WSH",
    "position": "G",
    "stat": "pra",
-   "projection": 11.1,
+   "projection": 10.6,
    "basis": "model",
    "actual": null,
    "grade": null

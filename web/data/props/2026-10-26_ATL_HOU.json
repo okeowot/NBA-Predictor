@@ -1,7 +1,7 @@
 {
  "gameId": "2026-10-26_ATL_HOU",
- "modelVersion": "20261019_163449",
- "frozenAt": "2026-10-26T13:28:21Z",
+ "modelVersion": "20261026_161327",
+ "frozenAt": "2026-10-26T19:28:32Z",
  "props": [
   {
    "player": "CJ McCollum",
@@ -9,7 +9,7 @@
    "team": "ATL",
    "position": "G",
    "stat": "min",
-   "projection": 27.5,
+   "projection": 27.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -20,7 +20,7 @@
    "team": "ATL",
    "position": "G",
    "stat": "pts",
-   "projection": 16.5,
+   "projection": 16.4,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -68,7 +68,7 @@
    "team": "ATL",
    "position": "G",
    "stat": "min",
-   "projection": 29.0,
+   "projection": 29.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -83,7 +83,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 12.5
+   "line": 11.5
   },
   {
    "player": "Dyson Daniels",
@@ -91,7 +91,7 @@
    "team": "ATL",
    "position": "G",
    "stat": "reb",
-   "projection": 6.4,
+   "projection": 6.3,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -103,7 +103,7 @@
    "team": "ATL",
    "position": "G",
    "stat": "ast",
-   "projection": 4.3,
+   "projection": 4.2,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -119,7 +119,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 23.5
+   "line": 22.5
   },
   {
    "player": "Jalen Johnson",
@@ -138,11 +138,11 @@
    "team": "ATL",
    "position": "F",
    "stat": "pts",
-   "projection": 20.4,
+   "projection": 20.3,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 22.5
+   "line": 21.5
   },
   {
    "player": "Jalen Johnson",
@@ -174,7 +174,7 @@
    "team": "ATL",
    "position": "F",
    "stat": "pra",
-   "projection": 36.6,
+   "projection": 36.5,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -201,7 +201,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 18.5
+   "line": 17.5
   },
   {
    "player": "Nickeil Alexander-Walker",
@@ -233,11 +233,11 @@
    "team": "ATL",
    "position": "G",
    "stat": "pra",
-   "projection": 24.7,
+   "projection": 24.8,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 25.5
+   "line": 24.5
   },
   {
    "player": "Onyeka Okongwu",
@@ -268,7 +268,7 @@
    "team": "ATL",
    "position": "F",
    "stat": "reb",
-   "projection": 5.7,
+   "projection": 5.6,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -339,7 +339,7 @@
    "team": "HOU",
    "position": "C",
    "stat": "ast",
-   "projection": 5.7,
+   "projection": 5.8,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -363,7 +363,7 @@
    "team": "HOU",
    "position": "G",
    "stat": "min",
-   "projection": 37.7,
+   "projection": 37.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -374,7 +374,7 @@
    "team": "HOU",
    "position": "G",
    "stat": "pts",
-   "projection": 18.4,
+   "projection": 18.5,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -410,7 +410,7 @@
    "team": "HOU",
    "position": "G",
    "stat": "pra",
-   "projection": 31.8,
+   "projection": 31.9,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -422,7 +422,7 @@
    "team": "HOU",
    "position": "G",
    "stat": "min",
-   "projection": 33.5,
+   "projection": 33.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -433,7 +433,7 @@
    "team": "HOU",
    "position": "G",
    "stat": "pts",
-   "projection": 13.1,
+   "projection": 13.2,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -461,7 +461,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 6.5
+   "line": 5.5
   },
   {
    "player": "Fred VanVleet",
@@ -469,7 +469,7 @@
    "team": "HOU",
    "position": "G",
    "stat": "pra",
-   "projection": 21.7,
+   "projection": 21.8,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -492,7 +492,7 @@
    "team": "HOU",
    "position": "F",
    "stat": "pts",
-   "projection": 16.3,
+   "projection": 16.2,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -504,7 +504,7 @@
    "team": "HOU",
    "position": "F",
    "stat": "reb",
-   "projection": 6.3,
+   "projection": 6.2,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -527,7 +527,7 @@
    "team": "HOU",
    "position": "F",
    "stat": "pra",
-   "projection": 24.3,
+   "projection": 24.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -538,7 +538,7 @@
    "team": "HOU",
    "position": "F",
    "stat": "min",
-   "projection": 35.7,
+   "projection": 35.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -573,7 +573,7 @@
    "team": "HOU",
    "position": "F",
    "stat": "ast",
-   "projection": 4.7,
+   "projection": 4.8,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -585,7 +585,7 @@
    "team": "HOU",
    "position": "F",
    "stat": "pra",
-   "projection": 34.1,
+   "projection": 34.2,
    "basis": "model",
    "actual": null,
    "grade": null,

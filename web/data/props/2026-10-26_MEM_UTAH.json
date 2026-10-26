@@ -1,7 +1,7 @@
 {
  "gameId": "2026-10-26_MEM_UTAH",
- "modelVersion": "20261019_163449",
- "frozenAt": "2026-10-26T13:28:21Z",
+ "modelVersion": "20261026_161327",
+ "frozenAt": "2026-10-26T19:28:32Z",
  "props": [
   {
    "player": "Cedric Coward",
@@ -20,11 +20,11 @@
    "team": "MEM",
    "position": "F",
    "stat": "pts",
-   "projection": 12.3,
+   "projection": 12.4,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 13.5
+   "line": 12.5
   },
   {
    "player": "Cedric Coward",
@@ -32,7 +32,7 @@
    "team": "MEM",
    "position": "F",
    "stat": "reb",
-   "projection": 6.0,
+   "projection": 5.9,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -44,7 +44,7 @@
    "team": "MEM",
    "position": "F",
    "stat": "ast",
-   "projection": 2.2,
+   "projection": 2.1,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -56,7 +56,7 @@
    "team": "MEM",
    "position": "F",
    "stat": "pra",
-   "projection": 20.5,
+   "projection": 20.4,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -68,7 +68,7 @@
    "team": "MEM",
    "position": "G",
    "stat": "min",
-   "projection": 17.5,
+   "projection": 17.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -79,7 +79,7 @@
    "team": "MEM",
    "position": "G",
    "stat": "pts",
-   "projection": 5.5,
+   "projection": 5.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -112,7 +112,7 @@
    "team": "MEM",
    "position": "G",
    "stat": "pra",
-   "projection": 10.5,
+   "projection": 10.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -193,7 +193,7 @@
    "team": "MEM",
    "position": "F",
    "stat": "pts",
-   "projection": 11.5,
+   "projection": 11.4,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -227,7 +227,7 @@
    "team": "MEM",
    "position": "F",
    "stat": "pra",
-   "projection": 16.0,
+   "projection": 15.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -238,7 +238,7 @@
    "team": "MEM",
    "position": "C",
    "stat": "min",
-   "projection": 22.7,
+   "projection": 22.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -249,7 +249,7 @@
    "team": "MEM",
    "position": "C",
    "stat": "pts",
-   "projection": 9.6,
+   "projection": 9.7,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -284,7 +284,7 @@
    "team": "MEM",
    "position": "C",
    "stat": "pra",
-   "projection": 21.0,
+   "projection": 21.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -341,7 +341,7 @@
    "team": "UTAH",
    "position": "G",
    "stat": "pra",
-   "projection": 22.9,
+   "projection": 22.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -379,7 +379,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 5.5
+   "line": 6.5
   },
   {
    "player": "Jaren Jackson Jr.",
@@ -387,7 +387,7 @@
    "team": "UTAH",
    "position": "F",
    "stat": "ast",
-   "projection": 2.1,
+   "projection": 2.2,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -403,7 +403,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 25.5
+   "line": 26.5
   },
   {
    "player": "Jusuf Nurkic",
@@ -411,7 +411,7 @@
    "team": "UTAH",
    "position": "C",
    "stat": "min",
-   "projection": 18.1,
+   "projection": 18.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -422,7 +422,7 @@
    "team": "UTAH",
    "position": "C",
    "stat": "pts",
-   "projection": 8.2,
+   "projection": 8.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -455,7 +455,7 @@
    "team": "UTAH",
    "position": "C",
    "stat": "pra",
-   "projection": 20.5,
+   "projection": 20.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -466,7 +466,7 @@
    "team": "UTAH",
    "position": "G",
    "stat": "min",
-   "projection": 29.3,
+   "projection": 29.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -477,7 +477,7 @@
    "team": "UTAH",
    "position": "G",
    "stat": "pts",
-   "projection": 20.9,
+   "projection": 20.8,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -505,7 +505,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 6.5
+   "line": 7.5
   },
   {
    "player": "Keyonte George",
@@ -513,7 +513,7 @@
    "team": "UTAH",
    "position": "G",
    "stat": "pra",
-   "projection": 30.6,
+   "projection": 30.5,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -525,7 +525,7 @@
    "team": "UTAH",
    "position": "F",
    "stat": "min",
-   "projection": 32.2,
+   "projection": 32.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -536,7 +536,7 @@
    "team": "UTAH",
    "position": "F",
    "stat": "pts",
-   "projection": 22.0,
+   "projection": 21.9,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -552,7 +552,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 6.5
+   "line": 7.5
   },
   {
    "player": "Lauri Markkanen",
@@ -572,7 +572,7 @@
    "team": "UTAH",
    "position": "F",
    "stat": "pra",
-   "projection": 30.8,
+   "projection": 30.7,
    "basis": "model",
    "actual": null,
    "grade": null,
