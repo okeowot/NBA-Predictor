@@ -1,7 +1,7 @@
 {
  "gameId": "2026-10-26_IND_MIL",
  "modelVersion": "20261019_163449",
- "frozenAt": "2026-10-26T00:18:14Z",
+ "frozenAt": "2026-10-26T01:07:26Z",
  "props": [
   {
    "player": "Aaron Nesmith",
@@ -9,7 +9,7 @@
    "team": "IND",
    "position": "G",
    "stat": "min",
-   "projection": 25.2,
+   "projection": 23.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -20,7 +20,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pts",
-   "projection": 12.4,
+   "projection": 11.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -31,7 +31,7 @@
    "team": "IND",
    "position": "G",
    "stat": "reb",
-   "projection": 3.4,
+   "projection": 2.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -42,7 +42,7 @@
    "team": "IND",
    "position": "G",
    "stat": "ast",
-   "projection": 1.6,
+   "projection": 1.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -53,7 +53,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pra",
-   "projection": 17.4,
+   "projection": 15.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -61,6 +61,171 @@
   {
    "player": "Andrew Nembhard",
    "playerId": "espn:4395712",
+   "team": "IND",
+   "position": "G",
+   "stat": "min",
+   "projection": 29.7,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Andrew Nembhard",
+   "playerId": "espn:4395712",
+   "team": "IND",
+   "position": "G",
+   "stat": "pts",
+   "projection": 14.8,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Andrew Nembhard",
+   "playerId": "espn:4395712",
+   "team": "IND",
+   "position": "G",
+   "stat": "reb",
+   "projection": 2.2,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Andrew Nembhard",
+   "playerId": "espn:4395712",
+   "team": "IND",
+   "position": "G",
+   "stat": "ast",
+   "projection": 7.0,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Andrew Nembhard",
+   "playerId": "espn:4395712",
+   "team": "IND",
+   "position": "G",
+   "stat": "pra",
+   "projection": 23.9,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Kelly Oubre Jr.",
+   "playerId": "espn:3133603",
+   "team": "IND",
+   "position": "G",
+   "stat": "min",
+   "projection": 25.3,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Kelly Oubre Jr.",
+   "playerId": "espn:3133603",
+   "team": "IND",
+   "position": "G",
+   "stat": "pts",
+   "projection": 9.1,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Kelly Oubre Jr.",
+   "playerId": "espn:3133603",
+   "team": "IND",
+   "position": "G",
+   "stat": "reb",
+   "projection": 3.5,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Kelly Oubre Jr.",
+   "playerId": "espn:3133603",
+   "team": "IND",
+   "position": "G",
+   "stat": "ast",
+   "projection": 1.5,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Kelly Oubre Jr.",
+   "playerId": "espn:3133603",
+   "team": "IND",
+   "position": "G",
+   "stat": "pra",
+   "projection": 14.1,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Pascal Siakam",
+   "playerId": "espn:3149673",
+   "team": "IND",
+   "position": "F",
+   "stat": "min",
+   "projection": 29.4,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Pascal Siakam",
+   "playerId": "espn:3149673",
+   "team": "IND",
+   "position": "F",
+   "stat": "pts",
+   "projection": 23.2,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Pascal Siakam",
+   "playerId": "espn:3149673",
+   "team": "IND",
+   "position": "F",
+   "stat": "reb",
+   "projection": 5.8,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Pascal Siakam",
+   "playerId": "espn:3149673",
+   "team": "IND",
+   "position": "F",
+   "stat": "ast",
+   "projection": 3.3,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Pascal Siakam",
+   "playerId": "espn:3149673",
+   "team": "IND",
+   "position": "F",
+   "stat": "pra",
+   "projection": 32.2,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Tyrese Haliburton",
+   "playerId": "espn:4396993",
    "team": "IND",
    "position": "G",
    "stat": "min",
@@ -70,177 +235,12 @@
    "grade": null
   },
   {
-   "player": "Andrew Nembhard",
-   "playerId": "espn:4395712",
-   "team": "IND",
-   "position": "G",
-   "stat": "pts",
-   "projection": 16.5,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Andrew Nembhard",
-   "playerId": "espn:4395712",
-   "team": "IND",
-   "position": "G",
-   "stat": "reb",
-   "projection": 2.7,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Andrew Nembhard",
-   "playerId": "espn:4395712",
-   "team": "IND",
-   "position": "G",
-   "stat": "ast",
-   "projection": 7.9,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Andrew Nembhard",
-   "playerId": "espn:4395712",
-   "team": "IND",
-   "position": "G",
-   "stat": "pra",
-   "projection": 27.1,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Kelly Oubre Jr.",
-   "playerId": "espn:3133603",
-   "team": "IND",
-   "position": "G",
-   "stat": "min",
-   "projection": 27.4,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Kelly Oubre Jr.",
-   "playerId": "espn:3133603",
-   "team": "IND",
-   "position": "G",
-   "stat": "pts",
-   "projection": 9.7,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Kelly Oubre Jr.",
-   "playerId": "espn:3133603",
-   "team": "IND",
-   "position": "G",
-   "stat": "reb",
-   "projection": 4.1,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Kelly Oubre Jr.",
-   "playerId": "espn:3133603",
-   "team": "IND",
-   "position": "G",
-   "stat": "ast",
-   "projection": 1.7,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Kelly Oubre Jr.",
-   "playerId": "espn:3133603",
-   "team": "IND",
-   "position": "G",
-   "stat": "pra",
-   "projection": 15.5,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Pascal Siakam",
-   "playerId": "espn:3149673",
-   "team": "IND",
-   "position": "F",
-   "stat": "min",
-   "projection": 31.1,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Pascal Siakam",
-   "playerId": "espn:3149673",
-   "team": "IND",
-   "position": "F",
-   "stat": "pts",
-   "projection": 24.8,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Pascal Siakam",
-   "playerId": "espn:3149673",
-   "team": "IND",
-   "position": "F",
-   "stat": "reb",
-   "projection": 5.9,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Pascal Siakam",
-   "playerId": "espn:3149673",
-   "team": "IND",
-   "position": "F",
-   "stat": "ast",
-   "projection": 3.2,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Pascal Siakam",
-   "playerId": "espn:3149673",
-   "team": "IND",
-   "position": "F",
-   "stat": "pra",
-   "projection": 33.9,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Tyrese Haliburton",
-   "playerId": "espn:4396993",
-   "team": "IND",
-   "position": "G",
-   "stat": "min",
-   "projection": 31.9,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
    "player": "Tyrese Haliburton",
    "playerId": "espn:4396993",
    "team": "IND",
    "position": "G",
    "stat": "pts",
-   "projection": 18.1,
+   "projection": 17.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -251,7 +251,7 @@
    "team": "IND",
    "position": "G",
    "stat": "reb",
-   "projection": 4.5,
+   "projection": 4.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -262,7 +262,7 @@
    "team": "IND",
    "position": "G",
    "stat": "ast",
-   "projection": 8.3,
+   "projection": 8.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -273,7 +273,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pra",
-   "projection": 31.0,
+   "projection": 29.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -284,7 +284,7 @@
    "team": "MIL",
    "position": "G",
    "stat": "min",
-   "projection": 22.0,
+   "projection": 21.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -339,7 +339,7 @@
    "team": "MIL",
    "position": "F",
    "stat": "min",
-   "projection": 28.3,
+   "projection": 28.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -350,7 +350,7 @@
    "team": "MIL",
    "position": "F",
    "stat": "pts",
-   "projection": 17.3,
+   "projection": 17.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -383,7 +383,7 @@
    "team": "MIL",
    "position": "F",
    "stat": "pra",
-   "projection": 27.6,
+   "projection": 27.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -394,7 +394,7 @@
    "team": "MIL",
    "position": "F",
    "stat": "min",
-   "projection": 20.8,
+   "projection": 20.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -449,7 +449,7 @@
    "team": "MIL",
    "position": "G",
    "stat": "min",
-   "projection": 29.2,
+   "projection": 29.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -493,7 +493,7 @@
    "team": "MIL",
    "position": "G",
    "stat": "pra",
-   "projection": 26.0,
+   "projection": 25.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -504,7 +504,7 @@
    "team": "MIL",
    "position": "G",
    "stat": "min",
-   "projection": 30.7,
+   "projection": 30.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -515,7 +515,7 @@
    "team": "MIL",
    "position": "G",
    "stat": "pts",
-   "projection": 20.4,
+   "projection": 20.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -537,7 +537,7 @@
    "team": "MIL",
    "position": "G",
    "stat": "ast",
-   "projection": 5.1,
+   "projection": 5.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -548,7 +548,7 @@
    "team": "MIL",
    "position": "G",
    "stat": "pra",
-   "projection": 29.9,
+   "projection": 29.8,
    "basis": "model",
    "actual": null,
    "grade": null
