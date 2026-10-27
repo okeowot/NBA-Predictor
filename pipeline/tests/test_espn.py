@@ -83,3 +83,49 @@ def test_snapshot_uses_eastern_date_and_overwrites(tmp_path):
     path = save_injury_snapshot(parse_injuries(_injuries_doc()), now=now, out_dir=tmp_path)
     assert path.name == "2026-10-22.json"
     assert json.loads(path.read_text())["players"][0]["player"] == "Henri Veesaar"
+
+
+def test_get_json_rides_out_a_few_empty_responses(monkeypatch):
+    from ballknowledge import espn
+
+    calls = []
+
+    class Resp:
+        def __init__(self, ok):
+            self.ok = ok
+
+        def raise_for_status(self):
+            pass
+
+        def json(self):
+            if not self.ok:
+                raise ValueError("Expecting value: line 1 column 1 (char 0)")  # an empty body
+            return {"events": []}
+
+    def fake_get(url, params=None, timeout=None):
+        calls.append(url)
+        return Resp(len(calls) > 4)  # four empty answers in a row, then a good one
+
+    sleeps = []
+    monkeypatch.setattr(espn.requests, "get", fake_get)
+    monkeypatch.setattr(espn.time, "sleep", sleeps.append)
+    assert espn._get_json("scoreboard") == {"events": []}
+    assert len(calls) == 5 and sleeps == [1, 2, 4, 8]
+
+
+def test_get_json_gives_up_after_the_last_try_without_a_pointless_wait(monkeypatch):
+    from ballknowledge import espn
+
+    class Bad:
+        def raise_for_status(self):
+            pass
+
+        def json(self):
+            raise ValueError("empty")
+
+    sleeps = []
+    monkeypatch.setattr(espn.requests, "get", lambda *a, **k: Bad())
+    monkeypatch.setattr(espn.time, "sleep", sleeps.append)
+    with pytest.raises(espn.ESPNError):
+        espn._get_json("scoreboard")
+    assert len(sleeps) == espn.RETRIES - 1
