@@ -1,6 +1,6 @@
 {
  "date": "2026-10-26",
- "capturedAt": "2026-10-26T23:09:08Z",
+ "capturedAt": "2026-10-27T02:01:31Z",
  "players": [
   {
    "team": "ATL",
@@ -115,6 +115,16 @@
   {
    "team": "DAL",
    "playerId": "espn:None",
+   "player": "Sergio de Larrea",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "De Larrea (knee) won't return to Monday's game against the Heat. He'll finish with zero points (0-1 FG) and one rebound across six minutes.",
+   "returnDate": "2026-10-28",
+   "updated": "2026-10-27T01:25Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
    "player": "Caleb Martin",
    "position": "F",
    "status": "Out",
@@ -165,22 +175,22 @@
   {
    "team": "DEN",
    "playerId": "espn:None",
+   "player": "Cameron Johnson",
+   "position": "F",
+   "status": "Out",
+   "note": "Johnson (ankle) has been ruled out for Monday's game against Golden State.",
+   "returnDate": "2026-10-28",
+   "updated": "2026-10-27T01:13Z"
+  },
+  {
+   "team": "DEN",
+   "playerId": "espn:None",
    "player": "Alpha Diallo",
    "position": "F",
    "status": "Out",
    "note": "Diallo (wrist) is out for Monday's game against the Warriors.",
    "returnDate": "2026-10-28",
    "updated": "2026-10-26T19:03Z"
-  },
-  {
-   "team": "DEN",
-   "playerId": "espn:None",
-   "player": "Cameron Johnson",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Johnson (ankle) is doubtful to play Monday against the Warriors.",
-   "returnDate": "2026-10-26",
-   "updated": "2026-10-25T22:41Z"
   },
   {
    "team": "DEN",
@@ -235,36 +245,6 @@
   {
    "team": "GS",
    "playerId": "espn:None",
-   "player": "Gui Santos",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Santos is questionable for Monday's game against the Nuggets due to left knee tendinitis.",
-   "returnDate": "2026-10-26",
-   "updated": "2026-10-25T21:22Z"
-  },
-  {
-   "team": "GS",
-   "playerId": "espn:None",
-   "player": "Brandon Williams",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Williams is probable for Monday's game against the Nuggets due to left lower back soreness.",
-   "returnDate": "2026-10-26",
-   "updated": "2026-10-25T21:20Z"
-  },
-  {
-   "team": "GS",
-   "playerId": "espn:None",
-   "player": "Charles Bassey",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Bassey is probable for Monday's game against the Nuggets due to right patellar tendinopathy.",
-   "returnDate": "2026-10-26",
-   "updated": "2026-10-25T21:13Z"
-  },
-  {
-   "team": "GS",
-   "playerId": "espn:None",
    "player": "Kristaps Porzingis",
    "position": "C",
    "status": "Out",
@@ -315,6 +295,16 @@
   {
    "team": "IND",
    "playerId": "espn:None",
+   "player": "Ben Sheppard",
+   "position": "G",
+   "status": "Out",
+   "note": "Sheppard is scheduled for surgery to repair a torn meniscus in his left knee Wednesday, Dustin Dopirak of The Indianapolis Star reports.",
+   "returnDate": "2026-12-01",
+   "updated": "2026-10-26T23:09Z"
+  },
+  {
+   "team": "IND",
+   "playerId": "espn:None",
    "player": "Andrew Nembhard",
    "position": "G",
    "status": "Out",
@@ -341,16 +331,6 @@
    "note": "Zubac (ankle) is out for Monday's game against the Bucks.",
    "returnDate": "2026-10-28",
    "updated": "2026-10-26T18:20Z"
-  },
-  {
-   "team": "IND",
-   "playerId": "espn:None",
-   "player": "Ben Sheppard",
-   "position": "G",
-   "status": "Out",
-   "note": "Sheppard has been diagnosed with a torn meniscus in his left knee and is without a timetable for a return to game action, Scott Agness of FieldhouseFiles.com reports.",
-   "returnDate": "2026-12-01",
-   "updated": "2026-10-23T22:53Z"
   },
   {
    "team": "IND",
@@ -418,9 +398,9 @@
    "player": "Adou Thiero",
    "position": "F",
    "status": "Out",
-   "note": "Thiero (knee) has been ruled out for Sunday's game against Utah, Khobi Price of The California Post reports.",
-   "returnDate": "2026-10-27",
-   "updated": "2026-10-24T23:20Z"
+   "note": "Thiero (knee) is out for Tuesday's game against Portland.",
+   "returnDate": "2026-10-28",
+   "updated": "2026-10-27T00:08Z"
   },
   {
    "team": "LAL",
@@ -428,29 +408,9 @@
    "player": "Cameron Carr",
    "position": "G",
    "status": "Out",
-   "note": "Carr (oblique) is out for Sunday's game in Utah, Khobi Price of The California Post reports.",
+   "note": "Carr (oblique) has been ruled out for Tuesday's game against the Trail Blazers.",
    "returnDate": "2026-10-27",
-   "updated": "2026-10-24T23:07Z"
-  },
-  {
-   "team": "MEM",
-   "playerId": "espn:None",
-   "player": "Isaiah Stewart",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Stewart is listed as questionable for Monday's game against the Jazz due to left ankle injury management.",
-   "returnDate": "2026-10-26",
-   "updated": "2026-10-26T19:17Z"
-  },
-  {
-   "team": "MEM",
-   "playerId": "espn:None",
-   "player": "Karim Lopez",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Lopez (knee) is questionable for Monday's game in Utah.",
-   "returnDate": "2026-10-26",
-   "updated": "2026-10-26T19:16Z"
+   "updated": "2026-10-27T00:06Z"
   },
   {
    "team": "MIN",
@@ -481,6 +441,16 @@
    "note": "Alvarado (ankle) is out for Tuesday's game against the Pistons.",
    "returnDate": "2026-10-28",
    "updated": "2026-10-26T20:50Z"
+  },
+  {
+   "team": "OKC",
+   "playerId": "espn:None",
+   "player": "Alex Caruso",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Caruso won't return to Monday's game against the Suns due to a right ankle sprain, Marc J. Spears of ESPN.com reports. He'll finish with nine points (3-5 FG, 3-5 3Pt), three assists and two rebounds in nine minutes.",
+   "returnDate": "2026-10-28",
+   "updated": "2026-10-27T01:36Z"
   },
   {
    "team": "OKC",
@@ -675,22 +645,32 @@
   {
    "team": "POR",
    "playerId": "espn:None",
-   "player": "Chris Youngblood",
-   "position": "G",
+   "player": "Branden Carlson",
+   "position": "C",
    "status": "Day-To-Day",
-   "note": "Youngblood (ankle) is out for Friday's game against the Kings.",
+   "note": "Carlson (concussion) is listed as questionable for Tuesday's game against the Lakers.",
    "returnDate": "2026-10-27",
-   "updated": "2026-10-24T13:46Z"
+   "updated": "2026-10-27T00:04Z"
   },
   {
    "team": "POR",
    "playerId": "espn:None",
-   "player": "Branden Carlson",
-   "position": "C",
+   "player": "Scoot Henderson",
+   "position": "G",
    "status": "Day-To-Day",
-   "note": "Carlson (concussion) has been ruled out for Friday's game against Sacramento.",
+   "note": "Henderson is questionable for Tuesday's game against the Lakers due to left ankle soreness.",
    "returnDate": "2026-10-27",
-   "updated": "2026-10-24T13:46Z"
+   "updated": "2026-10-27T00:04Z"
+  },
+  {
+   "team": "POR",
+   "playerId": "espn:None",
+   "player": "Chris Youngblood",
+   "position": "G",
+   "status": "Out",
+   "note": "Youngblood (ankle) is out for Friday's game against the Kings.",
+   "returnDate": "2026-10-29",
+   "updated": "2026-10-27T00:01Z"
   },
   {
    "team": "POR",
@@ -785,12 +765,22 @@
   {
    "team": "UTAH",
    "playerId": "espn:None",
+   "player": "Lauri Markkanen",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Markkanen went to the locker room during the first quarter of Monday's game against the Grizzlies due to an apparent hand injury, Shreyas Laddha of The Salt Lake Tribune reports.",
+   "returnDate": "2026-10-26",
+   "updated": "2026-10-27T01:31Z"
+  },
+  {
+   "team": "UTAH",
+   "playerId": "espn:None",
    "player": "Jaxson Hayes",
    "position": "C",
-   "status": "Day-To-Day",
-   "note": "Hayes is listed as questionable for Monday's game against the Grizzlies due to right shoulder soreness, Shreyas Laddha of The Salt Lake Tribune reports.",
-   "returnDate": "2026-10-26",
-   "updated": "2026-10-26T19:05Z"
+   "status": "Out",
+   "note": "Hayes (shoulder) is out for Monday's game against the Grizzlies.",
+   "returnDate": "2026-10-28",
+   "updated": "2026-10-27T00:11Z"
   },
   {
    "team": "UTAH",
@@ -811,6 +801,16 @@
    "note": "Nurkic will miss at least the next four weeks due to a partial plantar plate tear of second toe in right foot, Chris Haynes of NBA TV reports.",
    "returnDate": "2026-11-04",
    "updated": "2026-10-07T23:07Z"
+  },
+  {
+   "team": "WSH",
+   "playerId": "espn:None",
+   "player": "Justin Champagnie",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Champagnie has been ruled out for the remainder of Monday's game against Charlotte due to a right foot injury, Josh Robbins of The Athletic reports. He'll finish with two points (1-1 FG) and two rebounds in four minutes.",
+   "returnDate": "2026-10-28",
+   "updated": "2026-10-27T00:01Z"
   },
   {
    "team": "WSH",
