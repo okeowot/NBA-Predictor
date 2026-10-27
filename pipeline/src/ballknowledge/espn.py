@@ -29,7 +29,11 @@ class ESPNError(RuntimeError):
     pass
 
 
-def _get_json(path: str, params: dict | None = None, retries: int = 4) -> dict:
+RETRIES = 6  # ESPN now and then answers with an empty body for a minute or so; 1+2+4+8+16 seconds rides out most of it
+MAX_WAIT = 30
+
+
+def _get_json(path: str, params: dict | None = None, retries: int = RETRIES) -> dict:
     last: Exception | None = None
     for attempt in range(retries):
         try:
@@ -38,7 +42,8 @@ def _get_json(path: str, params: dict | None = None, retries: int = 4) -> dict:
             return r.json()
         except (requests.RequestException, ValueError) as e:
             last = e
-            time.sleep(2**attempt)
+            if attempt < retries - 1:
+                time.sleep(min(2**attempt, MAX_WAIT))
     raise ESPNError(f"ESPN {path} failed after {retries} tries: {last}")
 
 
