@@ -1,6 +1,6 @@
 {
  "date": "2026-10-27",
- "capturedAt": "2026-10-27T18:48:52Z",
+ "capturedAt": "2026-10-27T20:40:33Z",
  "players": [
   {
    "team": "ATL",
@@ -278,9 +278,19 @@
    "player": "Marcus Smart",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Smart (arm) is out for Monday's game against the Hawks.",
+   "note": "Smart (forearm) is questionable for Wednesday's game versus the Bucks.",
    "returnDate": "2026-10-28",
-   "updated": "2026-10-27T04:27Z"
+   "updated": "2026-10-27T20:22Z"
+  },
+  {
+   "team": "HOU",
+   "playerId": "espn:None",
+   "player": "Alperen Sengun",
+   "position": "C",
+   "status": "Out",
+   "note": "Sengun (back) has been ruled out for Wednesday's game against the Bucks.",
+   "returnDate": "2026-10-30",
+   "updated": "2026-10-27T20:19Z"
   },
   {
    "team": "HOU",
@@ -345,6 +355,16 @@
   {
    "team": "LAC",
    "playerId": "espn:None",
+   "player": "Rui Hachimura",
+   "position": "F",
+   "status": "Out",
+   "note": "Hachimura (quadriceps) has been ruled out for Wednesday's game against the Lakers, Joey Linn of SI.com reports.",
+   "returnDate": "2026-10-30",
+   "updated": "2026-10-27T19:47Z"
+  },
+  {
+   "team": "LAC",
+   "playerId": "espn:None",
    "player": "Bradley Beal",
    "position": "G",
    "status": "Out",
@@ -403,6 +423,26 @@
    "updated": "2026-10-27T00:08Z"
   },
   {
+   "team": "MIA",
+   "playerId": "espn:None",
+   "player": "Pelle Larsson",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Larsson is listed as probable for Wednesday's game at Atlanta due to a right ankle sprain.",
+   "returnDate": "2026-10-28",
+   "updated": "2026-10-27T20:04Z"
+  },
+  {
+   "team": "MIA",
+   "playerId": "espn:None",
+   "player": "Simone Fontecchio",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Fontecchio is doubtful for Wednesday's game in Atlanta due to an illness, per Tim Reynolds of Associated Press.",
+   "returnDate": "2026-11-04",
+   "updated": "2026-10-27T20:03Z"
+  },
+  {
    "team": "MIN",
    "playerId": "espn:None",
    "player": "Donte DiVincenzo",
@@ -411,6 +451,16 @@
    "note": "DiVincenzo (Achilles) remains confident that he'll return during the 2026-27 season, Jon Krawczynski of The Athletic reports.",
    "returnDate": "2027-04-02",
    "updated": "2026-10-05T20:53Z"
+  },
+  {
+   "team": "NO",
+   "playerId": "espn:None",
+   "player": "Jordan Poole",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Poole (illness) is listed as probable for Wednesday's game against Denver.",
+   "returnDate": "2026-10-28",
+   "updated": "2026-10-27T19:18Z"
   },
   {
    "team": "NO",
@@ -505,22 +555,22 @@
   {
    "team": "ORL",
    "playerId": "espn:None",
+   "player": "Jonathan Isaac",
+   "position": "F",
+   "status": "Out",
+   "note": "Isaac (knee) has been ruled out ahead of Wednesday's game against the Raptors.",
+   "returnDate": "2026-10-30",
+   "updated": "2026-10-27T18:48Z"
+  },
+  {
+   "team": "ORL",
+   "playerId": "espn:None",
    "player": "Jalen Suggs",
    "position": "G",
    "status": "Out",
    "note": "Suggs has been diagnosed with a mild bone bruise in his right knee and will be re-evaluated in two weeks, Shams Charania of ESPN reports.",
    "returnDate": "2026-11-10",
    "updated": "2026-10-26T18:44Z"
-  },
-  {
-   "team": "ORL",
-   "playerId": "espn:None",
-   "player": "Jonathan Isaac",
-   "position": "F",
-   "status": "Out",
-   "note": "Isaac (knee) has been ruled out ahead of Sunday's game against the Knicks.",
-   "returnDate": "2026-10-28",
-   "updated": "2026-10-24T17:29Z"
   },
   {
    "team": "ORL",
@@ -645,16 +695,6 @@
   {
    "team": "POR",
    "playerId": "espn:None",
-   "player": "Branden Carlson",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Carlson (concussion) is listed as questionable for Tuesday's game against the Lakers.",
-   "returnDate": "2026-10-27",
-   "updated": "2026-10-27T00:04Z"
-  },
-  {
-   "team": "POR",
-   "playerId": "espn:None",
    "player": "Scoot Henderson",
    "position": "G",
    "status": "Day-To-Day",
@@ -735,6 +775,16 @@
   {
    "team": "TOR",
    "playerId": "espn:None",
+   "player": "Nate Bittle",
+   "position": "C",
+   "status": "Out",
+   "note": "Bittle (foot) has been ruled out for Wednesday's game against the Magic, Cody Taylor of USA Today reports.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-10-27T19:31Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
    "player": "Kawhi Leonard",
    "position": "F",
    "status": "Out",
@@ -743,14 +793,24 @@
    "updated": "2026-10-27T15:31Z"
   },
   {
-   "team": "TOR",
+   "team": "UTAH",
    "playerId": "espn:None",
-   "player": "Nate Bittle",
-   "position": "C",
-   "status": "Out",
-   "note": "Bittle (foot) is out for Wednesday's season opener against the Bulls.",
+   "player": "Lauri Markkanen",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Markkanen is day-to-day with a right wrist sprain, per NBA reporter Marc Stein.",
    "returnDate": "2026-10-28",
-   "updated": "2026-10-20T18:05Z"
+   "updated": "2026-10-27T20:10Z"
+  },
+  {
+   "team": "UTAH",
+   "playerId": "espn:None",
+   "player": "Jaren Jackson Jr.",
+   "position": "F",
+   "status": "Out",
+   "note": "Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN.",
+   "returnDate": "2026-12-14",
+   "updated": "2026-10-27T19:25Z"
   },
   {
    "team": "UTAH",
@@ -761,26 +821,6 @@
    "note": "Hayes (shoulder) is out for Monday's game against the Grizzlies.",
    "returnDate": "2026-10-28",
    "updated": "2026-10-27T04:28Z"
-  },
-  {
-   "team": "UTAH",
-   "playerId": "espn:None",
-   "player": "Lauri Markkanen",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Markkanen (wrist) won't return to Monday's game against Memphis.",
-   "returnDate": "2026-10-28",
-   "updated": "2026-10-27T02:13Z"
-  },
-  {
-   "team": "UTAH",
-   "playerId": "espn:None",
-   "player": "Jaren Jackson Jr.",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Jackson has been ruled out for the rest of Monday's game against the Grizzlies due to a right knee injury.",
-   "returnDate": "2026-10-28",
-   "updated": "2026-10-27T02:06Z"
   },
   {
    "team": "UTAH",
