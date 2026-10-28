@@ -1,7 +1,7 @@
 {
  "gameId": "2026-10-28_MIA_ATL",
  "modelVersion": "20261026_161327",
- "frozenAt": "2026-10-28T06:51:38Z",
+ "frozenAt": "2026-10-28T13:24:09Z",
  "props": [
   {
    "player": "CJ McCollum",
@@ -48,7 +48,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 2.5
+   "line": 3.5
   },
   {
    "player": "CJ McCollum",
@@ -60,7 +60,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 22.5
+   "line": 23.5
   },
   {
    "player": "Dyson Daniels",
@@ -162,11 +162,11 @@
    "team": "ATL",
    "position": "F",
    "stat": "ast",
-   "projection": 7.3,
+   "projection": 7.2,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 6.5
+   "line": 7.5
   },
   {
    "player": "Jalen Johnson",
@@ -174,7 +174,7 @@
    "team": "ATL",
    "position": "F",
    "stat": "pra",
-   "projection": 38.1,
+   "projection": 37.9,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -444,7 +444,8 @@
    "projection": 2.0,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 2.5
   },
   {
    "player": "Davion Mitchell",
@@ -491,7 +492,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 30.5
+   "line": 31.5
   },
   {
    "player": "Giannis Antetokounmpo",
