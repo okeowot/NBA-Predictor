@@ -1,0 +1,73 @@
+{
+ "season": 2027,
+ "date": "2026-10-29",
+ "generatedAt": "2026-10-28T05:43:08Z",
+ "games": [
+  {
+   "id": "2026-10-29_CLE_ATL",
+   "tipoff": "2026-10-30T00:00Z",
+   "seasonType": "regular",
+   "away": "CLE",
+   "home": "ATL",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261026_155844",
+    "frozenAt": "2026-10-28T05:43:08Z",
+    "homeWinProb": 0.5272,
+    "projectedScore": {
+     "away": 113.2,
+     "home": 115.4
+    },
+    "spread": null,
+    "total": null
+   },
+   "book": null,
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-10-29_SAC_NO",
+   "tipoff": "2026-10-30T00:00Z",
+   "seasonType": "regular",
+   "away": "SAC",
+   "home": "NO",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261026_155844",
+    "frozenAt": "2026-10-28T05:43:08Z",
+    "homeWinProb": 0.6677,
+    "projectedScore": {
+     "away": 114.8,
+     "home": 121.9
+    },
+    "spread": null,
+    "total": null
+   },
+   "book": null,
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-10-29_MEM_POR",
+   "tipoff": "2026-10-30T02:00Z",
+   "seasonType": "regular",
+   "away": "MEM",
+   "home": "POR",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261026_155844",
+    "frozenAt": "2026-10-28T05:43:08Z",
+    "homeWinProb": 0.7342,
+    "projectedScore": {
+     "away": 111.8,
+     "home": 119.7
+    },
+    "spread": null,
+    "total": null
+   },
+   "book": null,
+   "result": null,
+   "injuries": []
+  }
+ ]
+}
