@@ -1,6 +1,6 @@
 {
  "date": "2026-10-28",
- "capturedAt": "2026-10-28T13:24:09Z",
+ "capturedAt": "2026-10-28T18:58:19Z",
  "players": [
   {
    "team": "ATL",
@@ -8,9 +8,9 @@
    "player": "Aaron Wiggins",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Wiggins is questionable for Wednesday's game against the Heat due to a left knee contusion.",
+   "note": "Wiggins (knee) is probable for Wednesday against Miami.",
    "returnDate": "2026-10-28",
-   "updated": "2026-10-27T21:07Z"
+   "updated": "2026-10-28T16:25Z"
   },
   {
    "team": "ATL",
@@ -135,12 +135,12 @@
   {
    "team": "DAL",
    "playerId": "espn:None",
-   "player": "Santi Aldama",
+   "player": "Naji Marshall",
    "position": "F",
-   "status": "Out",
-   "note": "The Mavericks recalled Aldama (knee) from the G League's Texas Legends on Tuesday.",
+   "status": "Day-To-Day",
+   "note": "Marshall (illness) is now doubtful for Wednesday against the Thunder.",
    "returnDate": "2026-10-28",
-   "updated": "2026-10-28T01:05Z"
+   "updated": "2026-10-28T18:22Z"
   },
   {
    "team": "DAL",
@@ -148,9 +148,19 @@
    "player": "Tarik Biberovic",
    "position": "F",
    "status": "Out",
-   "note": "Biberovic is listed as doubtful for Wednesday's game against the Thunder.",
-   "returnDate": "2026-10-28",
-   "updated": "2026-10-27T22:12Z"
+   "note": "Biberovic (knee) is out for Wednesday's game against the Thunder.",
+   "returnDate": "2026-10-30",
+   "updated": "2026-10-28T18:21Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
+   "player": "Santi Aldama",
+   "position": "F",
+   "status": "Out",
+   "note": "Aldama (knee) is out for Wednesday's game against the Thunder.",
+   "returnDate": "2026-10-30",
+   "updated": "2026-10-28T18:19Z"
   },
   {
    "team": "DAL",
@@ -171,16 +181,6 @@
    "note": "Martin (thumb) is questionable for Wednesday's game against the Thunder.",
    "returnDate": "2026-10-28",
    "updated": "2026-10-27T22:07Z"
-  },
-  {
-   "team": "DAL",
-   "playerId": "espn:None",
-   "player": "Naji Marshall",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Marshall (illness) is questionable for Wednesday's game against the Thunder.",
-   "returnDate": "2026-10-28",
-   "updated": "2026-10-27T22:05Z"
   },
   {
    "team": "DAL",
@@ -247,10 +247,20 @@
    "playerId": "espn:None",
    "player": "Isaiah Joe",
    "position": "G",
+   "status": "Out",
+   "note": "Joe (hip) is out for Wednesday's game against the Hornets.",
+   "returnDate": "2026-10-30",
+   "updated": "2026-10-28T16:54Z"
+  },
+  {
+   "team": "DET",
+   "playerId": "espn:None",
+   "player": "Ausar Thompson",
+   "position": "G",
    "status": "Day-To-Day",
-   "note": "Joe (hip) has been ruled out for Tuesday's game against the Knicks.",
+   "note": "Thompson (ankle) is probable for Wednesday against the Hornets.",
    "returnDate": "2026-10-28",
-   "updated": "2026-10-28T05:11Z"
+   "updated": "2026-10-28T16:50Z"
   },
   {
    "team": "DET",
@@ -268,9 +278,9 @@
    "player": "Yaxel Lendeborg",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Lendeborg (foot) is questionable for Wednesday's game against Minnesota.",
+   "note": "Lendeborg (foot) went through Wednesday's morning shootaround, per Nick Friedell of The Athletic.",
    "returnDate": "2026-10-28",
-   "updated": "2026-10-27T20:33Z"
+   "updated": "2026-10-28T17:16Z"
   },
   {
    "team": "GS",
@@ -278,9 +288,9 @@
    "player": "Kristaps Porzingis",
    "position": "C",
    "status": "Out",
-   "note": "Porzingis is contemplating his future in basketball as he deals with recurring symptoms from the autoimmune condition termed as postural orthostatic tachycardia syndrome, per Shams Charania of ESPN.",
+   "note": "The Warriors are exploring potential trades involving Porzingis (personal), who remains away from the team indefinitely while dealing with ongoing health concerns, Anthony Slater of ESPN.com reports.",
    "returnDate": "2026-12-01",
-   "updated": "2026-10-21T18:27Z"
+   "updated": "2026-10-28T14:25Z"
   },
   {
    "team": "GS",
@@ -307,10 +317,10 @@
    "playerId": "espn:None",
    "player": "Marcus Smart",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Smart (forearm) is questionable for Wednesday's game versus the Bucks.",
-   "returnDate": "2026-10-28",
-   "updated": "2026-10-27T20:22Z"
+   "status": "Out",
+   "note": "Smart (forearm) is out for Wednesday's game against the Bucks.",
+   "returnDate": "2026-10-30",
+   "updated": "2026-10-28T17:34Z"
   },
   {
    "team": "HOU",
@@ -335,22 +345,22 @@
   {
    "team": "IND",
    "playerId": "espn:None",
+   "player": "Tyrese Haliburton",
+   "position": "G",
+   "status": "Out",
+   "note": "Haliburton (hamstring) will miss time, though his timetable has yet to be announced, Shams Charania of ESPN reports.",
+   "returnDate": "2026-11-09",
+   "updated": "2026-10-28T18:03Z"
+  },
+  {
+   "team": "IND",
+   "playerId": "espn:None",
    "player": "Andrew Nembhard",
    "position": "G",
    "status": "Day-To-Day",
    "note": "Nembhard (neck) is listed as questionable for Wednesday's game against Philadelphia.",
    "returnDate": "2026-10-28",
    "updated": "2026-10-27T21:21Z"
-  },
-  {
-   "team": "IND",
-   "playerId": "espn:None",
-   "player": "Tyrese Haliburton",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Haliburton is listed as questionable for Wednesday's game against the 76ers due to left hamstring tightness.",
-   "returnDate": "2026-10-28",
-   "updated": "2026-10-27T21:19Z"
   },
   {
    "team": "IND",
@@ -478,9 +488,9 @@
    "player": "Cameron Carr",
    "position": "G",
    "status": "Out",
-   "note": "The Lakers recalled Carr (oblique) from the G League's Coachella Valley Lakers on Tuesday, Mark Medina of TheSportingTribune.com reports.",
+   "note": "Carr (oblique) was assigned Wednesday to the G League's Coachella Valley Lakers, Thuc Nhi Nguyen of the Los Angeles Times reports",
    "returnDate": "2026-10-28",
-   "updated": "2026-10-27T23:42Z"
+   "updated": "2026-10-28T17:27Z"
   },
   {
    "team": "LAL",
@@ -495,22 +505,12 @@
   {
    "team": "MIA",
    "playerId": "espn:None",
-   "player": "Pelle Larsson",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Larsson is listed as probable for Wednesday's game at Atlanta due to a right ankle sprain.",
-   "returnDate": "2026-10-28",
-   "updated": "2026-10-27T20:04Z"
-  },
-  {
-   "team": "MIA",
-   "playerId": "espn:None",
    "player": "Simone Fontecchio",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Fontecchio is doubtful for Wednesday's game in Atlanta due to an illness, per Tim Reynolds of Associated Press.",
-   "returnDate": "2026-10-28",
-   "updated": "2026-10-27T20:03Z"
+   "status": "Out",
+   "note": "Fontecchio (illness) is out for Wednesday's game against the Hawks.",
+   "returnDate": "2026-10-30",
+   "updated": "2026-10-28T15:04Z"
   },
   {
    "team": "MIN",
@@ -535,16 +535,6 @@
   {
    "team": "NO",
    "playerId": "espn:None",
-   "player": "Jordan Poole",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Poole (illness) is listed as probable for Wednesday's game against Denver.",
-   "returnDate": "2026-10-28",
-   "updated": "2026-10-27T19:18Z"
-  },
-  {
-   "team": "NO",
-   "playerId": "espn:None",
    "player": "Yves Missi",
    "position": "C",
    "status": "Out",
@@ -557,10 +547,20 @@
    "playerId": "espn:None",
    "player": "Jose Alvarado",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Alvarado (ankle) is out for Tuesday's game against the Pistons.",
-   "returnDate": "2026-10-28",
-   "updated": "2026-10-28T05:12Z"
+   "status": "Out",
+   "note": "Alvarado (ankle) is out for Wednesday's game against the Bulls.",
+   "returnDate": "2026-10-30",
+   "updated": "2026-10-28T18:19Z"
+  },
+  {
+   "team": "OKC",
+   "playerId": "espn:None",
+   "player": "Alex Caruso",
+   "position": "G",
+   "status": "Out",
+   "note": "Caruso (ankle) is expected to miss time due to an ankle sprain, Clemente Almanza of USA Today reports.",
+   "returnDate": "2026-10-31",
+   "updated": "2026-10-28T18:06Z"
   },
   {
    "team": "OKC",
@@ -605,16 +605,6 @@
   {
    "team": "OKC",
    "playerId": "espn:None",
-   "player": "Alex Caruso",
-   "position": "G",
-   "status": "Out",
-   "note": "Caruso (ankle) won't play Wednesday in Dallas.",
-   "returnDate": "2026-10-31",
-   "updated": "2026-10-27T21:35Z"
-  },
-  {
-   "team": "OKC",
-   "playerId": "espn:None",
    "player": "Jalen Williams",
    "position": "G",
    "status": "Out",
@@ -641,6 +631,16 @@
    "note": "The Thunder plan to waive Oweh (Achilles) on Friday.",
    "returnDate": "2027-07-01",
    "updated": "2026-10-23T18:52Z"
+  },
+  {
+   "team": "ORL",
+   "playerId": "espn:None",
+   "player": "Anthony Black",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Black (personal) was not present at Wednesday's morning shootaround, Jason Beede of the Orlando Sentinel reports.",
+   "returnDate": "2026-10-28",
+   "updated": "2026-10-28T14:41Z"
   },
   {
    "team": "ORL",
@@ -719,7 +719,7 @@
    "position": "F",
    "status": "Out",
    "note": "Barlow will miss at least the next two weeks of action due to a lumbar spine bone stress response, Adam Aaronson of PhillyVoice.com reports.",
-   "returnDate": "2026-11-02",
+   "returnDate": "2026-11-04",
    "updated": "2026-10-19T21:07Z"
   },
   {
@@ -818,9 +818,9 @@
    "player": "Tobias Harris",
    "position": "F",
    "status": "Out",
-   "note": "Harris (calf) has been ruled out for Tuesday's game against the Kings.",
-   "returnDate": "2026-10-28",
-   "updated": "2026-10-26T21:48Z"
+   "note": "Harris (calf) is out for Wednesday's game against Utah, Paul Garcia of ProjectSpurs.com reports.",
+   "returnDate": "2026-10-31",
+   "updated": "2026-10-28T18:24Z"
   },
   {
    "team": "SA",
@@ -908,19 +908,9 @@
    "player": "Justin Champagnie",
    "position": "F",
    "status": "Out",
-   "note": "Champagnie (foot) is out for Wednesday's game versus Cleveland.",
-   "returnDate": "2026-10-30",
-   "updated": "2026-10-27T20:50Z"
-  },
-  {
-   "team": "WSH",
-   "playerId": "espn:None",
-   "player": "AJ Dybantsa",
-   "position": "F",
-   "status": "Out",
-   "note": "Dybantsa (ankle) is questionable for Wednesday's game versus Cleveland.",
-   "returnDate": "2026-10-28",
-   "updated": "2026-10-27T20:48Z"
+   "note": "Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",
+   "returnDate": "2027-02-25",
+   "updated": "2026-10-28T18:38Z"
   },
   {
    "team": "WSH",
