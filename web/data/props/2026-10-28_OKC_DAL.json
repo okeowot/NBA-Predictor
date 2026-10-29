@@ -11,8 +11,8 @@
    "stat": "min",
    "projection": 30.8,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 33.0,
+   "grade": "hit"
   },
   {
    "player": "Cooper Flagg",
@@ -22,8 +22,8 @@
    "stat": "pts",
    "projection": 22.8,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 26.0,
+   "grade": "hit",
    "line": 23.5
   },
   {
@@ -34,8 +34,8 @@
    "stat": "reb",
    "projection": 6.2,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 5.0,
+   "grade": "miss",
    "line": 6.5
   },
   {
@@ -46,8 +46,8 @@
    "stat": "ast",
    "projection": 5.2,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 8.0,
+   "grade": "hit",
    "line": 6.5
   },
   {
@@ -58,8 +58,8 @@
    "stat": "pra",
    "projection": 34.3,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 39.0,
+   "grade": "hit",
    "line": 37.5
   },
   {
@@ -70,8 +70,8 @@
    "stat": "min",
    "projection": 31.1,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 27.0,
+   "grade": "miss"
   },
   {
    "player": "Kyrie Irving",
@@ -81,8 +81,8 @@
    "stat": "pts",
    "projection": 20.5,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 15.0,
+   "grade": "miss",
    "line": 20.5
   },
   {
@@ -93,8 +93,8 @@
    "stat": "reb",
    "projection": 4.2,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 2.0,
+   "grade": "miss",
    "line": 3.5
   },
   {
@@ -105,8 +105,8 @@
    "stat": "ast",
    "projection": 3.7,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 4.0,
+   "grade": "hit",
    "line": 3.5
   },
   {
@@ -117,8 +117,8 @@
    "stat": "pra",
    "projection": 28.4,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 21.0,
+   "grade": "miss",
    "line": 28.5
   },
   {
@@ -130,7 +130,7 @@
    "projection": 26.6,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Naji Marshall",
@@ -141,7 +141,7 @@
    "projection": 13.5,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Naji Marshall",
@@ -152,7 +152,7 @@
    "projection": 3.6,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Naji Marshall",
@@ -163,7 +163,7 @@
    "projection": 4.2,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Naji Marshall",
@@ -174,7 +174,7 @@
    "projection": 21.3,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "P.J. Washington",
@@ -184,8 +184,8 @@
    "stat": "min",
    "projection": 31.3,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 27.0,
+   "grade": "miss"
   },
   {
    "player": "P.J. Washington",
@@ -195,8 +195,8 @@
    "stat": "pts",
    "projection": 13.3,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 18.0,
+   "grade": "hit",
    "line": 14.5
   },
   {
@@ -207,8 +207,8 @@
    "stat": "reb",
    "projection": 6.7,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 9.0,
+   "grade": "hit",
    "line": 6.5
   },
   {
@@ -219,8 +219,8 @@
    "stat": "ast",
    "projection": 1.2,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 0.0,
+   "grade": "miss"
   },
   {
    "player": "P.J. Washington",
@@ -230,8 +230,8 @@
    "stat": "pra",
    "projection": 21.2,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 27.0,
+   "grade": "hit",
    "line": 23.5
   },
   {
@@ -243,7 +243,7 @@
    "projection": 19.2,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Santi Aldama",
@@ -254,7 +254,7 @@
    "projection": 8.9,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Santi Aldama",
@@ -265,7 +265,7 @@
    "projection": 4.6,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Santi Aldama",
@@ -276,7 +276,7 @@
    "projection": 1.7,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Santi Aldama",
@@ -287,7 +287,7 @@
    "projection": 15.2,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Ajay Mitchell",
@@ -297,8 +297,8 @@
    "stat": "min",
    "projection": 24.2,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 28.0,
+   "grade": "hit"
   },
   {
    "player": "Ajay Mitchell",
@@ -308,8 +308,8 @@
    "stat": "pts",
    "projection": 13.8,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 29.0,
+   "grade": "hit",
    "line": 18.5
   },
   {
@@ -320,8 +320,8 @@
    "stat": "reb",
    "projection": 3.1,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 4.0,
+   "grade": "hit",
    "line": 3.5
   },
   {
@@ -332,8 +332,8 @@
    "stat": "ast",
    "projection": 3.8,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 3.0,
+   "grade": "miss",
    "line": 3.5
   },
   {
@@ -344,8 +344,8 @@
    "stat": "pra",
    "projection": 20.7,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 36.0,
+   "grade": "hit",
    "line": 26.5
   },
   {
@@ -357,7 +357,7 @@
    "projection": 19.3,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Cason Wallace",
@@ -368,7 +368,7 @@
    "projection": 6.8,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Cason Wallace",
@@ -379,7 +379,7 @@
    "projection": 2.9,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Cason Wallace",
@@ -390,7 +390,7 @@
    "projection": 2.0,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Cason Wallace",
@@ -401,7 +401,7 @@
    "projection": 11.7,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Chet Holmgren",
@@ -412,7 +412,7 @@
    "projection": 28.4,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Chet Holmgren",
@@ -423,7 +423,7 @@
    "projection": 13.0,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Chet Holmgren",
@@ -434,7 +434,7 @@
    "projection": 8.6,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Chet Holmgren",
@@ -445,7 +445,7 @@
    "projection": 1.3,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Chet Holmgren",
@@ -456,7 +456,7 @@
    "projection": 23.0,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Jalen Williams",
@@ -467,7 +467,7 @@
    "projection": 26.3,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Jalen Williams",
@@ -478,7 +478,7 @@
    "projection": 14.6,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Jalen Williams",
@@ -489,7 +489,7 @@
    "projection": 3.9,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Jalen Williams",
@@ -500,7 +500,7 @@
    "projection": 3.9,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Jalen Williams",
@@ -511,7 +511,7 @@
    "projection": 22.4,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Shai Gilgeous-Alexander",
@@ -521,8 +521,8 @@
    "stat": "min",
    "projection": 33.4,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 28.0,
+   "grade": "miss"
   },
   {
    "player": "Shai Gilgeous-Alexander",
@@ -532,8 +532,8 @@
    "stat": "pts",
    "projection": 26.7,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 21.0,
+   "grade": "miss",
    "line": 32.5
   },
   {
@@ -544,8 +544,8 @@
    "stat": "reb",
    "projection": 3.8,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 6.0,
+   "grade": "hit",
    "line": 4.5
   },
   {
@@ -556,8 +556,8 @@
    "stat": "ast",
    "projection": 5.8,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 2.0,
+   "grade": "miss",
    "line": 6.5
   },
   {
@@ -568,8 +568,8 @@
    "stat": "pra",
    "projection": 36.4,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 29.0,
+   "grade": "miss",
    "line": 42.5
   }
  ]

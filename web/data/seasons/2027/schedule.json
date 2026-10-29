@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-10-29T02:24:33Z",
+ "updatedAt": "2026-10-29T08:30:35Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -815,8 +815,11 @@
    "away": "GS",
    "home": "MIN",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 119,
+    "home": 114
+   }
   },
   {
    "id": "2026-10-28_NY_CHI",
@@ -825,8 +828,11 @@
    "away": "NY",
    "home": "CHI",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 133,
+    "home": 127
+   }
   },
   {
    "id": "2026-10-28_HOU_MIL",
@@ -835,8 +841,11 @@
    "away": "HOU",
    "home": "MIL",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 132,
+    "home": 100
+   }
   },
   {
    "id": "2026-10-28_SA_UTAH",
@@ -845,8 +854,11 @@
    "away": "SA",
    "home": "UTAH",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 117,
+    "home": 111
+   }
   },
   {
    "id": "2026-10-28_OKC_DAL",
@@ -855,8 +867,11 @@
    "away": "OKC",
    "home": "DAL",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 96,
+    "home": 120
+   }
   },
   {
    "id": "2026-10-28_LAL_LAC",
@@ -865,8 +880,11 @@
    "away": "LAL",
    "home": "LAC",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 103,
+    "home": 87
+   }
   },
   {
    "id": "2026-10-29_SAC_NO",
