@@ -1,6 +1,6 @@
 {
  "date": "2026-10-29",
- "capturedAt": "2026-10-29T21:05:59Z",
+ "capturedAt": "2026-10-29T23:19:15Z",
  "players": [
   {
    "team": "ATL",
@@ -51,6 +51,16 @@
    "note": "Bilodeau (shoulder) has been ruled out for Sunday's game against Indiana.",
    "returnDate": "2026-11-01",
    "updated": "2026-10-25T17:19Z"
+  },
+  {
+   "team": "CHA",
+   "playerId": "espn:None",
+   "player": "Dennis Schroder",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Schroder (foot) is questionable for Friday's game against the Wizards.",
+   "returnDate": "2026-10-30",
+   "updated": "2026-10-29T21:37Z"
   },
   {
    "team": "CHA",
@@ -155,32 +165,12 @@
   {
    "team": "DAL",
    "playerId": "espn:None",
-   "player": "Sergio de Larrea",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "De Larrea (knee) has been ruled out for Wednesday's game against the Thunder.",
-   "returnDate": "2026-10-30",
-   "updated": "2026-10-29T04:40Z"
-  },
-  {
-   "team": "DAL",
-   "playerId": "espn:None",
-   "player": "Naji Marshall",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Marshall (illness) won't play in Wednesday's game against Oklahoma City.",
-   "returnDate": "2026-10-30",
-   "updated": "2026-10-29T04:39Z"
-  },
-  {
-   "team": "DAL",
-   "playerId": "espn:None",
    "player": "Tarik Biberovic",
    "position": "F",
    "status": "Out",
-   "note": "Biberovic (knee) is out for Wednesday's game against the Thunder.",
+   "note": "Biberovic (heel) is listed as doubtful for Friday's game versus the Rockets.",
    "returnDate": "2026-10-30",
-   "updated": "2026-10-28T18:21Z"
+   "updated": "2026-10-29T22:09Z"
   },
   {
    "team": "DAL",
@@ -188,9 +178,29 @@
    "player": "Santi Aldama",
    "position": "F",
    "status": "Out",
-   "note": "Aldama (knee) is out for Wednesday's game against the Thunder.",
+   "note": "Aldama (knee) is listed as doubtful for Friday's game against Houston.",
    "returnDate": "2026-10-30",
-   "updated": "2026-10-28T18:19Z"
+   "updated": "2026-10-29T22:07Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
+   "player": "Sergio de Larrea",
+   "position": "F",
+   "status": "Out",
+   "note": "De Larrea (knee) is out for Friday's game against the Rockets.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-10-29T22:06Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
+   "player": "Naji Marshall",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Marshall is questionable for Friday's game against the Rockets with an illness.",
+   "returnDate": "2026-10-30",
+   "updated": "2026-10-29T22:03Z"
   },
   {
    "team": "DAL",
@@ -345,12 +355,32 @@
   {
    "team": "IND",
    "playerId": "espn:None",
+   "player": "Andrew Nembhard",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Nembhard (neck) is listed as probable for Friday's game against Miami.",
+   "returnDate": "2026-10-30",
+   "updated": "2026-10-29T21:08Z"
+  },
+  {
+   "team": "IND",
+   "playerId": "espn:None",
+   "player": "Aaron Nesmith",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Nesmith (hamstring) is probable for Friday's game against the Heat.",
+   "returnDate": "2026-10-30",
+   "updated": "2026-10-29T21:07Z"
+  },
+  {
+   "team": "IND",
+   "playerId": "espn:None",
    "player": "Ivica Zubac",
    "position": "C",
-   "status": "Day-To-Day",
-   "note": "Zubac (ankle) is out for Wednesday's game against the 76ers.",
-   "returnDate": "2026-10-30",
-   "updated": "2026-10-29T04:33Z"
+   "status": "Out",
+   "note": "Zubac (ankle) is out for Friday's game against the Heat.",
+   "returnDate": "2026-11-01",
+   "updated": "2026-10-29T21:04Z"
   },
   {
    "team": "IND",
@@ -395,22 +425,22 @@
   {
    "team": "LAC",
    "playerId": "espn:None",
+   "player": "Rui Hachimura",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Hachimura (quadriceps) is questionable for Friday's game against Minnesota, Tomer Azarly of ClutchPoints.com reports.",
+   "returnDate": "2026-10-30",
+   "updated": "2026-10-29T22:13Z"
+  },
+  {
+   "team": "LAC",
+   "playerId": "espn:None",
    "player": "Yanic Konan Niederhauser",
    "position": "C",
    "status": "Out",
    "note": "Niederhauser (foot) had his third-year team option picked up Thursday by the Clippers, Ohm Youngmisuk of ESPN.com reports.",
    "returnDate": "2026-11-08",
    "updated": "2026-10-29T18:44Z"
-  },
-  {
-   "team": "LAC",
-   "playerId": "espn:None",
-   "player": "Rui Hachimura",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Hachimura (quadriceps) has been ruled out for Wednesday's game against the Lakers, Joey Linn of SI.com reports.",
-   "returnDate": "2026-10-30",
-   "updated": "2026-10-29T05:06Z"
   },
   {
    "team": "LAC",
@@ -525,12 +555,22 @@
   {
    "team": "NO",
    "playerId": "espn:None",
+   "player": "Dejounte Murray",
+   "position": "G",
+   "status": "Out",
+   "note": "Murray (personal) is out for Thursday's game against the Kings, Jim Eichenhofer of the Pelicans' official site reports.",
+   "returnDate": "2026-10-31",
+   "updated": "2026-10-29T22:22Z"
+  },
+  {
+   "team": "NO",
+   "playerId": "espn:None",
    "player": "Jordan Poole",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Poole (ankle) is now doubtful for Thursday against the Kings.",
-   "returnDate": "2026-10-29",
-   "updated": "2026-10-29T16:49Z"
+   "status": "Out",
+   "note": "Poole (ankle) has been ruled out for Thursday's game against the Kings.",
+   "returnDate": "2026-10-31",
+   "updated": "2026-10-29T22:19Z"
   },
   {
    "team": "NO",
@@ -548,9 +588,9 @@
    "player": "Jose Alvarado",
    "position": "G",
    "status": "Out",
-   "note": "Alvarado (ankle) is out for Wednesday's game against the Bulls.",
-   "returnDate": "2026-10-30",
-   "updated": "2026-10-28T18:19Z"
+   "note": "Alvarado (ankle) has been ruled out for Friday's game against Philadelphia.",
+   "returnDate": "2026-11-04",
+   "updated": "2026-10-29T22:50Z"
   },
   {
    "team": "OKC",
@@ -667,10 +707,20 @@
    "playerId": "espn:None",
    "player": "Jabari Walker",
    "position": "F",
+   "status": "Out",
+   "note": "Walker (knee) has been ruled out for Friday's game versus New York.",
+   "returnDate": "2026-10-31",
+   "updated": "2026-10-29T21:34Z"
+  },
+  {
+   "team": "PHI",
+   "playerId": "espn:None",
+   "player": "Jaylen Brown",
+   "position": "G",
    "status": "Day-To-Day",
-   "note": "Walker (knee) has been ruled out for Wednesday's game against the Pacers.",
+   "note": "Brown (knee) is questionable for Friday's game against the Knicks.",
    "returnDate": "2026-10-30",
-   "updated": "2026-10-29T04:33Z"
+   "updated": "2026-10-29T21:34Z"
   },
   {
    "team": "PHI",
@@ -878,9 +928,9 @@
    "player": "Tre Johnson",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Johnson has been ruled out for Wednesday's game against the Cavaliers due to right Achilles soreness.",
+   "note": "Johnson (Achilles) is listed as questionable for Friday's game against Charlotte.",
    "returnDate": "2026-10-30",
-   "updated": "2026-10-29T04:33Z"
+   "updated": "2026-10-29T21:10Z"
   },
   {
    "team": "WSH",
