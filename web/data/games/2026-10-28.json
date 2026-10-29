@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-10-28",
- "generatedAt": "2026-10-28T21:01:41Z",
+ "generatedAt": "2026-10-29T01:47:11Z",
  "games": [
   {
    "id": "2026-10-28_CHA_DET",
@@ -9,7 +9,7 @@
    "seasonType": "regular",
    "away": "CHA",
    "home": "DET",
-   "status": "scheduled",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261026_155844",
     "frozenAt": "2026-10-28T21:01:41Z",
@@ -36,7 +36,17 @@
     "provider": "DraftKings",
     "asOf": "2026-10-28T21:01:41Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 89,
+     "home": 97
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "miss",
+     "total": "miss"
+    }
+   },
    "injuries": []
   },
   {
@@ -45,7 +55,7 @@
    "seasonType": "regular",
    "away": "MIA",
    "home": "ATL",
-   "status": "scheduled",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261026_155844",
     "frozenAt": "2026-10-28T21:01:41Z",
@@ -72,7 +82,17 @@
     "provider": "DraftKings",
     "asOf": "2026-10-28T21:01:41Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 129,
+     "home": 117
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "miss",
+     "total": "miss"
+    }
+   },
    "injuries": []
   },
   {
@@ -81,7 +101,7 @@
    "seasonType": "regular",
    "away": "PHI",
    "home": "IND",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261026_155844",
     "frozenAt": "2026-10-28T21:01:41Z",
@@ -117,7 +137,7 @@
    "seasonType": "regular",
    "away": "WSH",
    "home": "CLE",
-   "status": "scheduled",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261026_155844",
     "frozenAt": "2026-10-28T21:01:41Z",
@@ -144,7 +164,17 @@
     "provider": "DraftKings",
     "asOf": "2026-10-28T21:01:41Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 111,
+     "home": 121
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "miss",
+     "total": "hit"
+    }
+   },
    "injuries": []
   },
   {
@@ -153,7 +183,7 @@
    "seasonType": "regular",
    "away": "ORL",
    "home": "TOR",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261026_155844",
     "frozenAt": "2026-10-28T21:01:41Z",
@@ -189,7 +219,7 @@
    "seasonType": "regular",
    "away": "DEN",
    "home": "NO",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261026_155844",
     "frozenAt": "2026-10-28T21:01:41Z",
@@ -225,7 +255,7 @@
    "seasonType": "regular",
    "away": "GS",
    "home": "MIN",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261026_155844",
     "frozenAt": "2026-10-28T21:01:41Z",
@@ -261,7 +291,7 @@
    "seasonType": "regular",
    "away": "HOU",
    "home": "MIL",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261026_155844",
     "frozenAt": "2026-10-28T21:01:41Z",
@@ -297,7 +327,7 @@
    "seasonType": "regular",
    "away": "NY",
    "home": "CHI",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261026_155844",
     "frozenAt": "2026-10-28T21:01:41Z",
@@ -333,7 +363,7 @@
    "seasonType": "regular",
    "away": "SA",
    "home": "UTAH",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261026_155844",
     "frozenAt": "2026-10-28T21:01:41Z",
@@ -408,7 +438,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261026_155844",
-    "frozenAt": "2026-10-28T21:01:41Z",
+    "frozenAt": "2026-10-29T01:47:11Z",
     "homeWinProb": 0.4115,
     "projectedScore": {
      "away": 113.1,
@@ -421,16 +451,16 @@
     },
     "total": {
      "pick": "over",
-     "line": 224.5,
-     "prob": 0.5225
+     "line": 225.5,
+     "prob": 0.5011
     }
    },
    "book": {
     "homeWinProb": 0.5043,
     "spreadHome": -1.5,
-    "total": 224.5,
+    "total": 225.5,
     "provider": "DraftKings",
-    "asOf": "2026-10-28T21:01:41Z"
+    "asOf": "2026-10-29T01:47:11Z"
    },
    "result": null,
    "injuries": []

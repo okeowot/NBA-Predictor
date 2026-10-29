@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-10-28T21:02:21Z",
+ "updatedAt": "2026-10-29T01:47:41Z",
  "teams": [
   {
    "team": "POR",
@@ -35,6 +35,14 @@
    "pa": 428
   },
   {
+   "team": "DET",
+   "conference": "East",
+   "w": 4,
+   "l": 1,
+   "pf": 549,
+   "pa": 517
+  },
+  {
    "team": "MIN",
    "conference": "West",
    "w": 3,
@@ -59,14 +67,6 @@
    "pa": 481
   },
   {
-   "team": "DET",
-   "conference": "East",
-   "w": 3,
-   "l": 1,
-   "pf": 452,
-   "pa": 428
-  },
-  {
    "team": "PHI",
    "conference": "East",
    "w": 3,
@@ -75,12 +75,12 @@
    "pa": 428
   },
   {
-   "team": "CHA",
+   "team": "CLE",
    "conference": "East",
    "w": 3,
    "l": 1,
-   "pf": 416,
-   "pa": 444
+   "pf": 479,
+   "pa": 471
   },
   {
    "team": "TOR",
@@ -91,20 +91,12 @@
    "pa": 311
   },
   {
-   "team": "CLE",
+   "team": "CHA",
    "conference": "East",
-   "w": 2,
-   "l": 1,
-   "pf": 358,
-   "pa": 360
-  },
-  {
-   "team": "ATL",
-   "conference": "East",
-   "w": 2,
+   "w": 3,
    "l": 2,
-   "pf": 484,
-   "pa": 447
+   "pf": 505,
+   "pa": 541
   },
   {
    "team": "SA",
@@ -123,20 +115,28 @@
    "pa": 460
   },
   {
-   "team": "WSH",
-   "conference": "East",
-   "w": 2,
-   "l": 2,
-   "pf": 457,
-   "pa": 458
-  },
-  {
    "team": "DAL",
    "conference": "West",
    "w": 2,
    "l": 2,
    "pf": 450,
    "pa": 464
+  },
+  {
+   "team": "ATL",
+   "conference": "East",
+   "w": 2,
+   "l": 3,
+   "pf": 601,
+   "pa": 576
+  },
+  {
+   "team": "WSH",
+   "conference": "East",
+   "w": 2,
+   "l": 3,
+   "pf": 568,
+   "pa": 579
   },
   {
    "team": "LAC",
@@ -211,6 +211,14 @@
    "pa": 518
   },
   {
+   "team": "MIA",
+   "conference": "East",
+   "w": 1,
+   "l": 4,
+   "pf": 565,
+   "pa": 604
+  },
+  {
    "team": "NO",
    "conference": "West",
    "w": 0,
@@ -225,14 +233,6 @@
    "l": 4,
    "pf": 457,
    "pa": 496
-  },
-  {
-   "team": "MIA",
-   "conference": "East",
-   "w": 0,
-   "l": 4,
-   "pf": 436,
-   "pa": 487
   },
   {
    "team": "SAC",
