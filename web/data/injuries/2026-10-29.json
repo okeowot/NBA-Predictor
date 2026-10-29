@@ -1,6 +1,6 @@
 {
  "date": "2026-10-29",
- "capturedAt": "2026-10-29T19:05:20Z",
+ "capturedAt": "2026-10-29T21:05:59Z",
  "players": [
   {
    "team": "ATL",
@@ -49,7 +49,7 @@
    "position": "F",
    "status": "Out",
    "note": "Bilodeau (shoulder) has been ruled out for Sunday's game against Indiana.",
-   "returnDate": "2026-10-30",
+   "returnDate": "2026-11-01",
    "updated": "2026-10-25T17:19Z"
   },
   {
@@ -95,22 +95,32 @@
   {
    "team": "CHI",
    "playerId": "espn:None",
-   "player": "Tobe Awaka",
+   "player": "Patrick Williams",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Awaka (ankle) is out for Wednesday's game against the Knicks, Joel Lorenzi of The Athletic reports.",
+   "status": "Out",
+   "note": "Williams (adductor) is questionable for Friday's game in Boston.",
    "returnDate": "2026-10-30",
-   "updated": "2026-10-29T04:36Z"
+   "updated": "2026-10-29T18:55Z"
   },
   {
    "team": "CHI",
    "playerId": "espn:None",
-   "player": "Patrick Williams",
+   "player": "Jalen Smith",
    "position": "F",
-   "status": "Out",
-   "note": "Williams (adductor) won't play in Wednesday's game against the Knicks, Joel Lorenzi of The Athletic reports.",
+   "status": "Day-To-Day",
+   "note": "Smith is questionable for Friday's game against Boston with a left finger sprain.",
    "returnDate": "2026-10-30",
-   "updated": "2026-10-28T22:20Z"
+   "updated": "2026-10-29T18:55Z"
+  },
+  {
+   "team": "CHI",
+   "playerId": "espn:None",
+   "player": "Tobe Awaka",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Awaka (ankle) is questionable for Friday's game in Boston.",
+   "returnDate": "2026-10-30",
+   "updated": "2026-10-29T18:53Z"
   },
   {
    "team": "CHI",
@@ -238,9 +248,9 @@
    "player": "Isaiah Joe",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Joe (hip) is out for Wednesday's game against the Hornets.",
+   "note": "Joe (hip) is listed as questionable for Friday's game against Brooklyn.",
    "returnDate": "2026-10-30",
-   "updated": "2026-10-29T04:32Z"
+   "updated": "2026-10-29T20:34Z"
   },
   {
    "team": "DET",
@@ -295,12 +305,12 @@
   {
    "team": "HOU",
    "playerId": "espn:None",
-   "player": "Alperen Sengun",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Sengun (back) has been ruled out for Wednesday's game against the Bucks.",
-   "returnDate": "2026-10-30",
-   "updated": "2026-10-29T04:38Z"
+   "player": "Reed Sheppard",
+   "position": "G",
+   "status": "Out",
+   "note": "Sheppard (back) is out for Friday's game against the Mavericks.",
+   "returnDate": "2026-10-31",
+   "updated": "2026-10-29T20:36Z"
   },
   {
    "team": "HOU",
@@ -308,9 +318,19 @@
    "player": "Marcus Smart",
    "position": "G",
    "status": "Out",
-   "note": "Smart (forearm) is out for Wednesday's game against the Bucks.",
+   "note": "Smart (forearm) is questionable for Friday's game against the Mavericks.",
    "returnDate": "2026-10-30",
-   "updated": "2026-10-28T17:34Z"
+   "updated": "2026-10-29T20:35Z"
+  },
+  {
+   "team": "HOU",
+   "playerId": "espn:None",
+   "player": "Alperen Sengun",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Sengun (back) is questionable for Friday's game against the Mavericks.",
+   "returnDate": "2026-10-30",
+   "updated": "2026-10-29T20:34Z"
   },
   {
    "team": "HOU",
@@ -478,9 +498,9 @@
    "player": "Simone Fontecchio",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Fontecchio (illness) is out for Wednesday's game against the Hawks.",
+   "note": "Fontecchio (illness) is listed as questionable for Friday's game against Indiana.",
    "returnDate": "2026-10-30",
-   "updated": "2026-10-29T04:32Z"
+   "updated": "2026-10-29T20:48Z"
   },
   {
    "team": "MIN",
@@ -701,6 +721,16 @@
    "note": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
    "returnDate": "2027-02-03",
    "updated": "2026-09-11T16:03Z"
+  },
+  {
+   "team": "POR",
+   "playerId": "espn:None",
+   "player": "Robert Williams III",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Williams (knee) is doubtful for Thursday's game against Memphis due to left knee injury management, according to the Trail Blazers.",
+   "returnDate": "2026-10-29",
+   "updated": "2026-10-29T18:57Z"
   },
   {
    "team": "POR",
