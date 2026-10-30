@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-10-29",
- "generatedAt": "2026-10-30T01:56:22Z",
+ "generatedAt": "2026-10-30T02:34:24Z",
  "games": [
   {
    "id": "2026-10-29_CLE_ATL",
@@ -9,7 +9,7 @@
    "seasonType": "regular",
    "away": "CLE",
    "home": "ATL",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261026_155844",
     "frozenAt": "2026-10-29T23:19:15Z",
@@ -36,7 +36,17 @@
     "provider": "DraftKings",
     "asOf": "2026-10-29T23:19:15Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 111,
+     "home": 114
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "miss",
+     "total": "hit"
+    }
+   },
    "injuries": []
   },
   {
@@ -45,7 +55,7 @@
    "seasonType": "regular",
    "away": "SAC",
    "home": "NO",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261026_155844",
     "frozenAt": "2026-10-29T23:19:15Z",
@@ -72,7 +82,17 @@
     "provider": "DraftKings",
     "asOf": "2026-10-29T23:19:15Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 120,
+     "home": 132
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "hit",
+     "total": "miss"
+    }
+   },
    "injuries": []
   },
   {
@@ -81,7 +101,7 @@
    "seasonType": "regular",
    "away": "MEM",
    "home": "POR",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261026_155844",
     "frozenAt": "2026-10-30T01:56:22Z",

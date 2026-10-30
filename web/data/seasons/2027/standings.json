@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-10-30T01:56:48Z",
+ "updatedAt": "2026-10-30T02:34:55Z",
  "teams": [
   {
    "team": "HOU",
@@ -75,14 +75,6 @@
    "pa": 447
   },
   {
-   "team": "CLE",
-   "conference": "East",
-   "w": 3,
-   "l": 1,
-   "pf": 479,
-   "pa": 471
-  },
-  {
    "team": "MIN",
    "conference": "West",
    "w": 3,
@@ -107,6 +99,14 @@
    "pa": 560
   },
   {
+   "team": "CLE",
+   "conference": "East",
+   "w": 3,
+   "l": 2,
+   "pf": 590,
+   "pa": 585
+  },
+  {
    "team": "CHA",
    "conference": "East",
    "w": 3,
@@ -115,20 +115,20 @@
    "pa": 541
   },
   {
+   "team": "ATL",
+   "conference": "East",
+   "w": 3,
+   "l": 3,
+   "pf": 715,
+   "pa": 687
+  },
+  {
    "team": "DEN",
    "conference": "West",
    "w": 2,
    "l": 2,
    "pf": 443,
    "pa": 456
-  },
-  {
-   "team": "ATL",
-   "conference": "East",
-   "w": 2,
-   "l": 3,
-   "pf": 601,
-   "pa": 576
   },
   {
    "team": "IND",
@@ -187,6 +187,14 @@
    "pa": 478
   },
   {
+   "team": "NO",
+   "conference": "West",
+   "w": 1,
+   "l": 4,
+   "pf": 597,
+   "pa": 608
+  },
+  {
    "team": "MIA",
    "conference": "East",
    "w": 1,
@@ -219,14 +227,6 @@
    "pa": 651
   },
   {
-   "team": "NO",
-   "conference": "West",
-   "w": 0,
-   "l": 4,
-   "pf": 465,
-   "pa": 488
-  },
-  {
    "team": "BKN",
    "conference": "East",
    "w": 0,
@@ -238,9 +238,9 @@
    "team": "SAC",
    "conference": "West",
    "w": 0,
-   "l": 4,
-   "pf": 431,
-   "pa": 502
+   "l": 5,
+   "pf": 551,
+   "pa": 634
   }
  ]
 }
