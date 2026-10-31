@@ -1,6 +1,6 @@
 {
  "date": "2026-10-31",
- "capturedAt": "2026-10-31T12:57:59Z",
+ "capturedAt": "2026-10-31T19:57:52Z",
  "players": [
   {
    "team": "ATL",
@@ -49,7 +49,7 @@
    "position": "F",
    "status": "Out",
    "note": "Bilodeau (shoulder) has been ruled out for Sunday's game against Indiana.",
-   "returnDate": "2026-11-01",
+   "returnDate": "2026-11-06",
    "updated": "2026-10-25T17:19Z"
   },
   {
@@ -115,22 +115,22 @@
   {
    "team": "CLE",
    "playerId": "espn:None",
+   "player": "Meleek Thomas",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Thomas (foot) has been upgraded to probable ahead of Saturday's meeting in Milwaukee.",
+   "returnDate": "2026-10-31",
+   "updated": "2026-10-31T18:22Z"
+  },
+  {
+   "team": "CLE",
+   "playerId": "espn:None",
    "player": "Jaylon Tyson",
    "position": "G",
    "status": "Out",
    "note": "Tyson (ankle) has been ruled out for Saturday's game against the Bucks.",
    "returnDate": "2026-11-02",
    "updated": "2026-10-30T20:52Z"
-  },
-  {
-   "team": "CLE",
-   "playerId": "espn:None",
-   "player": "Meleek Thomas",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Thomas (foot) is questionable for Saturday's game against the Bucks.",
-   "returnDate": "2026-10-31",
-   "updated": "2026-10-30T20:51Z"
   },
   {
    "team": "DAL",
@@ -225,6 +225,16 @@
   {
    "team": "GS",
    "playerId": "espn:None",
+   "player": "Stephen Curry",
+   "position": "G",
+   "status": "Out",
+   "note": "Curry (rest) won't play Sunday against the Clippers, Brett Siegel of ClutchPoints.com reports.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-10-31T19:48Z"
+  },
+  {
+   "team": "GS",
+   "playerId": "espn:None",
    "player": "Kristaps Porzingis",
    "position": "C",
    "status": "Out",
@@ -257,20 +267,20 @@
    "playerId": "espn:None",
    "player": "Reed Sheppard",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Houston picked up Sheppard's (back) fourth-year team option Friday, per Lachard Binkley of SI.com.",
-   "returnDate": "2026-10-31",
-   "updated": "2026-10-31T05:00Z"
+   "status": "Out",
+   "note": "Sheppard (back) is out for Saturday's game against the Thunder.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-10-31T17:33Z"
   },
   {
    "team": "HOU",
    "playerId": "espn:None",
-   "player": "Alperen Sengun",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Sengun (back) has been ruled out for Friday's game against the Mavericks, Mike Curtis of The Dallas Morning News reports.",
-   "returnDate": "2026-10-31",
-   "updated": "2026-10-31T05:00Z"
+   "player": "Fred VanVleet",
+   "position": "G",
+   "status": "Out",
+   "note": "VanVleet (knee) won't play Saturday against the Thunder.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-10-31T17:31Z"
   },
   {
    "team": "HOU",
@@ -445,6 +455,16 @@
   {
    "team": "MIN",
    "playerId": "espn:None",
+   "player": "Rudy Gobert",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Gobert (back) is listed as questionable for Saturday's game at San Antonio.",
+   "returnDate": "2026-10-31",
+   "updated": "2026-10-31T18:03Z"
+  },
+  {
+   "team": "MIN",
+   "playerId": "espn:None",
    "player": "Anthony Edwards",
    "position": "G",
    "status": "Out",
@@ -605,22 +625,22 @@
   {
    "team": "PHI",
    "playerId": "espn:None",
-   "player": "Jaylen Brown",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Brown (knee) is out for Friday's game against the Knicks.",
+   "player": "Jabari Walker",
+   "position": "F",
+   "status": "Out",
+   "note": "Walker (knee) is questionable for Saturday's game in Charlotte.",
    "returnDate": "2026-10-31",
-   "updated": "2026-10-31T04:58Z"
+   "updated": "2026-10-31T17:25Z"
   },
   {
    "team": "PHI",
    "playerId": "espn:None",
-   "player": "Jabari Walker",
+   "player": "LeBron James",
    "position": "F",
    "status": "Out",
-   "note": "Walker (knee) has been ruled out for Friday's game versus New York.",
-   "returnDate": "2026-10-31",
-   "updated": "2026-10-29T21:34Z"
+   "note": "James (back) has been ruled out for Saturday's meeting in Charlotte.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-10-31T17:16Z"
   },
   {
    "team": "PHI",
@@ -628,9 +648,29 @@
    "player": "Tacko Fall",
    "position": "C",
    "status": "Out",
-   "note": "Fall (quadriceps) is out for Wednesday's game in Indiana.",
-   "returnDate": "2026-11-04",
-   "updated": "2026-10-27T21:10Z"
+   "note": "Fall (quad) is questionable to face the Hornets on Saturday.",
+   "returnDate": "2026-10-31",
+   "updated": "2026-10-31T17:14Z"
+  },
+  {
+   "team": "PHI",
+   "playerId": "espn:None",
+   "player": "Joel Embiid",
+   "position": "C",
+   "status": "Out",
+   "note": "Embiid (foot) is out for Saturday's game in Charlotte.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-10-31T17:12Z"
+  },
+  {
+   "team": "PHI",
+   "playerId": "espn:None",
+   "player": "Jaylen Brown",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Brown (knee) is questionable for Saturday's game in Charlotte.",
+   "returnDate": "2026-10-31",
+   "updated": "2026-10-31T17:08Z"
   },
   {
    "team": "PHI",
@@ -661,26 +701,6 @@
    "note": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
    "returnDate": "2027-02-03",
    "updated": "2026-09-11T16:03Z"
-  },
-  {
-   "team": "POR",
-   "playerId": "espn:None",
-   "player": "Robert Williams III",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Williams (knee) is questionable for Saturday's game against the Jazz.",
-   "returnDate": "2026-10-31",
-   "updated": "2026-10-30T23:11Z"
-  },
-  {
-   "team": "POR",
-   "playerId": "espn:None",
-   "player": "Chris Youngblood",
-   "position": "G",
-   "status": "Out",
-   "note": "Youngblood (ankle) is questionable for Saturday's game against Utah.",
-   "returnDate": "2026-10-31",
-   "updated": "2026-10-30T23:09Z"
   },
   {
    "team": "POR",
@@ -745,6 +765,16 @@
   {
    "team": "SA",
    "playerId": "espn:None",
+   "player": "Stephon Castle",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Castle (migraine) is questionable for Saturday's game against the Timberwolves, Paul Garcia of ProjectSpurs.com reports.",
+   "returnDate": "2026-10-31",
+   "updated": "2026-10-31T19:06Z"
+  },
+  {
+   "team": "SA",
+   "playerId": "espn:None",
    "player": "Tobias Harris",
    "position": "F",
    "status": "Out",
@@ -781,16 +811,6 @@
    "note": "Bittle (foot) has been ruled out for Wednesday's game against the Magic, Cody Taylor of USA Today reports.",
    "returnDate": "2026-11-02",
    "updated": "2026-10-27T19:31Z"
-  },
-  {
-   "team": "UTAH",
-   "playerId": "espn:None",
-   "player": "Lauri Markkanen",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Markkanen (wrist) is listed as questionable for Saturday's game against Portland.",
-   "returnDate": "2026-10-31",
-   "updated": "2026-10-30T23:13Z"
   },
   {
    "team": "UTAH",
