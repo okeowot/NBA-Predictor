@@ -1,0 +1,95 @@
+{
+ "season": 2027,
+ "date": "2026-11-01",
+ "generatedAt": "2026-10-31T05:42:39Z",
+ "games": [
+  {
+   "id": "2026-11-01_BOS_ORL",
+   "tipoff": "2026-11-01T20:30Z",
+   "seasonType": "regular",
+   "away": "BOS",
+   "home": "ORL",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261026_155844",
+    "frozenAt": "2026-10-31T05:42:39Z",
+    "homeWinProb": 0.3943,
+    "projectedScore": {
+     "away": 112.1,
+     "home": 109.2
+    },
+    "spread": null,
+    "total": null
+   },
+   "book": null,
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-11-01_BKN_IND",
+   "tipoff": "2026-11-01T22:00Z",
+   "seasonType": "regular",
+   "away": "BKN",
+   "home": "IND",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261026_155844",
+    "frozenAt": "2026-10-31T05:42:39Z",
+    "homeWinProb": 0.753,
+    "projectedScore": {
+     "away": 111.8,
+     "home": 120.6
+    },
+    "spread": null,
+    "total": null
+   },
+   "book": null,
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-11-01_LAC_GS",
+   "tipoff": "2026-11-02T01:30Z",
+   "seasonType": "regular",
+   "away": "LAC",
+   "home": "GS",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261026_155844",
+    "frozenAt": "2026-10-31T05:42:39Z",
+    "homeWinProb": 0.6869,
+    "projectedScore": {
+     "away": 109.9,
+     "home": 115.9
+    },
+    "spread": null,
+    "total": null
+   },
+   "book": null,
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-11-01_TOR_LAL",
+   "tipoff": "2026-11-02T02:00Z",
+   "seasonType": "regular",
+   "away": "TOR",
+   "home": "LAL",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261026_155844",
+    "frozenAt": "2026-10-31T05:42:39Z",
+    "homeWinProb": 0.6336,
+    "projectedScore": {
+     "away": 111.8,
+     "home": 115.1
+    },
+    "spread": null,
+    "total": null
+   },
+   "book": null,
+   "result": null,
+   "injuries": []
+  }
+ ]
+}
