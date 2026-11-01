@@ -1,26 +1,26 @@
 {
  "date": "2026-11-01",
- "capturedAt": "2026-11-01T20:28:52Z",
+ "capturedAt": "2026-11-01T22:50:51Z",
  "players": [
-  {
-   "team": "ATL",
-   "playerId": "espn:None",
-   "player": "Jock Landale",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Landale (hip) won't return to Saturday's game against the Pelicans.",
-   "returnDate": "2026-11-02",
-   "updated": "2026-11-01T04:52Z"
-  },
   {
    "team": "ATL",
    "playerId": "espn:None",
    "player": "Jalen Johnson",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Johnson (ankle) did not return to Saturday's 121-99 loss to the Pelicans. He finished with 13 points (5-11 FG, 1-3 3Pt, 2-2 FT), seven rebounds, four assists and one block over 28 minutes.",
+   "note": "Johnson (ankle) is questionable to play Monday against the Pacers.",
    "returnDate": "2026-11-02",
-   "updated": "2026-11-01T01:43Z"
+   "updated": "2026-11-01T22:28Z"
+  },
+  {
+   "team": "ATL",
+   "playerId": "espn:None",
+   "player": "Jock Landale",
+   "position": "C",
+   "status": "Out",
+   "note": "Landale (hip) has been ruled out for Monday's game against Indiana.",
+   "returnDate": "2026-11-04",
+   "updated": "2026-11-01T22:22Z"
   },
   {
    "team": "ATL",
@@ -95,42 +95,42 @@
   {
    "team": "CHA",
    "playerId": "espn:None",
-   "player": "Kon Knueppel",
-   "position": "G",
-   "status": "Out",
-   "note": "Knueppel (hamstring) was recalled from the G League's Greensboro Swarm on Friday. He remains out for Friday's contest against the Wizards.",
-   "returnDate": "2026-11-02",
-   "updated": "2026-10-30T15:12Z"
-  },
-  {
-   "team": "CHA",
-   "playerId": "espn:None",
-   "player": "Coby White",
-   "position": "G",
-   "status": "Out",
-   "note": "Head coach Charles Lee said Monday that White (calf) remains without a timeline for a return, though Lee added that he'll have a better idea of where things stand following the Hornets' two-game road trip, Rod Boone of The Charlotte Observer reports.",
-   "returnDate": "2026-11-02",
-   "updated": "2026-10-26T22:41Z"
-  },
-  {
-   "team": "CHA",
-   "playerId": "espn:None",
    "player": "Grant Williams",
    "position": "F",
    "status": "Out",
-   "note": "Williams (hamstring) will be re-evaluated following Charlotte's upcoming two-game road trip, Rod Boone reports.",
-   "returnDate": "2026-11-02",
-   "updated": "2026-10-26T22:34Z"
+   "note": "Williams (hamstring) is listed as out for Monday's game against the Pistons.",
+   "returnDate": "2026-11-09",
+   "updated": "2026-11-01T22:17Z"
   },
   {
    "team": "CHA",
    "playerId": "espn:None",
-   "player": "Kylan Boswell",
+   "player": "Kon Knueppel",
    "position": "G",
    "status": "Out",
-   "note": "Boswell (knee) is out for Wednesday's season opener against the Nets.",
+   "note": "Knueppel (hamstring) is listed as out for Monday's game versus the Pistons.",
+   "returnDate": "2026-11-09",
+   "updated": "2026-11-01T22:08Z"
+  },
+  {
+   "team": "CHI",
+   "playerId": "espn:None",
+   "player": "Jalen Smith",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Smith (finger) is listed as probable for Monday's game against Philadelphia.",
    "returnDate": "2026-11-02",
-   "updated": "2026-10-20T20:55Z"
+   "updated": "2026-11-01T21:40Z"
+  },
+  {
+   "team": "CHI",
+   "playerId": "espn:None",
+   "player": "Tobe Awaka",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Awaka (ankle) is probable for Monday's game against Philadelphia.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-11-01T21:17Z"
   },
   {
    "team": "CHI",
@@ -138,9 +138,9 @@
    "player": "Nic Claxton",
    "position": "C",
    "status": "Out",
-   "note": "Claxton (hamstring) was a full participant in Sunday's practice, K.C. Johnson of Chicago Sports Network.",
+   "note": "Claxton (hamstring) is listed as doubtful for Monday's game against Philadelphia.",
    "returnDate": "2026-11-04",
-   "updated": "2026-11-01T17:15Z"
+   "updated": "2026-11-01T21:08Z"
   },
   {
    "team": "CHI",
@@ -155,12 +155,22 @@
   {
    "team": "CLE",
    "playerId": "espn:None",
-   "player": "Jaylon Tyson",
+   "player": "Peyton Watson",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Tyson (ankle) has been ruled out for Saturday's game against the Bucks.",
+   "note": "Watson (hamstring) is questionable to play in Monday's game against Oklahoma City.",
    "returnDate": "2026-11-02",
-   "updated": "2026-11-01T04:53Z"
+   "updated": "2026-11-01T21:57Z"
+  },
+  {
+   "team": "CLE",
+   "playerId": "espn:None",
+   "player": "Jaylon Tyson",
+   "position": "G",
+   "status": "Out",
+   "note": "Tyson (ankle) has been ruled out for Monday's game against Oklahoma City.",
+   "returnDate": "2026-11-04",
+   "updated": "2026-11-01T21:50Z"
   },
   {
    "team": "DAL",
@@ -238,9 +248,9 @@
    "player": "Isaiah Joe",
    "position": "G",
    "status": "Out",
-   "note": "Joe (hip) has been ruled out for Friday's game against the Nets.",
+   "note": "Joe (hip) is questionable for Friday's game against the Hornets.",
    "returnDate": "2026-11-02",
-   "updated": "2026-10-30T20:35Z"
+   "updated": "2026-11-01T22:17Z"
   },
   {
    "team": "DET",
@@ -315,12 +325,12 @@
   {
    "team": "HOU",
    "playerId": "espn:None",
-   "player": "Fred VanVleet",
-   "position": "G",
+   "player": "Clint Capela",
+   "position": "C",
    "status": "Day-To-Day",
-   "note": "VanVleet (knee) won't play Saturday against the Thunder.",
+   "note": "Capela (ankle) is questionable to play in Monday's game against the Celtics.",
    "returnDate": "2026-11-02",
-   "updated": "2026-11-01T04:56Z"
+   "updated": "2026-11-01T20:46Z"
   },
   {
    "team": "HOU",
@@ -328,9 +338,9 @@
    "player": "Reed Sheppard",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Sheppard (back) is out for Saturday's game against the Thunder.",
+   "note": "Sheppard (back) is questionable for Monday's game against the Celtics.",
    "returnDate": "2026-11-02",
-   "updated": "2026-11-01T04:56Z"
+   "updated": "2026-11-01T20:41Z"
   },
   {
    "team": "HOU",
@@ -341,6 +351,16 @@
    "note": "Head coach Ime Udoka said Monday that Adams could be out \"a week or two\" due to his right soleus strain, Lachard Binkley of SI.com reports.",
    "returnDate": "2026-11-09",
    "updated": "2026-10-26T22:52Z"
+  },
+  {
+   "team": "IND",
+   "playerId": "espn:None",
+   "player": "Obi Toppin",
+   "position": "F",
+   "status": "Out",
+   "note": "Toppin (back) is out for Sunday's game against the Nets, Alex Golden of SI.com reports.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-11-01T20:29Z"
   },
   {
    "team": "IND",
@@ -361,26 +381,6 @@
    "note": "Zubac (ankle) will remain on the inactive list for Sunday's game against the Nets.",
    "returnDate": "2026-11-02",
    "updated": "2026-10-31T21:14Z"
-  },
-  {
-   "team": "IND",
-   "playerId": "espn:None",
-   "player": "Aaron Nesmith",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Nesmith (hamstring) is listed as probable for Sunday's game against Brooklyn.",
-   "returnDate": "2026-11-01",
-   "updated": "2026-10-31T21:13Z"
-  },
-  {
-   "team": "IND",
-   "playerId": "espn:None",
-   "player": "Obi Toppin",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Toppin (back) is questionable for Sunday's game against the Nets.",
-   "returnDate": "2026-11-01",
-   "updated": "2026-10-31T21:10Z"
   },
   {
    "team": "IND",
@@ -438,9 +438,9 @@
    "player": "Max Strus",
    "position": "G",
    "status": "Out",
-   "note": "Strus (foot) is making progress but is set to miss at least one more week, Ohm Youngmisuk of ESPN.com reports.",
+   "note": "Los Angeles assigned Strus (foot) to the G League's San Diego Clippers on Friday.",
    "returnDate": "2026-11-08",
-   "updated": "2026-10-29T01:03Z"
+   "updated": "2026-11-01T15:42Z"
   },
   {
    "team": "LAC",
@@ -465,22 +465,22 @@
   {
    "team": "LAL",
    "playerId": "espn:None",
+   "player": "Ziaire Williams",
+   "position": "F",
+   "status": "Out",
+   "note": "Williams (foot) is out for Sunday's game against the Raptors.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-11-01T21:04Z"
+  },
+  {
+   "team": "LAL",
+   "playerId": "espn:None",
    "player": "Adou Thiero",
    "position": "F",
    "status": "Out",
    "note": "Thiero (knee) has been ruled out for Sunday's game against the Raptors.",
    "returnDate": "2026-11-09",
    "updated": "2026-11-01T15:04Z"
-  },
-  {
-   "team": "LAL",
-   "playerId": "espn:None",
-   "player": "Ziaire Williams",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Williams (foot) is questionable for Sunday's game against the Raptors, Law Murray of The Athletic reports.",
-   "returnDate": "2026-11-01",
-   "updated": "2026-11-01T00:04Z"
   },
   {
    "team": "MEM",
@@ -565,16 +565,6 @@
   {
    "team": "NO",
    "playerId": "espn:None",
-   "player": "Dejounte Murray",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Murray (personal) won't play in Saturday's game against the Hawks, Jim Eichenhofer of the Pelicans' official site reports.",
-   "returnDate": "2026-11-02",
-   "updated": "2026-11-01T04:52Z"
-  },
-  {
-   "team": "NO",
-   "playerId": "espn:None",
    "player": "Yves Missi",
    "position": "C",
    "status": "Out",
@@ -588,9 +578,9 @@
    "player": "Jose Alvarado",
    "position": "G",
    "status": "Out",
-   "note": "Alvarado (ankle) has been ruled out for Friday's game against Philadelphia.",
-   "returnDate": "2026-11-04",
-   "updated": "2026-10-29T22:50Z"
+   "note": "Alvarado (ankle) is questionable for Monday's game against the Nets.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-11-01T22:16Z"
   },
   {
    "team": "OKC",
@@ -708,19 +698,9 @@
    "player": "Joel Embiid",
    "position": "C",
    "status": "Day-To-Day",
-   "note": "Embiid (foot) is out for Saturday's game in Charlotte.",
+   "note": "Embiid (foot) is questionable to suit up for Monday's game against the Bulls.",
    "returnDate": "2026-11-02",
-   "updated": "2026-11-01T04:52Z"
-  },
-  {
-   "team": "PHI",
-   "playerId": "espn:None",
-   "player": "LeBron James",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "James (back) has been ruled out for Saturday's meeting in Charlotte.",
-   "returnDate": "2026-11-02",
-   "updated": "2026-11-01T04:51Z"
+   "updated": "2026-11-01T22:12Z"
   },
   {
    "team": "PHI",
@@ -885,22 +865,42 @@
   {
    "team": "WSH",
    "playerId": "espn:None",
+   "player": "Tristan Vukcevic",
+   "position": "F",
+   "status": "Out",
+   "note": "Vukcevic (hip) is listed as out for Monday's game against Orlando.",
+   "returnDate": "2026-11-09",
+   "updated": "2026-11-01T21:51Z"
+  },
+  {
+   "team": "WSH",
+   "playerId": "espn:None",
+   "player": "Alex Sarr",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Sarr (knee) is questionable to play in Monday's game against the Magic.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-11-01T21:45Z"
+  },
+  {
+   "team": "WSH",
+   "playerId": "espn:None",
+   "player": "Anthony Gill",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Gill (back) is questionable to suit up in Monday's contest against Orlando.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-11-01T21:40Z"
+  },
+  {
+   "team": "WSH",
+   "playerId": "espn:None",
    "player": "Justin Champagnie",
    "position": "F",
    "status": "Out",
    "note": "Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",
    "returnDate": "2027-02-25",
    "updated": "2026-10-28T18:38Z"
-  },
-  {
-   "team": "WSH",
-   "playerId": "espn:None",
-   "player": "Tristan Vukcevic",
-   "position": "F",
-   "status": "Out",
-   "note": "The Wizards announced Thursday that Vukcevic (hip) will be re-evaluated in four weeks.",
-   "returnDate": "2026-11-02",
-   "updated": "2026-10-01T19:11Z"
   },
   {
    "team": "WSH",

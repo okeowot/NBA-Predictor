@@ -1,7 +1,7 @@
 {
  "gameId": "2026-11-02_ATL_IND",
  "modelVersion": "20261026_161327",
- "frozenAt": "2026-11-01T20:28:52Z",
+ "frozenAt": "2026-11-01T22:50:51Z",
  "props": [
   {
    "player": "CJ McCollum",
@@ -53,7 +53,7 @@
    "team": "ATL",
    "position": "G",
    "stat": "pra",
-   "projection": 21.6,
+   "projection": 21.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -75,7 +75,7 @@
    "team": "ATL",
    "position": "G",
    "stat": "pts",
-   "projection": 10.5,
+   "projection": 10.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -97,7 +97,7 @@
    "team": "ATL",
    "position": "G",
    "stat": "ast",
-   "projection": 4.8,
+   "projection": 4.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -152,7 +152,7 @@
    "team": "ATL",
    "position": "F",
    "stat": "ast",
-   "projection": 7.0,
+   "projection": 6.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -229,7 +229,7 @@
    "team": "ATL",
    "position": "F",
    "stat": "min",
-   "projection": 28.3,
+   "projection": 28.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -273,7 +273,7 @@
    "team": "ATL",
    "position": "F",
    "stat": "pra",
-   "projection": 21.7,
+   "projection": 21.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -284,7 +284,7 @@
    "team": "IND",
    "position": "G",
    "stat": "min",
-   "projection": 23.5,
+   "projection": 23.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -295,7 +295,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pts",
-   "projection": 11.8,
+   "projection": 11.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -306,7 +306,7 @@
    "team": "IND",
    "position": "G",
    "stat": "reb",
-   "projection": 2.4,
+   "projection": 2.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -328,28 +328,6 @@
    "team": "IND",
    "position": "G",
    "stat": "pra",
-   "projection": 15.5,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Andrew Nembhard",
-   "playerId": "espn:4395712",
-   "team": "IND",
-   "position": "G",
-   "stat": "min",
-   "projection": 29.9,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Andrew Nembhard",
-   "playerId": "espn:4395712",
-   "team": "IND",
-   "position": "G",
-   "stat": "pts",
    "projection": 15.7,
    "basis": "model",
    "actual": null,
@@ -360,8 +338,30 @@
    "playerId": "espn:4395712",
    "team": "IND",
    "position": "G",
+   "stat": "min",
+   "projection": 30.1,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Andrew Nembhard",
+   "playerId": "espn:4395712",
+   "team": "IND",
+   "position": "G",
+   "stat": "pts",
+   "projection": 15.8,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Andrew Nembhard",
+   "playerId": "espn:4395712",
+   "team": "IND",
+   "position": "G",
    "stat": "reb",
-   "projection": 2.3,
+   "projection": 2.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -383,7 +383,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pra",
-   "projection": 25.8,
+   "projection": 26.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -394,7 +394,7 @@
    "team": "IND",
    "position": "G",
    "stat": "min",
-   "projection": 24.8,
+   "projection": 25.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -438,7 +438,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pra",
-   "projection": 14.4,
+   "projection": 14.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -449,7 +449,7 @@
    "team": "IND",
    "position": "F",
    "stat": "min",
-   "projection": 30.0,
+   "projection": 30.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -460,7 +460,7 @@
    "team": "IND",
    "position": "F",
    "stat": "pts",
-   "projection": 21.7,
+   "projection": 21.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -482,7 +482,7 @@
    "team": "IND",
    "position": "F",
    "stat": "ast",
-   "projection": 3.4,
+   "projection": 3.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -493,7 +493,7 @@
    "team": "IND",
    "position": "F",
    "stat": "pra",
-   "projection": 31.9,
+   "projection": 32.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -504,7 +504,7 @@
    "team": "IND",
    "position": "G",
    "stat": "min",
-   "projection": 30.3,
+   "projection": 30.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -515,7 +515,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pts",
-   "projection": 17.1,
+   "projection": 17.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -526,7 +526,7 @@
    "team": "IND",
    "position": "G",
    "stat": "reb",
-   "projection": 4.3,
+   "projection": 4.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -537,7 +537,7 @@
    "team": "IND",
    "position": "G",
    "stat": "ast",
-   "projection": 8.0,
+   "projection": 8.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -548,7 +548,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pra",
-   "projection": 29.4,
+   "projection": 29.6,
    "basis": "model",
    "actual": null,
    "grade": null
