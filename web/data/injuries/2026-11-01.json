@@ -1,6 +1,6 @@
 {
  "date": "2026-11-01",
- "capturedAt": "2026-11-01T13:43:30Z",
+ "capturedAt": "2026-11-01T18:28:52Z",
  "players": [
   {
    "team": "ATL",
@@ -47,10 +47,10 @@
    "playerId": "espn:None",
    "player": "Mitchell Robinson",
    "position": "C",
-   "status": "Day-To-Day",
-   "note": "Robinson (rest) is questionable for Sunday's game in Orlando, Jay King of The Athletic reports.",
-   "returnDate": "2026-11-01",
-   "updated": "2026-10-31T20:32Z"
+   "status": "Out",
+   "note": "Robinson (rest) has been ruled out for Sunday's game against the Magic.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-11-01T15:05Z"
   },
   {
    "team": "BOS",
@@ -135,22 +135,22 @@
   {
    "team": "CHI",
    "playerId": "espn:None",
+   "player": "Nic Claxton",
+   "position": "C",
+   "status": "Out",
+   "note": "Claxton (hamstring) was a full participant in Sunday's practice, K.C. Johnson of Chicago Sports Network.",
+   "returnDate": "2026-11-04",
+   "updated": "2026-11-01T17:15Z"
+  },
+  {
+   "team": "CHI",
+   "playerId": "espn:None",
    "player": "Dailyn Swain",
    "position": "G",
    "status": "Day-To-Day",
    "note": "Swain (back) has been ruled out for Friday's game against Boston.",
    "returnDate": "2026-11-02",
    "updated": "2026-10-31T04:59Z"
-  },
-  {
-   "team": "CHI",
-   "playerId": "espn:None",
-   "player": "Nic Claxton",
-   "position": "C",
-   "status": "Out",
-   "note": "Claxton (hamstring) participated in individual drills Monday morning and hopes to join the team for practice next week, Joe Cowley of the Chicago Sun-Times reports.",
-   "returnDate": "2026-11-04",
-   "updated": "2026-10-26T22:20Z"
   },
   {
    "team": "CLE",
@@ -339,8 +339,18 @@
    "position": "C",
    "status": "Out",
    "note": "Head coach Ime Udoka said Monday that Adams could be out \"a week or two\" due to his right soleus strain, Lachard Binkley of SI.com reports.",
-   "returnDate": "2026-11-02",
+   "returnDate": "2026-11-09",
    "updated": "2026-10-26T22:52Z"
+  },
+  {
+   "team": "IND",
+   "playerId": "espn:None",
+   "player": "T.J. McConnell",
+   "position": "G",
+   "status": "Out",
+   "note": "Indiana recalled McConnell (hamstring) from the G League's Noblesville Boom on Saturday.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-11-01T16:26Z"
   },
   {
    "team": "IND",
@@ -375,16 +385,6 @@
   {
    "team": "IND",
    "playerId": "espn:None",
-   "player": "T.J. McConnell",
-   "position": "G",
-   "status": "Out",
-   "note": "McConnell (hamstring) is practicing in the G League at Noblesville Boom training camp, per Alex Golden of SI.com.",
-   "returnDate": "2026-11-02",
-   "updated": "2026-10-30T19:09Z"
-  },
-  {
-   "team": "IND",
-   "playerId": "espn:None",
    "player": "Johnny Furphy",
    "position": "G",
    "status": "Out",
@@ -415,32 +415,12 @@
   {
    "team": "LAC",
    "playerId": "espn:None",
-   "player": "Yanic Konan Niederhauser",
-   "position": "C",
-   "status": "Out",
-   "note": "Niederhauser (foot) had his third-year team option picked up Thursday by the Clippers, Ohm Youngmisuk of ESPN.com reports.",
-   "returnDate": "2026-11-08",
-   "updated": "2026-10-29T18:44Z"
-  },
-  {
-   "team": "LAC",
-   "playerId": "espn:None",
    "player": "Max Strus",
    "position": "G",
    "status": "Out",
    "note": "Strus (foot) is making progress but is set to miss at least one more week, Ohm Youngmisuk of ESPN.com reports.",
    "returnDate": "2026-11-08",
    "updated": "2026-10-29T01:03Z"
-  },
-  {
-   "team": "LAC",
-   "playerId": "espn:None",
-   "player": "Brandon Ingram",
-   "position": "F",
-   "status": "Out",
-   "note": "Ingram (Achilles) is making progress but is set to miss at least one more week, Ohm Youngmisuk of ESPN.com reports.",
-   "returnDate": "2026-11-08",
-   "updated": "2026-10-29T01:00Z"
   },
   {
    "team": "LAC",
@@ -465,22 +445,22 @@
   {
    "team": "LAL",
    "playerId": "espn:None",
+   "player": "Adou Thiero",
+   "position": "F",
+   "status": "Out",
+   "note": "Thiero (knee) has been ruled out for Sunday's game against the Raptors.",
+   "returnDate": "2026-11-09",
+   "updated": "2026-11-01T15:04Z"
+  },
+  {
+   "team": "LAL",
+   "playerId": "espn:None",
    "player": "Ziaire Williams",
    "position": "F",
    "status": "Day-To-Day",
    "note": "Williams (foot) is questionable for Sunday's game against the Raptors, Law Murray of The Athletic reports.",
    "returnDate": "2026-11-01",
    "updated": "2026-11-01T00:04Z"
-  },
-  {
-   "team": "LAL",
-   "playerId": "espn:None",
-   "player": "Adou Thiero",
-   "position": "F",
-   "status": "Out",
-   "note": "Thiero (knee) has been ruled out for Friday's game against the Warriors.",
-   "returnDate": "2026-11-01",
-   "updated": "2026-10-30T00:05Z"
   },
   {
    "team": "MEM",
