@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-10-31T19:58:38Z",
+ "updatedAt": "2026-11-01T01:06:40Z",
  "teams": [
   {
    "team": "MEM",
@@ -9,6 +9,14 @@
    "l": 0,
    "pf": 591,
    "pa": 531
+  },
+  {
+   "team": "PHI",
+   "conference": "East",
+   "w": 6,
+   "l": 1,
+   "pf": 761,
+   "pa": 734
   },
   {
    "team": "HOU",
@@ -27,12 +35,12 @@
    "pa": 611
   },
   {
-   "team": "PHI",
-   "conference": "East",
-   "w": 5,
+   "team": "POR",
+   "conference": "West",
+   "w": 4,
    "l": 1,
-   "pf": 652,
-   "pa": 630
+   "pf": 603,
+   "pa": 546
   },
   {
    "team": "BOS",
@@ -49,14 +57,6 @@
    "l": 1,
    "pf": 541,
    "pa": 523
-  },
-  {
-   "team": "POR",
-   "conference": "West",
-   "w": 3,
-   "l": 1,
-   "pf": 491,
-   "pa": 456
   },
   {
    "team": "MIN",
@@ -142,9 +142,9 @@
    "team": "CHA",
    "conference": "East",
    "w": 3,
-   "l": 3,
-   "pf": 584,
-   "pa": 636
+   "l": 4,
+   "pf": 688,
+   "pa": 745
   },
   {
    "team": "ORL",
@@ -203,20 +203,20 @@
    "pa": 559
   },
   {
-   "team": "UTAH",
-   "conference": "West",
-   "w": 1,
-   "l": 4,
-   "pf": 562,
-   "pa": 601
-  },
-  {
    "team": "MIL",
    "conference": "East",
    "w": 1,
    "l": 4,
    "pf": 567,
    "pa": 621
+  },
+  {
+   "team": "UTAH",
+   "conference": "West",
+   "w": 1,
+   "l": 5,
+   "pf": 652,
+   "pa": 713
   },
   {
    "team": "CHI",

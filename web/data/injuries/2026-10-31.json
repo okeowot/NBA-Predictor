@@ -1,7 +1,17 @@
 {
  "date": "2026-10-31",
- "capturedAt": "2026-10-31T19:57:52Z",
+ "capturedAt": "2026-11-01T01:06:14Z",
  "players": [
+  {
+   "team": "ATL",
+   "playerId": "espn:None",
+   "player": "Jock Landale",
+   "position": "C",
+   "status": "Out",
+   "note": "Landale (hip) won't return to Saturday's game against the Pelicans.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-11-01T00:05Z"
+  },
   {
    "team": "ATL",
    "playerId": "espn:None",
@@ -25,12 +35,32 @@
   {
    "team": "BOS",
    "playerId": "espn:None",
+   "player": "Mitchell Robinson",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Robinson (rest) is questionable for Sunday's game in Orlando, Jay King of The Athletic reports.",
+   "returnDate": "2026-11-01",
+   "updated": "2026-10-31T20:32Z"
+  },
+  {
+   "team": "BOS",
+   "playerId": "espn:None",
    "player": "Devin Carter",
    "position": "G",
    "status": "Out",
    "note": "Carter has been diagnosed with mononucleosis and is without a timetable for a return, Gary Washburn of The Boston Globe reports.",
    "returnDate": "2026-11-08",
    "updated": "2026-10-18T14:49Z"
+  },
+  {
+   "team": "BKN",
+   "playerId": "espn:None",
+   "player": "Mikel Brown Jr.",
+   "position": "G",
+   "status": "Out",
+   "note": "Brown (rest) is out for Sunday's game in Indiana.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-10-31T20:58Z"
   },
   {
    "team": "BKN",
@@ -111,16 +141,6 @@
    "note": "Claxton (hamstring) participated in individual drills Monday morning and hopes to join the team for practice next week, Joe Cowley of the Chicago Sun-Times reports.",
    "returnDate": "2026-11-04",
    "updated": "2026-10-26T22:20Z"
-  },
-  {
-   "team": "CLE",
-   "playerId": "espn:None",
-   "player": "Meleek Thomas",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Thomas (foot) has been upgraded to probable ahead of Saturday's meeting in Milwaukee.",
-   "returnDate": "2026-10-31",
-   "updated": "2026-10-31T18:22Z"
   },
   {
    "team": "CLE",
@@ -225,6 +245,26 @@
   {
    "team": "GS",
    "playerId": "espn:None",
+   "player": "Gui Santos",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Santos (knee) is probable for Sunday's game against the Clippers.",
+   "returnDate": "2026-11-01",
+   "updated": "2026-10-31T19:54Z"
+  },
+  {
+   "team": "GS",
+   "playerId": "espn:None",
+   "player": "Draymond Green",
+   "position": "F",
+   "status": "Out",
+   "note": "Green (back) is out for Sunday's game against the Clippers.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-10-31T19:51Z"
+  },
+  {
+   "team": "GS",
+   "playerId": "espn:None",
    "player": "Stephen Curry",
    "position": "G",
    "status": "Out",
@@ -295,12 +335,32 @@
   {
    "team": "IND",
    "playerId": "espn:None",
+   "player": "Ivica Zubac",
+   "position": "C",
+   "status": "Out",
+   "note": "Zubac (ankle) will remain on the inactive list for Sunday's game against the Nets.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-10-31T21:14Z"
+  },
+  {
+   "team": "IND",
+   "playerId": "espn:None",
+   "player": "Aaron Nesmith",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Nesmith (hamstring) is listed as probable for Sunday's game against Brooklyn.",
+   "returnDate": "2026-11-01",
+   "updated": "2026-10-31T21:13Z"
+  },
+  {
+   "team": "IND",
+   "playerId": "espn:None",
    "player": "Obi Toppin",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Toppin (back) has been ruled out for Friday's game against Miami.",
+   "note": "Toppin (back) is questionable for Sunday's game against the Nets.",
    "returnDate": "2026-11-01",
-   "updated": "2026-10-31T05:01Z"
+   "updated": "2026-10-31T21:10Z"
   },
   {
    "team": "IND",
@@ -321,16 +381,6 @@
    "note": "Furphy (knee) is practicing with the G League's Noblesville Boom, per Alex Golden of SI.com.",
    "returnDate": "2027-01-02",
    "updated": "2026-10-30T19:06Z"
-  },
-  {
-   "team": "IND",
-   "playerId": "espn:None",
-   "player": "Ivica Zubac",
-   "position": "C",
-   "status": "Out",
-   "note": "Zubac (ankle) is out for Friday's game against the Heat.",
-   "returnDate": "2026-11-01",
-   "updated": "2026-10-29T21:04Z"
   },
   {
    "team": "IND",
@@ -408,9 +458,9 @@
    "player": "Ziaire Williams",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Williams has been ruled out for Friday's game against the Warriors due to left foot injury management, Mark Medina of TheSportingTribune.com reports.",
+   "note": "Williams (foot) is questionable for Sunday's game against the Raptors, Law Murray of The Athletic reports.",
    "returnDate": "2026-11-01",
-   "updated": "2026-10-31T04:52Z"
+   "updated": "2026-11-01T00:04Z"
   },
   {
    "team": "LAL",
@@ -425,42 +475,42 @@
   {
    "team": "MEM",
    "playerId": "espn:None",
-   "player": "Scotty Pippen Jr.",
+   "player": "Ty Jerome",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Pippen (back) is listed as questionable for Saturday's game against the Kings.",
-   "returnDate": "2026-10-31",
-   "updated": "2026-10-30T22:35Z"
+   "status": "Out",
+   "note": "Jerome (back) won't play in Saturday's game versus Sacramento, Chris Herrington of The Daily Memphian.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-10-31T23:23Z"
   },
   {
    "team": "MEM",
    "playerId": "espn:None",
-   "player": "Ty Jerome",
+   "player": "Scotty Pippen Jr.",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Jerome (back) is listed as questionable for Saturday's game against the Kings.",
-   "returnDate": "2026-10-31",
-   "updated": "2026-10-30T22:29Z"
+   "status": "Out",
+   "note": "Pippen (back) has been ruled out for Saturday's game against the Kings, Chris Herrington of The Daily Memphian reports.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-10-31T23:22Z"
   },
   {
    "team": "MEM",
    "playerId": "espn:None",
    "player": "Quinten Post",
    "position": "C",
-   "status": "Day-To-Day",
-   "note": "Post (ankle) is doubtful for Friday's game against the Kings.",
-   "returnDate": "2026-10-31",
-   "updated": "2026-10-30T22:23Z"
+   "status": "Out",
+   "note": "Post (ankle) has been ruled out for Saturday's game versus Sacramento, Chris Herrington of The Daily Memphian reports.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-10-31T23:21Z"
   },
   {
    "team": "MIN",
    "playerId": "espn:None",
    "player": "Rudy Gobert",
    "position": "C",
-   "status": "Day-To-Day",
-   "note": "Gobert (back) is listed as questionable for Saturday's game at San Antonio.",
-   "returnDate": "2026-10-31",
-   "updated": "2026-10-31T18:03Z"
+   "status": "Out",
+   "note": "Gobert (back) is out for Saturday's game against the Spurs, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-10-31T22:18Z"
   },
   {
    "team": "MIN",
@@ -481,6 +531,16 @@
    "note": "DiVincenzo (Achilles) remains confident that he'll return during the 2026-27 season, Jon Krawczynski of The Athletic reports.",
    "returnDate": "2027-04-02",
    "updated": "2026-10-05T20:53Z"
+  },
+  {
+   "team": "NO",
+   "playerId": "espn:None",
+   "player": "Dejounte Murray",
+   "position": "G",
+   "status": "Out",
+   "note": "Murray (personal) won't play in Saturday's game against the Hawks, Jim Eichenhofer of the Pelicans' official site reports.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-10-31T21:24Z"
   },
   {
    "team": "NO",
@@ -625,16 +685,6 @@
   {
    "team": "PHI",
    "playerId": "espn:None",
-   "player": "Jabari Walker",
-   "position": "F",
-   "status": "Out",
-   "note": "Walker (knee) is questionable for Saturday's game in Charlotte.",
-   "returnDate": "2026-10-31",
-   "updated": "2026-10-31T17:25Z"
-  },
-  {
-   "team": "PHI",
-   "playerId": "espn:None",
    "player": "LeBron James",
    "position": "F",
    "status": "Out",
@@ -645,32 +695,12 @@
   {
    "team": "PHI",
    "playerId": "espn:None",
-   "player": "Tacko Fall",
-   "position": "C",
-   "status": "Out",
-   "note": "Fall (quad) is questionable to face the Hornets on Saturday.",
-   "returnDate": "2026-10-31",
-   "updated": "2026-10-31T17:14Z"
-  },
-  {
-   "team": "PHI",
-   "playerId": "espn:None",
    "player": "Joel Embiid",
    "position": "C",
    "status": "Out",
    "note": "Embiid (foot) is out for Saturday's game in Charlotte.",
    "returnDate": "2026-11-02",
    "updated": "2026-10-31T17:12Z"
-  },
-  {
-   "team": "PHI",
-   "playerId": "espn:None",
-   "player": "Jaylen Brown",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Brown (knee) is questionable for Saturday's game in Charlotte.",
-   "returnDate": "2026-10-31",
-   "updated": "2026-10-31T17:08Z"
   },
   {
    "team": "PHI",
@@ -761,16 +791,6 @@
    "note": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
    "returnDate": "2027-10-01",
    "updated": "2026-10-21T04:22Z"
-  },
-  {
-   "team": "SA",
-   "playerId": "espn:None",
-   "player": "Stephon Castle",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Castle (migraine) is questionable for Saturday's game against the Timberwolves, Paul Garcia of ProjectSpurs.com reports.",
-   "returnDate": "2026-10-31",
-   "updated": "2026-10-31T19:06Z"
   },
   {
    "team": "SA",
