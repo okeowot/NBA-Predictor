@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-01T22:51:21Z",
+ "updatedAt": "2026-11-02T01:30:18Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -1153,8 +1153,11 @@
    "away": "BOS",
    "home": "ORL",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 108,
+    "home": 97
+   }
   },
   {
    "id": "2026-11-01_BKN_IND",
@@ -1163,8 +1166,11 @@
    "away": "BKN",
    "home": "IND",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 98,
+    "home": 90
+   }
   },
   {
    "id": "2026-11-01_LAC_GS",

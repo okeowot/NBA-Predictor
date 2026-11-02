@@ -1,6 +1,6 @@
 {
  "date": "2026-11-01",
- "capturedAt": "2026-11-01T22:50:51Z",
+ "capturedAt": "2026-11-02T01:29:44Z",
  "players": [
   {
    "team": "ATL",
@@ -175,6 +175,46 @@
   {
    "team": "DAL",
    "playerId": "espn:None",
+   "player": "Tarik Biberovic",
+   "position": "F",
+   "status": "Out",
+   "note": "Biberovic (heel) is listed as out for Monday's game against Sacramento.",
+   "returnDate": "2026-11-12",
+   "updated": "2026-11-01T23:19Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
+   "player": "Dereck Lively II",
+   "position": "C",
+   "status": "Out",
+   "note": "Lively (foot) is listed as out for Monday's game against the Kings.",
+   "returnDate": "2026-11-12",
+   "updated": "2026-11-01T22:57Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
+   "player": "Kyrie Irving",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Irving (knee) is questionable to play Monday against the Kings.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-11-01T22:57Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
+   "player": "Santi Aldama",
+   "position": "F",
+   "status": "Out",
+   "note": "Aldama (knee) is listed as doubtful for Monday's game against the Kings.",
+   "returnDate": "2026-11-04",
+   "updated": "2026-11-01T22:51Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
    "player": "Sergio de Larrea",
    "position": "F",
    "status": "Out",
@@ -183,34 +223,14 @@
    "updated": "2026-10-30T22:34Z"
   },
   {
-   "team": "DAL",
+   "team": "DEN",
    "playerId": "espn:None",
-   "player": "Santi Aldama",
+   "player": "Spencer Jones",
    "position": "F",
    "status": "Out",
-   "note": "Aldama (knee) is listed as out for Friday's game against the Rockets.",
-   "returnDate": "2026-11-02",
-   "updated": "2026-10-30T22:16Z"
-  },
-  {
-   "team": "DAL",
-   "playerId": "espn:None",
-   "player": "Tarik Biberovic",
-   "position": "F",
-   "status": "Out",
-   "note": "Biberovic (heel) is out for Friday's game against the Rockets.",
-   "returnDate": "2026-11-02",
-   "updated": "2026-10-30T22:13Z"
-  },
-  {
-   "team": "DAL",
-   "playerId": "espn:None",
-   "player": "Dereck Lively II",
-   "position": "C",
-   "status": "Out",
-   "note": "Lively (foot) has been ruled out for Friday's game against the Pacers.",
-   "returnDate": "2026-11-02",
-   "updated": "2026-10-22T20:10Z"
+   "note": "Jones (hamstring) is listed as out for Monday's game against the Trail Blazers.",
+   "returnDate": "2026-11-04",
+   "updated": "2026-11-01T23:56Z"
   },
   {
    "team": "DEN",
@@ -218,19 +238,9 @@
    "player": "Alpha Diallo",
    "position": "F",
    "status": "Out",
-   "note": "Diallo (personal/wrist) has been ruled out for Friday's game against Phoenix, Vic Lombardi of Altitude Sports reports.",
+   "note": "Diallo (wrist) is listed as questionable for Monday's game versus Portland.",
    "returnDate": "2026-11-02",
-   "updated": "2026-10-31T00:42Z"
-  },
-  {
-   "team": "DEN",
-   "playerId": "espn:None",
-   "player": "Spencer Jones",
-   "position": "F",
-   "status": "Out",
-   "note": "Jones (hamstring) has been ruled out for Wednesday's game against New Orleans.",
-   "returnDate": "2026-11-02",
-   "updated": "2026-10-27T22:35Z"
+   "updated": "2026-11-01T23:52Z"
   },
   {
    "team": "DEN",
@@ -261,16 +271,6 @@
    "note": "Duren will be re-evaluated in two weeks due to a right hamstring strain, Eric Vincent of ClutchPoints.com reports.",
    "returnDate": "2026-11-09",
    "updated": "2026-10-25T14:56Z"
-  },
-  {
-   "team": "GS",
-   "playerId": "espn:None",
-   "player": "Gui Santos",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Santos (knee) is probable for Sunday's game against the Clippers.",
-   "returnDate": "2026-11-01",
-   "updated": "2026-10-31T19:54Z"
   },
   {
    "team": "GS",
@@ -415,6 +415,16 @@
   {
    "team": "LAC",
    "playerId": "espn:None",
+   "player": "Max Strus",
+   "position": "G",
+   "status": "Out",
+   "note": "Strus (foot) practiced and participated in 5-on-5 with the San Diego Clippers on Saturday, Los Angeles Clippers sideline reporter/host Ohm Youngmisuk reports.",
+   "returnDate": "2026-11-08",
+   "updated": "2026-11-02T00:45Z"
+  },
+  {
+   "team": "LAC",
+   "playerId": "espn:None",
    "player": "Yanic Konan Niederhauser",
    "position": "C",
    "status": "Out",
@@ -431,16 +441,6 @@
    "note": "Ingram (Achilles) is making progress but is set to miss at least one more week, Ohm Youngmisuk of ESPN.com reports.",
    "returnDate": "2026-11-08",
    "updated": "2026-11-01T20:17Z"
-  },
-  {
-   "team": "LAC",
-   "playerId": "espn:None",
-   "player": "Max Strus",
-   "position": "G",
-   "status": "Out",
-   "note": "Los Angeles assigned Strus (foot) to the G League's San Diego Clippers on Friday.",
-   "returnDate": "2026-11-08",
-   "updated": "2026-11-01T15:42Z"
   },
   {
    "team": "LAC",
@@ -485,42 +485,32 @@
   {
    "team": "MEM",
    "playerId": "espn:None",
-   "player": "Quinten Post",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Post (ankle) has been ruled out for Saturday's game versus Sacramento, Chris Herrington of The Daily Memphian reports.",
-   "returnDate": "2026-11-02",
-   "updated": "2026-11-01T04:54Z"
-  },
-  {
-   "team": "MEM",
-   "playerId": "espn:None",
    "player": "Scotty Pippen Jr.",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Pippen (back) has been ruled out for Saturday's game against the Kings, Chris Herrington of The Daily Memphian reports.",
+   "note": "Pippen (back) is listed as doubtful for Monday's game against the Pelicans.",
    "returnDate": "2026-11-02",
-   "updated": "2026-11-01T04:54Z"
+   "updated": "2026-11-01T23:15Z"
   },
   {
    "team": "MEM",
    "playerId": "espn:None",
-   "player": "Ty Jerome",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Jerome (back) won't play in Saturday's game versus Sacramento, Chris Herrington of The Daily Memphian.",
-   "returnDate": "2026-11-02",
-   "updated": "2026-11-01T04:54Z"
-  },
-  {
-   "team": "MIN",
-   "playerId": "espn:None",
-   "player": "Rudy Gobert",
+   "player": "Quinten Post",
    "position": "C",
    "status": "Day-To-Day",
-   "note": "Gobert (back) is out for Saturday's game against the Spurs, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
+   "note": "Post (ankle) is questionable to suit up for Monday's game against New Orleans.",
    "returnDate": "2026-11-02",
-   "updated": "2026-11-01T04:53Z"
+   "updated": "2026-11-01T23:13Z"
+  },
+  {
+   "team": "MIA",
+   "playerId": "espn:None",
+   "player": "Tim Hardaway Jr.",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Hardaway (personal) is listed as questionable for Monday's game against the Lakers.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-11-02T00:24Z"
   },
   {
    "team": "MIN",
@@ -585,6 +575,16 @@
   {
    "team": "OKC",
    "playerId": "espn:None",
+   "player": "Thomas Sorber",
+   "position": "C",
+   "status": "Out",
+   "note": "Oklahoma City exercised the third-year team option on Sorber (knee) on Sunday, Clemente Almanza of USA Today reports.",
+   "returnDate": "2026-11-04",
+   "updated": "2026-11-02T00:54Z"
+  },
+  {
+   "team": "OKC",
+   "playerId": "espn:None",
    "player": "Cason Wallace",
    "position": "G",
    "status": "Out",
@@ -621,16 +621,6 @@
    "note": "Caruso (ankle) is expected to miss time due to an ankle sprain, Clemente Almanza of USA Today reports.",
    "returnDate": "2026-11-04",
    "updated": "2026-10-28T18:06Z"
-  },
-  {
-   "team": "OKC",
-   "playerId": "espn:None",
-   "player": "Thomas Sorber",
-   "position": "C",
-   "status": "Out",
-   "note": "Sorber (knee) has been ruled out for Wednesday's game against the Mavericks.",
-   "returnDate": "2026-11-04",
-   "updated": "2026-10-27T21:43Z"
   },
   {
    "team": "OKC",
@@ -758,9 +748,19 @@
    "player": "Dylan Cardwell",
    "position": "C",
    "status": "Out",
-   "note": "Cardwell (calf) will be re-evaluated in one week, Brenden Nunes of KHTK Sactown Sports 1140 reports.",
-   "returnDate": "2026-11-06",
-   "updated": "2026-10-26T22:09Z"
+   "note": "Cardwell (calf) is questionable to suit up for Monday's game against the Mavericks.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-11-01T23:24Z"
+  },
+  {
+   "team": "SAC",
+   "playerId": "espn:None",
+   "player": "Zach LaVine",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "LaVine (elbow) is questionable to play in Monday's game against Dallas.",
+   "returnDate": "2026-11-02",
+   "updated": "2026-11-01T23:20Z"
   },
   {
    "team": "SAC",

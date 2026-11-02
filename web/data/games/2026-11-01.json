@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-11-01",
- "generatedAt": "2026-11-01T22:50:51Z",
+ "generatedAt": "2026-11-02T01:29:44Z",
  "games": [
   {
    "id": "2026-11-01_BOS_ORL",
@@ -9,7 +9,7 @@
    "seasonType": "regular",
    "away": "BOS",
    "home": "ORL",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261026_155844",
     "frozenAt": "2026-11-01T20:28:52Z",
@@ -36,7 +36,17 @@
     "provider": "Draft Kings",
     "asOf": "2026-11-01T20:28:52Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 108,
+     "home": 97
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "miss",
+     "total": "hit"
+    }
+   },
    "injuries": []
   },
   {
@@ -45,7 +55,7 @@
    "seasonType": "regular",
    "away": "BKN",
    "home": "IND",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261026_155844",
     "frozenAt": "2026-11-01T20:28:52Z",
@@ -72,7 +82,17 @@
     "provider": "Draft Kings",
     "asOf": "2026-11-01T20:28:52Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 98,
+     "home": 90
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "miss",
+     "total": "miss"
+    }
+   },
    "injuries": []
   },
   {
@@ -84,7 +104,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261026_155844",
-    "frozenAt": "2026-11-01T22:50:51Z",
+    "frozenAt": "2026-11-02T01:29:44Z",
     "homeWinProb": 0.6855,
     "projectedScore": {
      "away": 110.0,
@@ -106,7 +126,7 @@
     "spreadHome": -2.5,
     "total": 220.5,
     "provider": "DraftKings",
-    "asOf": "2026-11-01T22:50:51Z"
+    "asOf": "2026-11-02T01:29:44Z"
    },
    "result": null,
    "injuries": []
@@ -120,29 +140,29 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261026_155844",
-    "frozenAt": "2026-11-01T22:50:51Z",
+    "frozenAt": "2026-11-02T01:29:44Z",
     "homeWinProb": 0.6336,
     "projectedScore": {
      "away": 111.8,
      "home": 115.1
     },
     "spread": {
-     "pick": "LAL",
-     "line": -2.5,
-     "prob": 0.5252
+     "pick": "TOR",
+     "line": 3.5,
+     "prob": 0.5053
     },
     "total": {
      "pick": "over",
-     "line": 224.5,
-     "prob": 0.5521
+     "line": 223.5,
+     "prob": 0.5733
     }
    },
    "book": {
-    "homeWinProb": 0.583,
-    "spreadHome": -2.5,
-    "total": 224.5,
+    "homeWinProb": 0.5934,
+    "spreadHome": -3.5,
+    "total": 223.5,
     "provider": "DraftKings",
-    "asOf": "2026-11-01T22:50:51Z"
+    "asOf": "2026-11-02T01:29:44Z"
    },
    "result": null,
    "injuries": []
