@@ -1,6 +1,6 @@
 {
  "date": "2026-11-03",
- "capturedAt": "2026-11-03T20:11:50Z",
+ "capturedAt": "2026-11-03T21:45:26Z",
  "players": [
   {
    "team": "ATL",
@@ -45,12 +45,22 @@
   {
    "team": "BOS",
    "playerId": "espn:None",
-   "player": "Paul George",
+   "player": "Payton Pritchard",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Pritchard is listed as questionable for Wednesday's game against Milwaukee due to a right shoulder contusion, Taylor Snow of the Celtics' official site reports.",
+   "returnDate": "2026-11-04",
+   "updated": "2026-11-03T21:12Z"
+  },
+  {
+   "team": "BOS",
+   "playerId": "espn:None",
+   "player": "Jayson Tatum",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "George will be rested Monday against Houston.",
+   "note": "Tatum (rest) is questionable for Wednesday against the Bucks, Taylor Snow of the Celtics' official site reports.",
    "returnDate": "2026-11-04",
-   "updated": "2026-11-03T06:08Z"
+   "updated": "2026-11-03T21:10Z"
   },
   {
    "team": "BOS",
@@ -108,9 +118,19 @@
    "player": "Nic Claxton",
    "position": "C",
    "status": "Out",
-   "note": "Claxton (hamstring) is out for Monday's game against the 76ers.",
+   "note": "Claxton (hamstring) is questionable for Wednesday against the Knicks.",
    "returnDate": "2026-11-04",
-   "updated": "2026-11-02T22:47Z"
+   "updated": "2026-11-03T21:04Z"
+  },
+  {
+   "team": "CHI",
+   "playerId": "espn:None",
+   "player": "Jalen Smith",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Smith is probable for Wednesday's game against the Knicks with a left finger sprain.",
+   "returnDate": "2026-11-04",
+   "updated": "2026-11-03T21:03Z"
   },
   {
    "team": "CLE",
@@ -218,9 +238,9 @@
    "player": "Isaiah Joe",
    "position": "G",
    "status": "Out",
-   "note": "Joe (hip) is out for Monday against the Hornets.",
-   "returnDate": "2026-11-04",
-   "updated": "2026-11-02T17:35Z"
+   "note": "Joe (hip) has been ruled out for Wednesday's game against Philadelphia.",
+   "returnDate": "2026-11-08",
+   "updated": "2026-11-03T21:18Z"
   },
   {
    "team": "DET",
