@@ -1,6 +1,6 @@
 {
  "date": "2026-11-03",
- "capturedAt": "2026-11-03T23:59:47Z",
+ "capturedAt": "2026-11-04T02:16:56Z",
  "players": [
   {
    "team": "ATL",
@@ -215,12 +215,32 @@
   {
    "team": "DEN",
    "playerId": "espn:None",
+   "player": "Cameron Johnson",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Johnson (lower body injury management) is listed as probable for Wednesday's game against Toronto.",
+   "returnDate": "2026-11-04",
+   "updated": "2026-11-03T23:57Z"
+  },
+  {
+   "team": "DEN",
+   "playerId": "espn:None",
+   "player": "Alpha Diallo",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Diallo (wrist) is probable for Wednesday's game against the Raptors.",
+   "returnDate": "2026-11-04",
+   "updated": "2026-11-03T23:51Z"
+  },
+  {
+   "team": "DEN",
+   "playerId": "espn:None",
    "player": "Spencer Jones",
    "position": "F",
    "status": "Out",
-   "note": "Jones (hamstring) is listed as out for Monday's game against the Trail Blazers.",
-   "returnDate": "2026-11-04",
-   "updated": "2026-11-01T23:56Z"
+   "note": "Jones (hamstring) is out for Wednesday's game against the Raptors.",
+   "returnDate": "2026-11-11",
+   "updated": "2026-11-03T23:51Z"
   },
   {
    "team": "DEN",
@@ -339,7 +359,7 @@
    "position": "C",
    "status": "Out",
    "note": "Zubac (ankle) is listed as questionable for Wednesday's game against the Grizzlies.",
-   "returnDate": "2026-11-09",
+   "returnDate": "2026-11-04",
    "updated": "2026-11-03T23:43Z"
   },
   {
@@ -401,26 +421,6 @@
    "note": "Haliburton (hamstring) will miss at least the next two weeks of action, Shams Charania of ESPN reports.",
    "returnDate": "2026-11-13",
    "updated": "2026-10-28T21:30Z"
-  },
-  {
-   "team": "LAC",
-   "playerId": "espn:None",
-   "player": "Derrick Jones Jr.",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Jones (knee) has been ruled out for Monday's game against the Raptors.",
-   "returnDate": "2026-11-04",
-   "updated": "2026-11-03T06:11Z"
-  },
-  {
-   "team": "LAC",
-   "playerId": "espn:None",
-   "player": "Rui Hachimura",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Hachimura (quadriceps) has been ruled out for Monday's game against the Raptors.",
-   "returnDate": "2026-11-04",
-   "updated": "2026-11-03T06:11Z"
   },
   {
    "team": "LAC",
@@ -491,6 +491,26 @@
    "note": "Pippen (back) won't play Wednesday against the Pacers.",
    "returnDate": "2026-11-06",
    "updated": "2026-11-03T23:19Z"
+  },
+  {
+   "team": "MIA",
+   "playerId": "espn:None",
+   "player": "Myron Gardner",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Gardner (quadriceps) is listed as questionable for Wednesday's game against the Clippers.",
+   "returnDate": "2026-11-04",
+   "updated": "2026-11-04T01:08Z"
+  },
+  {
+   "team": "MIA",
+   "playerId": "espn:None",
+   "player": "Giannis Antetokounmpo",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Antetokounmpo is probable to play Wednesday against the Clippers due to a sprained right wrist.",
+   "returnDate": "2026-11-04",
+   "updated": "2026-11-04T01:05Z"
   },
   {
    "team": "MIN",
@@ -708,9 +728,19 @@
    "player": "Jordan Goodwin",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Goodwin won't return to Monday's game against the Warriors due to a left calf injury, Duane Rankin of The Arizona Republic reports. He recorded four points (2-3 FG, 0-1 3Pt), two rebounds, two assists and one steal in 10 minutes before exiting.",
+   "note": "Goodwin (calf) is questionable for Wednesday's game against Portland, Duane Rankin of The Arizona Republic reports.",
    "returnDate": "2026-11-04",
-   "updated": "2026-11-03T04:33Z"
+   "updated": "2026-11-04T00:26Z"
+  },
+  {
+   "team": "PHX",
+   "playerId": "espn:None",
+   "player": "Rasheer Fleming",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Fleming is questionable for Wednesday's game against the Trail Blazers due to a sprained left ankle, Duane Rankin of The Arizona Republic reports.",
+   "returnDate": "2026-11-04",
+   "updated": "2026-11-04T00:19Z"
   },
   {
    "team": "PHX",
@@ -745,12 +775,12 @@
   {
    "team": "SAC",
    "playerId": "espn:None",
-   "player": "Dylan Cardwell",
-   "position": "C",
-   "status": "Out",
-   "note": "Cardwell (calf) has been ruled out for Monday's game against the Mavericks.",
+   "player": "Precious Achiuwa",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Achiuwa (ankle) is listed as probable for Wednesday's game against the Lakers.",
    "returnDate": "2026-11-04",
-   "updated": "2026-11-02T23:34Z"
+   "updated": "2026-11-04T00:36Z"
   },
   {
    "team": "SAC",
@@ -805,6 +835,16 @@
   {
    "team": "TOR",
    "playerId": "espn:None",
+   "player": "Kawhi Leonard",
+   "position": "F",
+   "status": "Out",
+   "note": "Leonard has completed treatment to reduce swelling in his left knee and he will be re-evaluated in one week, Brett Siegel of ClutchPoints.com reports.",
+   "returnDate": "2026-11-23",
+   "updated": "2026-11-04T00:14Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
    "player": "Jakob Poeltl",
    "position": "C",
    "status": "Day-To-Day",
@@ -821,16 +861,6 @@
    "note": "Bittle (foot) is out for Monday's game against the Clippers and remains without a timetable to return.",
    "returnDate": "2026-11-09",
    "updated": "2026-11-02T20:20Z"
-  },
-  {
-   "team": "TOR",
-   "playerId": "espn:None",
-   "player": "Kawhi Leonard",
-   "position": "F",
-   "status": "Out",
-   "note": "Leonard (knee) is expected to be sidelined for at least three to four weeks, Chris Haynes of NBA TV reports.",
-   "returnDate": "2026-11-23",
-   "updated": "2026-10-29T15:39Z"
   },
   {
    "team": "UTAH",
