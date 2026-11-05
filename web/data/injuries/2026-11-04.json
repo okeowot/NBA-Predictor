@@ -1,7 +1,17 @@
 {
  "date": "2026-11-04",
- "capturedAt": "2026-11-04T21:51:42Z",
+ "capturedAt": "2026-11-05T00:23:39Z",
  "players": [
+  {
+   "team": "ATL",
+   "playerId": "espn:None",
+   "player": "Jalen Johnson",
+   "position": "F",
+   "status": "Out",
+   "note": "Johnson (ankle) is listed as out for Wednesday's game in Washington.",
+   "returnDate": "2026-11-06",
+   "updated": "2026-11-04T23:05Z"
+  },
   {
    "team": "ATL",
    "playerId": "espn:None",
@@ -11,16 +21,6 @@
    "note": "Landale is out for Wednesday's game against the Wizards with a left hip strain, Kevin Chouinard of the Hawks' official site reports.",
    "returnDate": "2026-11-06",
    "updated": "2026-11-03T22:08Z"
-  },
-  {
-   "team": "ATL",
-   "playerId": "espn:None",
-   "player": "Jalen Johnson",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Johnson (ankle) is listed as questionable for Wednesday's game in Washington, Kevin Chouinard of the Hawks' official site reports.",
-   "returnDate": "2026-11-04",
-   "updated": "2026-11-03T22:06Z"
   },
   {
    "team": "ATL",
@@ -45,32 +45,22 @@
   {
    "team": "BOS",
    "playerId": "espn:None",
+   "player": "Devin Carter",
+   "position": "G",
+   "status": "Out",
+   "note": "Carter (illness) practiced with the G League's Maine Celtics on Wednesday.",
+   "returnDate": "2026-11-08",
+   "updated": "2026-11-04T23:58Z"
+  },
+  {
+   "team": "BOS",
+   "playerId": "espn:None",
    "player": "Jayson Tatum",
    "position": "F",
    "status": "Out",
    "note": "Tatum will be rested Wednesday against the Bucks, Jack Simone of BostonSportsJournal.com reports.",
    "returnDate": "2026-11-06",
    "updated": "2026-11-04T17:48Z"
-  },
-  {
-   "team": "BOS",
-   "playerId": "espn:None",
-   "player": "Payton Pritchard",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Pritchard is listed as questionable for Wednesday's game against Milwaukee due to a right shoulder contusion, Taylor Snow of the Celtics' official site reports.",
-   "returnDate": "2026-11-04",
-   "updated": "2026-11-03T21:12Z"
-  },
-  {
-   "team": "BOS",
-   "playerId": "espn:None",
-   "player": "Devin Carter",
-   "position": "G",
-   "status": "Out",
-   "note": "Carter has been diagnosed with mononucleosis and is without a timetable for a return, Gary Washburn of The Boston Globe reports.",
-   "returnDate": "2026-11-08",
-   "updated": "2026-10-18T14:49Z"
   },
   {
    "team": "BKN",
@@ -98,19 +88,9 @@
    "player": "Grant Williams",
    "position": "F",
    "status": "Out",
-   "note": "Charlotte assigned Williams (hamstring) to the G League's Greensboro Swarm on Wednesday.",
+   "note": "The Hornets recalled Williams (hamstring) from the G League's Greensboro Swarm on Wednesday.",
    "returnDate": "2026-11-09",
-   "updated": "2026-11-04T17:59Z"
-  },
-  {
-   "team": "CHA",
-   "playerId": "espn:None",
-   "player": "Coby White",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "White (calf) is probable for Wednesday's game in Brooklyn.",
-   "returnDate": "2026-11-04",
-   "updated": "2026-11-03T22:06Z"
+   "updated": "2026-11-04T23:50Z"
   },
   {
    "team": "CHI",
@@ -118,19 +98,9 @@
    "player": "Nic Claxton",
    "position": "C",
    "status": "Out",
-   "note": "Claxton (hamstring) is questionable for Wednesday against the Knicks.",
-   "returnDate": "2026-11-04",
-   "updated": "2026-11-03T21:04Z"
-  },
-  {
-   "team": "CHI",
-   "playerId": "espn:None",
-   "player": "Jalen Smith",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Smith is probable for Wednesday's game against the Knicks with a left finger sprain.",
-   "returnDate": "2026-11-04",
-   "updated": "2026-11-03T21:03Z"
+   "note": "Claxton (hamstring) is listed as out for Wednesday's game against New York.",
+   "returnDate": "2026-11-08",
+   "updated": "2026-11-04T22:34Z"
   },
   {
    "team": "CLE",
@@ -158,9 +128,9 @@
    "player": "Santi Aldama",
    "position": "F",
    "status": "Out",
-   "note": "Aldama (knee) is doubtful for Wednesday's game against the Spurs, per NBA reporter Marc Stein.",
-   "returnDate": "2026-11-04",
-   "updated": "2026-11-04T18:56Z"
+   "note": "Aldama (knee) is out for Wednesday's game against the Spurs, Grant Afseth of DallasHoopsJournal.com reports.",
+   "returnDate": "2026-11-06",
+   "updated": "2026-11-04T23:38Z"
   },
   {
    "team": "DAL",
@@ -475,16 +445,6 @@
   {
    "team": "MEM",
    "playerId": "espn:None",
-   "player": "Quinten Post",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Post (ankle) is listed as questionable for Wednesday's game against Indiana.",
-   "returnDate": "2026-11-04",
-   "updated": "2026-11-03T23:20Z"
-  },
-  {
-   "team": "MEM",
-   "playerId": "espn:None",
    "player": "Scotty Pippen Jr.",
    "position": "G",
    "status": "Out",
@@ -507,10 +467,10 @@
    "playerId": "espn:None",
    "player": "Kam Jones",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Jones (ankle) is questionable for Wednesday against the Celtics.",
-   "returnDate": "2026-11-04",
-   "updated": "2026-11-04T17:43Z"
+   "status": "Out",
+   "note": "Jones (ankle) won't play Wednesday in Boston.",
+   "returnDate": "2026-11-06",
+   "updated": "2026-11-05T00:21Z"
   },
   {
    "team": "MIN",
@@ -547,10 +507,10 @@
    "playerId": "espn:None",
    "player": "Trey Murphy III",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Murphy (knees) is now questionable for Wednesday against the Jazz.",
-   "returnDate": "2026-11-04",
-   "updated": "2026-11-04T18:34Z"
+   "status": "Out",
+   "note": "Murphy (knees) is listed as out for Wednesday's game against Utah.",
+   "returnDate": "2026-11-06",
+   "updated": "2026-11-04T23:10Z"
   },
   {
    "team": "NO",
@@ -585,6 +545,16 @@
   {
    "team": "OKC",
    "playerId": "espn:None",
+   "player": "Jaylin Williams",
+   "position": "F",
+   "status": "Out",
+   "note": "Williams (back) is listed as out for Wednesday's game versus Cleveland, Clemente Almanza of USA Today reports.",
+   "returnDate": "2026-11-06",
+   "updated": "2026-11-04T23:18Z"
+  },
+  {
+   "team": "OKC",
+   "playerId": "espn:None",
    "player": "Nikola Topic",
    "position": "G",
    "status": "Out",
@@ -601,16 +571,6 @@
    "note": "Sorber (knee) is out for Wednesday's game against the Cavaliers.",
    "returnDate": "2026-11-13",
    "updated": "2026-11-03T22:45Z"
-  },
-  {
-   "team": "OKC",
-   "playerId": "espn:None",
-   "player": "Jaylin Williams",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Williams (back) is listed as questionable for Wednesday's game against the Cavaliers.",
-   "returnDate": "2026-11-04",
-   "updated": "2026-11-03T22:41Z"
   },
   {
    "team": "OKC",
@@ -698,9 +658,9 @@
    "player": "Dominick Barlow",
    "position": "F",
    "status": "Out",
-   "note": "Barlow (back) won't play in Wednesday's game against the Pistons, Austin Krell of OnPattison.com reports.",
-   "returnDate": "2026-11-12",
-   "updated": "2026-11-03T22:04Z"
+   "note": "Head coach Nick Nurse said Wednesday that Barlow (back) likely needs another 10-12 days before he's cleared to return to the court, Derek Bodner of AllPHLY.com reports.",
+   "returnDate": "2026-11-18",
+   "updated": "2026-11-04T22:41Z"
   },
   {
    "team": "PHI",
@@ -891,26 +851,6 @@
    "note": "Alexander won't play Wednesday against the Grizzlies due to a left knee bone bruise.",
    "returnDate": "2026-11-06",
    "updated": "2026-10-24T23:18Z"
-  },
-  {
-   "team": "WSH",
-   "playerId": "espn:None",
-   "player": "Bilal Coulibaly",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Coulibaly (illness) is questionable for Wednesday against the Hawks.",
-   "returnDate": "2026-11-04",
-   "updated": "2026-11-04T17:38Z"
-  },
-  {
-   "team": "WSH",
-   "playerId": "espn:None",
-   "player": "Alex Sarr",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Sarr (knee) is listed as questionable for Wednesday's game against Atlanta.",
-   "returnDate": "2026-11-04",
-   "updated": "2026-11-03T21:47Z"
   },
   {
    "team": "WSH",
