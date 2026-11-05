@@ -1,7 +1,17 @@
 {
  "date": "2026-11-04",
- "capturedAt": "2026-11-05T00:23:39Z",
+ "capturedAt": "2026-11-05T02:22:20Z",
  "players": [
+  {
+   "team": "ATL",
+   "playerId": "espn:None",
+   "player": "Asa Newell",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Newell won't return to Wednesday's game against the Wizards due to a left great toe hyperextension, Brad Rowland of the Locked On Podcast Network reports. He'll finish with two points (1-1 FG), three rebounds and three assists across 10 minutes.",
+   "returnDate": "2026-11-06",
+   "updated": "2026-11-05T01:19Z"
+  },
   {
    "team": "ATL",
    "playerId": "espn:None",
@@ -65,6 +75,16 @@
   {
    "team": "BKN",
    "playerId": "espn:None",
+   "player": "Noah Clowney",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Clowney won't return to Wednesday's game against the Hornets due to right knee soreness. He'll finish with seven points (3-6 FG, 1-4 3Pt), one rebound and one assist across 17 minutes.",
+   "returnDate": "2026-11-07",
+   "updated": "2026-11-05T02:13Z"
+  },
+  {
+   "team": "BKN",
+   "playerId": "espn:None",
    "player": "Egor Demin",
    "position": "G",
    "status": "Out",
@@ -85,12 +105,32 @@
   {
    "team": "CHA",
    "playerId": "espn:None",
+   "player": "Kon Knueppel",
+   "position": "G",
+   "status": "Out",
+   "note": "Knueppel exited Wednesday's game against the Nets after experiencing soreness in his left leg and he will not return, Brett Siegel of ClutchPoints.com reports.",
+   "returnDate": "2026-11-06",
+   "updated": "2026-11-05T01:54Z"
+  },
+  {
+   "team": "CHA",
+   "playerId": "espn:None",
    "player": "Grant Williams",
    "position": "F",
    "status": "Out",
    "note": "The Hornets recalled Williams (hamstring) from the G League's Greensboro Swarm on Wednesday.",
    "returnDate": "2026-11-09",
    "updated": "2026-11-04T23:50Z"
+  },
+  {
+   "team": "CHI",
+   "playerId": "espn:None",
+   "player": "Jalen Smith",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Smith (hand) won't return to Wednesday's game against the Knicks.",
+   "returnDate": "2026-11-08",
+   "updated": "2026-11-05T01:35Z"
   },
   {
    "team": "CHI",
@@ -105,12 +145,22 @@
   {
    "team": "CLE",
    "playerId": "espn:None",
+   "player": "Jarrett Allen",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Allen (knee) is doubtful to return to Wednesday's game against the Thunder, Brett Siegel of ClutchPoints.com reports.",
+   "returnDate": "2026-11-04",
+   "updated": "2026-11-05T01:54Z"
+  },
+  {
+   "team": "CLE",
+   "playerId": "espn:None",
    "player": "Jaylon Tyson",
    "position": "G",
    "status": "Out",
-   "note": "Tyson is out for Wednesday's game against the Thunder due to a right ankle sprain.",
+   "note": "According to Cavaliers head coach Kenny Atkinson, Tyson (ankle) has been \"on the court lately progressing well,\" Chris Fedor of The Cleveland Plain Dealer reports.",
    "returnDate": "2026-11-06",
-   "updated": "2026-11-03T22:11Z"
+   "updated": "2026-11-05T00:33Z"
   },
   {
    "team": "CLE",
@@ -175,22 +225,12 @@
   {
    "team": "DEN",
    "playerId": "espn:None",
-   "player": "Cameron Johnson",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Johnson (lower body injury management) is listed as probable for Wednesday's game against Toronto.",
-   "returnDate": "2026-11-04",
-   "updated": "2026-11-03T23:57Z"
-  },
-  {
-   "team": "DEN",
-   "playerId": "espn:None",
-   "player": "Alpha Diallo",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Diallo (wrist) is probable for Wednesday's game against the Raptors.",
-   "returnDate": "2026-11-04",
-   "updated": "2026-11-03T23:51Z"
+   "player": "DeMar DeRozan",
+   "position": "G",
+   "status": "Out",
+   "note": "DeRozan has been ruled out for Wednesday's game against the Raptors due to lower-back spasms.",
+   "returnDate": "2026-11-07",
+   "updated": "2026-11-05T02:05Z"
   },
   {
    "team": "DEN",
@@ -235,42 +275,22 @@
   {
    "team": "GS",
    "playerId": "espn:None",
+   "player": "Gui Santos",
+   "position": "F",
+   "status": "Out",
+   "note": "Santos (knee) has been ruled out for Thursday's game against the Heat.",
+   "returnDate": "2026-11-07",
+   "updated": "2026-11-05T00:52Z"
+  },
+  {
+   "team": "GS",
+   "playerId": "espn:None",
    "player": "Kristaps Porzingis",
    "position": "C",
    "status": "Out",
    "note": "The Warriors have stopped issuing salary payments to Porzingis, who remains away from the team and is considering retirement, Anthony Slater and Shams Charania of ESPN reported Wednesday.",
    "returnDate": "2026-12-01",
    "updated": "2026-11-04T17:00Z"
-  },
-  {
-   "team": "GS",
-   "playerId": "espn:None",
-   "player": "Brandon Williams",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Williams (quadriceps) has been ruled out for Monday's game against the Suns.",
-   "returnDate": "2026-11-05",
-   "updated": "2026-11-03T06:12Z"
-  },
-  {
-   "team": "GS",
-   "playerId": "espn:None",
-   "player": "Gui Santos",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Santos did not play in the second half of Sunday's 124-112 win over the Clippers due to a knee injury and will not play against the Suns on Monday, Danny Emerman of SFStandard.com reports.",
-   "returnDate": "2026-11-05",
-   "updated": "2026-11-03T06:12Z"
-  },
-  {
-   "team": "GS",
-   "playerId": "espn:None",
-   "player": "Al Horford",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Horford will be rested Monday against the Suns.",
-   "returnDate": "2026-11-05",
-   "updated": "2026-11-03T06:11Z"
   },
   {
    "team": "GS",
@@ -295,6 +315,16 @@
   {
    "team": "HOU",
    "playerId": "espn:None",
+   "player": "Steven Adams",
+   "position": "C",
+   "status": "Out",
+   "note": "Head coach Ime Udoka said Wednesday that Adams (calf) is still without a timetable to return and will be evaluated on a \"weekly basis,\" Varun Shankar of the Houston Chronicle reports.",
+   "returnDate": "2026-11-09",
+   "updated": "2026-11-05T00:21Z"
+  },
+  {
+   "team": "HOU",
+   "playerId": "espn:None",
    "player": "Clint Capela",
    "position": "C",
    "status": "Out",
@@ -303,44 +333,14 @@
    "updated": "2026-11-04T18:36Z"
   },
   {
-   "team": "HOU",
-   "playerId": "espn:None",
-   "player": "Steven Adams",
-   "position": "C",
-   "status": "Out",
-   "note": "Head coach Ime Udoka said Monday that Adams could be out \"a week or two\" due to his right soleus strain, Lachard Binkley of SI.com reports.",
-   "returnDate": "2026-11-09",
-   "updated": "2026-10-26T22:52Z"
-  },
-  {
-   "team": "IND",
-   "playerId": "espn:None",
-   "player": "Ivica Zubac",
-   "position": "C",
-   "status": "Out",
-   "note": "Zubac (ankle) is listed as questionable for Wednesday's game against the Grizzlies.",
-   "returnDate": "2026-11-04",
-   "updated": "2026-11-03T23:43Z"
-  },
-  {
    "team": "IND",
    "playerId": "espn:None",
    "player": "Kelly Oubre Jr.",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Oubre (knee) is questionable for Wednesday's game against the Grizzlies.",
-   "returnDate": "2026-11-04",
-   "updated": "2026-11-03T23:40Z"
-  },
-  {
-   "team": "IND",
-   "playerId": "espn:None",
-   "player": "Obi Toppin",
-   "position": "F",
    "status": "Out",
-   "note": "Toppin (back) is questionable for Wednesday's game against the Grizzlies.",
-   "returnDate": "2026-11-04",
-   "updated": "2026-11-03T23:35Z"
+   "note": "Oubre (calf) has been ruled out for Wednesday's game against the Grizzlies.",
+   "returnDate": "2026-11-07",
+   "updated": "2026-11-05T00:37Z"
   },
   {
    "team": "IND",
@@ -381,16 +381,6 @@
    "note": "Haliburton (hamstring) will miss at least the next two weeks of action, Shams Charania of ESPN reports.",
    "returnDate": "2026-11-13",
    "updated": "2026-10-28T21:30Z"
-  },
-  {
-   "team": "LAC",
-   "playerId": "espn:None",
-   "player": "Isaiah Jackson",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Jackson is questionable for Wednesday's game against the Heat with left groin soreness, per Law Murray of The Athletic.",
-   "returnDate": "2026-11-04",
-   "updated": "2026-11-04T20:11Z"
   },
   {
    "team": "LAC",
@@ -453,16 +443,6 @@
    "updated": "2026-11-03T23:19Z"
   },
   {
-   "team": "MIA",
-   "playerId": "espn:None",
-   "player": "Giannis Antetokounmpo",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Antetokounmpo is probable to play Wednesday against the Clippers due to a sprained right wrist.",
-   "returnDate": "2026-11-04",
-   "updated": "2026-11-04T01:05Z"
-  },
-  {
    "team": "MIL",
    "playerId": "espn:None",
    "player": "Kam Jones",
@@ -511,16 +491,6 @@
    "note": "Murphy (knees) is listed as out for Wednesday's game against Utah.",
    "returnDate": "2026-11-06",
    "updated": "2026-11-04T23:10Z"
-  },
-  {
-   "team": "NO",
-   "playerId": "espn:None",
-   "player": "Jordan Poole",
-   "position": "G",
-   "status": "Out",
-   "note": "Poole (ankle) is listed as probable for Wednesday's game against Utah.",
-   "returnDate": "2026-11-04",
-   "updated": "2026-11-03T22:56Z"
   },
   {
    "team": "NO",
@@ -675,22 +645,22 @@
   {
    "team": "PHX",
    "playerId": "espn:None",
+   "player": "Jordan Goodwin",
+   "position": "G",
+   "status": "Out",
+   "note": "Goodwin (calf) won't play in Wednesday's game against Portland.",
+   "returnDate": "2026-11-05",
+   "updated": "2026-11-05T01:04Z"
+  },
+  {
+   "team": "PHX",
+   "playerId": "espn:None",
    "player": "Rasheer Fleming",
    "position": "F",
    "status": "Out",
    "note": "Fleming is out for Wednesday's game against the Trail Blazers due to a sprained left ankle.",
    "returnDate": "2026-11-05",
    "updated": "2026-11-04T20:17Z"
-  },
-  {
-   "team": "PHX",
-   "playerId": "espn:None",
-   "player": "Jordan Goodwin",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Goodwin (calf) is questionable for Wednesday's game against Portland, Duane Rankin of The Arizona Republic reports.",
-   "returnDate": "2026-11-04",
-   "updated": "2026-11-04T00:26Z"
   },
   {
    "team": "PHX",
@@ -795,32 +765,12 @@
   {
    "team": "TOR",
    "playerId": "espn:None",
-   "player": "Jakob Poeltl",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Poeltl is questionable for Wednesday's game against the Nuggets due to left shoulder bursitis, Blake Murphy of Sportsnet.ca reports.",
-   "returnDate": "2026-11-04",
-   "updated": "2026-11-03T23:28Z"
-  },
-  {
-   "team": "TOR",
-   "playerId": "espn:None",
    "player": "Nate Bittle",
    "position": "C",
    "status": "Out",
    "note": "Bittle (foot) is out for Monday's game against the Clippers and remains without a timetable to return.",
    "returnDate": "2026-11-09",
    "updated": "2026-11-02T20:20Z"
-  },
-  {
-   "team": "UTAH",
-   "playerId": "espn:None",
-   "player": "Mo Bamba",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Bamba (ankle) participated in Wednesday's morning shootaround, per Shreyas Laddha of The Salt Lake Tribune.",
-   "returnDate": "2026-11-04",
-   "updated": "2026-11-04T18:41Z"
   },
   {
    "team": "UTAH",
