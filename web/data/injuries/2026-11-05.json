@@ -1,7 +1,27 @@
 {
  "date": "2026-11-05",
- "capturedAt": "2026-11-05T14:58:14Z",
+ "capturedAt": "2026-11-05T20:45:07Z",
  "players": [
+  {
+   "team": "ATL",
+   "playerId": "espn:None",
+   "player": "Jock Landale",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Landale is out for Wednesday's game against the Wizards with a left hip strain, Kevin Chouinard of the Hawks' official site reports.",
+   "returnDate": "2026-11-06",
+   "updated": "2026-11-05T14:58Z"
+  },
+  {
+   "team": "ATL",
+   "playerId": "espn:None",
+   "player": "Jalen Johnson",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Johnson (ankle) is listed as out for Wednesday's game in Washington.",
+   "returnDate": "2026-11-06",
+   "updated": "2026-11-05T14:58Z"
+  },
   {
    "team": "ATL",
    "playerId": "espn:None",
@@ -11,26 +31,6 @@
    "note": "Newell won't return to Wednesday's game against the Wizards due to a left great toe hyperextension, Brad Rowland of the Locked On Podcast Network reports. He'll finish with two points (1-1 FG), three rebounds and three assists across 10 minutes.",
    "returnDate": "2026-11-06",
    "updated": "2026-11-05T01:19Z"
-  },
-  {
-   "team": "ATL",
-   "playerId": "espn:None",
-   "player": "Jalen Johnson",
-   "position": "F",
-   "status": "Out",
-   "note": "Johnson (ankle) is listed as out for Wednesday's game in Washington.",
-   "returnDate": "2026-11-06",
-   "updated": "2026-11-04T23:05Z"
-  },
-  {
-   "team": "ATL",
-   "playerId": "espn:None",
-   "player": "Jock Landale",
-   "position": "C",
-   "status": "Out",
-   "note": "Landale is out for Wednesday's game against the Wizards with a left hip strain, Kevin Chouinard of the Hawks' official site reports.",
-   "returnDate": "2026-11-06",
-   "updated": "2026-11-03T22:08Z"
   },
   {
    "team": "ATL",
@@ -55,6 +55,16 @@
   {
    "team": "BOS",
    "playerId": "espn:None",
+   "player": "Jayson Tatum",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Tatum will be rested Wednesday against the Bucks, Jack Simone of BostonSportsJournal.com reports.",
+   "returnDate": "2026-11-06",
+   "updated": "2026-11-05T14:58Z"
+  },
+  {
+   "team": "BOS",
+   "playerId": "espn:None",
    "player": "Payton Pritchard",
    "position": "G",
    "status": "Day-To-Day",
@@ -71,16 +81,6 @@
    "note": "Carter (illness) practiced with the G League's Maine Celtics on Wednesday.",
    "returnDate": "2026-11-08",
    "updated": "2026-11-04T23:58Z"
-  },
-  {
-   "team": "BOS",
-   "playerId": "espn:None",
-   "player": "Jayson Tatum",
-   "position": "F",
-   "status": "Out",
-   "note": "Tatum will be rested Wednesday against the Bucks, Jack Simone of BostonSportsJournal.com reports.",
-   "returnDate": "2026-11-06",
-   "updated": "2026-11-04T17:48Z"
   },
   {
    "team": "BKN",
@@ -109,7 +109,7 @@
    "position": "G",
    "status": "Out",
    "note": "The Nets exercised Demin's third-year team option for the 2027-28 season, Sharif Phillips-Keaton of USA Today reports Thursday.",
-   "returnDate": "2026-11-07",
+   "returnDate": "2026-11-11",
    "updated": "2026-10-29T17:09Z"
   },
   {
@@ -127,10 +127,10 @@
    "playerId": "espn:None",
    "player": "Kon Knueppel",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Knueppel exited Wednesday's game against the Nets after experiencing soreness in his left leg and he will not return, Brett Siegel of ClutchPoints.com reports.",
    "returnDate": "2026-11-06",
-   "updated": "2026-11-05T01:54Z"
+   "updated": "2026-11-05T17:12Z"
   },
   {
    "team": "CHA",
@@ -141,6 +141,16 @@
    "note": "The Hornets recalled Williams (hamstring) from the G League's Greensboro Swarm on Wednesday.",
    "returnDate": "2026-11-09",
    "updated": "2026-11-04T23:50Z"
+  },
+  {
+   "team": "CHI",
+   "playerId": "espn:None",
+   "player": "Nic Claxton",
+   "position": "C",
+   "status": "Out",
+   "note": "The Bulls assigned Claxton (hamstring) to the G League's Windy City Bulls on Thursday.",
+   "returnDate": "2026-11-08",
+   "updated": "2026-11-05T16:59Z"
   },
   {
    "team": "CHI",
@@ -163,14 +173,14 @@
    "updated": "2026-11-05T01:35Z"
   },
   {
-   "team": "CHI",
+   "team": "CLE",
    "playerId": "espn:None",
-   "player": "Nic Claxton",
-   "position": "C",
-   "status": "Out",
-   "note": "Claxton (hamstring) is listed as out for Wednesday's game against New York.",
-   "returnDate": "2026-11-08",
-   "updated": "2026-11-04T22:34Z"
+   "player": "Peyton Watson",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Watson (hamstring) is out for Wednesday's game in Oklahoma City.",
+   "returnDate": "2026-11-06",
+   "updated": "2026-11-05T15:03Z"
   },
   {
    "team": "CLE",
@@ -203,14 +213,14 @@
    "updated": "2026-11-05T00:33Z"
   },
   {
-   "team": "CLE",
+   "team": "DAL",
    "playerId": "espn:None",
-   "player": "Peyton Watson",
+   "player": "Max Christie",
    "position": "G",
-   "status": "Out",
-   "note": "Watson (hamstring) is out for Wednesday's game in Oklahoma City.",
+   "status": "Day-To-Day",
+   "note": "Christie (hip) is out for Wednesday's game against the Spurs.",
    "returnDate": "2026-11-06",
-   "updated": "2026-11-03T22:09Z"
+   "updated": "2026-11-05T15:05Z"
   },
   {
    "team": "DAL",
@@ -221,16 +231,6 @@
    "note": "Aldama (knee) is out for Wednesday's game against the Spurs, Grant Afseth of DallasHoopsJournal.com reports.",
    "returnDate": "2026-11-06",
    "updated": "2026-11-04T23:38Z"
-  },
-  {
-   "team": "DAL",
-   "playerId": "espn:None",
-   "player": "Max Christie",
-   "position": "G",
-   "status": "Out",
-   "note": "Christie (hip) is out for Wednesday's game against the Spurs.",
-   "returnDate": "2026-11-06",
-   "updated": "2026-11-03T22:25Z"
   },
   {
    "team": "DAL",
@@ -267,10 +267,10 @@
    "playerId": "espn:None",
    "player": "DeMar DeRozan",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "DeRozan has been ruled out for Wednesday's game against the Raptors due to lower-back spasms.",
    "returnDate": "2026-11-07",
-   "updated": "2026-11-05T02:05Z"
+   "updated": "2026-11-05T15:04Z"
   },
   {
    "team": "DEN",
@@ -355,6 +355,16 @@
   {
    "team": "HOU",
    "playerId": "espn:None",
+   "player": "Clint Capela",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Capela (ankle) is out for Wednesday's game against the Timberwolves.",
+   "returnDate": "2026-11-07",
+   "updated": "2026-11-05T15:04Z"
+  },
+  {
+   "team": "HOU",
+   "playerId": "espn:None",
    "player": "Steven Adams",
    "position": "C",
    "status": "Out",
@@ -363,24 +373,14 @@
    "updated": "2026-11-05T00:21Z"
   },
   {
-   "team": "HOU",
-   "playerId": "espn:None",
-   "player": "Clint Capela",
-   "position": "C",
-   "status": "Out",
-   "note": "Capela (ankle) is out for Wednesday's game against the Timberwolves.",
-   "returnDate": "2026-11-07",
-   "updated": "2026-11-04T18:36Z"
-  },
-  {
    "team": "IND",
    "playerId": "espn:None",
    "player": "Kelly Oubre Jr.",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Oubre (calf) has been ruled out for Wednesday's game against the Grizzlies.",
    "returnDate": "2026-11-07",
-   "updated": "2026-11-05T00:37Z"
+   "updated": "2026-11-05T15:00Z"
   },
   {
    "team": "IND",
@@ -449,7 +449,7 @@
    "position": "G",
    "status": "Out",
    "note": "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",
-   "returnDate": "2026-11-08",
+   "returnDate": "2026-11-29",
    "updated": "2026-10-15T01:03Z"
   },
   {
@@ -468,9 +468,9 @@
    "player": "Adou Thiero",
    "position": "F",
    "status": "Out",
-   "note": "The Lakers assigned Thiero (knee) to the G League's Coachella Valley Lakers on Wednesday, per Khobi Price of The California Post.",
+   "note": "The Lakers recalled Thiero (knee) from the G League's Coachella Valley Lakers on Thursday, per Ryan Ward of SI.com.",
    "returnDate": "2026-11-06",
-   "updated": "2026-11-04T18:48Z"
+   "updated": "2026-11-05T18:30Z"
   },
   {
    "team": "MEM",
@@ -497,20 +497,20 @@
    "playerId": "espn:None",
    "player": "Kam Jones",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Jones (ankle) won't play Wednesday in Boston.",
    "returnDate": "2026-11-06",
-   "updated": "2026-11-05T00:21Z"
+   "updated": "2026-11-05T14:58Z"
   },
   {
    "team": "MIN",
    "playerId": "espn:None",
    "player": "Terrence Shannon Jr.",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Shannon (hip) is out for Wednesday against the Rockets.",
    "returnDate": "2026-11-06",
-   "updated": "2026-11-04T18:16Z"
+   "updated": "2026-11-05T15:03Z"
   },
   {
    "team": "MIN",
@@ -537,10 +537,10 @@
    "playerId": "espn:None",
    "player": "Trey Murphy III",
    "position": "F",
-   "status": "Out",
-   "note": "Murphy (knees) is listed as out for Wednesday's game against Utah.",
+   "status": "Day-To-Day",
+   "note": "Murphy (knee) is probable for Friday's game against Minnesota.",
    "returnDate": "2026-11-06",
-   "updated": "2026-11-04T23:10Z"
+   "updated": "2026-11-05T20:19Z"
   },
   {
    "team": "NO",
@@ -557,20 +557,20 @@
    "playerId": "espn:None",
    "player": "Josh Hart",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Hart is out for Wednesday's game against the Bulls due to right ankle soreness.",
    "returnDate": "2026-11-07",
-   "updated": "2026-11-04T18:08Z"
+   "updated": "2026-11-05T15:00Z"
   },
   {
    "team": "OKC",
    "playerId": "espn:None",
    "player": "Jaylin Williams",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Williams (back) is listed as out for Wednesday's game versus Cleveland, Clemente Almanza of USA Today reports.",
    "returnDate": "2026-11-06",
-   "updated": "2026-11-04T23:18Z"
+   "updated": "2026-11-05T15:03Z"
   },
   {
    "team": "OKC",
@@ -628,9 +628,9 @@
    "player": "Jonathan Isaac",
    "position": "F",
    "status": "Out",
-   "note": "Orlando recalled Isaac (knee) from the G League's Osceola Magic on Sunday.",
+   "note": "Orlando recalled Isaac (knee) from the G League's Osceola Magic on Wednesday.",
    "returnDate": "2026-11-10",
-   "updated": "2026-11-02T15:22Z"
+   "updated": "2026-11-05T15:12Z"
   },
   {
    "team": "ORL",
@@ -705,22 +705,22 @@
   {
    "team": "PHX",
    "playerId": "espn:None",
-   "player": "Jordan Goodwin",
-   "position": "G",
+   "player": "Rasheer Fleming",
+   "position": "F",
    "status": "Out",
-   "note": "Goodwin (calf) won't play in Wednesday's game against Portland.",
-   "returnDate": "2026-11-05",
-   "updated": "2026-11-05T01:04Z"
+   "note": "Fleming is out for Thursday's game against the Magic due to a sprained left ankle.",
+   "returnDate": "2026-11-07",
+   "updated": "2026-11-05T20:22Z"
   },
   {
    "team": "PHX",
    "playerId": "espn:None",
-   "player": "Rasheer Fleming",
-   "position": "F",
+   "player": "Jordan Goodwin",
+   "position": "G",
    "status": "Out",
-   "note": "Fleming is out for Wednesday's game against the Trail Blazers due to a sprained left ankle.",
-   "returnDate": "2026-11-05",
-   "updated": "2026-11-04T20:17Z"
+   "note": "Goodwin (calf) is out for Thursday's game against Orlando.",
+   "returnDate": "2026-11-07",
+   "updated": "2026-11-05T20:18Z"
   },
   {
    "team": "PHX",
@@ -767,10 +767,10 @@
    "playerId": "espn:None",
    "player": "Daeqwon Plowden",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Plowden (illness) is out for Wednesday's game against the Lakers.",
    "returnDate": "2026-11-06",
-   "updated": "2026-11-04T21:04Z"
+   "updated": "2026-11-05T15:05Z"
   },
   {
    "team": "SAC",
