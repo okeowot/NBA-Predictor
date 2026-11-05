@@ -1,7 +1,7 @@
 {
  "gameId": "2026-11-05_MIA_GS",
  "modelVersion": "20261102_192510",
- "frozenAt": "2026-11-05T03:28:24Z",
+ "frozenAt": "2026-11-05T06:47:32Z",
  "props": [
   {
    "player": "Brandin Podziemski",
@@ -20,7 +20,7 @@
    "team": "GS",
    "position": "G",
    "stat": "pts",
-   "projection": 17.1,
+   "projection": 17.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -163,7 +163,7 @@
    "team": "GS",
    "position": "F",
    "stat": "pra",
-   "projection": 23.3,
+   "projection": 23.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -185,7 +185,7 @@
    "team": "GS",
    "position": "G",
    "stat": "pts",
-   "projection": 25.9,
+   "projection": 25.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -218,7 +218,7 @@
    "team": "GS",
    "position": "G",
    "stat": "pra",
-   "projection": 34.3,
+   "projection": 34.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -240,7 +240,7 @@
    "team": "GS",
    "position": "F",
    "stat": "pts",
-   "projection": 20.8,
+   "projection": 20.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -284,7 +284,7 @@
    "team": "MIA",
    "position": "F",
    "stat": "min",
-   "projection": 26.2,
+   "projection": 25.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -295,7 +295,7 @@
    "team": "MIA",
    "position": "F",
    "stat": "pts",
-   "projection": 10.6,
+   "projection": 9.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -306,7 +306,7 @@
    "team": "MIA",
    "position": "F",
    "stat": "reb",
-   "projection": 3.1,
+   "projection": 3.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -328,7 +328,7 @@
    "team": "MIA",
    "position": "F",
    "stat": "pra",
-   "projection": 15.2,
+   "projection": 14.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -339,7 +339,7 @@
    "team": "MIA",
    "position": "C",
    "stat": "min",
-   "projection": 30.4,
+   "projection": 31.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -350,7 +350,7 @@
    "team": "MIA",
    "position": "C",
    "stat": "pts",
-   "projection": 17.5,
+   "projection": 18.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -361,7 +361,7 @@
    "team": "MIA",
    "position": "C",
    "stat": "reb",
-   "projection": 8.5,
+   "projection": 8.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -372,7 +372,7 @@
    "team": "MIA",
    "position": "C",
    "stat": "ast",
-   "projection": 3.2,
+   "projection": 3.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -383,7 +383,7 @@
    "team": "MIA",
    "position": "C",
    "stat": "pra",
-   "projection": 29.3,
+   "projection": 30.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -394,7 +394,7 @@
    "team": "MIA",
    "position": "G",
    "stat": "min",
-   "projection": 30.7,
+   "projection": 31.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -427,7 +427,7 @@
    "team": "MIA",
    "position": "G",
    "stat": "ast",
-   "projection": 6.4,
+   "projection": 6.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -438,7 +438,7 @@
    "team": "MIA",
    "position": "G",
    "stat": "pra",
-   "projection": 21.0,
+   "projection": 21.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -449,7 +449,7 @@
    "team": "MIA",
    "position": "F",
    "stat": "min",
-   "projection": 29.4,
+   "projection": 30.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -460,7 +460,7 @@
    "team": "MIA",
    "position": "F",
    "stat": "pts",
-   "projection": 26.0,
+   "projection": 26.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -471,56 +471,56 @@
    "team": "MIA",
    "position": "F",
    "stat": "reb",
-   "projection": 10.6,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Giannis Antetokounmpo",
-   "playerId": "espn:3032977",
-   "team": "MIA",
-   "position": "F",
-   "stat": "ast",
-   "projection": 5.3,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Giannis Antetokounmpo",
-   "playerId": "espn:3032977",
-   "team": "MIA",
-   "position": "F",
-   "stat": "pra",
-   "projection": 41.9,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Pelle Larsson",
-   "playerId": "espn:4601025",
-   "team": "MIA",
-   "position": "G",
-   "stat": "min",
-   "projection": 27.3,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Pelle Larsson",
-   "playerId": "espn:4601025",
-   "team": "MIA",
-   "position": "G",
-   "stat": "pts",
    "projection": 10.8,
    "basis": "model",
    "actual": null,
    "grade": null
   },
   {
+   "player": "Giannis Antetokounmpo",
+   "playerId": "espn:3032977",
+   "team": "MIA",
+   "position": "F",
+   "stat": "ast",
+   "projection": 5.4,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Giannis Antetokounmpo",
+   "playerId": "espn:3032977",
+   "team": "MIA",
+   "position": "F",
+   "stat": "pra",
+   "projection": 42.2,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Pelle Larsson",
+   "playerId": "espn:4601025",
+   "team": "MIA",
+   "position": "G",
+   "stat": "min",
+   "projection": 28.0,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Pelle Larsson",
+   "playerId": "espn:4601025",
+   "team": "MIA",
+   "position": "G",
+   "stat": "pts",
+   "projection": 10.4,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
    "player": "Pelle Larsson",
    "playerId": "espn:4601025",
    "team": "MIA",
@@ -537,7 +537,7 @@
    "team": "MIA",
    "position": "G",
    "stat": "ast",
-   "projection": 3.2,
+   "projection": 3.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -548,7 +548,7 @@
    "team": "MIA",
    "position": "G",
    "stat": "pra",
-   "projection": 17.3,
+   "projection": 16.9,
    "basis": "model",
    "actual": null,
    "grade": null

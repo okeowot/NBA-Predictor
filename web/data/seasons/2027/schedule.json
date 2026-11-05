@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-05T03:28:59Z",
+ "updatedAt": "2026-11-05T06:47:59Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -1465,8 +1465,11 @@
    "away": "CLE",
    "home": "OKC",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 116,
+    "home": 124
+   }
   },
   {
    "id": "2026-11-04_IND_MEM",
@@ -1488,8 +1491,11 @@
    "away": "UTAH",
    "home": "NO",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 113,
+    "home": 120
+   }
   },
   {
    "id": "2026-11-04_MIN_HOU",
@@ -1498,8 +1504,11 @@
    "away": "MIN",
    "home": "HOU",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 117,
+    "home": 107
+   }
   },
   {
    "id": "2026-11-04_POR_PHX",
@@ -1508,8 +1517,11 @@
    "away": "POR",
    "home": "PHX",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 132,
+    "home": 119
+   }
   },
   {
    "id": "2026-11-04_TOR_DEN",
@@ -1518,8 +1530,11 @@
    "away": "TOR",
    "home": "DEN",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 109,
+    "home": 128
+   }
   },
   {
    "id": "2026-11-04_DAL_SA",
@@ -1528,8 +1543,11 @@
    "away": "DAL",
    "home": "SA",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 111,
+    "home": 112
+   }
   },
   {
    "id": "2026-11-04_LAL_SAC",
@@ -1538,8 +1556,11 @@
    "away": "LAL",
    "home": "SAC",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 116,
+    "home": 103
+   }
   },
   {
    "id": "2026-11-04_MIA_LAC",
@@ -1548,8 +1569,11 @@
    "away": "MIA",
    "home": "LAC",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 117,
+    "home": 116
+   }
   },
   {
    "id": "2026-11-05_ORL_PHX",
