@@ -1,6 +1,6 @@
 {
  "date": "2026-11-06",
- "capturedAt": "2026-11-06T14:31:11Z",
+ "capturedAt": "2026-11-06T20:00:31Z",
  "players": [
   {
    "team": "ATL",
@@ -65,21 +65,11 @@
   {
    "team": "BOS",
    "playerId": "espn:None",
-   "player": "Payton Pritchard",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Pritchard (eye) is questionable for Friday against Charlotte, Taylor Snow of the Celtics' official site reports.",
-   "returnDate": "2026-11-06",
-   "updated": "2026-11-05T21:09Z"
-  },
-  {
-   "team": "BOS",
-   "playerId": "espn:None",
    "player": "Devin Carter",
    "position": "G",
    "status": "Out",
    "note": "Carter (illness) practiced with the G League's Maine Celtics on Wednesday.",
-   "returnDate": "2026-11-08",
+   "returnDate": "2026-11-06",
    "updated": "2026-11-04T23:58Z"
   },
   {
@@ -127,20 +117,20 @@
    "playerId": "espn:None",
    "player": "Dennis Schroder",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Schroder (thigh) is questionable for Friday's game against the Celtics.",
-   "returnDate": "2026-11-06",
-   "updated": "2026-11-05T22:11Z"
+   "status": "Out",
+   "note": "Schroder (thigh) is out for Friday's game versus Boston.",
+   "returnDate": "2026-11-09",
+   "updated": "2026-11-06T18:09Z"
   },
   {
    "team": "CHA",
    "playerId": "espn:None",
    "player": "Moussa Diabate",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Diabate (quadriceps) is questionable for Friday's game against the Celtics.",
-   "returnDate": "2026-11-06",
-   "updated": "2026-11-05T22:08Z"
+   "status": "Out",
+   "note": "Diabate (quadriceps) has been ruled out for Friday's game against Boston, according to the Hornets' official injury report.",
+   "returnDate": "2026-11-09",
+   "updated": "2026-11-06T18:08Z"
   },
   {
    "team": "CHA",
@@ -165,22 +155,22 @@
   {
    "team": "CHI",
    "playerId": "espn:None",
-   "player": "Nic Claxton",
-   "position": "C",
-   "status": "Out",
-   "note": "Claxton (hamstring) was recalled from the G League's Windy City Bulls on Thursday.",
+   "player": "Zach Collins",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Collins didn't practice Friday due to an illness, per K.C. Johnson of Chicago Sports Network.",
    "returnDate": "2026-11-08",
-   "updated": "2026-11-05T23:39Z"
+   "updated": "2026-11-06T19:19Z"
   },
   {
    "team": "CHI",
    "playerId": "espn:None",
-   "player": "Zach Collins",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Collins (undisclosed) exited to the locker room in the fourth quarter of Wednesday's 135-105 loss to the Knicks, finishing with three points (1-4 FG, 0-2 3Pt, 1-1 FT), three assists, one rebound and one steal across 14 minutes.",
+   "player": "Nic Claxton",
+   "position": "C",
+   "status": "Out",
+   "note": "Head coach Tiago Splittler said Friday that Claxton (hamstring) is expected to make his season debut Sunday against the 76ers, per Joel Lorenzi of The Athletic.",
    "returnDate": "2026-11-08",
-   "updated": "2026-11-05T03:04Z"
+   "updated": "2026-11-06T18:21Z"
   },
   {
    "team": "CHI",
@@ -231,6 +221,16 @@
    "note": "Allen (knee) is questionable for Friday's game against Philadelphia.",
    "returnDate": "2026-11-06",
    "updated": "2026-11-05T22:13Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
+   "player": "Kyrie Irving",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Irving (illness) is probable for Friday's game against Utah.",
+   "returnDate": "2026-11-06",
+   "updated": "2026-11-06T19:05Z"
   },
   {
    "team": "DAL",
@@ -517,20 +517,20 @@
    "playerId": "espn:None",
    "player": "Kam Jones",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Jones (ankle/two-way player) is out for Friday's game against Toronto.",
-   "returnDate": "2026-11-08",
-   "updated": "2026-11-06T00:26Z"
+   "returnDate": "2026-11-06",
+   "updated": "2026-11-06T15:08Z"
   },
   {
    "team": "MIN",
    "playerId": "espn:None",
    "player": "Terrence Shannon Jr.",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Shannon (hip) is questionable for Friday's game against New Orleans.",
-   "returnDate": "2026-11-06",
-   "updated": "2026-11-05T22:58Z"
+   "status": "Out",
+   "note": "Shannon (hip) has been ruled out for Friday's game against New Orleans.",
+   "returnDate": "2026-11-08",
+   "updated": "2026-11-06T18:06Z"
   },
   {
    "team": "MIN",
@@ -561,16 +561,6 @@
    "note": "Missi (knee) is out for Friday's game against Minnesota.",
    "returnDate": "2026-11-09",
    "updated": "2026-11-05T20:47Z"
-  },
-  {
-   "team": "NO",
-   "playerId": "espn:None",
-   "player": "Trey Murphy III",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Murphy (knee) is probable for Friday's game against Minnesota.",
-   "returnDate": "2026-11-06",
-   "updated": "2026-11-05T20:19Z"
   },
   {
    "team": "NY",
@@ -835,12 +825,42 @@
   {
    "team": "TOR",
    "playerId": "espn:None",
+   "player": "Jakob Poeltl",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Poeltl (shoulder) is listed as probable for Friday's game against Milwaukee.",
+   "returnDate": "2026-11-06",
+   "updated": "2026-11-06T18:03Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
+   "player": "Immanuel Quickley",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Quickley (hamstring) is questionable for Friday against the Bucks.",
+   "returnDate": "2026-11-06",
+   "updated": "2026-11-06T17:59Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
    "player": "Scottie Barnes",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Barnes (groin) is questionable to play Friday's game against the Bucks.",
+   "note": "Barnes (adductor) was not present at the morning shootaround, Michael Grange of Sportsnet.careports.",
    "returnDate": "2026-11-06",
-   "updated": "2026-11-06T01:26Z"
+   "updated": "2026-11-06T17:47Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
+   "player": "Kyle Anderson",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Anderson is questionable for Friday against the Bucks due to illness.",
+   "returnDate": "2026-11-06",
+   "updated": "2026-11-06T16:06Z"
   },
   {
    "team": "TOR",
@@ -868,9 +888,9 @@
    "player": "Jusuf Nurkic",
    "position": "C",
    "status": "Out",
-   "note": "Nurkic (foot) is out for Wednesday's game against the Pelicans.",
-   "returnDate": "2026-11-13",
-   "updated": "2026-11-03T23:07Z"
+   "note": "Nurkic (toe) has begun participating in on-court activities as he continues recovering from a right foot injury sustained during an Oct. 4 preseason game against Denver. He will be re-evaluated in two weeks, the Jazz announced Friday.",
+   "returnDate": "2026-11-20",
+   "updated": "2026-11-06T18:20Z"
   },
   {
    "team": "UTAH",
@@ -889,7 +909,7 @@
    "position": "G",
    "status": "Out",
    "note": "Alexander won't play Wednesday against the Grizzlies due to a left knee bone bruise.",
-   "returnDate": "2026-11-08",
+   "returnDate": "2026-11-06",
    "updated": "2026-10-24T23:18Z"
   },
   {
