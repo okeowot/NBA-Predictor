@@ -1,7 +1,17 @@
 {
  "date": "2026-11-06",
- "capturedAt": "2026-11-06T21:28:46Z",
+ "capturedAt": "2026-11-06T23:44:14Z",
  "players": [
+  {
+   "team": "ATL",
+   "playerId": "espn:None",
+   "player": "Jalen Johnson",
+   "position": "F",
+   "status": "Out",
+   "note": "Johnson (ankle) is out for Friday's game against the Wizards.",
+   "returnDate": "2026-11-07",
+   "updated": "2026-11-06T22:06Z"
+  },
   {
    "team": "ATL",
    "playerId": "espn:None",
@@ -31,16 +41,6 @@
    "note": "Landale (hip) has been ruled out for Friday's game against the Wizards.",
    "returnDate": "2026-11-07",
    "updated": "2026-11-05T22:12Z"
-  },
-  {
-   "team": "ATL",
-   "playerId": "espn:None",
-   "player": "Jalen Johnson",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Johnson is questionable to suit up for Friday's game against Washington.",
-   "returnDate": "2026-11-06",
-   "updated": "2026-11-05T22:08Z"
   },
   {
    "team": "ATL",
@@ -175,16 +175,6 @@
   {
    "team": "CLE",
    "playerId": "espn:None",
-   "player": "Tyrese Proctor",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Proctor (ankle) is questionable to play in Friday's game against the 76ers.",
-   "returnDate": "2026-11-06",
-   "updated": "2026-11-05T22:29Z"
-  },
-  {
-   "team": "CLE",
-   "playerId": "espn:None",
    "player": "Jaylon Tyson",
    "position": "G",
    "status": "Out",
@@ -215,42 +205,12 @@
   {
    "team": "DAL",
    "playerId": "espn:None",
-   "player": "Kyrie Irving",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Irving (illness) is probable for Friday's game against Utah.",
-   "returnDate": "2026-11-06",
-   "updated": "2026-11-06T19:05Z"
-  },
-  {
-   "team": "DAL",
-   "playerId": "espn:None",
    "player": "Sergio de Larrea",
    "position": "F",
    "status": "Out",
    "note": "De Larrea (knee) is out for Friday's game against Utah.",
    "returnDate": "2026-11-12",
    "updated": "2026-11-05T22:24Z"
-  },
-  {
-   "team": "DAL",
-   "playerId": "espn:None",
-   "player": "Santi Aldama",
-   "position": "F",
-   "status": "Out",
-   "note": "Aldama (knee) is probable to suit up for Friday's game against the Jazz.",
-   "returnDate": "2026-11-06",
-   "updated": "2026-11-05T22:24Z"
-  },
-  {
-   "team": "DAL",
-   "playerId": "espn:None",
-   "player": "Max Christie",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Christie (hip) is probable for Friday's game against the Jazz.",
-   "returnDate": "2026-11-06",
-   "updated": "2026-11-05T22:20Z"
   },
   {
    "team": "DAL",
@@ -278,9 +238,9 @@
    "player": "DeMar DeRozan",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "DeRozan has been ruled out for Wednesday's game against the Raptors due to lower-back spasms.",
+   "note": "DeRozan (back) is probable for Saturday's game against the Pacers.",
    "returnDate": "2026-11-07",
-   "updated": "2026-11-05T15:04Z"
+   "updated": "2026-11-06T22:48Z"
   },
   {
    "team": "DEN",
@@ -325,12 +285,22 @@
   {
    "team": "GS",
    "playerId": "espn:None",
-   "player": "Gui Santos",
+   "player": "Draymond Green",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Santos (knee) is questionable for Saturday's game versus Orlando, per Nick Friedell of The Athletic.",
+   "note": "Green (elbow) is listed as questionable ahead of Saturday's game against Orlando.",
    "returnDate": "2026-11-07",
-   "updated": "2026-11-06T20:49Z"
+   "updated": "2026-11-06T22:21Z"
+  },
+  {
+   "team": "GS",
+   "playerId": "espn:None",
+   "player": "Gary Payton II",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Payton is questionable to play Saturday against the Magic due to right calf tightness.",
+   "returnDate": "2026-11-07",
+   "updated": "2026-11-06T22:21Z"
   },
   {
    "team": "GS",
@@ -338,9 +308,19 @@
    "player": "Kristaps Porzingis",
    "position": "C",
    "status": "Out",
-   "note": "The Warriors have stopped issuing salary payments to Porzingis, who remains away from the team and is considering retirement, Anthony Slater and Shams Charania of ESPN reported Wednesday.",
-   "returnDate": "2026-12-01",
-   "updated": "2026-11-04T17:00Z"
+   "note": "Porzingis announced on his social media that he's stepping away from basketball.",
+   "returnDate": "2027-01-02",
+   "updated": "2026-11-06T21:26Z"
+  },
+  {
+   "team": "GS",
+   "playerId": "espn:None",
+   "player": "Gui Santos",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Santos (knee) is questionable for Saturday's game versus Orlando, per Nick Friedell of The Athletic.",
+   "returnDate": "2026-11-07",
+   "updated": "2026-11-06T20:49Z"
   },
   {
    "team": "GS",
@@ -385,22 +365,22 @@
   {
    "team": "IND",
    "playerId": "espn:None",
-   "player": "Kelly Oubre Jr.",
+   "player": "T.J. McConnell",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Oubre (calf) has been ruled out for Wednesday's game against the Grizzlies.",
+   "status": "Out",
+   "note": "McConnell (hamstring) is questionable for Saturday's game against Denver.",
    "returnDate": "2026-11-07",
-   "updated": "2026-11-05T15:00Z"
+   "updated": "2026-11-06T23:06Z"
   },
   {
    "team": "IND",
    "playerId": "espn:None",
-   "player": "T.J. McConnell",
+   "player": "Kelly Oubre Jr.",
    "position": "G",
-   "status": "Out",
-   "note": "McConnell (hamstring) is out for Monday's game against the Hawks and remains week-to-week.",
-   "returnDate": "2026-11-09",
-   "updated": "2026-11-02T18:19Z"
+   "status": "Day-To-Day",
+   "note": "Oubre (calf) is questionable for Saturday's game against Denver.",
+   "returnDate": "2026-11-07",
+   "updated": "2026-11-06T23:04Z"
   },
   {
    "team": "IND",
@@ -547,10 +527,10 @@
    "playerId": "espn:None",
    "player": "Josh Hart",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Hart is out for Wednesday's game against the Bulls due to right ankle soreness.",
-   "returnDate": "2026-11-07",
-   "updated": "2026-11-05T15:00Z"
+   "status": "Out",
+   "note": "Hart is out for Saturday's game against the Cavaliers due to right ankle soreness.",
+   "returnDate": "2026-11-10",
+   "updated": "2026-11-06T21:48Z"
   },
   {
    "team": "OKC",
@@ -667,10 +647,10 @@
    "playerId": "espn:None",
    "player": "Adem Bona",
    "position": "C",
-   "status": "Day-To-Day",
-   "note": "Bona (back) is doubtful to play in Friday's game against the Cavaliers, Ky Carlin of USA Today reports.",
-   "returnDate": "2026-11-06",
-   "updated": "2026-11-05T22:18Z"
+   "status": "Out",
+   "note": "Bona (neck) is listed as out for Friday's game versus the Cavaliers.",
+   "returnDate": "2026-11-08",
+   "updated": "2026-11-06T23:10Z"
   },
   {
    "team": "PHI",
@@ -907,10 +887,10 @@
    "playerId": "espn:None",
    "player": "Anthony Davis",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Davis is questionable for Friday's game against the Hawks due to a right ankle sprain, Josh Robbins of The Athletic reports.",
-   "returnDate": "2026-11-06",
-   "updated": "2026-11-05T22:51Z"
+   "status": "Out",
+   "note": "Davis (ankle) is listed as out for Friday's game against the Hawks.",
+   "returnDate": "2026-11-07",
+   "updated": "2026-11-06T22:37Z"
   },
   {
    "team": "WSH",
