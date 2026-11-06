@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-06T03:24:42Z",
+ "updatedAt": "2026-11-06T06:47:45Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -1582,8 +1582,11 @@
    "away": "ORL",
    "home": "PHX",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 104,
+    "home": 117
+   }
   },
   {
    "id": "2026-11-05_MIA_GS",
@@ -1592,8 +1595,11 @@
    "away": "MIA",
    "home": "GS",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 100,
+    "home": 120
+   }
   },
   {
    "id": "2026-11-06_WSH_ATL",
