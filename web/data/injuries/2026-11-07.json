@@ -1,36 +1,26 @@
 {
  "date": "2026-11-07",
- "capturedAt": "2026-11-07T18:08:26Z",
+ "capturedAt": "2026-11-07T20:12:47Z",
  "players": [
   {
    "team": "ATL",
    "playerId": "espn:None",
    "player": "Keshon Gilbert",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Gilbert is out for Friday's game against the Wizards due to left knee inflammation.",
-   "returnDate": "2026-11-07",
-   "updated": "2026-11-07T15:08Z"
+   "status": "Out",
+   "note": "Gilbert (knee) is out for Saturday's game against Brooklyn.",
+   "returnDate": "2026-11-09",
+   "updated": "2026-11-07T18:17Z"
   },
   {
    "team": "ATL",
    "playerId": "espn:None",
    "player": "Asa Newell",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Newell (toe) is out for Friday's game against Washington.",
-   "returnDate": "2026-11-09",
-   "updated": "2026-11-07T15:07Z"
-  },
-  {
-   "team": "ATL",
-   "playerId": "espn:None",
-   "player": "Jalen Johnson",
-   "position": "F",
    "status": "Out",
-   "note": "Johnson (ankle) is out for Friday's game against the Wizards.",
-   "returnDate": "2026-11-07",
-   "updated": "2026-11-06T22:06Z"
+   "note": "Newell (toe)  is out for Saturday's game against the Nets.",
+   "returnDate": "2026-11-09",
+   "updated": "2026-11-07T18:16Z"
   },
   {
    "team": "ATL",
@@ -38,9 +28,19 @@
    "player": "Jock Landale",
    "position": "C",
    "status": "Out",
-   "note": "Landale (hip) has been ruled out for Friday's game against the Wizards.",
+   "note": "Landale (hip) has been ruled out for Saturday's game against the Nets.",
+   "returnDate": "2026-11-09",
+   "updated": "2026-11-07T18:14Z"
+  },
+  {
+   "team": "ATL",
+   "playerId": "espn:None",
+   "player": "Jalen Johnson",
+   "position": "F",
+   "status": "Out",
+   "note": "Johnson (ankle) is probable for Saturday's game against Brooklyn.",
    "returnDate": "2026-11-07",
-   "updated": "2026-11-05T22:12Z"
+   "updated": "2026-11-07T18:10Z"
   },
   {
    "team": "ATL",
@@ -61,16 +61,6 @@
    "note": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
    "returnDate": "2027-07-01",
    "updated": "2026-09-21T19:50Z"
-  },
-  {
-   "team": "BOS",
-   "playerId": "espn:None",
-   "player": "Devin Carter",
-   "position": "G",
-   "status": "Out",
-   "note": "Carter (illness) practiced with the G League's Maine Celtics on Wednesday.",
-   "returnDate": "2026-11-06",
-   "updated": "2026-11-04T23:58Z"
   },
   {
    "team": "BKN",
@@ -101,16 +91,6 @@
    "note": "The Nets exercised Demin's third-year team option for the 2027-28 season, Sharif Phillips-Keaton of USA Today reports Thursday.",
    "returnDate": "2026-11-11",
    "updated": "2026-10-29T17:09Z"
-  },
-  {
-   "team": "BKN",
-   "playerId": "espn:None",
-   "player": "Tyler Bilodeau",
-   "position": "F",
-   "status": "Out",
-   "note": "Bilodeau (shoulder) has been ruled out for Sunday's game against Indiana.",
-   "returnDate": "2026-11-07",
-   "updated": "2026-10-25T17:19Z"
   },
   {
    "team": "CHA",
@@ -195,12 +175,22 @@
   {
    "team": "CLE",
    "playerId": "espn:None",
+   "player": "Jaylon Tyson",
+   "position": "G",
+   "status": "Out",
+   "note": "Tyson (ankle) is out for Saturday's game against the Knicks.",
+   "returnDate": "2026-11-09",
+   "updated": "2026-11-07T18:14Z"
+  },
+  {
+   "team": "CLE",
+   "playerId": "espn:None",
    "player": "Sam Merrill",
    "position": "G",
    "status": "Out",
-   "note": "Merrill (elbow) won't return to Friday's game against the 76ers, Dave McMenamin of ESPN.com reports.",
+   "note": "Merrill (elbow) is out for Saturday's game against the Knicks.",
    "returnDate": "2026-11-09",
-   "updated": "2026-11-07T18:06Z"
+   "updated": "2026-11-07T18:13Z"
   },
   {
    "team": "CLE",
@@ -208,19 +198,9 @@
    "player": "Jarrett Allen",
    "position": "C",
    "status": "Out",
-   "note": "Allen (knee) is out for Friday's game against the 76ers.",
+   "note": "Allen (knee) is out for Saturday's game against the Knicks",
    "returnDate": "2026-11-09",
-   "updated": "2026-11-07T18:06Z"
-  },
-  {
-   "team": "CLE",
-   "playerId": "espn:None",
-   "player": "Jaylon Tyson",
-   "position": "G",
-   "status": "Out",
-   "note": "Tyson (ankle) is out for Friday's game against the 76ers.",
-   "returnDate": "2026-11-07",
-   "updated": "2026-11-05T22:23Z"
+   "updated": "2026-11-07T18:11Z"
   },
   {
    "team": "DAL",
@@ -465,6 +445,16 @@
   {
    "team": "MEM",
    "playerId": "espn:None",
+   "player": "Richie Saunders",
+   "position": "G",
+   "status": "Out",
+   "note": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
+   "returnDate": "2026-12-01",
+   "updated": "2026-11-07T17:24Z"
+  },
+  {
+   "team": "MEM",
+   "playerId": "espn:None",
    "player": "Isaiah Stewart",
    "position": "C",
    "status": "Out",
@@ -481,16 +471,6 @@
    "note": "Pippen (back) has been ruled out for Friday's game against Oklahoma City.",
    "returnDate": "2026-11-09",
    "updated": "2026-11-05T23:03Z"
-  },
-  {
-   "team": "MIL",
-   "playerId": "espn:None",
-   "player": "Kam Jones",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Jones (ankle/two-way player) is out for Friday's game against Toronto.",
-   "returnDate": "2026-11-06",
-   "updated": "2026-11-06T15:08Z"
   },
   {
    "team": "MIN",
@@ -557,10 +537,10 @@
    "playerId": "espn:None",
    "player": "Jaylin Williams",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Williams (back) has been ruled out for Friday's game against the Grizzlies.",
-   "returnDate": "2026-11-07",
-   "updated": "2026-11-07T15:04Z"
+   "status": "Out",
+   "note": "Williams (back) has been ruled out for Saturday's game against the Wizards, Brandon Rahbar of DailyThunder.com reports.",
+   "returnDate": "2026-11-10",
+   "updated": "2026-11-07T19:10Z"
   },
   {
    "team": "OKC",
@@ -601,6 +581,16 @@
    "note": "Williams (leg) underwent successful surgery Wednesday to \"address a fractured left fibula and reconstruction of ankle ligaments following a fracture and dislocation.\" He will be re-evaluated before the end of the regular season, Tim MacMahon of ESPN.com reports.",
    "returnDate": "2027-03-02",
    "updated": "2026-10-28T23:41Z"
+  },
+  {
+   "team": "ORL",
+   "playerId": "espn:None",
+   "player": "Desmond Bane",
+   "position": "G",
+   "status": "Out",
+   "note": "Bane (illness) has been ruled out for Saturday's game against the Warriors.",
+   "returnDate": "2026-11-10",
+   "updated": "2026-11-07T19:36Z"
   },
   {
    "team": "ORL",
@@ -863,24 +853,14 @@
    "updated": "2026-10-27T19:25Z"
   },
   {
-   "team": "UTAH",
-   "playerId": "espn:None",
-   "player": "Trey Alexander",
-   "position": "G",
-   "status": "Out",
-   "note": "Alexander won't play Wednesday against the Grizzlies due to a left knee bone bruise.",
-   "returnDate": "2026-11-06",
-   "updated": "2026-10-24T23:18Z"
-  },
-  {
    "team": "WSH",
    "playerId": "espn:None",
    "player": "Anthony Davis",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Davis (ankle) is listed as out for Friday's game against the Hawks.",
+   "note": "Davis (ankle) is questionable for Saturday's game against the Thunder.",
    "returnDate": "2026-11-07",
-   "updated": "2026-11-07T15:05Z"
+   "updated": "2026-11-07T19:13Z"
   },
   {
    "team": "WSH",
