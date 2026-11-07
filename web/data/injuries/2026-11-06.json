@@ -1,6 +1,6 @@
 {
  "date": "2026-11-06",
- "capturedAt": "2026-11-06T23:44:14Z",
+ "capturedAt": "2026-11-07T01:53:11Z",
  "players": [
   {
    "team": "ATL",
@@ -105,6 +105,16 @@
   {
    "team": "CHA",
    "playerId": "espn:None",
+   "player": "Brandon Miller",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Miller (groin) won't return to Friday's game against the Celtics, Brett Siegel of ClutchPoints.com reports.",
+   "returnDate": "2026-11-09",
+   "updated": "2026-11-07T01:07Z"
+  },
+  {
+   "team": "CHA",
+   "playerId": "espn:None",
    "player": "Dennis Schroder",
    "position": "G",
    "status": "Out",
@@ -175,32 +185,22 @@
   {
    "team": "CLE",
    "playerId": "espn:None",
+   "player": "Jarrett Allen",
+   "position": "C",
+   "status": "Out",
+   "note": "Allen (knee) is out for Friday's game against the 76ers.",
+   "returnDate": "2026-11-07",
+   "updated": "2026-11-06T23:55Z"
+  },
+  {
+   "team": "CLE",
+   "playerId": "espn:None",
    "player": "Jaylon Tyson",
    "position": "G",
    "status": "Out",
    "note": "Tyson (ankle) is out for Friday's game against the 76ers.",
    "returnDate": "2026-11-07",
    "updated": "2026-11-05T22:23Z"
-  },
-  {
-   "team": "CLE",
-   "playerId": "espn:None",
-   "player": "Peyton Watson",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Watson (hamstring) is questionable for Friday's game against the 76ers.",
-   "returnDate": "2026-11-06",
-   "updated": "2026-11-05T22:15Z"
-  },
-  {
-   "team": "CLE",
-   "playerId": "espn:None",
-   "player": "Jarrett Allen",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Allen (knee) is questionable for Friday's game against Philadelphia.",
-   "returnDate": "2026-11-06",
-   "updated": "2026-11-05T22:13Z"
   },
   {
    "team": "DAL",
@@ -241,16 +241,6 @@
    "note": "DeRozan (back) is probable for Saturday's game against the Pacers.",
    "returnDate": "2026-11-07",
    "updated": "2026-11-06T22:48Z"
-  },
-  {
-   "team": "DEN",
-   "playerId": "espn:None",
-   "player": "Spencer Jones",
-   "position": "F",
-   "status": "Out",
-   "note": "Jones (hamstring) is out for Wednesday's game against the Raptors.",
-   "returnDate": "2026-11-11",
-   "updated": "2026-11-03T23:51Z"
   },
   {
    "team": "DEN",
@@ -675,22 +665,22 @@
   {
    "team": "PHX",
    "playerId": "espn:None",
-   "player": "Jordan Goodwin",
-   "position": "G",
+   "player": "Rasheer Fleming",
+   "position": "F",
    "status": "Day-To-Day",
-   "note": "Goodwin (calf) is out for Thursday's game against Orlando.",
+   "note": "Fleming (ankle) is questionable for Saturday's game against the Rockets.",
    "returnDate": "2026-11-07",
-   "updated": "2026-11-06T04:56Z"
+   "updated": "2026-11-07T00:20Z"
   },
   {
    "team": "PHX",
    "playerId": "espn:None",
-   "player": "Rasheer Fleming",
-   "position": "F",
+   "player": "Jordan Goodwin",
+   "position": "G",
    "status": "Day-To-Day",
-   "note": "Fleming is out for Thursday's game against the Magic due to a sprained left ankle.",
+   "note": "Goodwin (calf) is doubtful for Saturday's game against the Rockets.",
    "returnDate": "2026-11-07",
-   "updated": "2026-11-06T04:56Z"
+   "updated": "2026-11-07T00:20Z"
   },
   {
    "team": "PHX",
@@ -737,10 +727,10 @@
    "playerId": "espn:None",
    "player": "De'Andre Hunter",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Hunter is questionable for Friday against the Spurs due to an illness.",
-   "returnDate": "2026-11-06",
-   "updated": "2026-11-06T21:07Z"
+   "status": "Out",
+   "note": "Hunter (illness) is listed as out for Friday's game against San Antonio.",
+   "returnDate": "2026-11-08",
+   "updated": "2026-11-07T00:36Z"
   },
   {
    "team": "SAC",
@@ -795,42 +785,22 @@
   {
    "team": "TOR",
    "playerId": "espn:None",
-   "player": "Jakob Poeltl",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Poeltl (shoulder) is listed as probable for Friday's game against Milwaukee.",
-   "returnDate": "2026-11-06",
-   "updated": "2026-11-06T18:03Z"
+   "player": "Scottie Barnes",
+   "position": "F",
+   "status": "Out",
+   "note": "Barnes (adductor) is listed as out for Friday's game against Milwaukee, Michael Grange of Sportsnet.ca reports.",
+   "returnDate": "2026-11-09",
+   "updated": "2026-11-06T23:44Z"
   },
   {
    "team": "TOR",
    "playerId": "espn:None",
    "player": "Immanuel Quickley",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Quickley (hamstring) is questionable for Friday against the Bucks.",
-   "returnDate": "2026-11-06",
-   "updated": "2026-11-06T17:59Z"
-  },
-  {
-   "team": "TOR",
-   "playerId": "espn:None",
-   "player": "Scottie Barnes",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Barnes (adductor) was not present at the morning shootaround, Michael Grange of Sportsnet.careports.",
-   "returnDate": "2026-11-06",
-   "updated": "2026-11-06T17:47Z"
-  },
-  {
-   "team": "TOR",
-   "playerId": "espn:None",
-   "player": "Kyle Anderson",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Anderson is questionable for Friday against the Bucks due to illness.",
-   "returnDate": "2026-11-06",
-   "updated": "2026-11-06T16:06Z"
+   "status": "Out",
+   "note": "Quickley (hamstring) won't play Friday in Milwaukee, Michael Grange of Sportsnet.ca reports.",
+   "returnDate": "2026-11-09",
+   "updated": "2026-11-06T23:41Z"
   },
   {
    "team": "TOR",
