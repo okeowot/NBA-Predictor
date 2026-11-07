@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-07T05:59:19Z",
+ "updatedAt": "2026-11-07T07:09:07Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -1712,8 +1712,11 @@
    "away": "POR",
    "home": "LAL",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 118,
+    "home": 124
+   }
   },
   {
    "id": "2026-11-07_DEN_IND",
