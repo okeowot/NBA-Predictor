@@ -1,7 +1,27 @@
 {
  "date": "2026-11-07",
- "capturedAt": "2026-11-07T13:26:47Z",
+ "capturedAt": "2026-11-07T18:08:26Z",
  "players": [
+  {
+   "team": "ATL",
+   "playerId": "espn:None",
+   "player": "Keshon Gilbert",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Gilbert is out for Friday's game against the Wizards due to left knee inflammation.",
+   "returnDate": "2026-11-07",
+   "updated": "2026-11-07T15:08Z"
+  },
+  {
+   "team": "ATL",
+   "playerId": "espn:None",
+   "player": "Asa Newell",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Newell (toe) is out for Friday's game against Washington.",
+   "returnDate": "2026-11-09",
+   "updated": "2026-11-07T15:07Z"
+  },
   {
    "team": "ATL",
    "playerId": "espn:None",
@@ -11,26 +31,6 @@
    "note": "Johnson (ankle) is out for Friday's game against the Wizards.",
    "returnDate": "2026-11-07",
    "updated": "2026-11-06T22:06Z"
-  },
-  {
-   "team": "ATL",
-   "playerId": "espn:None",
-   "player": "Keshon Gilbert",
-   "position": "G",
-   "status": "Out",
-   "note": "Gilbert is out for Friday's game against the Wizards due to left knee inflammation.",
-   "returnDate": "2026-11-07",
-   "updated": "2026-11-05T22:41Z"
-  },
-  {
-   "team": "ATL",
-   "playerId": "espn:None",
-   "player": "Asa Newell",
-   "position": "F",
-   "status": "Out",
-   "note": "Newell (toe) is out for Friday's game against Washington.",
-   "returnDate": "2026-11-07",
-   "updated": "2026-11-05T22:33Z"
   },
   {
    "team": "ATL",
@@ -75,6 +75,16 @@
   {
    "team": "BKN",
    "playerId": "espn:None",
+   "player": "Noah Clowney",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Clowney is listed as questionable for Saturday's game against the Hawks due to an illness.",
+   "returnDate": "2026-11-07",
+   "updated": "2026-11-07T15:19Z"
+  },
+  {
+   "team": "BKN",
+   "playerId": "espn:None",
    "player": "Day'Ron Sharpe",
    "position": "C",
    "status": "Day-To-Day",
@@ -99,8 +109,18 @@
    "position": "F",
    "status": "Out",
    "note": "Bilodeau (shoulder) has been ruled out for Sunday's game against Indiana.",
-   "returnDate": "2026-11-06",
+   "returnDate": "2026-11-07",
    "updated": "2026-10-25T17:19Z"
+  },
+  {
+   "team": "CHA",
+   "playerId": "espn:None",
+   "player": "Moussa Diabate",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Diabate (quadriceps) has been ruled out for Friday's game against Boston, according to the Hornets' official injury report.",
+   "returnDate": "2026-11-09",
+   "updated": "2026-11-07T17:39Z"
   },
   {
    "team": "CHA",
@@ -121,16 +141,6 @@
    "note": "Schroder (thigh) is out for Friday's game versus Boston.",
    "returnDate": "2026-11-09",
    "updated": "2026-11-06T18:09Z"
-  },
-  {
-   "team": "CHA",
-   "playerId": "espn:None",
-   "player": "Moussa Diabate",
-   "position": "F",
-   "status": "Out",
-   "note": "Diabate (quadriceps) has been ruled out for Friday's game against Boston, according to the Hornets' official injury report.",
-   "returnDate": "2026-11-09",
-   "updated": "2026-11-06T18:08Z"
   },
   {
    "team": "CHA",
@@ -189,8 +199,8 @@
    "position": "G",
    "status": "Out",
    "note": "Merrill (elbow) won't return to Friday's game against the 76ers, Dave McMenamin of ESPN.com reports.",
-   "returnDate": "2026-11-07",
-   "updated": "2026-11-07T02:10Z"
+   "returnDate": "2026-11-09",
+   "updated": "2026-11-07T18:06Z"
   },
   {
    "team": "CLE",
@@ -199,8 +209,8 @@
    "position": "C",
    "status": "Out",
    "note": "Allen (knee) is out for Friday's game against the 76ers.",
-   "returnDate": "2026-11-07",
-   "updated": "2026-11-06T23:55Z"
+   "returnDate": "2026-11-09",
+   "updated": "2026-11-07T18:06Z"
   },
   {
    "team": "CLE",
@@ -487,10 +497,10 @@
    "playerId": "espn:None",
    "player": "Joan Beringer",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Beringer was ruled out for the second half of Friday's game against the Pelicans due to a nasal fracture, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
    "returnDate": "2026-11-08",
-   "updated": "2026-11-07T02:41Z"
+   "updated": "2026-11-07T15:05Z"
   },
   {
    "team": "MIN",
@@ -547,20 +557,10 @@
    "playerId": "espn:None",
    "player": "Jaylin Williams",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Williams (back) has been ruled out for Friday's game against the Grizzlies.",
    "returnDate": "2026-11-07",
-   "updated": "2026-11-05T23:20Z"
-  },
-  {
-   "team": "OKC",
-   "playerId": "espn:None",
-   "player": "Nikola Topic",
-   "position": "G",
-   "status": "Out",
-   "note": "Topic (back) is listed as out for Wednesday's game against Cleveland.",
-   "returnDate": "2026-11-13",
-   "updated": "2026-11-03T22:49Z"
+   "updated": "2026-11-07T15:04Z"
   },
   {
    "team": "OKC",
@@ -657,10 +657,10 @@
    "playerId": "espn:None",
    "player": "Adem Bona",
    "position": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Bona (neck) is listed as out for Friday's game versus the Cavaliers.",
    "returnDate": "2026-11-08",
-   "updated": "2026-11-06T23:10Z"
+   "updated": "2026-11-07T17:38Z"
   },
   {
    "team": "PHI",
@@ -747,10 +747,10 @@
    "playerId": "espn:None",
    "player": "De'Andre Hunter",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Hunter (illness) is listed as out for Friday's game against San Antonio.",
    "returnDate": "2026-11-08",
-   "updated": "2026-11-07T00:36Z"
+   "updated": "2026-11-07T15:05Z"
   },
   {
    "team": "SAC",
@@ -807,20 +807,20 @@
    "playerId": "espn:None",
    "player": "Scottie Barnes",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Barnes (adductor) is listed as out for Friday's game against Milwaukee, Michael Grange of Sportsnet.ca reports.",
    "returnDate": "2026-11-09",
-   "updated": "2026-11-06T23:44Z"
+   "updated": "2026-11-07T17:39Z"
   },
   {
    "team": "TOR",
    "playerId": "espn:None",
    "player": "Immanuel Quickley",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Quickley (hamstring) won't play Friday in Milwaukee, Michael Grange of Sportsnet.ca reports.",
    "returnDate": "2026-11-09",
-   "updated": "2026-11-06T23:41Z"
+   "updated": "2026-11-07T17:37Z"
   },
   {
    "team": "TOR",
@@ -877,10 +877,10 @@
    "playerId": "espn:None",
    "player": "Anthony Davis",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Davis (ankle) is listed as out for Friday's game against the Hawks.",
    "returnDate": "2026-11-07",
-   "updated": "2026-11-06T22:37Z"
+   "updated": "2026-11-07T15:05Z"
   },
   {
    "team": "WSH",
