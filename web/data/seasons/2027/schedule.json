@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-08T20:28:06Z",
+ "updatedAt": "2026-11-08T22:55:33Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -1816,8 +1816,11 @@
    "away": "PHI",
    "home": "CHI",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 127,
+    "home": 121
+   }
   },
   {
    "id": "2026-11-08_LAL_DET",

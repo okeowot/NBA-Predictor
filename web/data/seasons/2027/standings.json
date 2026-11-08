@@ -1,7 +1,15 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-08T20:28:06Z",
+ "updatedAt": "2026-11-08T22:55:33Z",
  "teams": [
+  {
+   "team": "PHI",
+   "conference": "East",
+   "w": 9,
+   "l": 2,
+   "pf": 1221,
+   "pa": 1187
+  },
   {
    "team": "SA",
    "conference": "West",
@@ -25,14 +33,6 @@
    "l": 2,
    "pf": 1220,
    "pa": 1143
-  },
-  {
-   "team": "PHI",
-   "conference": "East",
-   "w": 8,
-   "l": 2,
-   "pf": 1094,
-   "pa": 1066
   },
   {
    "team": "BOS",
@@ -211,14 +211,6 @@
    "pa": 925
   },
   {
-   "team": "CHI",
-   "conference": "East",
-   "w": 1,
-   "l": 7,
-   "pf": 893,
-   "pa": 1037
-  },
-  {
    "team": "UTAH",
    "conference": "West",
    "w": 1,
@@ -241,6 +233,14 @@
    "l": 8,
    "pf": 983,
    "pa": 1110
+  },
+  {
+   "team": "CHI",
+   "conference": "East",
+   "w": 1,
+   "l": 8,
+   "pf": 1014,
+   "pa": 1164
   }
  ]
 }
