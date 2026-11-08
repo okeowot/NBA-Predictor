@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-11-07",
- "generatedAt": "2026-11-08T01:23:55Z",
+ "generatedAt": "2026-11-08T02:24:06Z",
  "games": [
   {
    "id": "2026-11-07_DEN_IND",
@@ -163,7 +163,7 @@
    "seasonType": "regular",
    "away": "ORL",
    "home": "GS",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261102_191635",
     "frozenAt": "2026-11-08T01:23:55Z",
@@ -199,7 +199,7 @@
    "seasonType": "regular",
    "away": "HOU",
    "home": "PHX",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261102_191635",
     "frozenAt": "2026-11-08T01:23:55Z",
@@ -238,7 +238,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261102_191635",
-    "frozenAt": "2026-11-08T01:23:55Z",
+    "frozenAt": "2026-11-08T02:24:06Z",
     "homeWinProb": 0.4651,
     "projectedScore": {
      "away": 114.6,
@@ -250,17 +250,17 @@
      "prob": 0.6584
     },
     "total": {
-     "pick": "under",
-     "line": 229.5,
-     "prob": 0.5091
+     "pick": "over",
+     "line": 228.5,
+     "prob": 0.5123
     }
    },
    "book": {
     "homeWinProb": 0.3429,
     "spreadHome": 5.5,
-    "total": 229.5,
-    "provider": "Draft Kings",
-    "asOf": "2026-11-08T01:23:55Z"
+    "total": 228.5,
+    "provider": "DraftKings",
+    "asOf": "2026-11-08T02:24:06Z"
    },
    "result": null,
    "injuries": []
