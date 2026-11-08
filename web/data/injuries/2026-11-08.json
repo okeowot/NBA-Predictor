@@ -1,26 +1,26 @@
 {
  "date": "2026-11-08",
- "capturedAt": "2026-11-08T13:46:54Z",
+ "capturedAt": "2026-11-08T18:25:33Z",
  "players": [
-  {
-   "team": "ATL",
-   "playerId": "espn:None",
-   "player": "Keshon Gilbert",
-   "position": "G",
-   "status": "Out",
-   "note": "Gilbert (knee) is out for Saturday's game against Brooklyn.",
-   "returnDate": "2026-11-09",
-   "updated": "2026-11-07T18:17Z"
-  },
   {
    "team": "ATL",
    "playerId": "espn:None",
    "player": "Asa Newell",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Newell (toe)  is out for Saturday's game against the Nets.",
    "returnDate": "2026-11-09",
-   "updated": "2026-11-07T18:16Z"
+   "updated": "2026-11-08T15:59Z"
+  },
+  {
+   "team": "ATL",
+   "playerId": "espn:None",
+   "player": "Keshon Gilbert",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Gilbert (knee) is out for Saturday's game against Brooklyn.",
+   "returnDate": "2026-11-09",
+   "updated": "2026-11-08T15:59Z"
   },
   {
    "team": "ATL",
@@ -51,6 +51,26 @@
    "note": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
    "returnDate": "2027-07-01",
    "updated": "2026-09-21T19:50Z"
+  },
+  {
+   "team": "BOS",
+   "playerId": "espn:None",
+   "player": "Mitchell Robinson",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Robinson provided three points (1-8 FG, 1-2 FT), 10 rebounds, one assist, one block and one steal over 20 minutes during Wednesday's 109-102 victory over the Bucks.",
+   "returnDate": "2026-11-08",
+   "updated": "2026-11-08T18:18Z"
+  },
+  {
+   "team": "BKN",
+   "playerId": "espn:None",
+   "player": "Grant Nelson",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Nelson signed a two-way contract with the Nets on Friday, Michael Scotto of HoopsHype.com reports.",
+   "returnDate": "2026-11-10",
+   "updated": "2026-11-08T16:21Z"
   },
   {
    "team": "BKN",
@@ -125,6 +145,16 @@
   {
    "team": "CHI",
    "playerId": "espn:None",
+   "player": "Norman Powell",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Powell (shoulder) is listed as questionable for Sunday's game against the 76ers.",
+   "returnDate": "2026-11-08",
+   "updated": "2026-11-08T15:07Z"
+  },
+  {
+   "team": "CHI",
+   "playerId": "espn:None",
    "player": "Tobe Awaka",
    "position": "F",
    "status": "Day-To-Day",
@@ -165,32 +195,32 @@
   {
    "team": "CLE",
    "playerId": "espn:None",
-   "player": "Jaylon Tyson",
-   "position": "G",
-   "status": "Out",
-   "note": "Tyson (ankle) is out for Saturday's game against the Knicks.",
-   "returnDate": "2026-11-09",
-   "updated": "2026-11-07T18:14Z"
-  },
-  {
-   "team": "CLE",
-   "playerId": "espn:None",
    "player": "Sam Merrill",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Merrill (elbow) is out for Saturday's game against the Knicks.",
    "returnDate": "2026-11-09",
-   "updated": "2026-11-07T18:13Z"
+   "updated": "2026-11-08T16:01Z"
   },
   {
    "team": "CLE",
    "playerId": "espn:None",
    "player": "Jarrett Allen",
    "position": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Allen (knee) is out for Saturday's game against the Knicks",
    "returnDate": "2026-11-09",
-   "updated": "2026-11-07T18:11Z"
+   "updated": "2026-11-08T16:01Z"
+  },
+  {
+   "team": "CLE",
+   "playerId": "espn:None",
+   "player": "Jaylon Tyson",
+   "position": "G",
+   "status": "Out",
+   "note": "Tyson (ankle) is out for Saturday's game against the Knicks.",
+   "returnDate": "2026-11-09",
+   "updated": "2026-11-07T18:14Z"
   },
   {
    "team": "DAL",
@@ -235,42 +265,22 @@
   {
    "team": "DET",
    "playerId": "espn:None",
+   "player": "Jalen Duren",
+   "position": "C",
+   "status": "Out",
+   "note": "Duren (hamstring) has begun on-court activity and will be re-evaluated in two weeks, Hunter Patterson of The Athletic reports.",
+   "returnDate": "2026-11-24",
+   "updated": "2026-11-08T16:05Z"
+  },
+  {
+   "team": "DET",
+   "playerId": "espn:None",
    "player": "Isaiah Joe",
    "position": "G",
    "status": "Out",
    "note": "Joe (hip) has been ruled out for Sunday's game against the Lakers.",
    "returnDate": "2026-11-09",
    "updated": "2026-11-07T21:59Z"
-  },
-  {
-   "team": "DET",
-   "playerId": "espn:None",
-   "player": "Isaac Jones",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Jones posted 18 points (6-14 FG, 0-3 3Pt, 3-3 FT), 10 rebounds, an assist, two steals and two blocks in Wednesday's 100-88 Summer League loss to the Suns.",
-   "returnDate": "2026-11-08",
-   "updated": "2026-11-07T21:57Z"
-  },
-  {
-   "team": "DET",
-   "playerId": "espn:None",
-   "player": "Elijah Harkless",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Harkless signed a two-way contract with the Pistons, Keith Smith of Spotrac.com reports.",
-   "returnDate": "2026-11-08",
-   "updated": "2026-11-07T21:57Z"
-  },
-  {
-   "team": "DET",
-   "playerId": "espn:None",
-   "player": "Jalen Duren",
-   "position": "C",
-   "status": "Out",
-   "note": "Duren will be re-evaluated in two weeks due to a right hamstring strain, Eric Vincent of ClutchPoints.com reports.",
-   "returnDate": "2026-11-09",
-   "updated": "2026-10-25T14:56Z"
   },
   {
    "team": "GS",
@@ -409,7 +419,7 @@
    "position": "G",
    "status": "Day-To-Day",
    "note": "Doncic (back) is questionable for Sunday's game against the Pistons.",
-   "returnDate": "2026-11-08",
+   "returnDate": "2026-11-09",
    "updated": "2026-11-07T22:11Z"
   },
   {
@@ -441,16 +451,6 @@
    "note": "Pippen (back) has been ruled out for Friday's game against Oklahoma City.",
    "returnDate": "2026-11-09",
    "updated": "2026-11-05T23:03Z"
-  },
-  {
-   "team": "MIN",
-   "playerId": "espn:None",
-   "player": "Joan Beringer",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Beringer (nose) is questionable for Sunday's game against the Jazz.",
-   "returnDate": "2026-11-08",
-   "updated": "2026-11-07T23:10Z"
   },
   {
    "team": "MIN",
@@ -487,10 +487,10 @@
    "playerId": "espn:None",
    "player": "Josh Hart",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Hart is out for Saturday's game against the Cavaliers due to right ankle soreness.",
    "returnDate": "2026-11-10",
-   "updated": "2026-11-06T21:48Z"
+   "updated": "2026-11-08T16:01Z"
   },
   {
    "team": "OKC",
@@ -547,10 +547,10 @@
    "playerId": "espn:None",
    "player": "Desmond Bane",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Bane (illness) has been ruled out for Saturday's game against the Warriors.",
    "returnDate": "2026-11-10",
-   "updated": "2026-11-07T19:36Z"
+   "updated": "2026-11-08T16:12Z"
   },
   {
    "team": "ORL",
@@ -665,22 +665,22 @@
   {
    "team": "POR",
    "playerId": "espn:None",
+   "player": "Robert Williams III",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Williams (rest) won't play in Saturday's game against the Spurs.",
+   "returnDate": "2026-11-10",
+   "updated": "2026-11-08T16:27Z"
+  },
+  {
+   "team": "POR",
+   "playerId": "espn:None",
    "player": "Ja Morant",
    "position": "G",
    "status": "Out",
    "note": "Head coach Micah Nori said Morant met with a doctor in Los Angeles, who gave him a positive outlook on his recovery from the hamstring injury. While Nori declined to update Morant's timetable, he added Morant \"may not be out for as long as we thought,\" Trail Blazers Insider Sean Highkin reports.",
    "returnDate": "2026-12-01",
    "updated": "2026-11-08T02:18Z"
-  },
-  {
-   "team": "POR",
-   "playerId": "espn:None",
-   "player": "Robert Williams III",
-   "position": "C",
-   "status": "Out",
-   "note": "Williams (rest) won't play in Saturday's game against the Spurs.",
-   "returnDate": "2026-11-10",
-   "updated": "2026-11-07T21:12Z"
   },
   {
    "team": "POR",
@@ -755,22 +755,22 @@
   {
    "team": "TOR",
    "playerId": "espn:None",
-   "player": "Scottie Barnes",
-   "position": "F",
+   "player": "Immanuel Quickley",
+   "position": "G",
    "status": "Day-To-Day",
-   "note": "Barnes (adductor) is listed as out for Friday's game against Milwaukee, Michael Grange of Sportsnet.ca reports.",
+   "note": "Quickley (hamstring) was a limited participant in Sunday's practice and will be listed as questionable for Monday's game against the Grizzlies, Michael Grange of Sportsnet.ca reports.",
    "returnDate": "2026-11-09",
-   "updated": "2026-11-07T17:39Z"
+   "updated": "2026-11-08T17:14Z"
   },
   {
    "team": "TOR",
    "playerId": "espn:None",
-   "player": "Immanuel Quickley",
-   "position": "G",
+   "player": "Scottie Barnes",
+   "position": "F",
    "status": "Day-To-Day",
-   "note": "Quickley (hamstring) won't play Friday in Milwaukee, Michael Grange of Sportsnet.ca reports.",
+   "note": "Barnes (adductor) was a limited participant in Sunday's practice and will be listed as questionable for Monday's game against the Grizzlies, Michael Grange of Sportsnet.ca reports.",
    "returnDate": "2026-11-09",
-   "updated": "2026-11-07T17:37Z"
+   "updated": "2026-11-08T17:11Z"
   },
   {
    "team": "TOR",
@@ -791,6 +791,16 @@
    "note": "Bittle (foot) is out for Monday's game against the Clippers and remains without a timetable to return.",
    "returnDate": "2026-11-09",
    "updated": "2026-11-02T20:20Z"
+  },
+  {
+   "team": "UTAH",
+   "playerId": "espn:None",
+   "player": "Keyonte George",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "George (illness) has been downgraded to questionable for Sunday's game against Minnesota.",
+   "returnDate": "2026-11-08",
+   "updated": "2026-11-08T16:20Z"
   },
   {
    "team": "UTAH",
@@ -825,22 +835,22 @@
   {
    "team": "WSH",
    "playerId": "espn:None",
-   "player": "Deandre Ayton",
-   "position": "C",
-   "status": "Out",
-   "note": "Ayton won't return to Saturday's game against the Thunder due to a lower leg injury.",
+   "player": "Anthony Davis",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Davis (ankle) won't play Saturday against the Thunder.",
    "returnDate": "2026-11-09",
-   "updated": "2026-11-08T02:47Z"
+   "updated": "2026-11-08T16:00Z"
   },
   {
    "team": "WSH",
    "playerId": "espn:None",
-   "player": "Anthony Davis",
-   "position": "F",
-   "status": "Out",
-   "note": "Davis (ankle) won't play Saturday against the Thunder.",
+   "player": "Deandre Ayton",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Ayton won't return to Saturday's game against the Thunder due to a lower leg injury.",
    "returnDate": "2026-11-09",
-   "updated": "2026-11-07T23:33Z"
+   "updated": "2026-11-08T14:55Z"
   },
   {
    "team": "WSH",
