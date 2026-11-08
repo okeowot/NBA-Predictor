@@ -1,7 +1,7 @@
 {
  "gameId": "2026-11-08_BKN_DAL",
  "modelVersion": "20261102_192510",
- "frozenAt": "2026-11-07T22:46:39Z",
+ "frozenAt": "2026-11-08T01:23:55Z",
  "props": [
   {
    "player": "Ben Saraf",
@@ -9,7 +9,7 @@
    "team": "BKN",
    "position": "G",
    "stat": "min",
-   "projection": 12.1,
+   "projection": 12.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -20,7 +20,7 @@
    "team": "BKN",
    "position": "G",
    "stat": "pts",
-   "projection": 5.7,
+   "projection": 5.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -31,7 +31,7 @@
    "team": "BKN",
    "position": "G",
    "stat": "reb",
-   "projection": 1.4,
+   "projection": 1.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -42,7 +42,7 @@
    "team": "BKN",
    "position": "G",
    "stat": "ast",
-   "projection": 2.2,
+   "projection": 2.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -53,7 +53,7 @@
    "team": "BKN",
    "position": "G",
    "stat": "pra",
-   "projection": 9.3,
+   "projection": 9.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -64,7 +64,7 @@
    "team": "BKN",
    "position": "G",
    "stat": "min",
-   "projection": 20.1,
+   "projection": 20.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -75,7 +75,7 @@
    "team": "BKN",
    "position": "G",
    "stat": "pts",
-   "projection": 7.7,
+   "projection": 8.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -86,7 +86,7 @@
    "team": "BKN",
    "position": "G",
    "stat": "reb",
-   "projection": 2.2,
+   "projection": 2.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -108,7 +108,7 @@
    "team": "BKN",
    "position": "G",
    "stat": "pra",
-   "projection": 12.7,
+   "projection": 13.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -119,7 +119,7 @@
    "team": "BKN",
    "position": "F",
    "stat": "min",
-   "projection": 31.3,
+   "projection": 31.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -130,7 +130,7 @@
    "team": "BKN",
    "position": "F",
    "stat": "pts",
-   "projection": 19.0,
+   "projection": 19.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -141,7 +141,7 @@
    "team": "BKN",
    "position": "F",
    "stat": "reb",
-   "projection": 6.6,
+   "projection": 6.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -163,7 +163,7 @@
    "team": "BKN",
    "position": "F",
    "stat": "pra",
-   "projection": 29.7,
+   "projection": 30.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -174,7 +174,7 @@
    "team": "BKN",
    "position": "F",
    "stat": "min",
-   "projection": 31.8,
+   "projection": 32.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -185,62 +185,62 @@
    "team": "BKN",
    "position": "F",
    "stat": "pts",
-   "projection": 20.9,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Michael Porter Jr.",
-   "playerId": "espn:4278104",
-   "team": "BKN",
-   "position": "F",
-   "stat": "reb",
-   "projection": 6.8,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Michael Porter Jr.",
-   "playerId": "espn:4278104",
-   "team": "BKN",
-   "position": "F",
-   "stat": "ast",
-   "projection": 1.9,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Michael Porter Jr.",
-   "playerId": "espn:4278104",
-   "team": "BKN",
-   "position": "F",
-   "stat": "pra",
-   "projection": 29.7,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Mikel Brown Jr.",
-   "playerId": "espn:5101761",
-   "team": "BKN",
-   "position": "G",
-   "stat": "min",
    "projection": 21.1,
    "basis": "model",
    "actual": null,
    "grade": null
   },
   {
+   "player": "Michael Porter Jr.",
+   "playerId": "espn:4278104",
+   "team": "BKN",
+   "position": "F",
+   "stat": "reb",
+   "projection": 6.9,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Michael Porter Jr.",
+   "playerId": "espn:4278104",
+   "team": "BKN",
+   "position": "F",
+   "stat": "ast",
+   "projection": 2.0,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Michael Porter Jr.",
+   "playerId": "espn:4278104",
+   "team": "BKN",
+   "position": "F",
+   "stat": "pra",
+   "projection": 30.0,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Mikel Brown Jr.",
+   "playerId": "espn:5101761",
+   "team": "BKN",
+   "position": "G",
+   "stat": "min",
+   "projection": 21.8,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
    "player": "Mikel Brown Jr.",
    "playerId": "espn:5101761",
    "team": "BKN",
    "position": "G",
    "stat": "pts",
-   "projection": 12.3,
+   "projection": 12.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -251,7 +251,7 @@
    "team": "BKN",
    "position": "G",
    "stat": "reb",
-   "projection": 2.1,
+   "projection": 2.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -262,7 +262,7 @@
    "team": "BKN",
    "position": "G",
    "stat": "ast",
-   "projection": 3.8,
+   "projection": 3.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -273,7 +273,7 @@
    "team": "BKN",
    "position": "G",
    "stat": "pra",
-   "projection": 18.2,
+   "projection": 18.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -295,7 +295,7 @@
    "team": "DAL",
    "position": "F",
    "stat": "pts",
-   "projection": 23.6,
+   "projection": 23.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -339,7 +339,7 @@
    "team": "DAL",
    "position": "G",
    "stat": "min",
-   "projection": 31.3,
+   "projection": 31.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -438,7 +438,7 @@
    "team": "DAL",
    "position": "F",
    "stat": "pra",
-   "projection": 21.1,
+   "projection": 21.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -515,7 +515,7 @@
    "team": "DAL",
    "position": "F",
    "stat": "pts",
-   "projection": 10.4,
+   "projection": 10.3,
    "basis": "model",
    "actual": null,
    "grade": null

@@ -1,6 +1,6 @@
 {
  "date": "2026-11-07",
- "capturedAt": "2026-11-07T22:46:39Z",
+ "capturedAt": "2026-11-08T01:23:55Z",
  "players": [
   {
    "team": "ATL",
@@ -51,16 +51,6 @@
    "note": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
    "returnDate": "2027-07-01",
    "updated": "2026-09-21T19:50Z"
-  },
-  {
-   "team": "BKN",
-   "playerId": "espn:None",
-   "player": "Noah Clowney",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Clowney is listed as questionable for Saturday's game against the Hawks due to an illness.",
-   "returnDate": "2026-11-07",
-   "updated": "2026-11-07T15:19Z"
   },
   {
    "team": "BKN",
@@ -285,42 +275,12 @@
   {
    "team": "GS",
    "playerId": "espn:None",
-   "player": "Draymond Green",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Green (elbow) is listed as questionable ahead of Saturday's game against Orlando.",
-   "returnDate": "2026-11-07",
-   "updated": "2026-11-06T22:21Z"
-  },
-  {
-   "team": "GS",
-   "playerId": "espn:None",
-   "player": "Gary Payton II",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Payton is questionable to play Saturday against the Magic due to right calf tightness.",
-   "returnDate": "2026-11-07",
-   "updated": "2026-11-06T22:21Z"
-  },
-  {
-   "team": "GS",
-   "playerId": "espn:None",
    "player": "Kristaps Porzingis",
    "position": "C",
    "status": "Out",
    "note": "Porzingis announced on his social media that he's stepping away from basketball.",
    "returnDate": "2027-01-02",
    "updated": "2026-11-06T21:26Z"
-  },
-  {
-   "team": "GS",
-   "playerId": "espn:None",
-   "player": "Gui Santos",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Santos (knee) is questionable for Saturday's game versus Orlando, per Nick Friedell of The Athletic.",
-   "returnDate": "2026-11-07",
-   "updated": "2026-11-06T20:49Z"
   },
   {
    "team": "GS",
@@ -398,9 +358,19 @@
    "player": "Brandon Ingram",
    "position": "F",
    "status": "Out",
-   "note": "Ingram (Achilles) has progressed to full contact basketball activities, per NBA writer Justin Russo.",
-   "returnDate": "2026-11-08",
-   "updated": "2026-11-06T20:20Z"
+   "note": "Ingram (Achilles) won't play in Sunday's game against New Orleans, Law Murray of The Athletic reports.",
+   "returnDate": "2026-11-10",
+   "updated": "2026-11-08T01:11Z"
+  },
+  {
+   "team": "LAC",
+   "playerId": "espn:None",
+   "player": "Isaiah Jackson",
+   "position": "F",
+   "status": "Out",
+   "note": "Jackson (groin) won't suit up for Sunday's game against the Pelicans, Law Murray of The Athletic reports.",
+   "returnDate": "2026-11-10",
+   "updated": "2026-11-08T01:03Z"
   },
   {
    "team": "LAC",
@@ -478,19 +448,9 @@
    "player": "Joan Beringer",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Beringer was ruled out for the second half of Friday's game against the Pelicans due to a nasal fracture, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
+   "note": "Beringer (nose) is questionable for Sunday's game against the Jazz.",
    "returnDate": "2026-11-08",
-   "updated": "2026-11-07T15:05Z"
-  },
-  {
-   "team": "MIN",
-   "playerId": "espn:None",
-   "player": "Terrence Shannon Jr.",
-   "position": "G",
-   "status": "Out",
-   "note": "Shannon (hip) has been ruled out for Friday's game against New Orleans.",
-   "returnDate": "2026-11-08",
-   "updated": "2026-11-06T18:06Z"
+   "updated": "2026-11-07T23:10Z"
   },
   {
    "team": "MIN",
@@ -645,12 +605,22 @@
   {
    "team": "PHI",
    "playerId": "espn:None",
-   "player": "Adem Bona",
+   "player": "Joel Embiid",
    "position": "C",
    "status": "Day-To-Day",
-   "note": "Bona (neck) is listed as out for Friday's game versus the Cavaliers.",
+   "note": "Embiid (foot) is probable for Sunday's game against the Bulls.",
    "returnDate": "2026-11-08",
-   "updated": "2026-11-07T17:38Z"
+   "updated": "2026-11-07T23:12Z"
+  },
+  {
+   "team": "PHI",
+   "playerId": "espn:None",
+   "player": "Adem Bona",
+   "position": "C",
+   "status": "Out",
+   "note": "Bona (back) is out for Sunday's game in Chicago.",
+   "returnDate": "2026-11-10",
+   "updated": "2026-11-07T23:07Z"
   },
   {
    "team": "PHI",
@@ -675,22 +645,12 @@
   {
    "team": "PHX",
    "playerId": "espn:None",
-   "player": "Rasheer Fleming",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Fleming (ankle) is questionable for Saturday's game against the Rockets.",
-   "returnDate": "2026-11-07",
-   "updated": "2026-11-07T00:20Z"
-  },
-  {
-   "team": "PHX",
-   "playerId": "espn:None",
    "player": "Jordan Goodwin",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Goodwin (calf) is doubtful for Saturday's game against the Rockets.",
-   "returnDate": "2026-11-07",
-   "updated": "2026-11-07T00:20Z"
+   "status": "Out",
+   "note": "Goodwin (calf) is out for Saturday's game against the Rockets.",
+   "returnDate": "2026-11-09",
+   "updated": "2026-11-08T01:08Z"
   },
   {
    "team": "PHX",
@@ -845,6 +805,16 @@
   {
    "team": "UTAH",
    "playerId": "espn:None",
+   "player": "Lauri Markkanen",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Markkanen is questionable for Sunday's game against the Timberwolves due to a right wrist sprain.",
+   "returnDate": "2026-11-08",
+   "updated": "2026-11-07T23:14Z"
+  },
+  {
+   "team": "UTAH",
+   "playerId": "espn:None",
    "player": "Jusuf Nurkic",
    "position": "C",
    "status": "Out",
@@ -867,10 +837,10 @@
    "playerId": "espn:None",
    "player": "Anthony Davis",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Davis (ankle) is questionable for Saturday's game against the Thunder.",
-   "returnDate": "2026-11-07",
-   "updated": "2026-11-07T19:13Z"
+   "status": "Out",
+   "note": "Davis (ankle) won't play Saturday against the Thunder.",
+   "returnDate": "2026-11-09",
+   "updated": "2026-11-07T23:33Z"
   },
   {
    "team": "WSH",

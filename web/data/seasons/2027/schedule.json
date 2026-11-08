@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-07T22:47:09Z",
+ "updatedAt": "2026-11-08T01:24:31Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -1725,8 +1725,11 @@
    "away": "DEN",
    "home": "IND",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 114,
+    "home": 102
+   }
   },
   {
    "id": "2026-11-07_BKN_ATL",
