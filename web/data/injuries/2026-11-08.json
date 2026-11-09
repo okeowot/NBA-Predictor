@@ -1,6 +1,6 @@
 {
  "date": "2026-11-08",
- "capturedAt": "2026-11-08T22:54:48Z",
+ "capturedAt": "2026-11-09T01:42:49Z",
  "players": [
   {
    "team": "ATL",
@@ -51,16 +51,6 @@
    "note": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
    "returnDate": "2027-07-01",
    "updated": "2026-09-21T19:50Z"
-  },
-  {
-   "team": "BOS",
-   "playerId": "espn:None",
-   "player": "Mitchell Robinson",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Robinson (illness) is questionable for Sunday's game versus Milwaukee, Bobby Krivitsky of Forbes.com reports.",
-   "returnDate": "2026-11-08",
-   "updated": "2026-11-08T18:21Z"
   },
   {
    "team": "BKN",
@@ -129,7 +119,7 @@
    "position": "G",
    "status": "Out",
    "note": "Schroder has been diagnosed with a left hamstring strain and will be reevaluated in two weeks, Michael Scotto of HoopsHype.com reports.",
-   "returnDate": "2026-11-23",
+   "returnDate": "2026-11-25",
    "updated": "2026-11-08T22:26Z"
   },
   {
@@ -225,22 +215,22 @@
   {
    "team": "DEN",
    "playerId": "espn:None",
-   "player": "DeMar DeRozan",
-   "position": "G",
+   "player": "Cameron Johnson",
+   "position": "F",
    "status": "Day-To-Day",
-   "note": "DeRozan is questionable for Monday's game against the Rockets due to lower back spasms.",
+   "note": "Johnson (lower body) is questionable for Monday's game against Houston.",
    "returnDate": "2026-11-09",
    "updated": "2026-11-08T22:51Z"
   },
   {
    "team": "DEN",
    "playerId": "espn:None",
-   "player": "Cameron Johnson",
-   "position": "F",
+   "player": "DeMar DeRozan",
+   "position": "G",
    "status": "Day-To-Day",
-   "note": "Johnson ended Saturday's 114-102 victory over the Pacers with 18 points (8-12 FG, 2-5 3Pt), four rebounds, one assist and one steal in 29 minutes.",
+   "note": "DeRozan is questionable for Monday's game against the Rockets due to lower back spasms.",
    "returnDate": "2026-11-09",
-   "updated": "2026-11-08T22:50Z"
+   "updated": "2026-11-08T22:51Z"
   },
   {
    "team": "DEN",
@@ -315,6 +305,16 @@
   {
    "team": "GS",
    "playerId": "espn:None",
+   "player": "Gui Santos",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Santos (knee) is listed as probable for Monday's game against New Orleans.",
+   "returnDate": "2026-11-09",
+   "updated": "2026-11-09T01:13Z"
+  },
+  {
+   "team": "GS",
+   "playerId": "espn:None",
    "player": "Kristaps Porzingis",
    "position": "C",
    "status": "Out",
@@ -348,9 +348,9 @@
    "player": "Clint Capela",
    "position": "C",
    "status": "Out",
-   "note": "Capela (ankle) is out for Saturday's game against the Suns.",
-   "returnDate": "2026-11-09",
-   "updated": "2026-11-06T20:32Z"
+   "note": "Capela (ankle) is listed as out for Monday's game against Denver.",
+   "returnDate": "2026-11-11",
+   "updated": "2026-11-08T22:56Z"
   },
   {
    "team": "HOU",
@@ -359,8 +359,18 @@
    "position": "C",
    "status": "Out",
    "note": "Head coach Ime Udoka said Wednesday that Adams (calf) is still without a timetable to return and will be evaluated on a \"weekly basis,\" Varun Shankar of the Houston Chronicle reports.",
-   "returnDate": "2026-11-09",
+   "returnDate": "2026-11-11",
    "updated": "2026-11-05T00:21Z"
+  },
+  {
+   "team": "IND",
+   "playerId": "espn:None",
+   "player": "T.J. McConnell",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "McConnell is questionable for Monday's game against the Mavericks due to a right hamstring strain.",
+   "returnDate": "2026-11-09",
+   "updated": "2026-11-08T23:24Z"
   },
   {
    "team": "IND",
@@ -445,12 +455,42 @@
   {
    "team": "LAL",
    "playerId": "espn:None",
+   "player": "Quentin Grimes",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Grimes went back to the locker room during Sunday's game against the Pistons, Dave McMenamin of ESPN.com reports.",
+   "returnDate": "2026-11-08",
+   "updated": "2026-11-09T01:07Z"
+  },
+  {
+   "team": "LAL",
+   "playerId": "espn:None",
    "player": "Luka Doncic",
    "position": "G",
    "status": "Out",
    "note": "Doncic has been ruled out for Sunday's game at Detroit due to lower-back tightness, Trevor Lane of LakersNation.com reports.",
    "returnDate": "2026-11-09",
    "updated": "2026-11-08T18:19Z"
+  },
+  {
+   "team": "MEM",
+   "playerId": "espn:None",
+   "player": "Scotty Pippen Jr.",
+   "position": "G",
+   "status": "Out",
+   "note": "Pippen (back) won't play in Monday's game versus the Raptors.",
+   "returnDate": "2026-11-11",
+   "updated": "2026-11-08T23:07Z"
+  },
+  {
+   "team": "MEM",
+   "playerId": "espn:None",
+   "player": "Isaiah Stewart",
+   "position": "C",
+   "status": "Out",
+   "note": "Stewart (knee) has been ruled out for Monday's game against Toronto.",
+   "returnDate": "2026-11-09",
+   "updated": "2026-11-08T23:01Z"
   },
   {
    "team": "MEM",
@@ -463,34 +503,14 @@
    "updated": "2026-11-07T17:24Z"
   },
   {
-   "team": "MEM",
-   "playerId": "espn:None",
-   "player": "Isaiah Stewart",
-   "position": "C",
-   "status": "Out",
-   "note": "Stewart (knee) has been ruled out for Friday's game against the Thunder.",
-   "returnDate": "2026-11-09",
-   "updated": "2026-11-05T23:04Z"
-  },
-  {
-   "team": "MEM",
-   "playerId": "espn:None",
-   "player": "Scotty Pippen Jr.",
-   "position": "G",
-   "status": "Out",
-   "note": "Pippen (back) has been ruled out for Friday's game against Oklahoma City.",
-   "returnDate": "2026-11-09",
-   "updated": "2026-11-05T23:03Z"
-  },
-  {
    "team": "MIL",
    "playerId": "espn:None",
    "player": "Gary Trent Jr.",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Trent (illness) has been downgraded to questionable for Sunday's game against Boston.",
-   "returnDate": "2026-11-08",
-   "updated": "2026-11-08T18:23Z"
+   "status": "Out",
+   "note": "Trent (illness) won't play in Sunday's game versus the Celtics.",
+   "returnDate": "2026-11-10",
+   "updated": "2026-11-08T23:58Z"
   },
   {
    "team": "MIN",
@@ -678,9 +698,9 @@
    "player": "Jordan Goodwin",
    "position": "G",
    "status": "Out",
-   "note": "Goodwin (calf) is out for Saturday's game against the Rockets.",
+   "note": "Goodwin (calf) is questionable for Monday's game against the Spurs.",
    "returnDate": "2026-11-09",
-   "updated": "2026-11-08T01:08Z"
+   "updated": "2026-11-09T00:23Z"
   },
   {
    "team": "PHX",
@@ -735,6 +755,16 @@
   {
    "team": "SAC",
    "playerId": "espn:None",
+   "player": "Domantas Sabonis",
+   "position": "F",
+   "status": "Out",
+   "note": "Sabonis (knee) is out for Sunday's game against the Heat.",
+   "returnDate": "2026-11-10",
+   "updated": "2026-11-09T01:03Z"
+  },
+  {
+   "team": "SAC",
+   "playerId": "espn:None",
    "player": "Maxime Raynaud",
    "position": "C",
    "status": "Out",
@@ -758,9 +788,19 @@
    "player": "Tobias Harris",
    "position": "F",
    "status": "Out",
-   "note": "Harris (calf) is listed as out for Saturday's game against Minnesota.",
+   "note": "Harris (calf) is listed as out for Monday's game against Phoenix.",
+   "returnDate": "2026-11-11",
+   "updated": "2026-11-09T00:27Z"
+  },
+  {
+   "team": "SA",
+   "playerId": "espn:None",
+   "player": "Devin Vassell",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Vassell is questionable for Monday's game against the Suns due to left adductor tightness.",
    "returnDate": "2026-11-09",
-   "updated": "2026-10-30T21:44Z"
+   "updated": "2026-11-09T00:20Z"
   },
   {
    "team": "SA",
@@ -815,22 +855,12 @@
   {
    "team": "UTAH",
    "playerId": "espn:None",
-   "player": "Keyonte George",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "George (illness) has been downgraded to questionable for Sunday's game against Minnesota.",
-   "returnDate": "2026-11-08",
-   "updated": "2026-11-08T16:20Z"
-  },
-  {
-   "team": "UTAH",
-   "playerId": "espn:None",
    "player": "Lauri Markkanen",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Markkanen is questionable for Sunday's game against the Timberwolves due to a right wrist sprain.",
-   "returnDate": "2026-11-08",
-   "updated": "2026-11-07T23:14Z"
+   "status": "Out",
+   "note": "Markkanen (wrist) is out for Sunday's game against the Timberwolves, Shreyas Laddha of The Salt Lake Tribune reports.",
+   "returnDate": "2026-11-10",
+   "updated": "2026-11-08T23:44Z"
   },
   {
    "team": "UTAH",

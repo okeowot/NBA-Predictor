@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-08T22:55:33Z",
+ "updatedAt": "2026-11-09T01:43:12Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -1829,8 +1829,11 @@
    "away": "LAL",
    "home": "DET",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 121,
+    "home": 116
+   }
   },
   {
    "id": "2026-11-08_UTAH_MIN",

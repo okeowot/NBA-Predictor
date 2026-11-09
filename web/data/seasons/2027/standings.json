@@ -1,7 +1,15 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-08T22:55:33Z",
+ "updatedAt": "2026-11-09T01:43:12Z",
  "teams": [
+  {
+   "team": "LAL",
+   "conference": "West",
+   "w": 9,
+   "l": 2,
+   "pf": 1341,
+   "pa": 1259
+  },
   {
    "team": "PHI",
    "conference": "East",
@@ -27,28 +35,12 @@
    "pa": 1042
   },
   {
-   "team": "LAL",
-   "conference": "West",
-   "w": 8,
-   "l": 2,
-   "pf": 1220,
-   "pa": 1143
-  },
-  {
    "team": "BOS",
    "conference": "East",
    "w": 7,
    "l": 2,
    "pf": 1033,
    "pa": 946
-  },
-  {
-   "team": "DET",
-   "conference": "East",
-   "w": 6,
-   "l": 2,
-   "pf": 889,
-   "pa": 814
   },
   {
    "team": "MIN",
@@ -73,6 +65,14 @@
    "l": 3,
    "pf": 1186,
    "pa": 1136
+  },
+  {
+   "team": "DET",
+   "conference": "East",
+   "w": 6,
+   "l": 3,
+   "pf": 1005,
+   "pa": 935
   },
   {
    "team": "MEM",
