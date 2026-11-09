@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-09T01:43:12Z",
+ "updatedAt": "2026-11-09T02:38:38Z",
  "teams": [
   {
    "team": "LAL",
@@ -45,10 +45,10 @@
   {
    "team": "MIN",
    "conference": "West",
-   "w": 7,
+   "w": 8,
    "l": 3,
-   "pf": 1184,
-   "pa": 1077
+   "pf": 1299,
+   "pa": 1177
   },
   {
    "team": "HOU",
@@ -211,14 +211,6 @@
    "pa": 925
   },
   {
-   "team": "UTAH",
-   "conference": "West",
-   "w": 1,
-   "l": 8,
-   "pf": 962,
-   "pa": 1064
-  },
-  {
    "team": "MIL",
    "conference": "East",
    "w": 1,
@@ -241,6 +233,14 @@
    "l": 8,
    "pf": 1014,
    "pa": 1164
+  },
+  {
+   "team": "UTAH",
+   "conference": "West",
+   "w": 1,
+   "l": 9,
+   "pf": 1062,
+   "pa": 1179
   }
  ]
 }
