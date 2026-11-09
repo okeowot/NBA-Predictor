@@ -1,6 +1,6 @@
 {
  "date": "2026-11-09",
- "capturedAt": "2026-11-09T16:45:56Z",
+ "capturedAt": "2026-11-09T23:04:21Z",
  "players": [
   {
    "team": "ATL",
@@ -21,16 +21,6 @@
    "note": "Gilbert (knee) has been ruled out for Monday's game against the Lakers.",
    "returnDate": "2026-11-13",
    "updated": "2026-11-08T22:13Z"
-  },
-  {
-   "team": "ATL",
-   "playerId": "espn:None",
-   "player": "Jock Landale",
-   "position": "C",
-   "status": "Out",
-   "note": "Landale (hip) is listed as questionable for Monday's game against the Lakers.",
-   "returnDate": "2026-11-09",
-   "updated": "2026-11-08T22:11Z"
   },
   {
    "team": "ATL",
@@ -85,6 +75,16 @@
   {
    "team": "CHA",
    "playerId": "espn:None",
+   "player": "Moussa Diabate",
+   "position": "F",
+   "status": "Out",
+   "note": "Diabate (quadriceps) has been downgraded to out for Monday's game against Cleveland.",
+   "returnDate": "2026-11-12",
+   "updated": "2026-11-09T22:16Z"
+  },
+  {
+   "team": "CHA",
+   "playerId": "espn:None",
    "player": "Grant Williams",
    "position": "F",
    "status": "Out",
@@ -100,16 +100,6 @@
    "status": "Out",
    "note": "Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.",
    "returnDate": "2026-12-12",
-   "updated": "2026-11-08T22:31Z"
-  },
-  {
-   "team": "CHA",
-   "playerId": "espn:None",
-   "player": "Moussa Diabate",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Diabate (quadriceps) is questionable for Monday's game against the Cavaliers.",
-   "returnDate": "2026-11-09",
    "updated": "2026-11-08T22:31Z"
   },
   {
@@ -185,6 +175,16 @@
   {
    "team": "DAL",
    "playerId": "espn:None",
+   "player": "Morez Johnson Jr.",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Johnson (leg) is questionable for Monday's game against Indiana.",
+   "returnDate": "2026-11-09",
+   "updated": "2026-11-09T18:50Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
    "player": "Sergio de Larrea",
    "position": "F",
    "status": "Out",
@@ -218,19 +218,9 @@
    "player": "Cameron Johnson",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Johnson (lower body) is questionable for Monday's game against Houston.",
+   "note": "Johnson (ankle) is probable for Monday against Houston.",
    "returnDate": "2026-11-09",
-   "updated": "2026-11-08T22:51Z"
-  },
-  {
-   "team": "DEN",
-   "playerId": "espn:None",
-   "player": "DeMar DeRozan",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "DeRozan is questionable for Monday's game against the Rockets due to lower back spasms.",
-   "returnDate": "2026-11-09",
-   "updated": "2026-11-08T22:51Z"
+   "updated": "2026-11-09T19:23Z"
   },
   {
    "team": "DEN",
@@ -238,19 +228,9 @@
    "player": "Christian Braun",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Braun (calf/illness) is listed as questionable for Monday's game against Houston.",
+   "note": "Braun (left calf contusion/illness) is probable for Monday's matchup against the Rockets.",
    "returnDate": "2026-11-09",
-   "updated": "2026-11-08T22:46Z"
-  },
-  {
-   "team": "DEN",
-   "playerId": "espn:None",
-   "player": "Jamal Murray",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Murray is questionable for Monday's game against the Rockets due to a left shin contusion.",
-   "returnDate": "2026-11-09",
-   "updated": "2026-11-08T22:43Z"
+   "updated": "2026-11-09T19:23Z"
   },
   {
    "team": "DEN",
@@ -258,9 +238,9 @@
    "player": "Aaron Gordon",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Gordon (lower body injury management) is listed as questionable for Monday's game against the Rockets.",
+   "note": "Gordon (left calf injury management) is probable for Monday's game against Houston.",
    "returnDate": "2026-11-09",
-   "updated": "2026-11-08T22:42Z"
+   "updated": "2026-11-09T19:21Z"
   },
   {
    "team": "DEN",
@@ -268,9 +248,29 @@
    "player": "Nikola Jokic",
    "position": "C",
    "status": "Day-To-Day",
-   "note": "Jokic (elbow) is listed as questionable for Monday's game in Houston.",
+   "note": "Jokic (right elbow sprain) is probable for Monday's game against the Rockets.",
    "returnDate": "2026-11-09",
-   "updated": "2026-11-08T22:36Z"
+   "updated": "2026-11-09T19:21Z"
+  },
+  {
+   "team": "DEN",
+   "playerId": "espn:None",
+   "player": "DeMar DeRozan",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "DeRozan (back) is probable for Monday against Houston.",
+   "returnDate": "2026-11-09",
+   "updated": "2026-11-09T19:20Z"
+  },
+  {
+   "team": "DEN",
+   "playerId": "espn:None",
+   "player": "Jamal Murray",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Murray (leg) is probable for Monday against Houston.",
+   "returnDate": "2026-11-09",
+   "updated": "2026-11-09T19:18Z"
   },
   {
    "team": "DEN",
@@ -285,6 +285,16 @@
   {
    "team": "DET",
    "playerId": "espn:None",
+   "player": "Isaiah Joe",
+   "position": "G",
+   "status": "Out",
+   "note": "Joe (hip) is out for Monday against the Wizards.",
+   "returnDate": "2026-11-17",
+   "updated": "2026-11-09T18:54Z"
+  },
+  {
+   "team": "DET",
+   "playerId": "espn:None",
    "player": "Jalen Duren",
    "position": "C",
    "status": "Out",
@@ -293,14 +303,14 @@
    "updated": "2026-11-08T16:05Z"
   },
   {
-   "team": "DET",
+   "team": "GS",
    "playerId": "espn:None",
-   "player": "Isaiah Joe",
+   "player": "Gary Payton II",
    "position": "G",
-   "status": "Out",
-   "note": "Joe (hip) has been ruled out for Sunday's game against the Lakers.",
+   "status": "Day-To-Day",
+   "note": "Payton (left knee soreness) is listed as questionable for Monday's game against New Orleans.",
    "returnDate": "2026-11-09",
-   "updated": "2026-11-07T21:59Z"
+   "updated": "2026-11-09T19:24Z"
   },
   {
    "team": "GS",
@@ -358,9 +368,9 @@
    "player": "Oscar Tshiebwe",
    "position": "C",
    "status": "Out",
-   "note": "Tshiebwe finished Wednesday's 132-100 win over the Bucks with seven points (3-3 FG, 1-2 FT), five rebounds, two assists, one block and one steal over 14 minutes.",
+   "note": "Tshiebwe has been ruled out for Monday's game against the Nuggets due to an illness.",
    "returnDate": "2026-11-11",
-   "updated": "2026-11-09T16:06Z"
+   "updated": "2026-11-09T17:36Z"
   },
   {
    "team": "HOU",
@@ -475,22 +485,22 @@
   {
    "team": "LAL",
    "playerId": "espn:None",
-   "player": "Luka Doncic",
+   "player": "Austin Reaves",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Doncic has been ruled out for Sunday's game at Detroit due to lower-back tightness, Trevor Lane of LakersNation.com reports.",
-   "returnDate": "2026-11-09",
-   "updated": "2026-11-09T15:22Z"
+   "status": "Out",
+   "note": "Reaves (illness) has been ruled out for Monday's game against Atlanta, Benjamin Royer of The Orange County Register reports.",
+   "returnDate": "2026-11-11",
+   "updated": "2026-11-09T22:33Z"
   },
   {
    "team": "LAL",
    "playerId": "espn:None",
    "player": "Quentin Grimes",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Grimes (finger) did not return to Sunday's game against the Pistons.",
-   "returnDate": "2026-11-09",
-   "updated": "2026-11-09T02:01Z"
+   "status": "Out",
+   "note": "Grimes (finger) is out for Monday's game against Atlanta, per Dave McMenamin of ESPN.com.",
+   "returnDate": "2026-11-11",
+   "updated": "2026-11-09T18:13Z"
   },
   {
    "team": "MEM",
@@ -525,6 +535,16 @@
   {
    "team": "MIL",
    "playerId": "espn:None",
+   "player": "Tyler Herro",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Herro (contusion) is listed as questionable for Tuesday's game against the Knicks.",
+   "returnDate": "2026-11-10",
+   "updated": "2026-11-09T22:21Z"
+  },
+  {
+   "team": "MIL",
+   "playerId": "espn:None",
    "player": "Gary Trent Jr.",
    "position": "G",
    "status": "Day-To-Day",
@@ -555,6 +575,36 @@
   {
    "team": "NO",
    "playerId": "espn:None",
+   "player": "Zion Williamson",
+   "position": "F",
+   "status": "Out",
+   "note": "Williamson (rest) is out for Monday's game against the Warriors.",
+   "returnDate": "2026-11-11",
+   "updated": "2026-11-09T21:49Z"
+  },
+  {
+   "team": "NO",
+   "playerId": "espn:None",
+   "player": "Trendon Watford",
+   "position": "F",
+   "status": "Out",
+   "note": "Watford (ankle) is out for Monday's game versus Utah.",
+   "returnDate": "2026-11-11",
+   "updated": "2026-11-09T20:50Z"
+  },
+  {
+   "team": "NO",
+   "playerId": "espn:None",
+   "player": "Trey Murphy III",
+   "position": "F",
+   "status": "Out",
+   "note": "Murphy (knees) has been ruled out for Monday's game against Golden State.",
+   "returnDate": "2026-11-11",
+   "updated": "2026-11-09T20:49Z"
+  },
+  {
+   "team": "NO",
+   "playerId": "espn:None",
    "player": "Yves Missi",
    "position": "C",
    "status": "Out",
@@ -568,9 +618,9 @@
    "player": "Josh Hart",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Hart is out for Saturday's game against the Cavaliers due to right ankle soreness.",
+   "note": "Hart is questionable for Tuesday's game against the Bucks due to right ankle soreness.",
    "returnDate": "2026-11-10",
-   "updated": "2026-11-08T16:01Z"
+   "updated": "2026-11-09T22:04Z"
   },
   {
    "team": "OKC",
@@ -687,10 +737,10 @@
    "playerId": "espn:None",
    "player": "Adem Bona",
    "position": "C",
-   "status": "Day-To-Day",
-   "note": "Bona (back) is out for Sunday's game in Chicago.",
-   "returnDate": "2026-11-10",
-   "updated": "2026-11-09T15:41Z"
+   "status": "Out",
+   "note": "Bona (back) is out for Tuesday's game against the Celtics.",
+   "returnDate": "2026-11-12",
+   "updated": "2026-11-09T22:03Z"
   },
   {
    "team": "PHI",
@@ -805,6 +855,16 @@
   {
    "team": "SA",
    "playerId": "espn:None",
+   "player": "Devin Vassell",
+   "position": "G",
+   "status": "Out",
+   "note": "Vassell (groin) is out for Monday's game against the Suns, Tom Orsborn of the San Antonio Express-News reports.",
+   "returnDate": "2026-11-11",
+   "updated": "2026-11-09T18:41Z"
+  },
+  {
+   "team": "SA",
+   "playerId": "espn:None",
    "player": "Tobias Harris",
    "position": "F",
    "status": "Out",
@@ -815,22 +875,32 @@
   {
    "team": "SA",
    "playerId": "espn:None",
-   "player": "Devin Vassell",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Vassell is questionable for Monday's game against the Suns due to left adductor tightness.",
-   "returnDate": "2026-11-09",
-   "updated": "2026-11-09T00:20Z"
-  },
-  {
-   "team": "SA",
-   "playerId": "espn:None",
    "player": "Jayden Quaintance",
    "position": "F",
    "status": "Out",
    "note": "Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports.",
    "returnDate": "2026-12-03",
    "updated": "2026-10-05T21:43Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
+   "player": "Scottie Barnes",
+   "position": "F",
+   "status": "Out",
+   "note": "Barnes (adductor) was a limited participant in Sunday's practice and will be listed as questionable for Monday's game against the Grizzlies, Michael Grange of Sportsnet.ca reports.",
+   "returnDate": "2026-11-11",
+   "updated": "2026-11-09T22:49Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
+   "player": "Collin Murray-Boyles",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Murray-Boyles (illness) is questionable for Monday's game versus Memphis, per Josh Lewenberg of TSN.ca.",
+   "returnDate": "2026-11-11",
+   "updated": "2026-11-09T18:28Z"
   },
   {
    "team": "TOR",
@@ -849,18 +919,8 @@
    "position": "G",
    "status": "Day-To-Day",
    "note": "Quickley (hamstring) was a limited participant in Sunday's practice and will be listed as questionable for Monday's game against the Grizzlies, Michael Grange of Sportsnet.ca reports.",
-   "returnDate": "2026-11-09",
+   "returnDate": "2026-11-11",
    "updated": "2026-11-08T17:14Z"
-  },
-  {
-   "team": "TOR",
-   "playerId": "espn:None",
-   "player": "Scottie Barnes",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Barnes (adductor) was a limited participant in Sunday's practice and will be listed as questionable for Monday's game against the Grizzlies, Michael Grange of Sportsnet.ca reports.",
-   "returnDate": "2026-11-09",
-   "updated": "2026-11-08T17:11Z"
   },
   {
    "team": "TOR",
@@ -915,22 +975,22 @@
   {
    "team": "WSH",
    "playerId": "espn:None",
+   "player": "Bilal Coulibaly",
+   "position": "G",
+   "status": "Out",
+   "note": "Coulibaly (hand) is listed as questionable for Monday's game against Detroit.",
+   "returnDate": "2026-11-11",
+   "updated": "2026-11-09T23:02Z"
+  },
+  {
+   "team": "WSH",
+   "playerId": "espn:None",
    "player": "Tristan Vukcevic",
    "position": "F",
    "status": "Out",
    "note": "Vukcevic (hip) has been ruled out for Monday's game against Detroit.",
    "returnDate": "2026-11-16",
    "updated": "2026-11-08T22:17Z"
-  },
-  {
-   "team": "WSH",
-   "playerId": "espn:None",
-   "player": "Anthony Davis",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Davis (ankle) is listed as questionable for Monday's game in Detroit.",
-   "returnDate": "2026-11-09",
-   "updated": "2026-11-08T22:08Z"
   },
   {
    "team": "WSH",

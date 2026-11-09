@@ -1,7 +1,7 @@
 {
  "gameId": "2026-11-09_MEM_TOR",
- "modelVersion": "20261102_192510",
- "frozenAt": "2026-11-09T16:45:56Z",
+ "modelVersion": "20261109_194849",
+ "frozenAt": "2026-11-09T23:04:21Z",
  "props": [
   {
    "player": "Cameron Boozer",
@@ -79,7 +79,7 @@
    "team": "MEM",
    "position": "F",
    "stat": "pts",
-   "projection": 12.3,
+   "projection": 12.4,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -91,7 +91,7 @@
    "team": "MEM",
    "position": "F",
    "stat": "reb",
-   "projection": 6.5,
+   "projection": 6.6,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -119,7 +119,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 22.5
+   "line": 23.5
   },
   {
    "player": "Jaylen Wells",
@@ -127,7 +127,7 @@
    "team": "MEM",
    "position": "F",
    "stat": "min",
-   "projection": 24.6,
+   "projection": 24.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -154,7 +154,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 2.5
+   "line": 3.5
   },
   {
    "player": "Jaylen Wells",
@@ -242,7 +242,7 @@
    "team": "MEM",
    "position": "G",
    "stat": "min",
-   "projection": 26.4,
+   "projection": 26.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -253,7 +253,7 @@
    "team": "MEM",
    "position": "G",
    "stat": "pts",
-   "projection": 20.7,
+   "projection": 20.6,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -277,7 +277,7 @@
    "team": "MEM",
    "position": "G",
    "stat": "ast",
-   "projection": 4.8,
+   "projection": 4.7,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -289,7 +289,7 @@
    "team": "MEM",
    "position": "G",
    "stat": "pra",
-   "projection": 28.4,
+   "projection": 28.2,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -315,8 +315,7 @@
    "projection": 15.3,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 18.5
+   "grade": null
   },
   {
    "player": "Immanuel Quickley",
@@ -327,8 +326,7 @@
    "projection": 3.2,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 3.5
+   "grade": null
   },
   {
    "player": "Immanuel Quickley",
@@ -339,8 +337,7 @@
    "projection": 5.3,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 5.5
+   "grade": null
   },
   {
    "player": "Immanuel Quickley",
@@ -351,8 +348,7 @@
    "projection": 23.8,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 28.5
+   "grade": null
   },
   {
    "player": "Ja'Kobe Walter",
@@ -360,7 +356,7 @@
    "team": "TOR",
    "position": "G",
    "stat": "min",
-   "projection": 27.3,
+   "projection": 27.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -374,8 +370,7 @@
    "projection": 10.0,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 12.5
+   "grade": null
   },
   {
    "player": "Ja'Kobe Walter",
@@ -386,8 +381,7 @@
    "projection": 3.5,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 3.5
+   "grade": null
   },
   {
    "player": "Ja'Kobe Walter",
@@ -395,7 +389,7 @@
    "team": "TOR",
    "position": "G",
    "stat": "ast",
-   "projection": 2.1,
+   "projection": 2.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -409,8 +403,7 @@
    "projection": 15.6,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 18.5
+   "grade": null
   },
   {
    "player": "Kawhi Leonard",
@@ -418,7 +411,7 @@
    "team": "TOR",
    "position": "F",
    "stat": "min",
-   "projection": 26.8,
+   "projection": 26.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -429,7 +422,7 @@
    "team": "TOR",
    "position": "F",
    "stat": "pts",
-   "projection": 22.1,
+   "projection": 22.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -451,7 +444,7 @@
    "team": "TOR",
    "position": "F",
    "stat": "ast",
-   "projection": 2.7,
+   "projection": 2.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -473,7 +466,7 @@
    "team": "TOR",
    "position": "F",
    "stat": "min",
-   "projection": 32.2,
+   "projection": 32.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -484,11 +477,11 @@
    "team": "TOR",
    "position": "F",
    "stat": "pts",
-   "projection": 21.5,
+   "projection": 21.6,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 24.5
+   "line": 25.5
   },
   {
    "player": "RJ Barrett",
@@ -500,7 +493,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 5.5
+   "line": 6.5
   },
   {
    "player": "RJ Barrett",
@@ -520,11 +513,11 @@
    "team": "TOR",
    "position": "F",
    "stat": "pra",
-   "projection": 31.2,
+   "projection": 31.3,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 34.5
+   "line": 37.5
   },
   {
    "player": "Scottie Barnes",
@@ -532,7 +525,7 @@
    "team": "TOR",
    "position": "F",
    "stat": "min",
-   "projection": 32.7,
+   "projection": 32.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -543,11 +536,10 @@
    "team": "TOR",
    "position": "F",
    "stat": "pts",
-   "projection": 21.9,
+   "projection": 22.0,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 23.5
+   "grade": null
   },
   {
    "player": "Scottie Barnes",
@@ -555,11 +547,10 @@
    "team": "TOR",
    "position": "F",
    "stat": "reb",
-   "projection": 7.1,
+   "projection": 7.2,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 7.5
+   "grade": null
   },
   {
    "player": "Scottie Barnes",
@@ -570,8 +561,7 @@
    "projection": 6.2,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 5.5
+   "grade": null
   },
   {
    "player": "Scottie Barnes",
@@ -579,11 +569,10 @@
    "team": "TOR",
    "position": "F",
    "stat": "pra",
-   "projection": 35.2,
+   "projection": 35.4,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 36.5
+   "grade": null
   }
  ]
 }

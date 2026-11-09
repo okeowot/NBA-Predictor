@@ -1,7 +1,7 @@
 {
  "gameId": "2026-11-09_SA_PHX",
- "modelVersion": "20261102_192510",
- "frozenAt": "2026-11-09T16:45:56Z",
+ "modelVersion": "20261109_194849",
+ "frozenAt": "2026-11-09T23:04:21Z",
  "props": [
   {
    "player": "Collin Gillespie",
@@ -60,7 +60,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 15.5
+   "line": 14.5
   },
   {
    "player": "Devin Booker",
@@ -79,7 +79,7 @@
    "team": "PHX",
    "position": "G",
    "stat": "pts",
-   "projection": 24.5,
+   "projection": 24.4,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -115,7 +115,7 @@
    "team": "PHX",
    "position": "G",
    "stat": "pra",
-   "projection": 32.7,
+   "projection": 32.6,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -138,7 +138,7 @@
    "team": "PHX",
    "position": "F",
    "stat": "pts",
-   "projection": 17.1,
+   "projection": 17.0,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -197,7 +197,7 @@
    "team": "PHX",
    "position": "G",
    "stat": "pts",
-   "projection": 15.6,
+   "projection": 15.7,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -233,10 +233,11 @@
    "team": "PHX",
    "position": "G",
    "stat": "pra",
-   "projection": 22.4,
+   "projection": 22.6,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 21.5
   },
   {
    "player": "Miles Bridges",
@@ -255,7 +256,7 @@
    "team": "PHX",
    "position": "F",
    "stat": "pts",
-   "projection": 15.7,
+   "projection": 15.6,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -303,7 +304,7 @@
    "team": "SA",
    "position": "G",
    "stat": "min",
-   "projection": 29.0,
+   "projection": 29.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -318,7 +319,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 13.5
+   "line": 14.5
   },
   {
    "player": "De'Aaron Fox",
@@ -326,7 +327,7 @@
    "team": "SA",
    "position": "G",
    "stat": "reb",
-   "projection": 3.5,
+   "projection": 3.6,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -354,7 +355,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 22.5
+   "line": 23.5
   },
   {
    "player": "Devin Vassell",
@@ -373,11 +374,10 @@
    "team": "SA",
    "position": "G",
    "stat": "pts",
-   "projection": 11.7,
+   "projection": 11.6,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 10.5
+   "grade": null
   },
   {
    "player": "Devin Vassell",
@@ -388,8 +388,7 @@
    "projection": 3.9,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 3.5
+   "grade": null
   },
   {
    "player": "Devin Vassell",
@@ -400,8 +399,7 @@
    "projection": 2.8,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 2.5
+   "grade": null
   },
   {
    "player": "Devin Vassell",
@@ -409,11 +407,10 @@
    "team": "SA",
    "position": "G",
    "stat": "pra",
-   "projection": 18.4,
+   "projection": 18.3,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 16.5
+   "grade": null
   },
   {
    "player": "Stephon Castle",
@@ -432,7 +429,7 @@
    "team": "SA",
    "position": "G",
    "stat": "pts",
-   "projection": 15.4,
+   "projection": 15.5,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -468,11 +465,11 @@
    "team": "SA",
    "position": "G",
    "stat": "pra",
-   "projection": 25.7,
+   "projection": 25.8,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 26.5
+   "line": 27.5
   },
   {
    "player": "Tobias Harris",
@@ -491,7 +488,7 @@
    "team": "SA",
    "position": "F",
    "stat": "pts",
-   "projection": 12.4,
+   "projection": 12.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -502,7 +499,7 @@
    "team": "SA",
    "position": "F",
    "stat": "reb",
-   "projection": 4.7,
+   "projection": 4.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -524,7 +521,7 @@
    "team": "SA",
    "position": "F",
    "stat": "pra",
-   "projection": 18.7,
+   "projection": 18.5,
    "basis": "model",
    "actual": null,
    "grade": null

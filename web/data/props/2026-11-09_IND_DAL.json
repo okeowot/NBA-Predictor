@@ -1,7 +1,7 @@
 {
  "gameId": "2026-11-09_IND_DAL",
- "modelVersion": "20261102_192510",
- "frozenAt": "2026-11-09T16:45:56Z",
+ "modelVersion": "20261109_194849",
+ "frozenAt": "2026-11-09T23:04:21Z",
  "props": [
   {
    "player": "Cooper Flagg",
@@ -20,11 +20,11 @@
    "team": "DAL",
    "position": "F",
    "stat": "pts",
-   "projection": 23.6,
+   "projection": 23.7,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 26.5
+   "line": 24.5
   },
   {
    "player": "Cooper Flagg",
@@ -32,11 +32,11 @@
    "team": "DAL",
    "position": "F",
    "stat": "reb",
-   "projection": 6.8,
+   "projection": 6.7,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 7.5
+   "line": 6.5
   },
   {
    "player": "Cooper Flagg",
@@ -60,7 +60,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 40.5
+   "line": 38.5
   },
   {
    "player": "Kyrie Irving",
@@ -68,7 +68,7 @@
    "team": "DAL",
    "position": "G",
    "stat": "min",
-   "projection": 31.1,
+   "projection": 31.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -79,11 +79,11 @@
    "team": "DAL",
    "position": "G",
    "stat": "pts",
-   "projection": 21.9,
+   "projection": 21.8,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 22.5
+   "line": 20.5
   },
   {
    "player": "Kyrie Irving",
@@ -91,7 +91,7 @@
    "team": "DAL",
    "position": "G",
    "stat": "reb",
-   "projection": 4.1,
+   "projection": 4.0,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -115,11 +115,11 @@
    "team": "DAL",
    "position": "G",
    "stat": "pra",
-   "projection": 30.3,
+   "projection": 30.1,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 30.5
+   "line": 29.5
   },
   {
    "player": "Naji Marshall",
@@ -138,7 +138,7 @@
    "team": "DAL",
    "position": "F",
    "stat": "pts",
-   "projection": 12.6,
+   "projection": 12.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -182,7 +182,7 @@
    "team": "DAL",
    "position": "F",
    "stat": "min",
-   "projection": 31.1,
+   "projection": 31.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -197,7 +197,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 14.5
+   "line": 13.5
   },
   {
    "player": "P.J. Washington",
@@ -239,7 +239,7 @@
    "team": "DAL",
    "position": "F",
    "stat": "min",
-   "projection": 18.8,
+   "projection": 18.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -250,7 +250,7 @@
    "team": "DAL",
    "position": "F",
    "stat": "pts",
-   "projection": 11.0,
+   "projection": 10.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -261,7 +261,7 @@
    "team": "DAL",
    "position": "F",
    "stat": "reb",
-   "projection": 5.9,
+   "projection": 5.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -283,7 +283,7 @@
    "team": "DAL",
    "position": "F",
    "stat": "pra",
-   "projection": 18.6,
+   "projection": 18.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -309,7 +309,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 12.5
+   "line": 11.5
   },
   {
    "player": "Aaron Nesmith",
@@ -362,7 +362,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pts",
-   "projection": 15.5,
+   "projection": 15.4,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -398,11 +398,11 @@
    "team": "IND",
    "position": "G",
    "stat": "pra",
-   "projection": 24.8,
+   "projection": 24.6,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 24.5
+   "line": 25.5
   },
   {
    "player": "Kelly Oubre Jr.",
@@ -421,7 +421,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pts",
-   "projection": 8.6,
+   "projection": 8.5,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -433,7 +433,7 @@
    "team": "IND",
    "position": "G",
    "stat": "reb",
-   "projection": 3.2,
+   "projection": 3.3,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -456,7 +456,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pra",
-   "projection": 12.8,
+   "projection": 12.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -467,7 +467,7 @@
    "team": "IND",
    "position": "F",
    "stat": "min",
-   "projection": 30.1,
+   "projection": 30.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -478,11 +478,11 @@
    "team": "IND",
    "position": "F",
    "stat": "pts",
-   "projection": 20.9,
+   "projection": 20.8,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 20.5
+   "line": 21.5
   },
   {
    "player": "Pascal Siakam",
@@ -502,7 +502,7 @@
    "team": "IND",
    "position": "F",
    "stat": "ast",
-   "projection": 3.4,
+   "projection": 3.5,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -514,7 +514,7 @@
    "team": "IND",
    "position": "F",
    "stat": "pra",
-   "projection": 30.3,
+   "projection": 30.2,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -526,7 +526,7 @@
    "team": "IND",
    "position": "G",
    "stat": "min",
-   "projection": 29.4,
+   "projection": 29.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -537,7 +537,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pts",
-   "projection": 16.5,
+   "projection": 16.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -548,7 +548,7 @@
    "team": "IND",
    "position": "G",
    "stat": "reb",
-   "projection": 4.0,
+   "projection": 4.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -570,7 +570,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pra",
-   "projection": 28.4,
+   "projection": 28.5,
    "basis": "model",
    "actual": null,
    "grade": null
