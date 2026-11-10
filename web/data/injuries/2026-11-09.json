@@ -1,6 +1,6 @@
 {
  "date": "2026-11-09",
- "capturedAt": "2026-11-10T00:14:20Z",
+ "capturedAt": "2026-11-10T02:10:40Z",
  "players": [
   {
    "team": "ATL",
@@ -205,66 +205,6 @@
   {
    "team": "DEN",
    "playerId": "espn:None",
-   "player": "Cameron Johnson",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Johnson (ankle) is probable for Monday against Houston.",
-   "returnDate": "2026-11-09",
-   "updated": "2026-11-09T19:23Z"
-  },
-  {
-   "team": "DEN",
-   "playerId": "espn:None",
-   "player": "Christian Braun",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Braun (left calf contusion/illness) is probable for Monday's matchup against the Rockets.",
-   "returnDate": "2026-11-09",
-   "updated": "2026-11-09T19:23Z"
-  },
-  {
-   "team": "DEN",
-   "playerId": "espn:None",
-   "player": "Aaron Gordon",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Gordon (left calf injury management) is probable for Monday's game against Houston.",
-   "returnDate": "2026-11-09",
-   "updated": "2026-11-09T19:21Z"
-  },
-  {
-   "team": "DEN",
-   "playerId": "espn:None",
-   "player": "Nikola Jokic",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Jokic (right elbow sprain) is probable for Monday's game against the Rockets.",
-   "returnDate": "2026-11-09",
-   "updated": "2026-11-09T19:21Z"
-  },
-  {
-   "team": "DEN",
-   "playerId": "espn:None",
-   "player": "DeMar DeRozan",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "DeRozan (back) is probable for Monday against Houston.",
-   "returnDate": "2026-11-09",
-   "updated": "2026-11-09T19:20Z"
-  },
-  {
-   "team": "DEN",
-   "playerId": "espn:None",
-   "player": "Jamal Murray",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Murray (leg) is probable for Monday against Houston.",
-   "returnDate": "2026-11-09",
-   "updated": "2026-11-09T19:18Z"
-  },
-  {
-   "team": "DEN",
-   "playerId": "espn:None",
    "player": "Julian Strawther",
    "position": "G",
    "status": "Out",
@@ -297,10 +237,10 @@
    "playerId": "espn:None",
    "player": "Gary Payton II",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Payton (left knee soreness) is listed as questionable for Monday's game against New Orleans.",
-   "returnDate": "2026-11-09",
-   "updated": "2026-11-09T19:24Z"
+   "status": "Out",
+   "note": "Payton (knee) has been ruled out for Monday's game against the Pelicans.",
+   "returnDate": "2026-11-11",
+   "updated": "2026-11-10T01:50Z"
   },
   {
    "team": "GS",
@@ -308,19 +248,9 @@
    "player": "Will Richard",
    "position": "G",
    "status": "Out",
-   "note": "Richard is out for Monday's game against the Pelicans due to a left thumb UCL tear.",
-   "returnDate": "2026-11-11",
-   "updated": "2026-11-09T01:52Z"
-  },
-  {
-   "team": "GS",
-   "playerId": "espn:None",
-   "player": "Gui Santos",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Santos (knee) is listed as probable for Monday's game against New Orleans.",
-   "returnDate": "2026-11-09",
-   "updated": "2026-11-09T01:13Z"
+   "note": "Richard is deciding between getting surgery or playing with a splint, Luca Evans of the San Francisco Chronicle reports.",
+   "returnDate": "2026-11-16",
+   "updated": "2026-11-10T01:26Z"
   },
   {
    "team": "GS",
@@ -415,6 +345,16 @@
   {
    "team": "LAC",
    "playerId": "espn:None",
+   "player": "Yanic Konan Niederhauser",
+   "position": "C",
+   "status": "Out",
+   "note": "Niederhauser (foot) is out for Tuesday's game against Phoenix, Ohm Youngmisuk of ESPN.com reports.",
+   "returnDate": "2026-11-17",
+   "updated": "2026-11-10T00:05Z"
+  },
+  {
+   "team": "LAC",
+   "playerId": "espn:None",
    "player": "Brandon Ingram",
    "position": "F",
    "status": "Out",
@@ -431,16 +371,6 @@
    "note": "Christie is questionable for Tuesday's game against the Suns due to a right ankle sprain, Ohm Youngmisuk of ESPN.com reports.",
    "returnDate": "2026-11-10",
    "updated": "2026-11-09T23:59Z"
-  },
-  {
-   "team": "LAC",
-   "playerId": "espn:None",
-   "player": "Yanic Konan Niederhauser",
-   "position": "C",
-   "status": "Out",
-   "note": "The Clippers recalled Niederhauser (foot) from the G League's San Diego Clippers on Sunday.",
-   "returnDate": "2026-11-17",
-   "updated": "2026-11-02T16:12Z"
   },
   {
    "team": "LAC",
@@ -481,6 +411,16 @@
    "note": "Grimes (finger) is out for Monday's game against Atlanta, per Dave McMenamin of ESPN.com.",
    "returnDate": "2026-11-11",
    "updated": "2026-11-09T18:13Z"
+  },
+  {
+   "team": "MEM",
+   "playerId": "espn:None",
+   "player": "Quinten Post",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Post is doubtful to return to Monday's game against Toronto due to a head injury.",
+   "returnDate": "2026-11-09",
+   "updated": "2026-11-10T01:17Z"
   },
   {
    "team": "MEM",
@@ -618,9 +558,9 @@
    "player": "Jaylin Williams",
    "position": "F",
    "status": "Out",
-   "note": "Williams (back) has been ruled out for Saturday's game against the Wizards, Brandon Rahbar of DailyThunder.com reports.",
-   "returnDate": "2026-11-10",
-   "updated": "2026-11-07T19:10Z"
+   "note": "Williams (back) has been ruled out for Tuesday's game against the Trail Blazers.",
+   "returnDate": "2026-11-11",
+   "updated": "2026-11-10T00:53Z"
   },
   {
    "team": "OKC",
@@ -748,9 +688,9 @@
    "player": "Jordan Goodwin",
    "position": "G",
    "status": "Out",
-   "note": "Goodwin (calf) is questionable for Monday's game against the Spurs.",
-   "returnDate": "2026-11-09",
-   "updated": "2026-11-09T00:23Z"
+   "note": "Goodwin (calf) has been ruled out for Monday's game against the Spurs, Kellan Olson of ArizonaSports.com reports.",
+   "returnDate": "2026-11-10",
+   "updated": "2026-11-10T00:21Z"
   },
   {
    "team": "PHX",
@@ -761,16 +701,6 @@
    "note": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
    "returnDate": "2027-02-03",
    "updated": "2026-09-11T16:03Z"
-  },
-  {
-   "team": "POR",
-   "playerId": "espn:None",
-   "player": "Robert Williams III",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Williams (rest) won't play in Saturday's game against the Spurs.",
-   "returnDate": "2026-11-10",
-   "updated": "2026-11-08T16:27Z"
   },
   {
    "team": "POR",
@@ -805,22 +735,32 @@
   {
    "team": "SAC",
    "playerId": "espn:None",
-   "player": "Domantas Sabonis",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Sabonis (knee) is out for Sunday's game against the Heat.",
-   "returnDate": "2026-11-10",
-   "updated": "2026-11-09T16:00Z"
+   "player": "Maxime Raynaud",
+   "position": "C",
+   "status": "Out",
+   "note": "Raynaud (knee) has been ruled out for Tuesday's game against Orlando.",
+   "returnDate": "2026-11-15",
+   "updated": "2026-11-10T00:37Z"
   },
   {
    "team": "SAC",
    "playerId": "espn:None",
-   "player": "Maxime Raynaud",
-   "position": "C",
-   "status": "Out",
-   "note": "Raynaud (knee) is progressing in his rehabilitation and will be re-evaluated in approximately two weeks, Brenden Nunes of KHTK Sactown Sports 1140 reports.",
+   "player": "Keegan Murray",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Murray is questionable for Tuesday's game against the Magic due to right wrist soreness.",
    "returnDate": "2026-11-10",
-   "updated": "2026-10-26T22:07Z"
+   "updated": "2026-11-10T00:36Z"
+  },
+  {
+   "team": "SAC",
+   "playerId": "espn:None",
+   "player": "Domantas Sabonis",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Sabonis (knee) is questionable to play Tuesday's game against the Magic.",
+   "returnDate": "2026-11-10",
+   "updated": "2026-11-10T00:35Z"
   },
   {
    "team": "SAC",
@@ -918,9 +858,9 @@
    "player": "Keyonte George",
    "position": "G",
    "status": "Out",
-   "note": "George will not return to Sunday's game against the Timberwolves due to a right ankle injury.",
+   "note": "George (ankle) has been ruled out for Tuesday's game against the Heat.",
    "returnDate": "2026-11-11",
-   "updated": "2026-11-10T00:07Z"
+   "updated": "2026-11-10T00:08Z"
   },
   {
    "team": "UTAH",
@@ -928,9 +868,9 @@
    "player": "Lauri Markkanen",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Markkanen (wrist) is out for Sunday's game against the Timberwolves, Shreyas Laddha of The Salt Lake Tribune reports.",
+   "note": "Markkanen (wrist) is questionable for Tuesday's game against Miami.",
    "returnDate": "2026-11-10",
-   "updated": "2026-11-09T15:46Z"
+   "updated": "2026-11-10T00:08Z"
   },
   {
    "team": "UTAH",
