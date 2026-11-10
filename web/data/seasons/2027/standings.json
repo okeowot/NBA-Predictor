@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-10T04:37:13Z",
+ "updatedAt": "2026-11-10T07:19:55Z",
  "teams": [
   {
    "team": "LAL",
@@ -51,6 +51,14 @@
    "pa": 1177
   },
   {
+   "team": "GS",
+   "conference": "West",
+   "w": 8,
+   "l": 3,
+   "pf": 1324,
+   "pa": 1223
+  },
+  {
    "team": "HOU",
    "conference": "West",
    "w": 8,
@@ -73,14 +81,6 @@
    "l": 3,
    "pf": 1179,
    "pa": 1108
-  },
-  {
-   "team": "GS",
-   "conference": "West",
-   "w": 7,
-   "l": 3,
-   "pf": 1186,
-   "pa": 1136
   },
   {
    "team": "POR",
@@ -139,20 +139,20 @@
    "pa": 1265
   },
   {
-   "team": "NO",
-   "conference": "West",
-   "w": 4,
-   "l": 6,
-   "pf": 1205,
-   "pa": 1208
-  },
-  {
    "team": "MIA",
    "conference": "East",
    "w": 4,
    "l": 6,
    "pf": 1158,
    "pa": 1211
+  },
+  {
+   "team": "NO",
+   "conference": "West",
+   "w": 4,
+   "l": 7,
+   "pf": 1292,
+   "pa": 1346
   },
   {
    "team": "WSH",
