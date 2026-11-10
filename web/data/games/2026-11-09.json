@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-11-09",
- "generatedAt": "2026-11-10T04:05:32Z",
+ "generatedAt": "2026-11-10T04:36:40Z",
  "games": [
   {
    "id": "2026-11-09_CLE_CHA",
@@ -285,7 +285,7 @@
    "seasonType": "regular",
    "away": "SA",
    "home": "PHX",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261109_193555",
     "frozenAt": "2026-11-10T00:14:20Z",
@@ -312,7 +312,17 @@
     "provider": "DraftKings",
     "asOf": "2026-11-10T00:14:20Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 122,
+     "home": 96
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "miss",
+     "total": "miss"
+    }
+   },
    "injuries": []
   },
   {

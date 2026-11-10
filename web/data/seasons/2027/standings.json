@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-10T04:06:08Z",
+ "updatedAt": "2026-11-10T04:37:13Z",
  "teams": [
   {
    "team": "LAL",
@@ -9,6 +9,14 @@
    "l": 2,
    "pf": 1465,
    "pa": 1373
+  },
+  {
+   "team": "SA",
+   "conference": "West",
+   "w": 9,
+   "l": 2,
+   "pf": 1306,
+   "pa": 1177
   },
   {
    "team": "PHI",
@@ -25,14 +33,6 @@
    "l": 2,
    "pf": 1150,
    "pa": 1043
-  },
-  {
-   "team": "SA",
-   "conference": "West",
-   "w": 8,
-   "l": 2,
-   "pf": 1184,
-   "pa": 1081
   },
   {
    "team": "OKC",
@@ -155,14 +155,6 @@
    "pa": 1211
   },
   {
-   "team": "PHX",
-   "conference": "West",
-   "w": 3,
-   "l": 5,
-   "pf": 899,
-   "pa": 949
-  },
-  {
    "team": "WSH",
    "conference": "East",
    "w": 4,
@@ -177,6 +169,14 @@
    "l": 7,
    "pf": 1087,
    "pa": 1214
+  },
+  {
+   "team": "PHX",
+   "conference": "West",
+   "w": 3,
+   "l": 6,
+   "pf": 995,
+   "pa": 1071
   },
   {
    "team": "IND",

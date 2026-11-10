@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-10T04:06:08Z",
+ "updatedAt": "2026-11-10T04:37:13Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -1985,8 +1985,11 @@
    "away": "SA",
    "home": "PHX",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 122,
+    "home": 96
+   }
   },
   {
    "id": "2026-11-09_NO_GS",
