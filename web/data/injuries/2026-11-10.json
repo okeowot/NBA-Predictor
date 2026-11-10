@@ -1,6 +1,6 @@
 {
  "date": "2026-11-10",
- "capturedAt": "2026-11-10T20:32:04Z",
+ "capturedAt": "2026-11-10T21:48:17Z",
  "players": [
   {
    "team": "ATL",
@@ -237,20 +237,10 @@
    "playerId": "espn:None",
    "player": "Gary Payton II",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Payton (knee) has been ruled out for Monday's game against the Pelicans.",
-   "returnDate": "2026-11-11",
-   "updated": "2026-11-10T05:26Z"
-  },
-  {
-   "team": "GS",
-   "playerId": "espn:None",
-   "player": "Brandon Williams",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Williams has been ruled out for the remainder of Monday's game against the Pelicans due to a left hamstring injury, Danny Emerman of SFStandard.com reports. He'll finish with four points (2-3 FG) in two minutes.",
-   "returnDate": "2026-11-11",
-   "updated": "2026-11-10T04:41Z"
+   "status": "Out",
+   "note": "Payton (knee) is out for Wednesday's game against Houston.",
+   "returnDate": "2026-11-13",
+   "updated": "2026-11-10T21:36Z"
   },
   {
    "team": "GS",
@@ -258,9 +248,19 @@
    "player": "Will Richard",
    "position": "G",
    "status": "Out",
-   "note": "Richard is deciding between getting surgery or playing with a splint, Luca Evans of the San Francisco Chronicle reports.",
-   "returnDate": "2026-11-16",
-   "updated": "2026-11-10T01:26Z"
+   "note": "Richard (thumb) is questionable for Wednesday's game against Houston.",
+   "returnDate": "2026-11-11",
+   "updated": "2026-11-10T21:34Z"
+  },
+  {
+   "team": "GS",
+   "playerId": "espn:None",
+   "player": "Brandon Williams",
+   "position": "G",
+   "status": "Out",
+   "note": "Williams (hamstring) will miss at least one week, per Anthony Slater of ESPN.com.",
+   "returnDate": "2026-11-22",
+   "updated": "2026-11-10T21:24Z"
   },
   {
    "team": "GS",
@@ -291,16 +291,6 @@
    "note": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports.",
    "returnDate": "2027-01-02",
    "updated": "2026-10-16T16:11Z"
-  },
-  {
-   "team": "HOU",
-   "playerId": "espn:None",
-   "player": "Oscar Tshiebwe",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Tshiebwe has been ruled out for Monday's game against the Nuggets due to an illness.",
-   "returnDate": "2026-11-11",
-   "updated": "2026-11-10T03:59Z"
   },
   {
    "team": "HOU",
@@ -741,26 +731,6 @@
    "note": "Raynaud (knee) has been ruled out for Tuesday's game against Orlando.",
    "returnDate": "2026-11-15",
    "updated": "2026-11-10T00:37Z"
-  },
-  {
-   "team": "SAC",
-   "playerId": "espn:None",
-   "player": "Keegan Murray",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Murray is questionable for Tuesday's game against the Magic due to right wrist soreness.",
-   "returnDate": "2026-11-10",
-   "updated": "2026-11-10T00:36Z"
-  },
-  {
-   "team": "SAC",
-   "playerId": "espn:None",
-   "player": "Domantas Sabonis",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Sabonis (knee) is questionable to play Tuesday's game against the Magic.",
-   "returnDate": "2026-11-10",
-   "updated": "2026-11-10T00:35Z"
   },
   {
    "team": "SAC",
