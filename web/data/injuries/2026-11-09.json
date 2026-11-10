@@ -1,6 +1,6 @@
 {
  "date": "2026-11-09",
- "capturedAt": "2026-11-10T02:10:40Z",
+ "capturedAt": "2026-11-10T04:05:32Z",
  "players": [
   {
    "team": "ATL",
@@ -75,12 +75,22 @@
   {
    "team": "CHA",
    "playerId": "espn:None",
+   "player": "Brandon Miller",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Miller (groin) is listed as out for Monday's game against Cleveland.",
+   "returnDate": "2026-11-12",
+   "updated": "2026-11-10T02:51Z"
+  },
+  {
+   "team": "CHA",
+   "playerId": "espn:None",
    "player": "Moussa Diabate",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Diabate (quadriceps) has been downgraded to out for Monday's game against Cleveland.",
    "returnDate": "2026-11-12",
-   "updated": "2026-11-09T22:16Z"
+   "updated": "2026-11-10T02:51Z"
   },
   {
    "team": "CHA",
@@ -113,16 +123,6 @@
    "updated": "2026-11-08T22:26Z"
   },
   {
-   "team": "CHA",
-   "playerId": "espn:None",
-   "player": "Brandon Miller",
-   "position": "F",
-   "status": "Out",
-   "note": "Miller (groin) is listed as out for Monday's game against Cleveland.",
-   "returnDate": "2026-11-12",
-   "updated": "2026-11-08T22:25Z"
-  },
-  {
    "team": "CHI",
    "playerId": "espn:None",
    "player": "Norman Powell",
@@ -147,10 +147,10 @@
    "playerId": "espn:None",
    "player": "Sam Merrill",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Merrill (elbow) is listed as out for Monday's game against the Hornets.",
    "returnDate": "2026-11-11",
-   "updated": "2026-11-08T22:46Z"
+   "updated": "2026-11-10T02:49Z"
   },
   {
    "team": "CLE",
@@ -167,10 +167,10 @@
    "playerId": "espn:None",
    "player": "Morez Johnson Jr.",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Johnson (leg) has been ruled out for Monday's game against the Pacers.",
    "returnDate": "2026-11-12",
-   "updated": "2026-11-09T23:07Z"
+   "updated": "2026-11-10T03:46Z"
   },
   {
    "team": "DAL",
@@ -397,20 +397,30 @@
    "playerId": "espn:None",
    "player": "Austin Reaves",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Reaves (illness) has been ruled out for Monday's game against Atlanta, Benjamin Royer of The Orange County Register reports.",
    "returnDate": "2026-11-11",
-   "updated": "2026-11-09T22:33Z"
+   "updated": "2026-11-10T02:53Z"
   },
   {
    "team": "LAL",
    "playerId": "espn:None",
    "player": "Quentin Grimes",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Grimes (finger) is out for Monday's game against Atlanta, per Dave McMenamin of ESPN.com.",
    "returnDate": "2026-11-11",
-   "updated": "2026-11-09T18:13Z"
+   "updated": "2026-11-10T02:53Z"
+  },
+  {
+   "team": "MEM",
+   "playerId": "espn:None",
+   "player": "Isaiah Stewart",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Stewart (knee) has been ruled out for Monday's game against Toronto.",
+   "returnDate": "2026-11-11",
+   "updated": "2026-11-10T03:01Z"
   },
   {
    "team": "MEM",
@@ -418,9 +428,9 @@
    "player": "Quinten Post",
    "position": "C",
    "status": "Day-To-Day",
-   "note": "Post is doubtful to return to Monday's game against Toronto due to a head injury.",
-   "returnDate": "2026-11-09",
-   "updated": "2026-11-10T01:17Z"
+   "note": "Post (head) didn't return to Monday's 118-102 win over the Raptors. He ended the night with one rebound in two minutes.",
+   "returnDate": "2026-11-11",
+   "updated": "2026-11-10T02:58Z"
   },
   {
    "team": "MEM",
@@ -431,16 +441,6 @@
    "note": "Pippen (back) won't play in Monday's game versus the Raptors.",
    "returnDate": "2026-11-11",
    "updated": "2026-11-08T23:07Z"
-  },
-  {
-   "team": "MEM",
-   "playerId": "espn:None",
-   "player": "Isaiah Stewart",
-   "position": "C",
-   "status": "Out",
-   "note": "Stewart (knee) has been ruled out for Monday's game against Toronto.",
-   "returnDate": "2026-11-11",
-   "updated": "2026-11-08T23:01Z"
   },
   {
    "team": "MEM",
@@ -471,16 +471,6 @@
    "note": "Herro (contusion) is listed as questionable for Tuesday's game against the Knicks.",
    "returnDate": "2026-11-10",
    "updated": "2026-11-09T22:21Z"
-  },
-  {
-   "team": "MIL",
-   "playerId": "espn:None",
-   "player": "Gary Trent Jr.",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Trent (illness) won't play in Sunday's game versus the Celtics.",
-   "returnDate": "2026-11-10",
-   "updated": "2026-11-09T15:57Z"
   },
   {
    "team": "MIN",
@@ -807,30 +797,30 @@
    "playerId": "espn:None",
    "player": "Immanuel Quickley",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Quickley (hamstring) has been ruled out for Monday's game against Memphis, Esfandiar Baraheni of The Athletic reports.",
    "returnDate": "2026-11-11",
-   "updated": "2026-11-09T22:54Z"
+   "updated": "2026-11-10T03:02Z"
   },
   {
    "team": "TOR",
    "playerId": "espn:None",
    "player": "Collin Murray-Boyles",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Murray-Boyles (illness) is out for Monday's game against the Grizzlies, Esfandiar Baraheni of The Athletic reports.",
    "returnDate": "2026-11-11",
-   "updated": "2026-11-09T22:52Z"
+   "updated": "2026-11-10T03:01Z"
   },
   {
    "team": "TOR",
    "playerId": "espn:None",
    "player": "Scottie Barnes",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Barnes (groin) is out for Monday's game against the Grizzlies, Esfandiar Baraheni of The Athletic reports.",
    "returnDate": "2026-11-11",
-   "updated": "2026-11-09T22:50Z"
+   "updated": "2026-11-10T03:01Z"
   },
   {
    "team": "TOR",
@@ -897,10 +887,10 @@
    "playerId": "espn:None",
    "player": "Bilal Coulibaly",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Coulibaly (hand) is out for Monday's game against the Pistons.",
    "returnDate": "2026-11-11",
-   "updated": "2026-11-09T23:03Z"
+   "updated": "2026-11-10T02:53Z"
   },
   {
    "team": "WSH",
