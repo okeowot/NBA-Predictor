@@ -1,6 +1,6 @@
 {
  "date": "2026-11-10",
- "capturedAt": "2026-11-10T15:09:33Z",
+ "capturedAt": "2026-11-10T20:32:04Z",
  "players": [
   {
    "team": "ATL",
@@ -475,6 +475,16 @@
   {
    "team": "MIL",
    "playerId": "espn:None",
+   "player": "Kel'el Ware",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Ware is questionable for Tuesday's game against the Knicks due to a left ankle sprain.",
+   "returnDate": "2026-11-10",
+   "updated": "2026-11-10T17:18Z"
+  },
+  {
+   "team": "MIL",
+   "playerId": "espn:None",
    "player": "Tyler Herro",
    "position": "G",
    "status": "Day-To-Day",
@@ -507,10 +517,10 @@
    "playerId": "espn:None",
    "player": "Trendon Watford",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Watford (ankle) is out for Monday's game versus Utah.",
-   "returnDate": "2026-11-11",
-   "updated": "2026-11-10T05:28Z"
+   "status": "Out",
+   "note": "Watford (ankle) is out for Wednesday's game against the Nets.",
+   "returnDate": "2026-11-13",
+   "updated": "2026-11-10T19:26Z"
   },
   {
    "team": "NO",
@@ -518,19 +528,9 @@
    "player": "Trey Murphy III",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Murphy (knees) has been ruled out for Monday's game against Golden State.",
+   "note": "Murphy (knee) is probable for Wednesday's game against the Nets.",
    "returnDate": "2026-11-11",
-   "updated": "2026-11-10T05:28Z"
-  },
-  {
-   "team": "NO",
-   "playerId": "espn:None",
-   "player": "Zion Williamson",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Williamson (rest) is out for Monday's game against the Warriors.",
-   "returnDate": "2026-11-11",
-   "updated": "2026-11-10T05:27Z"
+   "updated": "2026-11-10T19:22Z"
   },
   {
    "team": "NO",
@@ -548,9 +548,9 @@
    "player": "Josh Hart",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Hart is questionable for Tuesday's game against the Bucks due to right ankle soreness.",
+   "note": "Hart is doubtful for Tuesday's game against the Bucks due to an illness.",
    "returnDate": "2026-11-10",
-   "updated": "2026-11-09T22:04Z"
+   "updated": "2026-11-10T19:20Z"
   },
   {
    "team": "OKC",
@@ -605,6 +605,16 @@
   {
    "team": "ORL",
    "playerId": "espn:None",
+   "player": "Tristan da Silva",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Da Silva is questionable for Tuesday's game against the Kings due to a left calf strain.",
+   "returnDate": "2026-11-10",
+   "updated": "2026-11-10T16:50Z"
+  },
+  {
+   "team": "ORL",
+   "playerId": "espn:None",
    "player": "Jalen Suggs",
    "position": "G",
    "status": "Out",
@@ -619,7 +629,7 @@
    "position": "F",
    "status": "Out",
    "note": "Isaac (knee) is out for Tuesday's game against Sacramento.",
-   "returnDate": "2026-11-11",
+   "returnDate": "2026-11-16",
    "updated": "2026-11-09T23:10Z"
   },
   {
@@ -681,16 +691,6 @@
    "note": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
    "returnDate": "2027-10-01",
    "updated": "2026-10-06T19:17Z"
-  },
-  {
-   "team": "PHX",
-   "playerId": "espn:None",
-   "player": "Jordan Goodwin",
-   "position": "G",
-   "status": "Out",
-   "note": "Goodwin (calf) has been ruled out for Monday's game against the Spurs, Kellan Olson of ArizonaSports.com reports.",
-   "returnDate": "2026-11-10",
-   "updated": "2026-11-10T00:21Z"
   },
   {
    "team": "PHX",
@@ -805,6 +805,16 @@
   {
    "team": "TOR",
    "playerId": "espn:None",
+   "player": "Kawhi Leonard",
+   "position": "F",
+   "status": "Out",
+   "note": "Leonard (knee) is continuing the reconditioning process, and another update will be provided in one week, Blake Murphy of Sportsnet.ca reports.",
+   "returnDate": "2026-11-23",
+   "updated": "2026-11-10T17:33Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
    "player": "Immanuel Quickley",
    "position": "G",
    "status": "Day-To-Day",
@@ -843,14 +853,14 @@
    "updated": "2026-11-08T21:20Z"
   },
   {
-   "team": "TOR",
+   "team": "UTAH",
    "playerId": "espn:None",
-   "player": "Kawhi Leonard",
+   "player": "Lauri Markkanen",
    "position": "F",
    "status": "Out",
-   "note": "Leonard has completed treatment to reduce swelling in his left knee and he will be re-evaluated in one week, Brett Siegel of ClutchPoints.com reports.",
-   "returnDate": "2026-11-23",
-   "updated": "2026-11-04T00:14Z"
+   "note": "Markkanen is out for Tuesday's game versus the Heat with a right wrist sprain.",
+   "returnDate": "2026-11-11",
+   "updated": "2026-11-10T18:30Z"
   },
   {
    "team": "UTAH",
@@ -860,16 +870,6 @@
    "status": "Out",
    "note": "George (ankle) has been ruled out for Tuesday's game against the Heat.",
    "returnDate": "2026-11-11",
-   "updated": "2026-11-10T00:08Z"
-  },
-  {
-   "team": "UTAH",
-   "playerId": "espn:None",
-   "player": "Lauri Markkanen",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Markkanen (wrist) is questionable for Tuesday's game against Miami.",
-   "returnDate": "2026-11-10",
    "updated": "2026-11-10T00:08Z"
   },
   {
