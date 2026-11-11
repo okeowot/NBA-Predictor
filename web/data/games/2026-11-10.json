@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-11-10",
- "generatedAt": "2026-11-11T06:21:43Z",
+ "generatedAt": "2026-11-11T07:44:35Z",
  "games": [
   {
    "id": "2026-11-10_MIL_NY",
@@ -239,7 +239,7 @@
    "seasonType": "regular",
    "away": "OKC",
    "home": "POR",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261109_193555",
     "frozenAt": "2026-11-11T02:45:33Z",
@@ -266,7 +266,17 @@
     "provider": "Draft Kings",
     "asOf": "2026-11-11T02:45:33Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 103,
+     "home": 123
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "miss",
+     "total": "miss"
+    }
+   },
    "injuries": []
   }
  ]

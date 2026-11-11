@@ -1,7 +1,7 @@
 {
  "gameId": "2026-11-11_OKC_POR",
  "modelVersion": "20261109_194849",
- "frozenAt": "2026-11-11T06:21:43Z",
+ "frozenAt": "2026-11-11T07:44:35Z",
  "props": [
   {
    "player": "Ajay Mitchell",
@@ -20,7 +20,7 @@
    "team": "OKC",
    "position": "G",
    "stat": "pts",
-   "projection": 16.1,
+   "projection": 15.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -31,7 +31,7 @@
    "team": "OKC",
    "position": "G",
    "stat": "reb",
-   "projection": 3.4,
+   "projection": 3.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -53,117 +53,62 @@
    "team": "OKC",
    "position": "G",
    "stat": "pra",
-   "projection": 22.6,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Chet Holmgren",
-   "playerId": "espn:4433255",
-   "team": "OKC",
-   "position": "C",
-   "stat": "min",
-   "projection": 27.0,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Chet Holmgren",
-   "playerId": "espn:4433255",
-   "team": "OKC",
-   "position": "C",
-   "stat": "pts",
-   "projection": 11.8,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Chet Holmgren",
-   "playerId": "espn:4433255",
-   "team": "OKC",
-   "position": "C",
-   "stat": "reb",
-   "projection": 7.9,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Chet Holmgren",
-   "playerId": "espn:4433255",
-   "team": "OKC",
-   "position": "C",
-   "stat": "ast",
-   "projection": 1.1,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Chet Holmgren",
-   "playerId": "espn:4433255",
-   "team": "OKC",
-   "position": "C",
-   "stat": "pra",
-   "projection": 20.8,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Isaiah Hartenstein",
-   "playerId": "espn:4222252",
-   "team": "OKC",
-   "position": "C",
-   "stat": "min",
    "projection": 22.2,
    "basis": "model",
    "actual": null,
    "grade": null
   },
   {
-   "player": "Isaiah Hartenstein",
-   "playerId": "espn:4222252",
+   "player": "Chet Holmgren",
+   "playerId": "espn:4433255",
+   "team": "OKC",
+   "position": "C",
+   "stat": "min",
+   "projection": 26.3,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Chet Holmgren",
+   "playerId": "espn:4433255",
    "team": "OKC",
    "position": "C",
    "stat": "pts",
-   "projection": 6.6,
+   "projection": 11.6,
    "basis": "model",
    "actual": null,
    "grade": null
   },
   {
-   "player": "Isaiah Hartenstein",
-   "playerId": "espn:4222252",
+   "player": "Chet Holmgren",
+   "playerId": "espn:4433255",
    "team": "OKC",
    "position": "C",
    "stat": "reb",
-   "projection": 9.0,
+   "projection": 7.7,
    "basis": "model",
    "actual": null,
    "grade": null
   },
   {
-   "player": "Isaiah Hartenstein",
-   "playerId": "espn:4222252",
+   "player": "Chet Holmgren",
+   "playerId": "espn:4433255",
    "team": "OKC",
    "position": "C",
    "stat": "ast",
-   "projection": 2.9,
+   "projection": 1.0,
    "basis": "model",
    "actual": null,
    "grade": null
   },
   {
-   "player": "Isaiah Hartenstein",
-   "playerId": "espn:4222252",
+   "player": "Chet Holmgren",
+   "playerId": "espn:4433255",
    "team": "OKC",
    "position": "C",
    "stat": "pra",
-   "projection": 18.5,
+   "projection": 20.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -174,7 +119,7 @@
    "team": "OKC",
    "position": "G",
    "stat": "min",
-   "projection": 24.9,
+   "projection": 24.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -185,7 +130,7 @@
    "team": "OKC",
    "position": "G",
    "stat": "pts",
-   "projection": 13.4,
+   "projection": 13.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -196,7 +141,7 @@
    "team": "OKC",
    "position": "G",
    "stat": "reb",
-   "projection": 3.6,
+   "projection": 3.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -218,7 +163,62 @@
    "team": "OKC",
    "position": "G",
    "stat": "pra",
-   "projection": 20.5,
+   "projection": 20.1,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Jared McCain",
+   "playerId": "espn:4683778",
+   "team": "OKC",
+   "position": "G",
+   "stat": "min",
+   "projection": 22.5,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Jared McCain",
+   "playerId": "espn:4683778",
+   "team": "OKC",
+   "position": "G",
+   "stat": "pts",
+   "projection": 11.5,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Jared McCain",
+   "playerId": "espn:4683778",
+   "team": "OKC",
+   "position": "G",
+   "stat": "reb",
+   "projection": 2.7,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Jared McCain",
+   "playerId": "espn:4683778",
+   "team": "OKC",
+   "position": "G",
+   "stat": "ast",
+   "projection": 1.5,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Jared McCain",
+   "playerId": "espn:4683778",
+   "team": "OKC",
+   "position": "G",
+   "stat": "pra",
+   "projection": 15.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -229,7 +229,7 @@
    "team": "OKC",
    "position": "G",
    "stat": "min",
-   "projection": 33.2,
+   "projection": 32.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -240,7 +240,7 @@
    "team": "OKC",
    "position": "G",
    "stat": "pts",
-   "projection": 28.1,
+   "projection": 27.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -251,7 +251,7 @@
    "team": "OKC",
    "position": "G",
    "stat": "reb",
-   "projection": 3.7,
+   "projection": 3.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -262,7 +262,7 @@
    "team": "OKC",
    "position": "G",
    "stat": "ast",
-   "projection": 5.8,
+   "projection": 5.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -273,7 +273,7 @@
    "team": "OKC",
    "position": "G",
    "stat": "pra",
-   "projection": 37.6,
+   "projection": 37.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -284,7 +284,7 @@
    "team": "POR",
    "position": "G",
    "stat": "min",
-   "projection": 29.2,
+   "projection": 28.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -295,7 +295,7 @@
    "team": "POR",
    "position": "G",
    "stat": "pts",
-   "projection": 17.6,
+   "projection": 18.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -306,7 +306,7 @@
    "team": "POR",
    "position": "G",
    "stat": "reb",
-   "projection": 3.1,
+   "projection": 3.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -317,7 +317,7 @@
    "team": "POR",
    "position": "G",
    "stat": "ast",
-   "projection": 4.7,
+   "projection": 4.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -328,7 +328,7 @@
    "team": "POR",
    "position": "G",
    "stat": "pra",
-   "projection": 25.5,
+   "projection": 25.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -339,7 +339,7 @@
    "team": "POR",
    "position": "F",
    "stat": "min",
-   "projection": 31.4,
+   "projection": 31.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -350,7 +350,7 @@
    "team": "POR",
    "position": "F",
    "stat": "pts",
-   "projection": 21.4,
+   "projection": 21.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -361,7 +361,7 @@
    "team": "POR",
    "position": "F",
    "stat": "reb",
-   "projection": 6.0,
+   "projection": 5.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -372,7 +372,7 @@
    "team": "POR",
    "position": "F",
    "stat": "ast",
-   "projection": 6.0,
+   "projection": 6.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -383,7 +383,7 @@
    "team": "POR",
    "position": "F",
    "stat": "pra",
-   "projection": 33.4,
+   "projection": 33.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -394,7 +394,7 @@
    "team": "POR",
    "position": "G",
    "stat": "min",
-   "projection": 24.9,
+   "projection": 24.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -405,7 +405,7 @@
    "team": "POR",
    "position": "G",
    "stat": "pts",
-   "projection": 16.5,
+   "projection": 16.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -416,7 +416,7 @@
    "team": "POR",
    "position": "G",
    "stat": "reb",
-   "projection": 2.5,
+   "projection": 2.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -438,7 +438,7 @@
    "team": "POR",
    "position": "G",
    "stat": "pra",
-   "projection": 25.3,
+   "projection": 25.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -449,7 +449,7 @@
    "team": "POR",
    "position": "G",
    "stat": "min",
-   "projection": 26.9,
+   "projection": 26.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -460,7 +460,7 @@
    "team": "POR",
    "position": "G",
    "stat": "pts",
-   "projection": 12.2,
+   "projection": 11.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -471,7 +471,7 @@
    "team": "POR",
    "position": "G",
    "stat": "reb",
-   "projection": 3.5,
+   "projection": 3.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -482,7 +482,7 @@
    "team": "POR",
    "position": "G",
    "stat": "ast",
-   "projection": 4.2,
+   "projection": 4.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -493,7 +493,7 @@
    "team": "POR",
    "position": "G",
    "stat": "pra",
-   "projection": 19.9,
+   "projection": 19.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -504,7 +504,7 @@
    "team": "POR",
    "position": "F",
    "stat": "min",
-   "projection": 28.2,
+   "projection": 27.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -526,7 +526,7 @@
    "team": "POR",
    "position": "F",
    "stat": "reb",
-   "projection": 3.8,
+   "projection": 3.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -537,7 +537,7 @@
    "team": "POR",
    "position": "F",
    "stat": "ast",
-   "projection": 1.1,
+   "projection": 1.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -548,7 +548,7 @@
    "team": "POR",
    "position": "F",
    "stat": "pra",
-   "projection": 15.6,
+   "projection": 15.5,
    "basis": "model",
    "actual": null,
    "grade": null
