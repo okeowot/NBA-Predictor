@@ -1,7 +1,7 @@
 {
  "gameId": "2026-11-11_LAL_MIL",
  "modelVersion": "20261109_194849",
- "frozenAt": "2026-11-11T02:45:33Z",
+ "frozenAt": "2026-11-11T06:21:43Z",
  "props": [
   {
    "player": "Austin Reaves",
@@ -9,7 +9,7 @@
    "team": "LAL",
    "position": "G",
    "stat": "min",
-   "projection": 34.4,
+   "projection": 34.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -119,7 +119,7 @@
    "team": "LAL",
    "position": "G",
    "stat": "min",
-   "projection": 22.3,
+   "projection": 22.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -284,7 +284,7 @@
    "team": "MIL",
    "position": "G",
    "stat": "min",
-   "projection": 19.6,
+   "projection": 19.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -306,7 +306,7 @@
    "team": "MIL",
    "position": "G",
    "stat": "reb",
-   "projection": 2.1,
+   "projection": 2.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -328,28 +328,6 @@
    "team": "MIL",
    "position": "G",
    "stat": "pra",
-   "projection": 14.1,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Jaime Jaquez Jr.",
-   "playerId": "espn:4432848",
-   "team": "MIL",
-   "position": "F",
-   "stat": "min",
-   "projection": 26.5,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Jaime Jaquez Jr.",
-   "playerId": "espn:4432848",
-   "team": "MIL",
-   "position": "F",
-   "stat": "pts",
    "projection": 14.0,
    "basis": "model",
    "actual": null,
@@ -360,8 +338,30 @@
    "playerId": "espn:4432848",
    "team": "MIL",
    "position": "F",
+   "stat": "min",
+   "projection": 26.3,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Jaime Jaquez Jr.",
+   "playerId": "espn:4432848",
+   "team": "MIL",
+   "position": "F",
+   "stat": "pts",
+   "projection": 14.1,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Jaime Jaquez Jr.",
+   "playerId": "espn:4432848",
+   "team": "MIL",
+   "position": "F",
    "stat": "reb",
-   "projection": 4.8,
+   "projection": 4.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -394,7 +394,7 @@
    "team": "MIL",
    "position": "F",
    "stat": "min",
-   "projection": 25.2,
+   "projection": 25.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -405,7 +405,7 @@
    "team": "MIL",
    "position": "F",
    "stat": "pts",
-   "projection": 11.3,
+   "projection": 10.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -416,7 +416,7 @@
    "team": "MIL",
    "position": "F",
    "stat": "reb",
-   "projection": 4.7,
+   "projection": 4.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -438,7 +438,7 @@
    "team": "MIL",
    "position": "F",
    "stat": "pra",
-   "projection": 18.6,
+   "projection": 17.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -460,7 +460,7 @@
    "team": "MIL",
    "position": "G",
    "stat": "pts",
-   "projection": 12.6,
+   "projection": 12.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -482,7 +482,7 @@
    "team": "MIL",
    "position": "G",
    "stat": "ast",
-   "projection": 4.7,
+   "projection": 4.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -493,7 +493,7 @@
    "team": "MIL",
    "position": "G",
    "stat": "pra",
-   "projection": 21.1,
+   "projection": 20.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -504,7 +504,7 @@
    "team": "MIL",
    "position": "G",
    "stat": "min",
-   "projection": 30.0,
+   "projection": 29.9,
    "basis": "model",
    "actual": null,
    "grade": null

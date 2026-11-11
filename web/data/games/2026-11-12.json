@@ -1,0 +1,95 @@
+{
+ "season": 2027,
+ "date": "2026-11-12",
+ "generatedAt": "2026-11-11T06:21:43Z",
+ "games": [
+  {
+   "id": "2026-11-12_DET_WSH",
+   "tipoff": "2026-11-13T00:00Z",
+   "seasonType": "regular",
+   "away": "DET",
+   "home": "WSH",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261109_193555",
+    "frozenAt": "2026-11-11T06:21:43Z",
+    "homeWinProb": 0.2056,
+    "projectedScore": {
+     "away": 118.9,
+     "home": 109.1
+    },
+    "spread": null,
+    "total": null
+   },
+   "book": null,
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-11-12_TOR_PHI",
+   "tipoff": "2026-11-13T00:00Z",
+   "seasonType": "regular",
+   "away": "TOR",
+   "home": "PHI",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261109_193555",
+    "frozenAt": "2026-11-11T06:21:43Z",
+    "homeWinProb": 0.6112,
+    "projectedScore": {
+     "away": 113.1,
+     "home": 116.5
+    },
+    "spread": null,
+    "total": null
+   },
+   "book": null,
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-11-12_DAL_MIN",
+   "tipoff": "2026-11-13T01:00Z",
+   "seasonType": "regular",
+   "away": "DAL",
+   "home": "MIN",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261109_193555",
+    "frozenAt": "2026-11-11T06:21:43Z",
+    "homeWinProb": 0.7477,
+    "projectedScore": {
+     "away": 111.7,
+     "home": 119.9
+    },
+    "spread": null,
+    "total": null
+   },
+   "book": null,
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-11-12_CHA_PHX",
+   "tipoff": "2026-11-13T02:00Z",
+   "seasonType": "regular",
+   "away": "CHA",
+   "home": "PHX",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261109_193555",
+    "frozenAt": "2026-11-11T06:21:43Z",
+    "homeWinProb": 0.6052,
+    "projectedScore": {
+     "away": 107.2,
+     "home": 110.5
+    },
+    "spread": null,
+    "total": null
+   },
+   "book": null,
+   "result": null,
+   "injuries": []
+  }
+ ]
+}
