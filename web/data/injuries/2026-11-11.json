@@ -1,6 +1,6 @@
 {
  "date": "2026-11-11",
- "capturedAt": "2026-11-11T20:16:19Z",
+ "capturedAt": "2026-11-11T22:40:40Z",
  "players": [
   {
    "team": "ATL",
@@ -55,22 +55,22 @@
   {
    "team": "BKN",
    "playerId": "espn:None",
+   "player": "Nolan Traore",
+   "position": "G",
+   "status": "Out",
+   "note": "Traore (calf) has been ruled out for Wednesday's game against the Pelicans, Ian Begley of SportsNet New York reports.",
+   "returnDate": "2026-11-14",
+   "updated": "2026-11-11T21:57Z"
+  },
+  {
+   "team": "BKN",
+   "playerId": "espn:None",
    "player": "Mikel Brown Jr.",
    "position": "G",
    "status": "Out",
    "note": "Brown has been ruled out for Wednesday's game against the Pelicans due to an illness, Sharif Phillips-Keaton of USA Today reports.",
    "returnDate": "2026-11-14",
    "updated": "2026-11-11T16:40Z"
-  },
-  {
-   "team": "BKN",
-   "playerId": "espn:None",
-   "player": "Nolan Traore",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Traore (calf) is listed as questionable for Wednesday's game against New Orleans.",
-   "returnDate": "2026-11-11",
-   "updated": "2026-11-10T22:56Z"
   },
   {
    "team": "CHA",
@@ -185,22 +185,12 @@
   {
    "team": "DAL",
    "playerId": "espn:None",
-   "player": "Morez Johnson Jr.",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Johnson (leg) has been ruled out for Monday's game against the Pacers.",
-   "returnDate": "2026-11-12",
-   "updated": "2026-11-10T03:46Z"
-  },
-  {
-   "team": "DAL",
-   "playerId": "espn:None",
-   "player": "Sergio de Larrea",
-   "position": "F",
+   "player": "Dereck Lively II",
+   "position": "C",
    "status": "Out",
-   "note": "De Larrea (knee) is out for Friday's game against Utah.",
-   "returnDate": "2026-11-12",
-   "updated": "2026-11-05T22:24Z"
+   "note": "Lively (foot) is listed as out for Thursday's game in Minnesota.",
+   "returnDate": "2026-11-18",
+   "updated": "2026-11-11T22:13Z"
   },
   {
    "team": "DAL",
@@ -208,19 +198,29 @@
    "player": "Tarik Biberovic",
    "position": "F",
    "status": "Out",
-   "note": "Biberovic (heel) is listed as out for Monday's game against Sacramento.",
-   "returnDate": "2026-11-12",
-   "updated": "2026-11-01T23:19Z"
+   "note": "Biberovic (heel) is out for Thursday's game against Minnesota.",
+   "returnDate": "2026-11-18",
+   "updated": "2026-11-11T22:12Z"
   },
   {
    "team": "DAL",
    "playerId": "espn:None",
-   "player": "Dereck Lively II",
-   "position": "C",
+   "player": "Sergio de Larrea",
+   "position": "F",
    "status": "Out",
-   "note": "Lively (foot) is listed as out for Monday's game against the Kings.",
+   "note": "De Larrea (knee) has been ruled out for Thursday's game at Minnesota.",
+   "returnDate": "2026-11-18",
+   "updated": "2026-11-11T22:10Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
+   "player": "Morez Johnson Jr.",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Johnson (shin) is listed as probable for Thursday's game against Minnesota.",
    "returnDate": "2026-11-12",
-   "updated": "2026-11-01T22:57Z"
+   "updated": "2026-11-11T22:08Z"
   },
   {
    "team": "DEN",
@@ -359,7 +359,7 @@
    "position": "G",
    "status": "Out",
    "note": "Haliburton (hamstring) is progressing well but does not have a timetable to return, Dustin Dopirak of The Indianapolis Star reports.",
-   "returnDate": "2026-11-13",
+   "returnDate": "2026-11-22",
    "updated": "2026-11-07T20:46Z"
   },
   {
@@ -563,34 +563,24 @@
    "updated": "2026-11-05T20:47Z"
   },
   {
-   "team": "NY",
-   "playerId": "espn:None",
-   "player": "Karl-Anthony Towns",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Towns (calf) is listed as questionable for Wednesday's game against Cleveland.",
-   "returnDate": "2026-11-11",
-   "updated": "2026-11-11T18:06Z"
-  },
-  {
-   "team": "NY",
-   "playerId": "espn:None",
-   "player": "Josh Hart",
-   "position": "G",
-   "status": "Out",
-   "note": "Hart (illness) is probable for Wednesday's game against the Cavaliers.",
-   "returnDate": "2026-11-11",
-   "updated": "2026-11-11T18:06Z"
-  },
-  {
    "team": "OKC",
    "playerId": "espn:None",
    "player": "Jaylin Williams",
    "position": "F",
    "status": "Out",
-   "note": "Williams (back) has been ruled out for Tuesday's game against the Trail Blazers.",
-   "returnDate": "2026-11-11",
-   "updated": "2026-11-10T00:53Z"
+   "note": "Williams (back) has been ruled out for Wednesday's game against Portland and remains out indefinitely.",
+   "returnDate": "2026-11-15",
+   "updated": "2026-11-11T21:19Z"
+  },
+  {
+   "team": "OKC",
+   "playerId": "espn:None",
+   "player": "Ajay Mitchell",
+   "position": "G",
+   "status": "Out",
+   "note": "Mitchell has been ruled out for Wednesday's game against the Trail Blazers due to a left ankle sprain.",
+   "returnDate": "2026-11-13",
+   "updated": "2026-11-11T21:18Z"
   },
   {
    "team": "OKC",
@@ -708,9 +698,29 @@
    "player": "Adem Bona",
    "position": "C",
    "status": "Out",
-   "note": "Bona (back) is out for Tuesday's game against the Celtics.",
+   "note": "Bona (back) is out for Thursday's game against the Raptors, Kyle Neubeck of AllPHLY.com reports.",
+   "returnDate": "2026-11-18",
+   "updated": "2026-11-11T22:10Z"
+  },
+  {
+   "team": "PHI",
+   "playerId": "espn:None",
+   "player": "Joel Embiid",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Embiid (foot) is listed as questionable for Thursday's game against Toronto, Adam Aaronson of PhillyVoice.com reports.",
    "returnDate": "2026-11-12",
-   "updated": "2026-11-09T22:03Z"
+   "updated": "2026-11-11T22:06Z"
+  },
+  {
+   "team": "PHI",
+   "playerId": "espn:None",
+   "player": "LeBron James",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "James (back) is questionable for Thursday's game against the Raptors, Kyle Neubeck of AllPHLY.com reports.",
+   "returnDate": "2026-11-12",
+   "updated": "2026-11-11T22:06Z"
   },
   {
    "team": "PHI",
@@ -741,6 +751,16 @@
    "note": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
    "returnDate": "2027-02-03",
    "updated": "2026-09-11T16:03Z"
+  },
+  {
+   "team": "POR",
+   "playerId": "espn:None",
+   "player": "Chris Youngblood",
+   "position": "G",
+   "status": "Out",
+   "note": "Youngblood has been ruled out for Wednesday's game against the Thunder.",
+   "returnDate": "2026-11-13",
+   "updated": "2026-11-11T21:05Z"
   },
   {
    "team": "POR",
@@ -845,26 +865,6 @@
   {
    "team": "TOR",
    "playerId": "espn:None",
-   "player": "Collin Murray-Boyles",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Murray-Boyles (illness) is questionable for Wednesday's game against the Celtics.",
-   "returnDate": "2026-11-11",
-   "updated": "2026-11-10T21:51Z"
-  },
-  {
-   "team": "TOR",
-   "playerId": "espn:None",
-   "player": "Immanuel Quickley",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Quickley (hamstring) is questionable for Wednesday's game against Boston.",
-   "returnDate": "2026-11-11",
-   "updated": "2026-11-10T21:49Z"
-  },
-  {
-   "team": "TOR",
-   "playerId": "espn:None",
    "player": "Scottie Barnes",
    "position": "F",
    "status": "Out",
@@ -895,22 +895,22 @@
   {
    "team": "UTAH",
    "playerId": "espn:None",
+   "player": "Keyonte George",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "George (ankle) is questionable for Wednesday's game against Orlando.",
+   "returnDate": "2026-11-11",
+   "updated": "2026-11-11T20:04Z"
+  },
+  {
+   "team": "UTAH",
+   "playerId": "espn:None",
    "player": "Lauri Markkanen",
    "position": "F",
    "status": "Out",
    "note": "Markkanen has been diagnosed with a non-displaced fracture in his right hand and will be sidelined for at least one month, Shams Charania of ESPN reports.",
    "returnDate": "2027-01-04",
    "updated": "2026-11-11T18:22Z"
-  },
-  {
-   "team": "UTAH",
-   "playerId": "espn:None",
-   "player": "Keyonte George",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "George (ankle) has been ruled out for Tuesday's game against the Heat.",
-   "returnDate": "2026-11-11",
-   "updated": "2026-11-11T15:00Z"
   },
   {
    "team": "UTAH",
