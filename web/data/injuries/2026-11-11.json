@@ -1,6 +1,6 @@
 {
  "date": "2026-11-11",
- "capturedAt": "2026-11-11T14:39:49Z",
+ "capturedAt": "2026-11-11T20:16:19Z",
  "players": [
   {
    "team": "ATL",
@@ -43,6 +43,26 @@
    "updated": "2026-09-21T19:50Z"
   },
   {
+   "team": "BOS",
+   "playerId": "espn:None",
+   "player": "Paul George",
+   "position": "F",
+   "status": "Out",
+   "note": "George (illness) has been ruled out for Wednesday's game against Toronto, Taylor Snow of the Celtics' official site reports.",
+   "returnDate": "2026-11-15",
+   "updated": "2026-11-11T17:55Z"
+  },
+  {
+   "team": "BKN",
+   "playerId": "espn:None",
+   "player": "Mikel Brown Jr.",
+   "position": "G",
+   "status": "Out",
+   "note": "Brown has been ruled out for Wednesday's game against the Pelicans due to an illness, Sharif Phillips-Keaton of USA Today reports.",
+   "returnDate": "2026-11-14",
+   "updated": "2026-11-11T16:40Z"
+  },
+  {
    "team": "BKN",
    "playerId": "espn:None",
    "player": "Nolan Traore",
@@ -51,26 +71,6 @@
    "note": "Traore (calf) is listed as questionable for Wednesday's game against New Orleans.",
    "returnDate": "2026-11-11",
    "updated": "2026-11-10T22:56Z"
-  },
-  {
-   "team": "BKN",
-   "playerId": "espn:None",
-   "player": "Egor Demin",
-   "position": "G",
-   "status": "Out",
-   "note": "Demin (leg) is probable for Wednesday's game against the Pelicans, Erik Slater of ClutchPoints.com reports.",
-   "returnDate": "2026-11-11",
-   "updated": "2026-11-10T22:51Z"
-  },
-  {
-   "team": "BKN",
-   "playerId": "espn:None",
-   "player": "Grant Nelson",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Nelson signed a two-way contract with the Nets on Friday, Michael Scotto of HoopsHype.com reports.",
-   "returnDate": "2026-11-10",
-   "updated": "2026-11-08T16:21Z"
   },
   {
    "team": "CHA",
@@ -125,22 +125,32 @@
   {
    "team": "CHI",
    "playerId": "espn:None",
+   "player": "Tobe Awaka",
+   "position": "F",
+   "status": "Out",
+   "note": "Awaka (back) has been ruled out for Wednesday's game against the Spurs.",
+   "returnDate": "2026-11-13",
+   "updated": "2026-11-11T19:18Z"
+  },
+  {
+   "team": "CHI",
+   "playerId": "espn:None",
+   "player": "Caleb Wilson",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Wilson has been downgraded to questionable for Wednesday's game against the Spurs due to right hip soreness.",
+   "returnDate": "2026-11-11",
+   "updated": "2026-11-11T18:21Z"
+  },
+  {
+   "team": "CHI",
+   "playerId": "espn:None",
    "player": "Norman Powell",
    "position": "G",
    "status": "Day-To-Day",
    "note": "Powell (shoulder) is listed as questionable for Wednesday's game versus the Spurs.",
    "returnDate": "2026-11-11",
    "updated": "2026-11-10T22:21Z"
-  },
-  {
-   "team": "CHI",
-   "playerId": "espn:None",
-   "player": "Tobe Awaka",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Awaka (back) is questionable for Wednesday's game against the Spurs.",
-   "returnDate": "2026-11-11",
-   "updated": "2026-11-10T22:19Z"
   },
   {
    "team": "CHI",
@@ -225,6 +235,16 @@
   {
    "team": "DET",
    "playerId": "espn:None",
+   "player": "Ugonna Onyenso",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Onyenso agreed to a two-way contract with the Pistons on Thursday.",
+   "returnDate": "2026-11-13",
+   "updated": "2026-11-11T15:16Z"
+  },
+  {
+   "team": "DET",
+   "playerId": "espn:None",
    "player": "Isaiah Joe",
    "position": "G",
    "status": "Out",
@@ -245,22 +265,22 @@
   {
    "team": "GS",
    "playerId": "espn:None",
+   "player": "Will Richard",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Richard (thumb) has been upgraded to probable for Wednesday's game at Houston.",
+   "returnDate": "2026-11-11",
+   "updated": "2026-11-11T19:09Z"
+  },
+  {
+   "team": "GS",
+   "playerId": "espn:None",
    "player": "Gary Payton II",
    "position": "G",
    "status": "Out",
    "note": "Payton (knee) is out for Wednesday's game against Houston.",
    "returnDate": "2026-11-13",
    "updated": "2026-11-10T21:36Z"
-  },
-  {
-   "team": "GS",
-   "playerId": "espn:None",
-   "player": "Will Richard",
-   "position": "G",
-   "status": "Out",
-   "note": "Richard (thumb) is questionable for Wednesday's game against Houston.",
-   "returnDate": "2026-11-11",
-   "updated": "2026-11-10T21:34Z"
   },
   {
    "team": "GS",
@@ -367,10 +387,10 @@
    "playerId": "espn:None",
    "player": "Cam Christie",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Christie (ankle) is listed as out for Tuesday's game against Phoenix.",
    "returnDate": "2026-11-13",
-   "updated": "2026-11-11T01:39Z"
+   "updated": "2026-11-11T14:59Z"
   },
   {
    "team": "LAC",
@@ -417,10 +437,10 @@
    "playerId": "espn:None",
    "player": "Quentin Grimes",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Grimes (finger) is listed as questionable for Wednesday's game in Milwaukee.",
-   "returnDate": "2026-11-11",
-   "updated": "2026-11-10T23:07Z"
+   "status": "Out",
+   "note": "Grimes (finger) has been ruled out for Wednesday's game against the Bucks.",
+   "returnDate": "2026-11-15",
+   "updated": "2026-11-11T19:06Z"
   },
   {
    "team": "MEM",
@@ -467,10 +487,20 @@
    "playerId": "espn:None",
    "player": "Tyler Herro",
    "position": "G",
-   "status": "Out",
-   "note": "Herro (knee) is listed as out for Tuesday's game against New York.",
+   "status": "Day-To-Day",
+   "note": "Herro (knee) is listed as questionable for Wednesday's game against the Lakers.",
    "returnDate": "2026-11-11",
-   "updated": "2026-11-10T23:24Z"
+   "updated": "2026-11-11T19:05Z"
+  },
+  {
+   "team": "MIL",
+   "playerId": "espn:None",
+   "player": "Myles Turner",
+   "position": "C",
+   "status": "Out",
+   "note": "Turner has been ruled out for Wednesday's game against the Lakers due to rest.",
+   "returnDate": "2026-11-13",
+   "updated": "2026-11-11T19:03Z"
   },
   {
    "team": "MIN",
@@ -495,12 +525,12 @@
   {
    "team": "NO",
    "playerId": "espn:None",
-   "player": "Trendon Watford",
-   "position": "F",
+   "player": "Bennedict Mathurin",
+   "position": "G",
    "status": "Out",
-   "note": "Watford (ankle) is out for Wednesday's game against the Nets.",
+   "note": "Mathurin has been ruled out for Wednesday's game against the Nets due to a right thumb sprain.",
    "returnDate": "2026-11-13",
-   "updated": "2026-11-10T19:26Z"
+   "updated": "2026-11-11T16:55Z"
   },
   {
    "team": "NO",
@@ -508,9 +538,19 @@
    "player": "Trey Murphy III",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Murphy (knee) is probable for Wednesday's game against the Nets.",
+   "note": "Murphy (knee) is doubtful for Wednesday's game against the Nets.",
    "returnDate": "2026-11-11",
-   "updated": "2026-11-10T19:22Z"
+   "updated": "2026-11-11T16:53Z"
+  },
+  {
+   "team": "NO",
+   "playerId": "espn:None",
+   "player": "Trendon Watford",
+   "position": "F",
+   "status": "Out",
+   "note": "Watford (ankle) is out for Wednesday's game against the Nets.",
+   "returnDate": "2026-11-13",
+   "updated": "2026-11-10T19:26Z"
   },
   {
    "team": "NO",
@@ -525,12 +565,22 @@
   {
    "team": "NY",
    "playerId": "espn:None",
+   "player": "Karl-Anthony Towns",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Towns (calf) is listed as questionable for Wednesday's game against Cleveland.",
+   "returnDate": "2026-11-11",
+   "updated": "2026-11-11T18:06Z"
+  },
+  {
+   "team": "NY",
+   "playerId": "espn:None",
    "player": "Josh Hart",
    "position": "G",
    "status": "Out",
-   "note": "Hart (illness) won't play Tuesday against the Bucks, Kristian Winfield of the New York Daily News reports.",
+   "note": "Hart (illness) is probable for Wednesday's game against the Cavaliers.",
    "returnDate": "2026-11-11",
-   "updated": "2026-11-10T22:58Z"
+   "updated": "2026-11-11T18:06Z"
   },
   {
    "team": "OKC",
@@ -585,12 +635,22 @@
   {
    "team": "ORL",
    "playerId": "espn:None",
+   "player": "Jamal Cain",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Cain is questionable for Wednesday's game against the Jazz due to a left shoulder contusion.",
+   "returnDate": "2026-11-11",
+   "updated": "2026-11-11T19:50Z"
+  },
+  {
+   "team": "ORL",
+   "playerId": "espn:None",
    "player": "Tristan da Silva",
    "position": "F",
-   "status": "Out",
-   "note": "Da Silva (calf) has been ruled out for Tuesday's game against the Kings, Jason Beede of the Orlando Sentinel reports.",
+   "status": "Day-To-Day",
+   "note": "Da Silva (calf) is listed as questionable for Wednesday's game at Utah.",
    "returnDate": "2026-11-11",
-   "updated": "2026-11-11T01:34Z"
+   "updated": "2026-11-11T19:50Z"
   },
   {
    "team": "ORL",
@@ -685,22 +745,22 @@
   {
    "team": "POR",
    "playerId": "espn:None",
+   "player": "Vit Krejci",
+   "position": "G",
+   "status": "Out",
+   "note": "Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",
+   "returnDate": "2027-01-12",
+   "updated": "2026-11-11T19:56Z"
+  },
+  {
+   "team": "POR",
+   "playerId": "espn:None",
    "player": "Ja Morant",
    "position": "G",
    "status": "Out",
    "note": "Head coach Micah Nori said Morant met with a doctor in Los Angeles, who gave him a positive outlook on his recovery from the hamstring injury. While Nori declined to update Morant's timetable, he added Morant \"may not be out for as long as we thought,\" Trail Blazers Insider Sean Highkin reports.",
    "returnDate": "2026-12-01",
    "updated": "2026-11-08T02:18Z"
-  },
-  {
-   "team": "POR",
-   "playerId": "espn:None",
-   "player": "Vit Krejci",
-   "position": "G",
-   "status": "Out",
-   "note": "Head coach Micah Nori said that Krejci suffered a left leg fracture during Wednesday's 132-119 win over the Suns, Brett Siegel of ClutchPoints.com reports.",
-   "returnDate": "2027-01-02",
-   "updated": "2026-11-05T05:17Z"
   },
   {
    "team": "POR",
@@ -717,10 +777,10 @@
    "playerId": "espn:None",
    "player": "Precious Achiuwa",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Achiuwa left Tuesday's 107-100 loss to the Magic with a left lower leg contusion and did not return, Matt George of ABC 10 Sacramento reports.",
    "returnDate": "2026-11-13",
-   "updated": "2026-11-11T06:04Z"
+   "updated": "2026-11-11T14:44Z"
   },
   {
    "team": "SAC",
@@ -777,10 +837,10 @@
    "playerId": "espn:None",
    "player": "Trayce Jackson-Davis",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Jackson-Davis is questionable for Wednesday's game against Boston with an illness.",
-   "returnDate": "2026-11-11",
-   "updated": "2026-11-10T21:54Z"
+   "status": "Out",
+   "note": "Jackson-Davis (illness) has been ruled out for Wednesday's game against the Celtics, Blake Murphy of Sportsnet.ca reports.",
+   "returnDate": "2026-11-12",
+   "updated": "2026-11-11T17:37Z"
   },
   {
    "team": "TOR",
@@ -838,19 +898,19 @@
    "player": "Lauri Markkanen",
    "position": "F",
    "status": "Out",
-   "note": "Markkanen is out for Tuesday's game versus the Heat with a right wrist sprain.",
-   "returnDate": "2026-11-11",
-   "updated": "2026-11-10T18:30Z"
+   "note": "Markkanen has been diagnosed with a non-displaced fracture in his right hand and will be sidelined for at least one month, Shams Charania of ESPN reports.",
+   "returnDate": "2027-01-04",
+   "updated": "2026-11-11T18:22Z"
   },
   {
    "team": "UTAH",
    "playerId": "espn:None",
    "player": "Keyonte George",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "George (ankle) has been ruled out for Tuesday's game against the Heat.",
    "returnDate": "2026-11-11",
-   "updated": "2026-11-10T00:08Z"
+   "updated": "2026-11-11T15:00Z"
   },
   {
    "team": "UTAH",
