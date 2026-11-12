@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-12T03:48:16Z",
+ "updatedAt": "2026-11-12T07:12:00Z",
  "teams": [
   {
    "team": "LAL",
@@ -27,6 +27,14 @@
    "pa": 1296
   },
   {
+   "team": "HOU",
+   "conference": "West",
+   "w": 9,
+   "l": 3,
+   "pf": 1385,
+   "pa": 1278
+  },
+  {
    "team": "PHI",
    "conference": "East",
    "w": 9,
@@ -43,28 +51,12 @@
    "pa": 1177
   },
   {
-   "team": "GS",
+   "team": "POR",
    "conference": "West",
    "w": 8,
    "l": 3,
-   "pf": 1324,
-   "pa": 1223
-  },
-  {
-   "team": "HOU",
-   "conference": "West",
-   "w": 8,
-   "l": 3,
-   "pf": 1270,
-   "pa": 1170
-  },
-  {
-   "team": "OKC",
-   "conference": "West",
-   "w": 8,
-   "l": 3,
-   "pf": 1225,
-   "pa": 1165
+   "pf": 1315,
+   "pa": 1235
   },
   {
    "team": "DET",
@@ -75,12 +67,20 @@
    "pa": 1046
   },
   {
-   "team": "POR",
+   "team": "GS",
    "conference": "West",
-   "w": 7,
-   "l": 3,
-   "pf": 1197,
-   "pa": 1127
+   "w": 8,
+   "l": 4,
+   "pf": 1432,
+   "pa": 1338
+  },
+  {
+   "team": "OKC",
+   "conference": "West",
+   "w": 8,
+   "l": 4,
+   "pf": 1333,
+   "pa": 1283
   },
   {
    "team": "MEM",
@@ -155,6 +155,14 @@
    "pa": 1181
   },
   {
+   "team": "ORL",
+   "conference": "East",
+   "w": 4,
+   "l": 7,
+   "pf": 1193,
+   "pa": 1254
+  },
+  {
    "team": "CHA",
    "conference": "East",
    "w": 4,
@@ -187,14 +195,6 @@
    "pa": 1491
   },
   {
-   "team": "ORL",
-   "conference": "East",
-   "w": 3,
-   "l": 7,
-   "pf": 1070,
-   "pa": 1146
-  },
-  {
    "team": "BKN",
    "conference": "East",
    "w": 3,
@@ -219,20 +219,20 @@
    "pa": 1288
   },
   {
-   "team": "UTAH",
-   "conference": "West",
-   "w": 1,
-   "l": 10,
-   "pf": 1171,
-   "pa": 1294
-  },
-  {
    "team": "SAC",
    "conference": "West",
    "w": 1,
    "l": 10,
    "pf": 1191,
    "pa": 1331
+  },
+  {
+   "team": "UTAH",
+   "conference": "West",
+   "w": 1,
+   "l": 11,
+   "pf": 1279,
+   "pa": 1417
   },
   {
    "team": "MIL",
