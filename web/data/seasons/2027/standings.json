@@ -1,7 +1,15 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-12T02:56:38Z",
+ "updatedAt": "2026-11-12T03:48:16Z",
  "teams": [
+  {
+   "team": "LAL",
+   "conference": "West",
+   "w": 11,
+   "l": 2,
+   "pf": 1588,
+   "pa": 1485
+  },
   {
    "team": "BOS",
    "conference": "East",
@@ -11,20 +19,12 @@
    "pa": 1237
   },
   {
-   "team": "LAL",
+   "team": "SA",
    "conference": "West",
    "w": 10,
    "l": 2,
-   "pf": 1465,
-   "pa": 1373
-  },
-  {
-   "team": "SA",
-   "conference": "West",
-   "w": 9,
-   "l": 2,
-   "pf": 1306,
-   "pa": 1177
+   "pf": 1430,
+   "pa": 1296
   },
   {
    "team": "PHI",
@@ -75,20 +75,20 @@
    "pa": 1046
   },
   {
-   "team": "MEM",
-   "conference": "West",
-   "w": 7,
-   "l": 3,
-   "pf": 1179,
-   "pa": 1108
-  },
-  {
    "team": "POR",
    "conference": "West",
    "w": 7,
    "l": 3,
    "pf": 1197,
    "pa": 1127
+  },
+  {
+   "team": "MEM",
+   "conference": "West",
+   "w": 7,
+   "l": 4,
+   "pf": 1297,
+   "pa": 1231
   },
   {
    "team": "DAL",
@@ -99,20 +99,20 @@
    "pa": 1213
   },
   {
+   "team": "DEN",
+   "conference": "West",
+   "w": 6,
+   "l": 4,
+   "pf": 1145,
+   "pa": 1133
+  },
+  {
    "team": "ATL",
    "conference": "East",
    "w": 7,
    "l": 5,
    "pf": 1419,
    "pa": 1394
-  },
-  {
-   "team": "DEN",
-   "conference": "West",
-   "w": 5,
-   "l": 4,
-   "pf": 1022,
-   "pa": 1015
   },
   {
    "team": "NY",
@@ -155,14 +155,6 @@
    "pa": 1181
   },
   {
-   "team": "NO",
-   "conference": "West",
-   "w": 4,
-   "l": 7,
-   "pf": 1292,
-   "pa": 1346
-  },
-  {
    "team": "CHA",
    "conference": "East",
    "w": 4,
@@ -187,12 +179,28 @@
    "pa": 1361
   },
   {
+   "team": "NO",
+   "conference": "West",
+   "w": 4,
+   "l": 8,
+   "pf": 1403,
+   "pa": 1491
+  },
+  {
    "team": "ORL",
    "conference": "East",
    "w": 3,
    "l": 7,
    "pf": 1070,
    "pa": 1146
+  },
+  {
+   "team": "BKN",
+   "conference": "East",
+   "w": 3,
+   "l": 8,
+   "pf": 1212,
+   "pa": 1268
   },
   {
    "team": "LAC",
@@ -203,20 +211,12 @@
    "pa": 1181
   },
   {
-   "team": "BKN",
-   "conference": "East",
-   "w": 2,
-   "l": 8,
-   "pf": 1067,
-   "pa": 1157
-  },
-  {
    "team": "CHI",
    "conference": "East",
    "w": 1,
-   "l": 8,
-   "pf": 1014,
-   "pa": 1164
+   "l": 9,
+   "pf": 1133,
+   "pa": 1288
   },
   {
    "team": "UTAH",
@@ -238,9 +238,9 @@
    "team": "MIL",
    "conference": "East",
    "w": 1,
-   "l": 10,
-   "pf": 1169,
-   "pa": 1333
+   "l": 11,
+   "pf": 1281,
+   "pa": 1456
   }
  ]
 }

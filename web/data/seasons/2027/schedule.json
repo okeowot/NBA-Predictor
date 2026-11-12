@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-12T02:56:38Z",
+ "updatedAt": "2026-11-12T03:48:16Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -2128,8 +2128,11 @@
    "away": "BKN",
    "home": "NO",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 145,
+    "home": 111
+   }
   },
   {
    "id": "2026-11-11_LAL_MIL",
@@ -2138,8 +2141,11 @@
    "away": "LAL",
    "home": "MIL",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 123,
+    "home": 112
+   }
   },
   {
    "id": "2026-11-11_SA_CHI",
@@ -2148,8 +2154,11 @@
    "away": "SA",
    "home": "CHI",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 124,
+    "home": 119
+   }
   },
   {
    "id": "2026-11-11_DEN_MEM",
@@ -2158,8 +2167,11 @@
    "away": "DEN",
    "home": "MEM",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 123,
+    "home": 118
+   }
   },
   {
    "id": "2026-11-11_ORL_UTAH",
