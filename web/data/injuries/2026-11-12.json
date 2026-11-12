@@ -1,6 +1,6 @@
 {
  "date": "2026-11-12",
- "capturedAt": "2026-11-12T15:31:01Z",
+ "capturedAt": "2026-11-12T20:59:17Z",
  "players": [
   {
    "team": "ATL",
@@ -71,26 +71,6 @@
    "note": "Brown has been ruled out for Wednesday's game against the Pelicans due to an illness, Sharif Phillips-Keaton of USA Today reports.",
    "returnDate": "2026-11-14",
    "updated": "2026-11-12T15:02Z"
-  },
-  {
-   "team": "CHA",
-   "playerId": "espn:None",
-   "player": "Grant Williams",
-   "position": "F",
-   "status": "Out",
-   "note": "Williams (hamstring) is listed as probable for Thursday's game against the Suns.",
-   "returnDate": "2026-11-12",
-   "updated": "2026-11-12T00:12Z"
-  },
-  {
-   "team": "CHA",
-   "playerId": "espn:None",
-   "player": "Moussa Diabate",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Diabate (quadriceps) is listed as probable for Thursday's game against the Suns.",
-   "returnDate": "2026-11-12",
-   "updated": "2026-11-12T00:10Z"
   },
   {
    "team": "CHA",
@@ -255,22 +235,22 @@
   {
    "team": "GS",
    "playerId": "espn:None",
+   "player": "Stephen Curry",
+   "position": "G",
+   "status": "Out",
+   "note": "Curry has been diagnosed with an oblique abdominal tear and will be re-evaluated in two weeks, Shams Charania of ESPN reports.",
+   "returnDate": "2026-12-12",
+   "updated": "2026-11-12T17:03Z"
+  },
+  {
+   "team": "GS",
+   "playerId": "espn:None",
    "player": "Gary Payton II",
    "position": "G",
    "status": "Day-To-Day",
    "note": "Payton (knee) is out for Wednesday's game against Houston.",
    "returnDate": "2026-11-13",
    "updated": "2026-11-12T15:03Z"
-  },
-  {
-   "team": "GS",
-   "playerId": "espn:None",
-   "player": "Stephen Curry",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Steve Kerr told reporters Wednesday that Curry said he tweaked something in his abdominal area and \"had never done it before.\" Kerr added that the concern level is high, but they will await the MRI results, Kelly Iko of Yahoo Sports reports.",
-   "returnDate": "2026-11-13",
-   "updated": "2026-11-12T05:39Z"
   },
   {
    "team": "GS",
@@ -493,6 +473,26 @@
    "updated": "2026-11-07T17:24Z"
   },
   {
+   "team": "MIA",
+   "playerId": "espn:None",
+   "player": "Pelle Larsson",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Larsson sat out Thursday's practice due to an illness, per Ira Winderman of the South Florida Sun Sentinel.",
+   "returnDate": "2026-11-13",
+   "updated": "2026-11-12T18:35Z"
+  },
+  {
+   "team": "MIA",
+   "playerId": "espn:None",
+   "player": "Klay Thompson",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Thompson (ankle) didn't practice Thursday, per Ira Winderman of the South Florida Sun Sentinel.",
+   "returnDate": "2026-11-13",
+   "updated": "2026-11-12T18:32Z"
+  },
+  {
    "team": "MIL",
    "playerId": "espn:None",
    "player": "Myles Turner",
@@ -535,32 +535,12 @@
   {
    "team": "NO",
    "playerId": "espn:None",
-   "player": "Bennedict Mathurin",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Mathurin has been ruled out for Wednesday's game against the Nets due to a right thumb sprain.",
-   "returnDate": "2026-11-13",
-   "updated": "2026-11-12T15:03Z"
-  },
-  {
-   "team": "NO",
-   "playerId": "espn:None",
    "player": "Trendon Watford",
    "position": "F",
-   "status": "Day-To-Day",
+   "status": "Out",
    "note": "Watford (ankle) is out for Wednesday's game against the Nets.",
-   "returnDate": "2026-11-13",
-   "updated": "2026-11-12T15:02Z"
-  },
-  {
-   "team": "NO",
-   "playerId": "espn:None",
-   "player": "Trey Murphy III",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Murphy (knee) is listed as out for Wednesday's game against the Nets.",
-   "returnDate": "2026-11-13",
-   "updated": "2026-11-12T15:02Z"
+   "returnDate": "2026-11-14",
+   "updated": "2026-11-12T20:53Z"
   },
   {
    "team": "NO",
@@ -568,9 +548,29 @@
    "player": "Yves Missi",
    "position": "C",
    "status": "Out",
-   "note": "Missi (knee) is out for Friday's game against Minnesota.",
-   "returnDate": "2026-11-16",
-   "updated": "2026-11-05T20:47Z"
+   "note": "Missi (knee) is listed as doubtful for Friday's game against the Grizzlies.",
+   "returnDate": "2026-11-13",
+   "updated": "2026-11-12T20:50Z"
+  },
+  {
+   "team": "NO",
+   "playerId": "espn:None",
+   "player": "Trey Murphy III",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Murphy (knee) is listed as doubtful for Friday's game against the Grizzlies.",
+   "returnDate": "2026-11-13",
+   "updated": "2026-11-12T20:48Z"
+  },
+  {
+   "team": "NO",
+   "playerId": "espn:None",
+   "player": "Bennedict Mathurin",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Mathurin has been ruled out for Wednesday's game against the Nets due to a right thumb sprain.",
+   "returnDate": "2026-11-13",
+   "updated": "2026-11-12T15:03Z"
   },
   {
    "team": "OKC",
@@ -705,32 +705,12 @@
   {
    "team": "PHI",
    "playerId": "espn:None",
-   "player": "Adem Bona",
-   "position": "C",
-   "status": "Out",
-   "note": "Bona (back) is out for Thursday's game against the Raptors, Kyle Neubeck of AllPHLY.com reports.",
-   "returnDate": "2026-11-18",
-   "updated": "2026-11-11T22:10Z"
-  },
-  {
-   "team": "PHI",
-   "playerId": "espn:None",
-   "player": "Joel Embiid",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Embiid (foot) is listed as questionable for Thursday's game against Toronto, Adam Aaronson of PhillyVoice.com reports.",
-   "returnDate": "2026-11-12",
-   "updated": "2026-11-11T22:06Z"
-  },
-  {
-   "team": "PHI",
-   "playerId": "espn:None",
    "player": "LeBron James",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "James (back) is questionable for Thursday's game against the Raptors, Kyle Neubeck of AllPHLY.com reports.",
-   "returnDate": "2026-11-12",
-   "updated": "2026-11-11T22:06Z"
+   "status": "Out",
+   "note": "James (back) is out for Thursday's game against Toronto.",
+   "returnDate": "2026-11-15",
+   "updated": "2026-11-12T18:07Z"
   },
   {
    "team": "PHI",
@@ -738,9 +718,29 @@
    "player": "Dominick Barlow",
    "position": "F",
    "status": "Out",
-   "note": "Head coach Nick Nurse said Wednesday that Barlow (back) likely needs another 10-12 days before he's cleared to return to the court, Derek Bodner of AllPHLY.com reports.",
+   "note": "Barlow (back) participated in Thursday's shootaround but doesn't have a timeline to return to game action, Ky Carlin of USA Today reports.",
    "returnDate": "2026-11-18",
-   "updated": "2026-11-04T22:41Z"
+   "updated": "2026-11-12T16:37Z"
+  },
+  {
+   "team": "PHI",
+   "playerId": "espn:None",
+   "player": "Adem Bona",
+   "position": "C",
+   "status": "Out",
+   "note": "Bona (back) will be re-evaluated in approximately one week after seeing a specialist, Ky Carlin of USA Today reports.",
+   "returnDate": "2026-11-18",
+   "updated": "2026-11-12T16:36Z"
+  },
+  {
+   "team": "PHI",
+   "playerId": "espn:None",
+   "player": "Joel Embiid",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Embiid (foot) remains questionable for Thursday's game against the Raptors, but he participated in the team's morning shootaround, Ky Carlin of USA Today reports.",
+   "returnDate": "2026-11-12",
+   "updated": "2026-11-12T16:34Z"
   },
   {
    "team": "PHI",
@@ -867,10 +867,20 @@
    "playerId": "espn:None",
    "player": "Trayce Jackson-Davis",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Jackson-Davis (illness) has been ruled out for Wednesday's game against the Celtics, Blake Murphy of Sportsnet.ca reports.",
-   "returnDate": "2026-11-12",
-   "updated": "2026-11-12T03:01Z"
+   "status": "Out",
+   "note": "Jackson-Davis is out for Thursday's game against the 76ers due to an illness.",
+   "returnDate": "2026-11-15",
+   "updated": "2026-11-12T18:09Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
+   "player": "Scottie Barnes",
+   "position": "F",
+   "status": "Out",
+   "note": "Barnes (groin) is out for Thursday's game against Philadelphia.",
+   "returnDate": "2026-11-15",
+   "updated": "2026-11-12T18:05Z"
   },
   {
    "team": "TOR",
@@ -885,22 +895,22 @@
   {
    "team": "TOR",
    "playerId": "espn:None",
-   "player": "Scottie Barnes",
-   "position": "F",
-   "status": "Out",
-   "note": "Barnes (groin) is out for Wednesday's game against Boston.",
-   "returnDate": "2026-11-12",
-   "updated": "2026-11-10T21:48Z"
-  },
-  {
-   "team": "TOR",
-   "playerId": "espn:None",
    "player": "Nate Bittle",
    "position": "C",
    "status": "Out",
    "note": "Bittle (foot) is listed as out for Monday's game against Memphis.",
    "returnDate": "2026-11-15",
    "updated": "2026-11-08T21:20Z"
+  },
+  {
+   "team": "UTAH",
+   "playerId": "espn:None",
+   "player": "Trey Alexander",
+   "position": "G",
+   "status": "Out",
+   "note": "Alexander won't play Wednesday against the Grizzlies due to a left knee bone bruise.",
+   "returnDate": "2026-11-16",
+   "updated": "2026-11-12T15:42Z"
   },
   {
    "team": "UTAH",
