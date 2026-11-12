@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-11-12",
- "generatedAt": "2026-11-12T20:59:17Z",
+ "generatedAt": "2026-11-12T22:14:15Z",
  "games": [
   {
    "id": "2026-11-12_DET_WSH",
@@ -12,16 +12,16 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261109_193555",
-    "frozenAt": "2026-11-12T20:59:17Z",
+    "frozenAt": "2026-11-12T22:14:15Z",
     "homeWinProb": 0.1972,
     "projectedScore": {
      "away": 118.7,
      "home": 108.6
     },
     "spread": {
-     "pick": "DET",
-     "line": -9.5,
-     "prob": 0.5186
+     "pick": "WSH",
+     "line": 10.5,
+     "prob": 0.5118
     },
     "total": {
      "pick": "over",
@@ -31,10 +31,10 @@
    },
    "book": {
     "homeWinProb": 0.2179,
-    "spreadHome": 9.5,
+    "spreadHome": 10.5,
     "total": 221.5,
     "provider": "Draft Kings",
-    "asOf": "2026-11-12T20:59:17Z"
+    "asOf": "2026-11-12T22:14:15Z"
    },
    "result": null,
    "injuries": []
@@ -48,7 +48,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261109_193555",
-    "frozenAt": "2026-11-12T20:59:17Z",
+    "frozenAt": "2026-11-12T22:14:15Z",
     "homeWinProb": 0.6135,
     "projectedScore": {
      "away": 112.3,
@@ -61,16 +61,16 @@
     },
     "total": {
      "pick": "over",
-     "line": 224.5,
-     "prob": 0.5737
+     "line": 223.5,
+     "prob": 0.5947
     }
    },
    "book": {
-    "homeWinProb": 0.7006,
+    "homeWinProb": 0.7008,
     "spreadHome": -7.5,
-    "total": 224.5,
+    "total": 223.5,
     "provider": "Draft Kings",
-    "asOf": "2026-11-12T20:59:17Z"
+    "asOf": "2026-11-12T22:14:15Z"
    },
    "result": null,
    "injuries": []
@@ -84,7 +84,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261109_193555",
-    "frozenAt": "2026-11-12T20:59:17Z",
+    "frozenAt": "2026-11-12T22:14:15Z",
     "homeWinProb": 0.7476,
     "projectedScore": {
      "away": 111.7,
@@ -106,7 +106,7 @@
     "spreadHome": -5.5,
     "total": 225.5,
     "provider": "Draft Kings",
-    "asOf": "2026-11-12T20:59:17Z"
+    "asOf": "2026-11-12T22:14:15Z"
    },
    "result": null,
    "injuries": []
@@ -120,7 +120,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261109_193555",
-    "frozenAt": "2026-11-12T20:59:17Z",
+    "frozenAt": "2026-11-12T22:14:15Z",
     "homeWinProb": 0.6052,
     "projectedScore": {
      "away": 107.2,
@@ -142,7 +142,7 @@
     "spreadHome": -6.5,
     "total": 214.5,
     "provider": "Draft Kings",
-    "asOf": "2026-11-12T20:59:17Z"
+    "asOf": "2026-11-12T22:14:15Z"
    },
    "result": null,
    "injuries": []
