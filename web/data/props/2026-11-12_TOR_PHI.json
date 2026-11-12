@@ -1,7 +1,7 @@
 {
  "gameId": "2026-11-12_TOR_PHI",
  "modelVersion": "20261109_194849",
- "frozenAt": "2026-11-12T01:33:06Z",
+ "frozenAt": "2026-11-12T02:56:10Z",
  "props": [
   {
    "player": "Jaylen Brown",
@@ -20,7 +20,7 @@
    "team": "PHI",
    "position": "G",
    "stat": "pts",
-   "projection": 22.5,
+   "projection": 22.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -42,7 +42,7 @@
    "team": "PHI",
    "position": "G",
    "stat": "ast",
-   "projection": 4.0,
+   "projection": 4.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -64,7 +64,7 @@
    "team": "PHI",
    "position": "C",
    "stat": "min",
-   "projection": 30.4,
+   "projection": 30.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -75,7 +75,7 @@
    "team": "PHI",
    "position": "C",
    "stat": "pts",
-   "projection": 20.4,
+   "projection": 20.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -152,7 +152,7 @@
    "team": "PHI",
    "position": "F",
    "stat": "ast",
-   "projection": 6.5,
+   "projection": 6.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -163,7 +163,7 @@
    "team": "PHI",
    "position": "F",
    "stat": "pra",
-   "projection": 30.1,
+   "projection": 30.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -174,7 +174,7 @@
    "team": "PHI",
    "position": "G",
    "stat": "min",
-   "projection": 35.7,
+   "projection": 35.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -185,7 +185,7 @@
    "team": "PHI",
    "position": "G",
    "stat": "pts",
-   "projection": 24.9,
+   "projection": 24.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -240,7 +240,7 @@
    "team": "PHI",
    "position": "G",
    "stat": "pts",
-   "projection": 13.3,
+   "projection": 13.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -273,7 +273,7 @@
    "team": "PHI",
    "position": "G",
    "stat": "pra",
-   "projection": 22.3,
+   "projection": 22.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -284,7 +284,7 @@
    "team": "TOR",
    "position": "G",
    "stat": "min",
-   "projection": 29.1,
+   "projection": 29.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -306,7 +306,7 @@
    "team": "TOR",
    "position": "G",
    "stat": "reb",
-   "projection": 2.9,
+   "projection": 3.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -317,7 +317,7 @@
    "team": "TOR",
    "position": "G",
    "stat": "ast",
-   "projection": 4.9,
+   "projection": 4.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -328,7 +328,7 @@
    "team": "TOR",
    "position": "G",
    "stat": "pra",
-   "projection": 21.9,
+   "projection": 22.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -339,7 +339,7 @@
    "team": "TOR",
    "position": "G",
    "stat": "min",
-   "projection": 27.8,
+   "projection": 28.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -350,7 +350,7 @@
    "team": "TOR",
    "position": "G",
    "stat": "pts",
-   "projection": 9.2,
+   "projection": 9.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -361,7 +361,7 @@
    "team": "TOR",
    "position": "G",
    "stat": "reb",
-   "projection": 3.5,
+   "projection": 3.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -372,7 +372,7 @@
    "team": "TOR",
    "position": "G",
    "stat": "ast",
-   "projection": 1.6,
+   "projection": 1.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -383,7 +383,7 @@
    "team": "TOR",
    "position": "G",
    "stat": "pra",
-   "projection": 14.3,
+   "projection": 14.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -394,7 +394,7 @@
    "team": "TOR",
    "position": "F",
    "stat": "min",
-   "projection": 26.4,
+   "projection": 26.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -405,7 +405,7 @@
    "team": "TOR",
    "position": "F",
    "stat": "pts",
-   "projection": 21.0,
+   "projection": 20.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -416,7 +416,7 @@
    "team": "TOR",
    "position": "F",
    "stat": "reb",
-   "projection": 5.9,
+   "projection": 5.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -427,7 +427,7 @@
    "team": "TOR",
    "position": "F",
    "stat": "ast",
-   "projection": 2.4,
+   "projection": 2.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -438,7 +438,7 @@
    "team": "TOR",
    "position": "F",
    "stat": "pra",
-   "projection": 29.3,
+   "projection": 29.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -449,7 +449,7 @@
    "team": "TOR",
    "position": "F",
    "stat": "min",
-   "projection": 32.2,
+   "projection": 31.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -460,7 +460,7 @@
    "team": "TOR",
    "position": "F",
    "stat": "pts",
-   "projection": 20.3,
+   "projection": 19.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -471,7 +471,7 @@
    "team": "TOR",
    "position": "F",
    "stat": "reb",
-   "projection": 5.4,
+   "projection": 5.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -482,7 +482,7 @@
    "team": "TOR",
    "position": "F",
    "stat": "ast",
-   "projection": 3.2,
+   "projection": 3.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -493,7 +493,7 @@
    "team": "TOR",
    "position": "F",
    "stat": "pra",
-   "projection": 28.9,
+   "projection": 28.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -504,7 +504,7 @@
    "team": "TOR",
    "position": "F",
    "stat": "min",
-   "projection": 32.2,
+   "projection": 32.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -515,7 +515,7 @@
    "team": "TOR",
    "position": "F",
    "stat": "pts",
-   "projection": 20.6,
+   "projection": 20.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -526,7 +526,7 @@
    "team": "TOR",
    "position": "F",
    "stat": "reb",
-   "projection": 6.8,
+   "projection": 6.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -548,7 +548,7 @@
    "team": "TOR",
    "position": "F",
    "stat": "pra",
-   "projection": 33.1,
+   "projection": 32.9,
    "basis": "model",
    "actual": null,
    "grade": null
