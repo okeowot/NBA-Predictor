@@ -1,0 +1,187 @@
+{
+ "season": 2027,
+ "date": "2026-11-17",
+ "generatedAt": "2026-11-17T04:27:44Z",
+ "games": [
+  {
+   "id": "2026-11-17_NY_TOR",
+   "tipoff": "2026-11-18T00:30Z",
+   "seasonType": "regular",
+   "away": "NY",
+   "home": "TOR",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261116_192058",
+    "frozenAt": "2026-11-17T04:27:44Z",
+    "homeWinProb": 0.4455,
+    "projectedScore": {
+     "away": 110.8,
+     "home": 109.5
+    },
+    "spread": {
+     "pick": "TOR",
+     "line": 2.5,
+     "prob": 0.5363
+    },
+    "total": {
+     "pick": "over",
+     "line": 216.5,
+     "prob": 0.5791
+    }
+   },
+   "book": {
+    "homeWinProb": 0.421,
+    "spreadHome": 2.5,
+    "total": 216.5,
+    "provider": "DraftKings",
+    "asOf": "2026-11-17T04:27:44Z"
+   },
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-11-17_DET_SA",
+   "tipoff": "2026-11-18T01:00Z",
+   "seasonType": "regular",
+   "away": "DET",
+   "home": "SA",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261116_192058",
+    "frozenAt": "2026-11-17T04:27:44Z",
+    "homeWinProb": 0.7785,
+    "projectedScore": {
+     "away": 108.9,
+     "home": 118.0
+    },
+    "spread": {
+     "pick": "SA",
+     "line": -8.5,
+     "prob": 0.5162
+    },
+    "total": {
+     "pick": "over",
+     "line": 221.5,
+     "prob": 0.6136
+    }
+   },
+   "book": {
+    "homeWinProb": 0.7451,
+    "spreadHome": -8.5,
+    "total": 221.5,
+    "provider": "DraftKings",
+    "asOf": "2026-11-17T04:27:44Z"
+   },
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-11-17_POR_MIN",
+   "tipoff": "2026-11-18T01:00Z",
+   "seasonType": "regular",
+   "away": "POR",
+   "home": "MIN",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261116_192058",
+    "frozenAt": "2026-11-17T04:27:44Z",
+    "homeWinProb": 0.5907,
+    "projectedScore": {
+     "away": 112.3,
+     "home": 115.5
+    },
+    "spread": {
+     "pick": "MIN",
+     "line": -2.5,
+     "prob": 0.5213
+    },
+    "total": {
+     "pick": "over",
+     "line": 226.5,
+     "prob": 0.529
+    }
+   },
+   "book": {
+    "homeWinProb": 0.5475,
+    "spreadHome": -2.5,
+    "total": 226.5,
+    "provider": "DraftKings",
+    "asOf": "2026-11-17T04:27:44Z"
+   },
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-11-17_UTAH_LAC",
+   "tipoff": "2026-11-18T03:30Z",
+   "seasonType": "regular",
+   "away": "UTAH",
+   "home": "LAC",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261116_192058",
+    "frozenAt": "2026-11-17T04:27:44Z",
+    "homeWinProb": 0.7059,
+    "projectedScore": {
+     "away": 113.0,
+     "home": 119.5
+    },
+    "spread": {
+     "pick": "LAC",
+     "line": -5.5,
+     "prob": 0.5309
+    },
+    "total": {
+     "pick": "over",
+     "line": 225.5,
+     "prob": 0.647
+    }
+   },
+   "book": {
+    "homeWinProb": 0.6594,
+    "spreadHome": -5.5,
+    "total": 225.5,
+    "provider": "DraftKings",
+    "asOf": "2026-11-17T04:27:44Z"
+   },
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-11-17_CHA_LAL",
+   "tipoff": "2026-11-18T04:00Z",
+   "seasonType": "regular",
+   "away": "CHA",
+   "home": "LAL",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261116_192058",
+    "frozenAt": "2026-11-17T04:27:44Z",
+    "homeWinProb": 0.8196,
+    "projectedScore": {
+     "away": 105.0,
+     "home": 116.1
+    },
+    "spread": {
+     "pick": "LAL",
+     "line": -7.5,
+     "prob": 0.6077
+    },
+    "total": {
+     "pick": "over",
+     "line": 218.5,
+     "prob": 0.5571
+    }
+   },
+   "book": {
+    "homeWinProb": 0.7295,
+    "spreadHome": -7.5,
+    "total": 218.5,
+    "provider": "DraftKings",
+    "asOf": "2026-11-17T04:27:44Z"
+   },
+   "result": null,
+   "injuries": []
+  }
+ ]
+}
