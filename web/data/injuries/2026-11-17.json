@@ -1,7 +1,37 @@
 {
  "date": "2026-11-17",
- "capturedAt": "2026-11-17T16:23:22Z",
+ "capturedAt": "2026-11-17T21:51:12Z",
  "players": [
+  {
+   "team": "ATL",
+   "playerId": "espn:None",
+   "player": "Asa Newell",
+   "position": "F",
+   "status": "Out",
+   "note": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports.",
+   "returnDate": "2027-03-17",
+   "updated": "2026-11-17T21:16Z"
+  },
+  {
+   "team": "ATL",
+   "playerId": "espn:None",
+   "player": "CJ McCollum",
+   "position": "G",
+   "status": "Out",
+   "note": "McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network.",
+   "returnDate": "2026-12-19",
+   "updated": "2026-11-17T21:08Z"
+  },
+  {
+   "team": "ATL",
+   "playerId": "espn:None",
+   "player": "Kingston Flemings",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Flemings (back) practiced Tuesday, per Lauren L. Williams of The Atlanta Journal-Constitution.",
+   "returnDate": "2026-11-18",
+   "updated": "2026-11-17T18:28Z"
+  },
   {
    "team": "ATL",
    "playerId": "espn:None",
@@ -15,32 +45,12 @@
   {
    "team": "ATL",
    "playerId": "espn:None",
-   "player": "Kingston Flemings",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Flemings (back) has been ruled out for Sunday's game against the Bucks.",
-   "returnDate": "2026-11-18",
-   "updated": "2026-11-16T14:47Z"
-  },
-  {
-   "team": "ATL",
-   "playerId": "espn:None",
    "player": "Mouhamed Gueye",
    "position": "F",
    "status": "Out",
    "note": "Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports.",
    "returnDate": "2026-12-12",
    "updated": "2026-11-13T00:06Z"
-  },
-  {
-   "team": "ATL",
-   "playerId": "espn:None",
-   "player": "Asa Newell",
-   "position": "F",
-   "status": "Out",
-   "note": "Newell (toe) has been ruled out for Friday's game against Chicago.",
-   "returnDate": "2026-11-20",
-   "updated": "2026-11-12T23:08Z"
   },
   {
    "team": "ATL",
@@ -85,22 +95,12 @@
   {
    "team": "CHI",
    "playerId": "espn:None",
-   "player": "Jalen Smith",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Smith (undisclosed) exited in the fourth quarter of Monday's 126-115 loss to the Cavaliers and did not return.",
-   "returnDate": "2026-11-18",
-   "updated": "2026-11-17T02:58Z"
-  },
-  {
-   "team": "CHI",
-   "playerId": "espn:None",
    "player": "Patrick Williams",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Williams (finger) has been ruled out for the remainder of Monday's game against Cleveland.",
+   "note": "Williams (finger) is listed as probable for Wednesday's game against Brooklyn.",
    "returnDate": "2026-11-18",
-   "updated": "2026-11-17T02:12Z"
+   "updated": "2026-11-17T21:04Z"
   },
   {
    "team": "CHI",
@@ -108,9 +108,9 @@
    "player": "Tobe Awaka",
    "position": "F",
    "status": "Out",
-   "note": "Awaka (back) has been ruled out for Monday's game against the Cavaliers.",
-   "returnDate": "2026-11-18",
-   "updated": "2026-11-15T21:30Z"
+   "note": "Awaka (back) has been ruled out for Wednesday's game against the Nets.",
+   "returnDate": "2026-11-25",
+   "updated": "2026-11-17T20:53Z"
   },
   {
    "team": "CHI",
@@ -178,9 +178,9 @@
    "player": "Max Christie",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Christie (ankle) has been ruled out for Sunday's game against the Celtics.",
+   "note": "Christie (ankle) was a full participant in Tuesday's practice, Mike Curtis of The Dallas Morning News reports.",
    "returnDate": "2026-11-18",
-   "updated": "2026-11-16T14:45Z"
+   "updated": "2026-11-17T18:25Z"
   },
   {
    "team": "DAL",
@@ -188,9 +188,9 @@
    "player": "Santi Aldama",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Aldama (ankle) is out for Sunday's game against the Celtics.",
+   "note": "Aldama (ankle) was a full participant in Tuesday's practice, Mike Curtis of The Dallas Morning News reports.",
    "returnDate": "2026-11-18",
-   "updated": "2026-11-16T14:45Z"
+   "updated": "2026-11-17T18:22Z"
   },
   {
    "team": "DAL",
@@ -245,6 +245,26 @@
   {
    "team": "DET",
    "playerId": "espn:None",
+   "player": "Isaiah Joe",
+   "position": "G",
+   "status": "Out",
+   "note": "Joe (hip) is out for Tuesday's game against the Spurs.",
+   "returnDate": "2026-11-18",
+   "updated": "2026-11-17T18:33Z"
+  },
+  {
+   "team": "DET",
+   "playerId": "espn:None",
+   "player": "Duncan Robinson",
+   "position": "F",
+   "status": "Out",
+   "note": "Robinson will be re-evaluated in one week due to a left quadriceps strain, Coty M. Davis of The Detroit News reports.",
+   "returnDate": "2026-11-27",
+   "updated": "2026-11-17T16:25Z"
+  },
+  {
+   "team": "DET",
+   "playerId": "espn:None",
    "player": "Taurean Prince",
    "position": "F",
    "status": "Out",
@@ -261,26 +281,6 @@
    "note": "Holland is out for Tuesday's game against San Antonio due to a left knee contusion.",
    "returnDate": "2026-11-18",
    "updated": "2026-11-16T22:53Z"
-  },
-  {
-   "team": "DET",
-   "playerId": "espn:None",
-   "player": "Isaiah Joe",
-   "position": "G",
-   "status": "Out",
-   "note": "Joe (hip) is doubtful to play in Tuesday's game against the Spurs.",
-   "returnDate": "2026-11-17",
-   "updated": "2026-11-16T22:40Z"
-  },
-  {
-   "team": "DET",
-   "playerId": "espn:None",
-   "player": "Duncan Robinson",
-   "position": "F",
-   "status": "Out",
-   "note": "Robinson (quadriceps) has been ruled out for Tuesday's game against the Spurs.",
-   "returnDate": "2026-11-18",
-   "updated": "2026-11-16T22:37Z"
   },
   {
    "team": "DET",
@@ -345,42 +345,22 @@
   {
    "team": "HOU",
    "playerId": "espn:None",
-   "player": "Amen Thompson",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Thompson (knee) is out for Monday's game against the Heat.",
-   "returnDate": "2026-11-18",
-   "updated": "2026-11-17T03:39Z"
-  },
-  {
-   "team": "HOU",
-   "playerId": "espn:None",
-   "player": "Marcus Smart",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Smart has been suspended three games for throwing a punch during Wednesday's matchup against Golden State, Shams Charania of ESPN reports.",
-   "returnDate": "2026-11-18",
-   "updated": "2026-11-17T03:39Z"
-  },
-  {
-   "team": "HOU",
-   "playerId": "espn:None",
-   "player": "Steven Adams",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Adams (calf) is out for Monday's game against the Heat.",
-   "returnDate": "2026-11-18",
-   "updated": "2026-11-17T03:38Z"
-  },
-  {
-   "team": "HOU",
-   "playerId": "espn:None",
    "player": "Clint Capela",
    "position": "C",
    "status": "Out",
-   "note": "Capela (ankle) is out for Monday's game against the Heat.",
+   "note": "Capela (ankle) has been ruled out for Wednesday's game against Indiana.",
+   "returnDate": "2026-11-20",
+   "updated": "2026-11-17T20:58Z"
+  },
+  {
+   "team": "HOU",
+   "playerId": "espn:None",
+   "player": "Amen Thompson",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Thompson (knee) is questionable for Wednesday's game against the Pacers.",
    "returnDate": "2026-11-18",
-   "updated": "2026-11-16T18:09Z"
+   "updated": "2026-11-17T20:49Z"
   },
   {
    "team": "HOU",
@@ -395,22 +375,22 @@
   {
    "team": "IND",
    "playerId": "espn:None",
+   "player": "Tyrese Haliburton",
+   "position": "G",
+   "status": "Out",
+   "note": "Head coach Rick Carlisle said Tuesday that Haliburton (hamstring) is \"getting there,\" but there's still no definitive timetable for his return to game action, Dustin Dopirak of The Indianapolis Star reports.",
+   "returnDate": "2026-11-28",
+   "updated": "2026-11-17T18:46Z"
+  },
+  {
+   "team": "IND",
+   "playerId": "espn:None",
    "player": "Andrew Nembhard",
    "position": "G",
    "status": "Day-To-Day",
    "note": "Nembhard (hip) has been ruled out for Sunday's game against the 76ers, Tony East of Forbes.com reports.",
    "returnDate": "2026-11-18",
    "updated": "2026-11-15T20:57Z"
-  },
-  {
-   "team": "IND",
-   "playerId": "espn:None",
-   "player": "Tyrese Haliburton",
-   "position": "G",
-   "status": "Out",
-   "note": "Head coach Rick Carlisle said Wednesday that Haliburton (hamstring) will miss at least 10 more days, Alex Golden of SI.com reports.",
-   "returnDate": "2026-11-22",
-   "updated": "2026-11-11T22:29Z"
   },
   {
    "team": "IND",
@@ -545,12 +525,22 @@
   {
    "team": "MIA",
    "playerId": "espn:None",
+   "player": "Myron Gardner",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Gardner (hamstring) is questionable for Wednesday's game against the Bucks, per Ira Winderman of the South Florida Sun Sentinel.",
+   "returnDate": "2026-11-18",
+   "updated": "2026-11-17T21:35Z"
+  },
+  {
+   "team": "MIA",
+   "playerId": "espn:None",
    "player": "Nikola Jovic",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Jovic (illness) is out for Monday's game against Houston.",
+   "note": "Jovic (illness) is listed as probable for Wednesday's game against Milwaukee, Ira Winderman of the South Florida Sun Sentinel reports.",
    "returnDate": "2026-11-18",
-   "updated": "2026-11-17T03:40Z"
+   "updated": "2026-11-17T21:34Z"
   },
   {
    "team": "MIA",
@@ -558,19 +548,9 @@
    "player": "Bam Adebayo",
    "position": "C",
    "status": "Day-To-Day",
-   "note": "Coach Erik Spoelstra stated after Monday's 128-110 win over Houston that the team held Adebayo (hip) out of the second half in an effort to be proactive, and the injury isn't expected to be a long-term issue, Anthony Chiang of the Miami Herald reports.",
+   "note": "Adebayo (hip) is probable for Wednesday's game against the Bucks, per Ira Winderman of the South Florida Sun Sentinel.",
    "returnDate": "2026-11-18",
-   "updated": "2026-11-17T03:34Z"
-  },
-  {
-   "team": "MIA",
-   "playerId": "espn:None",
-   "player": "Pelle Larsson",
-   "position": "G",
-   "status": "Out",
-   "note": "Larsson won't play in Monday's game against the Rockets due to an illness, Ira Winderman of the South Florida Sun Sentinel reports.",
-   "returnDate": "2026-11-18",
-   "updated": "2026-11-16T22:49Z"
+   "updated": "2026-11-17T21:32Z"
   },
   {
    "team": "MIL",
@@ -595,12 +575,22 @@
   {
    "team": "MIN",
    "playerId": "espn:None",
+   "player": "Zyon Pullin",
+   "position": "G",
+   "status": "Out",
+   "note": "Pullin (quadriceps) has been ruled out for Tuesday's game against Portland.",
+   "returnDate": "2026-11-19",
+   "updated": "2026-11-17T19:05Z"
+  },
+  {
+   "team": "MIN",
+   "playerId": "espn:None",
    "player": "Jonathan Kuminga",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Kuminga (shoulder) exited in the fourth quarter of Monday's 106-98 win over Portland and did not return. He closed with 13 points (5-12 FG, 1-2 3Pt, 2-2 FT), nine rebounds and one assist across 29 minutes.",
-   "returnDate": "2026-11-17",
-   "updated": "2026-11-17T03:32Z"
+   "status": "Out",
+   "note": "Kuminga (shoulder) is out for Tuesday's game against Portland.",
+   "returnDate": "2026-11-19",
+   "updated": "2026-11-17T19:03Z"
   },
   {
    "team": "MIN",
@@ -637,10 +627,10 @@
    "playerId": "espn:None",
    "player": "Bennedict Mathurin",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Mathurin (foot) has been ruled out for Monday's game against the Warriors.",
-   "returnDate": "2026-11-18",
-   "updated": "2026-11-17T03:48Z"
+   "status": "Out",
+   "note": "Mathurin (foot) has been ruled out for Wednesday's game against Detroit.",
+   "returnDate": "2026-11-20",
+   "updated": "2026-11-17T20:59Z"
   },
   {
    "team": "NO",
@@ -648,19 +638,9 @@
    "player": "Bryce McGowens",
    "position": "G",
    "status": "Out",
-   "note": "McGowens (elbow) has been ruled out for Monday's game against the Warriors.",
-   "returnDate": "2026-11-18",
-   "updated": "2026-11-15T23:10Z"
-  },
-  {
-   "team": "NO",
-   "playerId": "espn:None",
-   "player": "Trey Murphy III",
-   "position": "F",
-   "status": "Out",
-   "note": "Murphy (knees) has been ruled out for Monday's game against Golden State.",
-   "returnDate": "2026-11-18",
-   "updated": "2026-11-15T22:57Z"
+   "note": "McGowens (elbow) has been ruled out for Wednesday's game against Detroit.",
+   "returnDate": "2026-11-20",
+   "updated": "2026-11-17T20:57Z"
   },
   {
    "team": "NO",
@@ -668,9 +648,19 @@
    "player": "Trendon Watford",
    "position": "F",
    "status": "Out",
-   "note": "Watford (ankle) has been ruled out for Monday's game against Golden State.",
-   "returnDate": "2026-11-18",
-   "updated": "2026-11-15T22:52Z"
+   "note": "Watford (ankle) has been ruled out for Wednesday's game against Detroit.",
+   "returnDate": "2026-11-20",
+   "updated": "2026-11-17T20:55Z"
+  },
+  {
+   "team": "NO",
+   "playerId": "espn:None",
+   "player": "Trey Murphy III",
+   "position": "F",
+   "status": "Out",
+   "note": "Murphy (knee) has been ruled out for Wednesday's game against Detroit.",
+   "returnDate": "2026-11-20",
+   "updated": "2026-11-17T20:51Z"
   },
   {
    "team": "NO",
@@ -735,6 +725,16 @@
   {
    "team": "ORL",
    "playerId": "espn:None",
+   "player": "Izaiyah Nelson",
+   "position": "F",
+   "status": "Out",
+   "note": "Nelson (ankle) has been ruled out for Wednesday's game against the 76ers.",
+   "returnDate": "2026-11-28",
+   "updated": "2026-11-17T21:22Z"
+  },
+  {
+   "team": "ORL",
+   "playerId": "espn:None",
    "player": "Jonathan Isaac",
    "position": "F",
    "status": "Out",
@@ -761,16 +761,6 @@
    "note": "Banchero is expected to be sidelined for the next four-to-six weeks due to a right high-ankle sprain, Shams Charania of ESPN reports.",
    "returnDate": "2026-11-22",
    "updated": "2026-10-24T16:47Z"
-  },
-  {
-   "team": "ORL",
-   "playerId": "espn:None",
-   "player": "Izaiyah Nelson",
-   "position": "F",
-   "status": "Out",
-   "note": "Team president Jeff Weltman said Monday that Nelson (ankle) remains about a month away from returning to the court after offseason surgery, per Philip Rossman-Reich of OrlandoMagicDaily.com.",
-   "returnDate": "2026-11-18",
-   "updated": "2026-09-28T21:33Z"
   },
   {
    "team": "PHI",
@@ -835,12 +825,22 @@
   {
    "team": "POR",
    "playerId": "espn:None",
+   "player": "Deni Avdija",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Avdija (foot) is questionable for Tuesday's game against the Timberwolves.",
+   "returnDate": "2026-11-17",
+   "updated": "2026-11-17T19:20Z"
+  },
+  {
+   "team": "POR",
+   "playerId": "espn:None",
    "player": "Chris Youngblood",
    "position": "G",
    "status": "Out",
-   "note": "Youngblood (foot) is out for Monday's game against the Timberwolves.",
-   "returnDate": "2026-11-17",
-   "updated": "2026-11-15T23:02Z"
+   "note": "Youngblood (heel) has been ruled out for Tuesday's game at Minnesota.",
+   "returnDate": "2026-11-19",
+   "updated": "2026-11-17T19:19Z"
   },
   {
    "team": "POR",
@@ -945,6 +945,16 @@
   {
    "team": "TOR",
    "playerId": "espn:None",
+   "player": "Scottie Barnes",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Barnes (illness) has been downgraded to questionable for Tuesday's game against the Knicks, Blake Murphy of Sportsnet.ca reports.",
+   "returnDate": "2026-11-17",
+   "updated": "2026-11-17T17:29Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
    "player": "Nate Bittle",
    "position": "C",
    "status": "Out",
@@ -1011,6 +1021,16 @@
    "note": "Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN.",
    "returnDate": "2026-12-14",
    "updated": "2026-10-27T19:25Z"
+  },
+  {
+   "team": "WSH",
+   "playerId": "espn:None",
+   "player": "Felix Okpara",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Okpara (illness) is available for Friday's game against Toronto.",
+   "returnDate": "2026-11-18",
+   "updated": "2026-11-17T16:38Z"
   },
   {
    "team": "WSH",
