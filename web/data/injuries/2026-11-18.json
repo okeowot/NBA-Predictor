@@ -1,6 +1,6 @@
 {
  "date": "2026-11-18",
- "capturedAt": "2026-11-18T10:10:33Z",
+ "capturedAt": "2026-11-18T15:55:16Z",
  "players": [
   {
    "team": "ATL",
@@ -67,10 +67,10 @@
    "playerId": "espn:None",
    "player": "Grayson Allen",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Allen (concussion-like symptoms) has been ruled out for Tuesday's game against the Lakers.",
    "returnDate": "2026-11-20",
-   "updated": "2026-11-18T02:19Z"
+   "updated": "2026-11-18T15:07Z"
   },
   {
    "team": "CHA",
@@ -255,6 +255,26 @@
   {
    "team": "DET",
    "playerId": "espn:None",
+   "player": "Taurean Prince",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Prince (knee) has been ruled out for Tuesday's game against the Spurs.",
+   "returnDate": "2026-11-18",
+   "updated": "2026-11-18T15:05Z"
+  },
+  {
+   "team": "DET",
+   "playerId": "espn:None",
+   "player": "Ronald Holland II",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Holland is out for Tuesday's game against San Antonio due to a left knee contusion.",
+   "returnDate": "2026-11-18",
+   "updated": "2026-11-18T15:05Z"
+  },
+  {
+   "team": "DET",
+   "playerId": "espn:None",
    "player": "Isaiah Joe",
    "position": "G",
    "status": "Out",
@@ -271,26 +291,6 @@
    "note": "Robinson will be re-evaluated in one week due to a left quadriceps strain, Coty M. Davis of The Detroit News reports.",
    "returnDate": "2026-11-27",
    "updated": "2026-11-17T16:25Z"
-  },
-  {
-   "team": "DET",
-   "playerId": "espn:None",
-   "player": "Taurean Prince",
-   "position": "F",
-   "status": "Out",
-   "note": "Prince (knee) has been ruled out for Tuesday's game against the Spurs.",
-   "returnDate": "2026-11-18",
-   "updated": "2026-11-16T22:58Z"
-  },
-  {
-   "team": "DET",
-   "playerId": "espn:None",
-   "player": "Ronald Holland II",
-   "position": "F",
-   "status": "Out",
-   "note": "Holland is out for Tuesday's game against San Antonio due to a left knee contusion.",
-   "returnDate": "2026-11-18",
-   "updated": "2026-11-16T22:53Z"
   },
   {
    "team": "DET",
@@ -393,16 +393,6 @@
    "updated": "2026-11-17T20:49Z"
   },
   {
-   "team": "HOU",
-   "playerId": "espn:None",
-   "player": "Julian Phillips",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Phillips (illness) is available for Wednesday's game against Dallas.",
-   "returnDate": "2026-11-17",
-   "updated": "2026-11-16T15:28Z"
-  },
-  {
    "team": "IND",
    "playerId": "espn:None",
    "player": "T.J. McConnell",
@@ -495,22 +485,22 @@
   {
    "team": "LAL",
    "playerId": "espn:None",
-   "player": "Walker Kessler",
-   "position": "C",
-   "status": "Out",
-   "note": "Head coach JJ Redick said he expects Walker (leg) to be available for Wednesday's game against the Jazz, Thuc Nhi Nguyen of the Los Angeles Times reports.",
+   "player": "Austin Reaves",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Reaves (heel) is out for Tuesday's game against the Hornets, Dave McMenamin of ESPN.com reports.",
    "returnDate": "2026-11-18",
-   "updated": "2026-11-18T02:57Z"
+   "updated": "2026-11-18T15:02Z"
   },
   {
    "team": "LAL",
    "playerId": "espn:None",
-   "player": "Austin Reaves",
-   "position": "G",
-   "status": "Out",
-   "note": "Reaves (heel) is out for Tuesday's game against the Hornets, Dave McMenamin of ESPN.com reports.",
+   "player": "Walker Kessler",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Head coach JJ Redick said he expects Walker (leg) to be available for Wednesday's game against the Jazz, Thuc Nhi Nguyen of the Los Angeles Times reports.",
    "returnDate": "2026-11-18",
-   "updated": "2026-11-17T01:11Z"
+   "updated": "2026-11-18T15:02Z"
   },
   {
    "team": "MEM",
@@ -607,20 +597,20 @@
    "playerId": "espn:None",
    "player": "Zyon Pullin",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Pullin (quadriceps) has been ruled out for Tuesday's game against Portland.",
    "returnDate": "2026-11-19",
-   "updated": "2026-11-17T19:05Z"
+   "updated": "2026-11-18T15:04Z"
   },
   {
    "team": "MIN",
    "playerId": "espn:None",
    "player": "Jonathan Kuminga",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Kuminga (shoulder) is out for Tuesday's game against Portland.",
    "returnDate": "2026-11-19",
-   "updated": "2026-11-17T19:03Z"
+   "updated": "2026-11-18T15:04Z"
   },
   {
    "team": "MIN",
@@ -847,10 +837,10 @@
    "playerId": "espn:None",
    "player": "Deni Avdija",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Avdija (foot) won't play Tuesday versus Minnesota.",
    "returnDate": "2026-11-19",
-   "updated": "2026-11-18T00:28Z"
+   "updated": "2026-11-18T15:04Z"
   },
   {
    "team": "POR",
@@ -997,10 +987,10 @@
    "playerId": "espn:None",
    "player": "Jaxson Hayes",
    "position": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Hayes (knee) has been ruled out for Tuesday's game against the Clippers.",
    "returnDate": "2026-11-18",
-   "updated": "2026-11-17T01:08Z"
+   "updated": "2026-11-18T14:59Z"
   },
   {
    "team": "UTAH",
