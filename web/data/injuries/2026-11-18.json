@@ -1,6 +1,6 @@
 {
  "date": "2026-11-18",
- "capturedAt": "2026-11-18T15:55:16Z",
+ "capturedAt": "2026-11-18T21:30:10Z",
  "players": [
   {
    "team": "ATL",
@@ -125,6 +125,26 @@
   {
    "team": "CLE",
    "playerId": "espn:None",
+   "player": "Peyton Watson",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Watson (back) is doubtful for Wednesday's game versus Memphis.",
+   "returnDate": "2026-11-18",
+   "updated": "2026-11-18T18:24Z"
+  },
+  {
+   "team": "CLE",
+   "playerId": "espn:None",
+   "player": "Jaylon Tyson",
+   "position": "G",
+   "status": "Out",
+   "note": "Tyson (ankle) has been ruled out for Wednesday's game against Memphis.",
+   "returnDate": "2026-11-20",
+   "updated": "2026-11-18T18:21Z"
+  },
+  {
+   "team": "CLE",
+   "playerId": "espn:None",
    "player": "Nae'Qwan Tomlin",
    "position": "F",
    "status": "Out",
@@ -135,32 +155,12 @@
   {
    "team": "CLE",
    "playerId": "espn:None",
-   "player": "Jaylon Tyson",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Tyson (ankle) is listed as doubtful for Wednesday's game against the Grizzlies.",
-   "returnDate": "2026-11-18",
-   "updated": "2026-11-17T22:15Z"
-  },
-  {
-   "team": "CLE",
-   "playerId": "espn:None",
    "player": "Sam Merrill",
    "position": "G",
    "status": "Out",
    "note": "Merrill (elbow) is questionable to face the Grizzlies on Wednesday.",
    "returnDate": "2026-11-18",
    "updated": "2026-11-17T22:15Z"
-  },
-  {
-   "team": "CLE",
-   "playerId": "espn:None",
-   "player": "Peyton Watson",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Watson (back) is listed as questionable for Wednesday's game against Memphis.",
-   "returnDate": "2026-11-18",
-   "updated": "2026-11-17T22:13Z"
   },
   {
    "team": "CLE",
@@ -255,22 +255,12 @@
   {
    "team": "DET",
    "playerId": "espn:None",
-   "player": "Taurean Prince",
-   "position": "F",
+   "player": "Cade Cunningham",
+   "position": "G",
    "status": "Day-To-Day",
-   "note": "Prince (knee) has been ruled out for Tuesday's game against the Spurs.",
+   "note": "Cunningham is questionable for Wednesday's game against the Pelicans due to right knee soreness",
    "returnDate": "2026-11-18",
-   "updated": "2026-11-18T15:05Z"
-  },
-  {
-   "team": "DET",
-   "playerId": "espn:None",
-   "player": "Ronald Holland II",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Holland is out for Tuesday's game against San Antonio due to a left knee contusion.",
-   "returnDate": "2026-11-18",
-   "updated": "2026-11-18T15:05Z"
+   "updated": "2026-11-18T19:09Z"
   },
   {
    "team": "DET",
@@ -278,9 +268,29 @@
    "player": "Isaiah Joe",
    "position": "G",
    "status": "Out",
-   "note": "Joe (hip) is out for Tuesday's game against the Spurs.",
+   "note": "Joe (hip) is listed as questionable for Wednesday's game against the Pelicans.",
    "returnDate": "2026-11-18",
-   "updated": "2026-11-17T18:33Z"
+   "updated": "2026-11-18T19:08Z"
+  },
+  {
+   "team": "DET",
+   "playerId": "espn:None",
+   "player": "Taurean Prince",
+   "position": "F",
+   "status": "Out",
+   "note": "Prince (knee) is out for Wednesday's game against the Pelicans.",
+   "returnDate": "2026-11-20",
+   "updated": "2026-11-18T19:05Z"
+  },
+  {
+   "team": "DET",
+   "playerId": "espn:None",
+   "player": "Ronald Holland II",
+   "position": "F",
+   "status": "Out",
+   "note": "Holland (knee) is out for Wednesday's game against the Pelicans.",
+   "returnDate": "2026-11-20",
+   "updated": "2026-11-18T19:04Z"
   },
   {
    "team": "DET",
@@ -301,6 +311,16 @@
    "note": "Duren (hamstring) has begun on-court activity and will be re-evaluated in two weeks, Hunter Patterson of The Athletic reports.",
    "returnDate": "2026-11-24",
    "updated": "2026-11-08T16:05Z"
+  },
+  {
+   "team": "GS",
+   "playerId": "espn:None",
+   "player": "Brandon Williams",
+   "position": "G",
+   "status": "Out",
+   "note": "Williams (hamstring) has progressed to on-court activities and will be re-evaluated Saturday.",
+   "returnDate": "2026-11-22",
+   "updated": "2026-11-18T17:12Z"
   },
   {
    "team": "GS",
@@ -331,16 +351,6 @@
    "note": "Curry has been diagnosed with an oblique abdominal tear and will be re-evaluated in two weeks, Shams Charania of ESPN reports.",
    "returnDate": "2026-12-12",
    "updated": "2026-11-12T17:03Z"
-  },
-  {
-   "team": "GS",
-   "playerId": "espn:None",
-   "player": "Brandon Williams",
-   "position": "G",
-   "status": "Out",
-   "note": "Williams (hamstring) will miss at least one week, per Anthony Slater of ESPN.com.",
-   "returnDate": "2026-11-22",
-   "updated": "2026-11-10T21:24Z"
   },
   {
    "team": "GS",
@@ -487,20 +497,10 @@
    "playerId": "espn:None",
    "player": "Austin Reaves",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Reaves (heel) is out for Tuesday's game against the Hornets, Dave McMenamin of ESPN.com reports.",
-   "returnDate": "2026-11-18",
-   "updated": "2026-11-18T15:02Z"
-  },
-  {
-   "team": "LAL",
-   "playerId": "espn:None",
-   "player": "Walker Kessler",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Head coach JJ Redick said he expects Walker (leg) to be available for Wednesday's game against the Jazz, Thuc Nhi Nguyen of the Los Angeles Times reports.",
-   "returnDate": "2026-11-18",
-   "updated": "2026-11-18T15:02Z"
+   "status": "Out",
+   "note": "Reaves (heel) is out for Wednesday's game against the Jazz.",
+   "returnDate": "2026-11-20",
+   "updated": "2026-11-18T21:03Z"
   },
   {
    "team": "MEM",
@@ -557,30 +557,20 @@
    "playerId": "espn:None",
    "player": "Myron Gardner",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Gardner (hamstring) is questionable for Wednesday's game against the Bucks, per Ira Winderman of the South Florida Sun Sentinel.",
-   "returnDate": "2026-11-18",
-   "updated": "2026-11-17T21:35Z"
+   "status": "Out",
+   "note": "Gardner (hamstring) is out for Wednesday's game against the Bucks.",
+   "returnDate": "2026-11-22",
+   "updated": "2026-11-18T18:09Z"
   },
   {
-   "team": "MIA",
+   "team": "MIL",
    "playerId": "espn:None",
-   "player": "Nikola Jovic",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Jovic (illness) is listed as probable for Wednesday's game against Milwaukee, Ira Winderman of the South Florida Sun Sentinel reports.",
-   "returnDate": "2026-11-18",
-   "updated": "2026-11-17T21:34Z"
-  },
-  {
-   "team": "MIA",
-   "playerId": "espn:None",
-   "player": "Bam Adebayo",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Adebayo (hip) is probable for Wednesday's game against the Bucks, per Ira Winderman of the South Florida Sun Sentinel.",
-   "returnDate": "2026-11-18",
-   "updated": "2026-11-17T21:32Z"
+   "player": "Ryan Rollins",
+   "position": "G",
+   "status": "Out",
+   "note": "Rollins (illness) has been ruled out for Wednesday's game at Miami.",
+   "returnDate": "2026-11-19",
+   "updated": "2026-11-18T18:10Z"
   },
   {
    "team": "MIL",
@@ -748,9 +738,9 @@
    "player": "Izaiyah Nelson",
    "position": "F",
    "status": "Out",
-   "note": "Nelson (ankle) has been ruled out for Wednesday's game against the 76ers.",
+   "note": "Head coach Sean Sweeney said Wednesday that Nelson (ankle) has been doing \"some on-court stuff,\" though Sweeney added that the work has been \"minimal,\" Jason Beede of the Orlando Sentinel reports.",
    "returnDate": "2026-11-28",
-   "updated": "2026-11-17T21:22Z"
+   "updated": "2026-11-18T17:25Z"
   },
   {
    "team": "ORL",
@@ -781,6 +771,16 @@
    "note": "Banchero is expected to be sidelined for the next four-to-six weeks due to a right high-ankle sprain, Shams Charania of ESPN reports.",
    "returnDate": "2026-11-22",
    "updated": "2026-10-24T16:47Z"
+  },
+  {
+   "team": "PHI",
+   "playerId": "espn:None",
+   "player": "Dean Wade",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Wade (hamstring) has been downgraded to questionable for Wednesday's game against the Magic.",
+   "returnDate": "2026-11-18",
+   "updated": "2026-11-18T18:06Z"
   },
   {
    "team": "PHI",
@@ -895,26 +895,6 @@
   {
    "team": "SAC",
    "playerId": "espn:None",
-   "player": "De'Andre Hunter",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Hunter (hip) is questionable for Wednesday's game against the Suns, James Ham of ESPN 1320 Sacramento reports.",
-   "returnDate": "2026-11-18",
-   "updated": "2026-11-18T00:33Z"
-  },
-  {
-   "team": "SAC",
-   "playerId": "espn:None",
-   "player": "Precious Achiuwa",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Achiuwa (ankle) is questionable for Wednesday's game against the Suns, James Ham of ESPN 1320 Sacramento reports.",
-   "returnDate": "2026-11-18",
-   "updated": "2026-11-18T00:29Z"
-  },
-  {
-   "team": "SAC",
-   "playerId": "espn:None",
    "player": "Ben Simmons",
    "position": "G",
    "status": "Out",
@@ -955,6 +935,26 @@
   {
    "team": "TOR",
    "playerId": "espn:None",
+   "player": "RJ Barrett",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Barrett is questionable for Wednesday's game against the Wizards due to hamstring tightness, Esfandiar Baraheni of The Athletic reports.",
+   "returnDate": "2026-11-18",
+   "updated": "2026-11-18T17:49Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
+   "player": "Scottie Barnes",
+   "position": "F",
+   "status": "Out",
+   "note": "Barnes (injury management) has been ruled out for Wednesday's game against Washington, Esfandiar Baraheni of The Athletic reports.",
+   "returnDate": "2026-11-20",
+   "updated": "2026-11-18T17:46Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
    "player": "Kawhi Leonard",
    "position": "F",
    "status": "Out",
@@ -973,24 +973,14 @@
    "updated": "2026-11-14T21:59Z"
   },
   {
-   "team": "TOR",
-   "playerId": "espn:None",
-   "player": "Kevin McCullar Jr.",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "McCullar signed a two-way contract with the Raptors on Thursday, Michael Scotto of HoopsHype.com reports.",
-   "returnDate": "2026-11-20",
-   "updated": "2026-11-13T15:37Z"
-  },
-  {
    "team": "UTAH",
    "playerId": "espn:None",
    "player": "Jaxson Hayes",
    "position": "C",
    "status": "Day-To-Day",
-   "note": "Hayes (knee) has been ruled out for Tuesday's game against the Clippers.",
+   "note": "Hayes (knee) is questionable for Wednesday's game against the Lakers.",
    "returnDate": "2026-11-18",
-   "updated": "2026-11-18T14:59Z"
+   "updated": "2026-11-18T21:05Z"
   },
   {
    "team": "UTAH",
