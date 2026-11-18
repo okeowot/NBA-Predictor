@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-18T04:15:09Z",
+ "updatedAt": "2026-11-18T07:30:00Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -2713,8 +2713,11 @@
    "away": "UTAH",
    "home": "LAC",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 132,
+    "home": 107
+   }
   },
   {
    "id": "2026-11-17_CHA_LAL",
@@ -2723,8 +2726,11 @@
    "away": "CHA",
    "home": "LAL",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 114,
+    "home": 118
+   }
   },
   {
    "id": "2026-11-18_MEM_CLE",
