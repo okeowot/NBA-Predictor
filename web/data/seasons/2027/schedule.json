@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-18T08:33:17Z",
+ "updatedAt": "2026-11-18T10:11:22Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -68,6 +68,19 @@
    }
   },
   {
+   "id": "2026-10-21_MIN_MIA",
+   "date": "2026-10-21",
+   "tipoff": "2026-10-21T23:30:00Z",
+   "away": "MIN",
+   "home": "MIA",
+   "seasonType": "regular",
+   "status": "final",
+   "score": {
+    "away": 131,
+    "home": 106
+   }
+  },
+  {
    "id": "2026-10-21_CHI_TOR",
    "date": "2026-10-21",
    "tipoff": "2026-10-21T23:30:00Z",
@@ -91,19 +104,6 @@
    "score": {
     "away": 110,
     "home": 103
-   }
-  },
-  {
-   "id": "2026-10-21_MIN_MIA",
-   "date": "2026-10-21",
-   "tipoff": "2026-10-21T23:30:00Z",
-   "away": "MIN",
-   "home": "MIA",
-   "seasonType": "regular",
-   "status": "final",
-   "score": {
-    "away": 131,
-    "home": 106
    }
   },
   {
@@ -224,32 +224,6 @@
    }
   },
   {
-   "id": "2026-10-23_TOR_WSH",
-   "date": "2026-10-23",
-   "tipoff": "2026-10-23T23:00:00Z",
-   "away": "TOR",
-   "home": "WSH",
-   "seasonType": "regular",
-   "status": "final",
-   "score": {
-    "away": 112,
-    "home": 102
-   }
-  },
-  {
-   "id": "2026-10-23_DAL_IND",
-   "date": "2026-10-23",
-   "tipoff": "2026-10-23T23:00:00Z",
-   "away": "DAL",
-   "home": "IND",
-   "seasonType": "regular",
-   "status": "final",
-   "score": {
-    "away": 121,
-    "home": 105
-   }
-  },
-  {
    "id": "2026-10-23_NY_BOS",
    "date": "2026-10-23",
    "tipoff": "2026-10-23T23:00:00Z",
@@ -276,6 +250,19 @@
    }
   },
   {
+   "id": "2026-10-23_TOR_WSH",
+   "date": "2026-10-23",
+   "tipoff": "2026-10-23T23:00:00Z",
+   "away": "TOR",
+   "home": "WSH",
+   "seasonType": "regular",
+   "status": "final",
+   "score": {
+    "away": 112,
+    "home": 102
+   }
+  },
+  {
    "id": "2026-10-23_MIN_ORL",
    "date": "2026-10-23",
    "tipoff": "2026-10-23T23:00:00Z",
@@ -286,6 +273,19 @@
    "score": {
     "away": 115,
     "home": 93
+   }
+  },
+  {
+   "id": "2026-10-23_DAL_IND",
+   "date": "2026-10-23",
+   "tipoff": "2026-10-23T23:00:00Z",
+   "away": "DAL",
+   "home": "IND",
+   "seasonType": "regular",
+   "status": "final",
+   "score": {
+    "away": 121,
+    "home": 105
    }
   },
   {
@@ -380,19 +380,6 @@
    }
   },
   {
-   "id": "2026-10-24_BKN_CLE",
-   "date": "2026-10-24",
-   "tipoff": "2026-10-24T23:30:00Z",
-   "away": "BKN",
-   "home": "CLE",
-   "seasonType": "regular",
-   "status": "final",
-   "score": {
-    "away": 121,
-    "home": 125
-   }
-  },
-  {
    "id": "2026-10-24_MIL_PHI",
    "date": "2026-10-24",
    "tipoff": "2026-10-24T23:30:00Z",
@@ -403,6 +390,19 @@
    "score": {
     "away": 116,
     "home": 127
+   }
+  },
+  {
+   "id": "2026-10-24_BKN_CLE",
+   "date": "2026-10-24",
+   "tipoff": "2026-10-24T23:30:00Z",
+   "away": "BKN",
+   "home": "CLE",
+   "seasonType": "regular",
+   "status": "final",
+   "score": {
+    "away": 121,
+    "home": 125
    }
   },
   {
@@ -497,19 +497,6 @@
    }
   },
   {
-   "id": "2026-10-25_ORL_NY",
-   "date": "2026-10-25",
-   "tipoff": "2026-10-25T23:00:00Z",
-   "away": "ORL",
-   "home": "NY",
-   "seasonType": "regular",
-   "status": "final",
-   "score": {
-    "away": 111,
-    "home": 102
-   }
-  },
-  {
    "id": "2026-10-25_LAC_OKC",
    "date": "2026-10-25",
    "tipoff": "2026-10-25T23:00:00Z",
@@ -533,6 +520,19 @@
    "score": {
     "away": 94,
     "home": 117
+   }
+  },
+  {
+   "id": "2026-10-25_ORL_NY",
+   "date": "2026-10-25",
+   "tipoff": "2026-10-25T23:00:00Z",
+   "away": "ORL",
+   "home": "NY",
+   "seasonType": "regular",
+   "status": "final",
+   "score": {
+    "away": 111,
+    "home": 102
    }
   },
   {
@@ -614,19 +614,6 @@
    }
   },
   {
-   "id": "2026-10-26_PHX_OKC",
-   "date": "2026-10-26",
-   "tipoff": "2026-10-27T00:00:00Z",
-   "away": "PHX",
-   "home": "OKC",
-   "seasonType": "regular",
-   "status": "final",
-   "score": {
-    "away": 114,
-    "home": 125
-   }
-  },
-  {
    "id": "2026-10-26_IND_MIL",
    "date": "2026-10-26",
    "tipoff": "2026-10-27T00:00:00Z",
@@ -637,6 +624,19 @@
    "score": {
     "away": 102,
     "home": 110
+   }
+  },
+  {
+   "id": "2026-10-26_PHX_OKC",
+   "date": "2026-10-26",
+   "tipoff": "2026-10-27T00:00:00Z",
+   "away": "PHX",
+   "home": "OKC",
+   "seasonType": "regular",
+   "status": "final",
+   "score": {
+    "away": 114,
+    "home": 125
    }
   },
   {
@@ -731,19 +731,6 @@
    }
   },
   {
-   "id": "2026-10-28_PHI_IND",
-   "date": "2026-10-28",
-   "tipoff": "2026-10-28T23:00:00Z",
-   "away": "PHI",
-   "home": "IND",
-   "seasonType": "regular",
-   "status": "final",
-   "score": {
-    "away": 114,
-    "home": 109
-   }
-  },
-  {
    "id": "2026-10-28_CHA_DET",
    "date": "2026-10-28",
    "tipoff": "2026-10-28T23:00:00Z",
@@ -783,6 +770,19 @@
    }
   },
   {
+   "id": "2026-10-28_PHI_IND",
+   "date": "2026-10-28",
+   "tipoff": "2026-10-28T23:00:00Z",
+   "away": "PHI",
+   "home": "IND",
+   "seasonType": "regular",
+   "status": "final",
+   "score": {
+    "away": 114,
+    "home": 109
+   }
+  },
+  {
    "id": "2026-10-28_ORL_TOR",
    "date": "2026-10-28",
    "tipoff": "2026-10-28T23:30:00Z",
@@ -793,19 +793,6 @@
    "score": {
     "away": 99,
     "home": 129
-   }
-  },
-  {
-   "id": "2026-10-28_DEN_NO",
-   "date": "2026-10-28",
-   "tipoff": "2026-10-29T00:00:00Z",
-   "away": "DEN",
-   "home": "NO",
-   "seasonType": "regular",
-   "status": "final",
-   "score": {
-    "away": 104,
-    "home": 91
    }
   },
   {
@@ -822,6 +809,19 @@
    }
   },
   {
+   "id": "2026-10-28_HOU_MIL",
+   "date": "2026-10-28",
+   "tipoff": "2026-10-29T00:00:00Z",
+   "away": "HOU",
+   "home": "MIL",
+   "seasonType": "regular",
+   "status": "final",
+   "score": {
+    "away": 132,
+    "home": 100
+   }
+  },
+  {
    "id": "2026-10-28_NY_CHI",
    "date": "2026-10-28",
    "tipoff": "2026-10-29T00:00:00Z",
@@ -835,16 +835,16 @@
    }
   },
   {
-   "id": "2026-10-28_HOU_MIL",
+   "id": "2026-10-28_DEN_NO",
    "date": "2026-10-28",
    "tipoff": "2026-10-29T00:00:00Z",
-   "away": "HOU",
-   "home": "MIL",
+   "away": "DEN",
+   "home": "NO",
    "seasonType": "regular",
    "status": "final",
    "score": {
-    "away": 132,
-    "home": 100
+    "away": 104,
+    "home": 91
    }
   },
   {
@@ -887,19 +887,6 @@
    }
   },
   {
-   "id": "2026-10-29_SAC_NO",
-   "date": "2026-10-29",
-   "tipoff": "2026-10-30T00:00:00Z",
-   "away": "SAC",
-   "home": "NO",
-   "seasonType": "regular",
-   "status": "final",
-   "score": {
-    "away": 120,
-    "home": 132
-   }
-  },
-  {
    "id": "2026-10-29_CLE_ATL",
    "date": "2026-10-29",
    "tipoff": "2026-10-30T00:00:00Z",
@@ -910,6 +897,19 @@
    "score": {
     "away": 111,
     "home": 114
+   }
+  },
+  {
+   "id": "2026-10-29_SAC_NO",
+   "date": "2026-10-29",
+   "tipoff": "2026-10-30T00:00:00Z",
+   "away": "SAC",
+   "home": "NO",
+   "seasonType": "regular",
+   "status": "final",
+   "score": {
+    "away": 120,
+    "home": 132
    }
   },
   {
@@ -936,6 +936,19 @@
    "score": {
     "away": 79,
     "home": 95
+   }
+  },
+  {
+   "id": "2026-10-30_CHI_BOS",
+   "date": "2026-10-30",
+   "tipoff": "2026-10-30T23:30:00Z",
+   "away": "CHI",
+   "home": "BOS",
+   "seasonType": "regular",
+   "status": "final",
+   "score": {
+    "away": 111,
+    "home": 125
    }
   },
   {
@@ -978,29 +991,16 @@
    }
   },
   {
-   "id": "2026-10-30_CHI_BOS",
-   "date": "2026-10-30",
-   "tipoff": "2026-10-30T23:30:00Z",
-   "away": "CHI",
-   "home": "BOS",
-   "seasonType": "regular",
-   "status": "final",
-   "score": {
-    "away": 111,
-    "home": 125
-   }
-  },
-  {
-   "id": "2026-10-30_LAC_MIN",
+   "id": "2026-10-30_IND_MIA",
    "date": "2026-10-30",
    "tipoff": "2026-10-31T00:00:00Z",
-   "away": "LAC",
-   "home": "MIN",
+   "away": "IND",
+   "home": "MIA",
    "seasonType": "regular",
    "status": "final",
    "score": {
-    "away": 101,
-    "home": 127
+    "away": 125,
+    "home": 145
    }
   },
   {
@@ -1017,16 +1017,16 @@
    }
   },
   {
-   "id": "2026-10-30_IND_MIA",
+   "id": "2026-10-30_LAC_MIN",
    "date": "2026-10-30",
    "tipoff": "2026-10-31T00:00:00Z",
-   "away": "IND",
-   "home": "MIA",
+   "away": "LAC",
+   "home": "MIN",
    "seasonType": "regular",
    "status": "final",
    "score": {
-    "away": 125,
-    "home": 145
+    "away": 101,
+    "home": 127
    }
   },
   {
@@ -1108,19 +1108,6 @@
    }
   },
   {
-   "id": "2026-10-31_MIN_SA",
-   "date": "2026-10-31",
-   "tipoff": "2026-11-01T00:00:00Z",
-   "away": "MIN",
-   "home": "SA",
-   "seasonType": "regular",
-   "status": "final",
-   "score": {
-    "away": 111,
-    "home": 121
-   }
-  },
-  {
    "id": "2026-10-31_CLE_MIL",
    "date": "2026-10-31",
    "tipoff": "2026-11-01T00:00:00Z",
@@ -1131,6 +1118,19 @@
    "score": {
     "away": 136,
     "home": 111
+   }
+  },
+  {
+   "id": "2026-10-31_MIN_SA",
+   "date": "2026-10-31",
+   "tipoff": "2026-11-01T00:00:00Z",
+   "away": "MIN",
+   "home": "SA",
+   "seasonType": "regular",
+   "status": "final",
+   "score": {
+    "away": 111,
+    "home": 121
    }
   },
   {
@@ -1238,6 +1238,19 @@
    }
   },
   {
+   "id": "2026-11-02_BKN_NY",
+   "date": "2026-11-02",
+   "tipoff": "2026-11-03T00:30:00Z",
+   "away": "BKN",
+   "home": "NY",
+   "seasonType": "regular",
+   "status": "final",
+   "score": {
+    "away": 90,
+    "home": 103
+   }
+  },
+  {
    "id": "2026-11-02_ATL_IND",
    "date": "2026-11-02",
    "tipoff": "2026-11-03T00:30:00Z",
@@ -1261,19 +1274,6 @@
    "score": {
     "away": 124,
     "home": 91
-   }
-  },
-  {
-   "id": "2026-11-02_BKN_NY",
-   "date": "2026-11-02",
-   "tipoff": "2026-11-03T00:30:00Z",
-   "away": "BKN",
-   "home": "NY",
-   "seasonType": "regular",
-   "status": "final",
-   "score": {
-    "away": 90,
-    "home": 103
    }
   },
   {
@@ -1316,19 +1316,6 @@
    }
   },
   {
-   "id": "2026-11-02_UTAH_SA",
-   "date": "2026-11-02",
-   "tipoff": "2026-11-03T01:30:00Z",
-   "away": "UTAH",
-   "home": "SA",
-   "seasonType": "regular",
-   "status": "final",
-   "score": {
-    "away": 97,
-    "home": 119
-   }
-  },
-  {
    "id": "2026-11-02_BOS_HOU",
    "date": "2026-11-02",
    "tipoff": "2026-11-03T01:30:00Z",
@@ -1339,6 +1326,19 @@
    "score": {
     "away": 93,
     "home": 109
+   }
+  },
+  {
+   "id": "2026-11-02_UTAH_SA",
+   "date": "2026-11-02",
+   "tipoff": "2026-11-03T01:30:00Z",
+   "away": "UTAH",
+   "home": "SA",
+   "seasonType": "regular",
+   "status": "final",
+   "score": {
+    "away": 97,
+    "home": 119
    }
   },
   {
@@ -1355,16 +1355,16 @@
    }
   },
   {
-   "id": "2026-11-02_TOR_LAC",
+   "id": "2026-11-02_PHX_GS",
    "date": "2026-11-02",
    "tipoff": "2026-11-03T03:00:00Z",
-   "away": "TOR",
-   "home": "LAC",
+   "away": "PHX",
+   "home": "GS",
    "seasonType": "regular",
    "status": "final",
    "score": {
-    "away": 125,
-    "home": 118
+    "away": 113,
+    "home": 116
    }
   },
   {
@@ -1381,16 +1381,16 @@
    }
   },
   {
-   "id": "2026-11-02_PHX_GS",
+   "id": "2026-11-02_TOR_LAC",
    "date": "2026-11-02",
    "tipoff": "2026-11-03T03:00:00Z",
-   "away": "PHX",
-   "home": "GS",
+   "away": "TOR",
+   "home": "LAC",
    "seasonType": "regular",
    "status": "final",
    "score": {
-    "away": 113,
-    "home": 116
+    "away": 125,
+    "home": 118
    }
   },
   {
@@ -1472,19 +1472,6 @@
    }
   },
   {
-   "id": "2026-11-04_IND_MEM",
-   "date": "2026-11-04",
-   "tipoff": "2026-11-05T01:00:00Z",
-   "away": "IND",
-   "home": "MEM",
-   "seasonType": "regular",
-   "status": "final",
-   "score": {
-    "away": 107,
-    "home": 103
-   }
-  },
-  {
    "id": "2026-11-04_UTAH_NO",
    "date": "2026-11-04",
    "tipoff": "2026-11-05T01:00:00Z",
@@ -1495,6 +1482,19 @@
    "score": {
     "away": 113,
     "home": 120
+   }
+  },
+  {
+   "id": "2026-11-04_IND_MEM",
+   "date": "2026-11-04",
+   "tipoff": "2026-11-05T01:00:00Z",
+   "away": "IND",
+   "home": "MEM",
+   "seasonType": "regular",
+   "status": "final",
+   "score": {
+    "away": 107,
+    "home": 103
    }
   },
   {
@@ -1511,19 +1511,6 @@
    }
   },
   {
-   "id": "2026-11-04_POR_PHX",
-   "date": "2026-11-04",
-   "tipoff": "2026-11-05T02:00:00Z",
-   "away": "POR",
-   "home": "PHX",
-   "seasonType": "regular",
-   "status": "final",
-   "score": {
-    "away": 132,
-    "home": 119
-   }
-  },
-  {
    "id": "2026-11-04_TOR_DEN",
    "date": "2026-11-04",
    "tipoff": "2026-11-05T02:00:00Z",
@@ -1534,6 +1521,19 @@
    "score": {
     "away": 109,
     "home": 128
+   }
+  },
+  {
+   "id": "2026-11-04_POR_PHX",
+   "date": "2026-11-04",
+   "tipoff": "2026-11-05T02:00:00Z",
+   "away": "POR",
+   "home": "PHX",
+   "seasonType": "regular",
+   "status": "final",
+   "score": {
+    "away": 132,
+    "home": 119
    }
   },
   {
@@ -1602,19 +1602,6 @@
    }
   },
   {
-   "id": "2026-11-06_WSH_ATL",
-   "date": "2026-11-06",
-   "tipoff": "2026-11-07T00:00:00Z",
-   "away": "WSH",
-   "home": "ATL",
-   "seasonType": "regular",
-   "status": "final",
-   "score": {
-    "away": 132,
-    "home": 139
-   }
-  },
-  {
    "id": "2026-11-06_BOS_CHA",
    "date": "2026-11-06",
    "tipoff": "2026-11-07T00:00:00Z",
@@ -1625,6 +1612,19 @@
    "score": {
     "away": 119,
     "home": 80
+   }
+  },
+  {
+   "id": "2026-11-06_WSH_ATL",
+   "date": "2026-11-06",
+   "tipoff": "2026-11-07T00:00:00Z",
+   "away": "WSH",
+   "home": "ATL",
+   "seasonType": "regular",
+   "status": "final",
+   "score": {
+    "away": 132,
+    "home": 139
    }
   },
   {
@@ -1654,6 +1654,19 @@
    }
   },
   {
+   "id": "2026-11-06_MIN_NO",
+   "date": "2026-11-06",
+   "tipoff": "2026-11-07T01:00:00Z",
+   "away": "MIN",
+   "home": "NO",
+   "seasonType": "regular",
+   "status": "final",
+   "score": {
+    "away": 115,
+    "home": 109
+   }
+  },
+  {
    "id": "2026-11-06_TOR_MIL",
    "date": "2026-11-06",
    "tipoff": "2026-11-07T01:00:00Z",
@@ -1677,19 +1690,6 @@
    "score": {
     "away": 100,
     "home": 112
-   }
-  },
-  {
-   "id": "2026-11-06_MIN_NO",
-   "date": "2026-11-06",
-   "tipoff": "2026-11-07T01:00:00Z",
-   "away": "MIN",
-   "home": "NO",
-   "seasonType": "regular",
-   "status": "final",
-   "score": {
-    "away": 115,
-    "home": 109
    }
   },
   {
@@ -1901,19 +1901,6 @@
    }
   },
   {
-   "id": "2026-11-09_WSH_DET",
-   "date": "2026-11-09",
-   "tipoff": "2026-11-10T00:00:00Z",
-   "away": "WSH",
-   "home": "DET",
-   "seasonType": "regular",
-   "status": "final",
-   "score": {
-    "away": 111,
-    "home": 122
-   }
-  },
-  {
    "id": "2026-11-09_CLE_CHA",
    "date": "2026-11-09",
    "tipoff": "2026-11-10T00:00:00Z",
@@ -1937,6 +1924,19 @@
    "score": {
     "away": 124,
     "home": 114
+   }
+  },
+  {
+   "id": "2026-11-09_WSH_DET",
+   "date": "2026-11-09",
+   "tipoff": "2026-11-10T00:00:00Z",
+   "away": "WSH",
+   "home": "DET",
+   "seasonType": "regular",
+   "status": "final",
+   "score": {
+    "away": 111,
+    "home": 122
    }
   },
   {
@@ -2031,19 +2031,6 @@
    }
   },
   {
-   "id": "2026-11-10_MIA_UTAH",
-   "date": "2026-11-10",
-   "tipoff": "2026-11-11T02:00:00Z",
-   "away": "MIA",
-   "home": "UTAH",
-   "seasonType": "regular",
-   "status": "final",
-   "score": {
-    "away": 115,
-    "home": 109
-   }
-  },
-  {
    "id": "2026-11-10_LAC_PHX",
    "date": "2026-11-10",
    "tipoff": "2026-11-11T02:00:00Z",
@@ -2054,6 +2041,19 @@
    "score": {
     "away": 110,
     "home": 133
+   }
+  },
+  {
+   "id": "2026-11-10_MIA_UTAH",
+   "date": "2026-11-10",
+   "tipoff": "2026-11-11T02:00:00Z",
+   "away": "MIA",
+   "home": "UTAH",
+   "seasonType": "regular",
+   "status": "final",
+   "score": {
+    "away": 115,
+    "home": 109
    }
   },
   {
@@ -2148,19 +2148,6 @@
    }
   },
   {
-   "id": "2026-11-11_SA_CHI",
-   "date": "2026-11-11",
-   "tipoff": "2026-11-12T01:00:00Z",
-   "away": "SA",
-   "home": "CHI",
-   "seasonType": "regular",
-   "status": "final",
-   "score": {
-    "away": 124,
-    "home": 119
-   }
-  },
-  {
    "id": "2026-11-11_DEN_MEM",
    "date": "2026-11-11",
    "tipoff": "2026-11-12T01:00:00Z",
@@ -2171,6 +2158,19 @@
    "score": {
     "away": 123,
     "home": 118
+   }
+  },
+  {
+   "id": "2026-11-11_SA_CHI",
+   "date": "2026-11-11",
+   "tipoff": "2026-11-12T01:00:00Z",
+   "away": "SA",
+   "home": "CHI",
+   "seasonType": "regular",
+   "status": "final",
+   "score": {
+    "away": 124,
+    "home": 119
    }
   },
   {
@@ -2304,19 +2304,6 @@
    }
   },
   {
-   "id": "2026-11-13_MEM_NO",
-   "date": "2026-11-13",
-   "tipoff": "2026-11-14T01:00:00Z",
-   "away": "MEM",
-   "home": "NO",
-   "seasonType": "regular",
-   "status": "final",
-   "score": {
-    "away": 142,
-    "home": 111
-   }
-  },
-  {
    "id": "2026-11-13_ATL_CHI",
    "date": "2026-11-13",
    "tipoff": "2026-11-14T01:00:00Z",
@@ -2327,6 +2314,19 @@
    "score": {
     "away": 117,
     "home": 125
+   }
+  },
+  {
+   "id": "2026-11-13_MEM_NO",
+   "date": "2026-11-13",
+   "tipoff": "2026-11-14T01:00:00Z",
+   "away": "MEM",
+   "home": "NO",
+   "seasonType": "regular",
+   "status": "final",
+   "score": {
+    "away": 142,
+    "home": 111
    }
   },
   {
@@ -2564,6 +2564,19 @@
    }
   },
   {
+   "id": "2026-11-16_ORL_BOS",
+   "date": "2026-11-16",
+   "tipoff": "2026-11-17T00:00:00Z",
+   "away": "ORL",
+   "home": "BOS",
+   "seasonType": "regular",
+   "status": "final",
+   "score": {
+    "away": 115,
+    "home": 105
+   }
+  },
+  {
    "id": "2026-11-16_MEM_WSH",
    "date": "2026-11-16",
    "tipoff": "2026-11-17T00:00:00Z",
@@ -2587,19 +2600,6 @@
    "score": {
     "away": 115,
     "home": 126
-   }
-  },
-  {
-   "id": "2026-11-16_ORL_BOS",
-   "date": "2026-11-16",
-   "tipoff": "2026-11-17T00:00:00Z",
-   "away": "ORL",
-   "home": "BOS",
-   "seasonType": "regular",
-   "status": "final",
-   "score": {
-    "away": 115,
-    "home": 105
    }
   },
   {
@@ -2629,19 +2629,6 @@
    }
   },
   {
-   "id": "2026-11-16_GS_NO",
-   "date": "2026-11-16",
-   "tipoff": "2026-11-17T01:00:00Z",
-   "away": "GS",
-   "home": "NO",
-   "seasonType": "regular",
-   "status": "final",
-   "score": {
-    "away": 94,
-    "home": 115
-   }
-  },
-  {
    "id": "2026-11-16_POR_MIN",
    "date": "2026-11-16",
    "tipoff": "2026-11-17T01:00:00Z",
@@ -2652,6 +2639,19 @@
    "score": {
     "away": 98,
     "home": 106
+   }
+  },
+  {
+   "id": "2026-11-16_GS_NO",
+   "date": "2026-11-16",
+   "tipoff": "2026-11-17T01:00:00Z",
+   "away": "GS",
+   "home": "NO",
+   "seasonType": "regular",
+   "status": "final",
+   "score": {
+    "away": 94,
+    "home": 115
    }
   },
   {
@@ -2681,19 +2681,6 @@
    }
   },
   {
-   "id": "2026-11-17_DET_SA",
-   "date": "2026-11-17",
-   "tipoff": "2026-11-18T01:00:00Z",
-   "away": "DET",
-   "home": "SA",
-   "seasonType": "regular",
-   "status": "final",
-   "score": {
-    "away": 105,
-    "home": 93
-   }
-  },
-  {
    "id": "2026-11-17_POR_MIN",
    "date": "2026-11-17",
    "tipoff": "2026-11-18T01:00:00Z",
@@ -2704,6 +2691,19 @@
    "score": {
     "away": 105,
     "home": 106
+   }
+  },
+  {
+   "id": "2026-11-17_DET_SA",
+   "date": "2026-11-17",
+   "tipoff": "2026-11-18T01:00:00Z",
+   "away": "DET",
+   "home": "SA",
+   "seasonType": "regular",
+   "status": "final",
+   "score": {
+    "away": 105,
+    "home": 93
    }
   },
   {
@@ -2793,16 +2793,6 @@
    "score": null
   },
   {
-   "id": "2026-11-18_ATL_OKC",
-   "date": "2026-11-18",
-   "tipoff": "2026-11-19T01:00:00Z",
-   "away": "ATL",
-   "home": "OKC",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2026-11-18_DET_NO",
    "date": "2026-11-18",
    "tipoff": "2026-11-19T01:00:00Z",
@@ -2818,6 +2808,16 @@
    "tipoff": "2026-11-19T01:00:00Z",
    "away": "GS",
    "home": "DAL",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2026-11-18_ATL_OKC",
+   "date": "2026-11-18",
+   "tipoff": "2026-11-19T01:00:00Z",
+   "away": "ATL",
+   "home": "OKC",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -2933,21 +2933,21 @@
    "score": null
   },
   {
-   "id": "2026-11-20_WSH_CHI",
-   "date": "2026-11-20",
-   "tipoff": "2026-11-21T01:00:00Z",
-   "away": "WSH",
-   "home": "CHI",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2026-11-20_NO_OKC",
    "date": "2026-11-20",
    "tipoff": "2026-11-21T01:00:00Z",
    "away": "NO",
    "home": "OKC",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2026-11-20_WSH_CHI",
+   "date": "2026-11-20",
+   "tipoff": "2026-11-21T01:00:00Z",
+   "away": "WSH",
+   "home": "CHI",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -3113,21 +3113,21 @@
    "score": null
   },
   {
-   "id": "2026-11-23_POR_PHI",
-   "date": "2026-11-23",
-   "tipoff": "2026-11-24T00:00:00Z",
-   "away": "POR",
-   "home": "PHI",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2026-11-23_MEM_CHA",
    "date": "2026-11-23",
    "tipoff": "2026-11-24T00:00:00Z",
    "away": "MEM",
    "home": "CHA",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2026-11-23_POR_PHI",
+   "date": "2026-11-23",
+   "tipoff": "2026-11-24T00:00:00Z",
+   "away": "POR",
+   "home": "PHI",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -3163,21 +3163,21 @@
    "score": null
   },
   {
-   "id": "2026-11-23_PHX_NO",
-   "date": "2026-11-23",
-   "tipoff": "2026-11-24T01:00:00Z",
-   "away": "PHX",
-   "home": "NO",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2026-11-23_CLE_CHI",
    "date": "2026-11-23",
    "tipoff": "2026-11-24T01:00:00Z",
    "away": "CLE",
    "home": "CHI",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2026-11-23_PHX_NO",
+   "date": "2026-11-23",
+   "tipoff": "2026-11-24T01:00:00Z",
+   "away": "PHX",
+   "home": "NO",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -3353,21 +3353,21 @@
    "score": null
   },
   {
-   "id": "2026-11-27_BKN_TOR",
-   "date": "2026-11-27",
-   "tipoff": "2026-11-28T00:30:00Z",
-   "away": "BKN",
-   "home": "TOR",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2026-11-27_PHI_IND",
    "date": "2026-11-27",
    "tipoff": "2026-11-28T00:30:00Z",
    "away": "PHI",
    "home": "IND",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2026-11-27_BKN_TOR",
+   "date": "2026-11-27",
+   "tipoff": "2026-11-28T00:30:00Z",
+   "away": "BKN",
+   "home": "TOR",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -3463,21 +3463,21 @@
    "score": null
   },
   {
-   "id": "2026-11-28_IND_CHI",
-   "date": "2026-11-28",
-   "tipoff": "2026-11-29T01:00:00Z",
-   "away": "IND",
-   "home": "CHI",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2026-11-28_OKC_MIL",
    "date": "2026-11-28",
    "tipoff": "2026-11-29T01:00:00Z",
    "away": "OKC",
    "home": "MIL",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2026-11-28_IND_CHI",
+   "date": "2026-11-28",
+   "tipoff": "2026-11-29T01:00:00Z",
+   "away": "IND",
+   "home": "CHI",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -3523,11 +3523,11 @@
    "score": null
   },
   {
-   "id": "2026-11-29_NO_POR",
+   "id": "2026-11-29_ATL_NY",
    "date": "2026-11-29",
    "tipoff": "2026-11-29T23:00:00Z",
-   "away": "NO",
-   "home": "POR",
+   "away": "ATL",
+   "home": "NY",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -3553,21 +3553,21 @@
    "score": null
   },
   {
-   "id": "2026-11-29_ATL_NY",
-   "date": "2026-11-29",
-   "tipoff": "2026-11-29T23:00:00Z",
-   "away": "ATL",
-   "home": "NY",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2026-11-29_DEN_TOR",
    "date": "2026-11-29",
    "tipoff": "2026-11-29T23:00:00Z",
    "away": "DEN",
    "home": "TOR",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2026-11-29_NO_POR",
+   "date": "2026-11-29",
+   "tipoff": "2026-11-29T23:00:00Z",
+   "away": "NO",
+   "home": "POR",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -3593,16 +3593,6 @@
    "score": null
   },
   {
-   "id": "2026-11-30_WSH_CHA",
-   "date": "2026-11-30",
-   "tipoff": "2026-12-01T00:00:00Z",
-   "away": "WSH",
-   "home": "CHA",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2026-11-30_DEN_DET",
    "date": "2026-11-30",
    "tipoff": "2026-12-01T00:00:00Z",
@@ -3613,11 +3603,11 @@
    "score": null
   },
   {
-   "id": "2026-11-30_LAL_HOU",
+   "id": "2026-11-30_WSH_CHA",
    "date": "2026-11-30",
-   "tipoff": "2026-12-01T00:30:00Z",
-   "away": "LAL",
-   "home": "HOU",
+   "tipoff": "2026-12-01T00:00:00Z",
+   "away": "WSH",
+   "home": "CHA",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -3628,6 +3618,16 @@
    "tipoff": "2026-12-01T00:30:00Z",
    "away": "OKC",
    "home": "BKN",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2026-11-30_LAL_HOU",
+   "date": "2026-11-30",
+   "tipoff": "2026-12-01T00:30:00Z",
+   "away": "LAL",
+   "home": "HOU",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -4343,11 +4343,11 @@
    "score": null
   },
   {
-   "id": "2026-12-18_ORL_BKN",
+   "id": "2026-12-18_CLE_DET",
    "date": "2026-12-18",
    "tipoff": "2026-12-19T00:30:00Z",
-   "away": "ORL",
-   "home": "BKN",
+   "away": "CLE",
+   "home": "DET",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -4363,11 +4363,11 @@
    "score": null
   },
   {
-   "id": "2026-12-18_CLE_DET",
+   "id": "2026-12-18_ORL_BKN",
    "date": "2026-12-18",
    "tipoff": "2026-12-19T00:30:00Z",
-   "away": "CLE",
-   "home": "DET",
+   "away": "ORL",
+   "home": "BKN",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -4523,16 +4523,6 @@
    "score": null
   },
   {
-   "id": "2026-12-20_SA_NO",
-   "date": "2026-12-20",
-   "tipoff": "2026-12-21T00:00:00Z",
-   "away": "SA",
-   "home": "NO",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2026-12-20_OKC_ATL",
    "date": "2026-12-20",
    "tipoff": "2026-12-21T00:00:00Z",
@@ -4543,11 +4533,11 @@
    "score": null
   },
   {
-   "id": "2026-12-20_GS_MIL",
+   "id": "2026-12-20_SA_NO",
    "date": "2026-12-20",
-   "tipoff": "2026-12-21T01:00:00Z",
-   "away": "GS",
-   "home": "MIL",
+   "tipoff": "2026-12-21T00:00:00Z",
+   "away": "SA",
+   "home": "NO",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -4563,21 +4553,21 @@
    "score": null
   },
   {
-   "id": "2026-12-20_IND_LAC",
+   "id": "2026-12-20_GS_MIL",
    "date": "2026-12-20",
-   "tipoff": "2026-12-21T03:00:00Z",
-   "away": "IND",
-   "home": "LAC",
+   "tipoff": "2026-12-21T01:00:00Z",
+   "away": "GS",
+   "home": "MIL",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
   },
   {
-   "id": "2026-12-21_NY_CLE",
-   "date": "2026-12-21",
-   "tipoff": "2026-12-22T00:00:00Z",
-   "away": "NY",
-   "home": "CLE",
+   "id": "2026-12-20_IND_LAC",
+   "date": "2026-12-20",
+   "tipoff": "2026-12-21T03:00:00Z",
+   "away": "IND",
+   "home": "LAC",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -4603,11 +4593,11 @@
    "score": null
   },
   {
-   "id": "2026-12-21_CHI_MIA",
+   "id": "2026-12-21_NY_CLE",
    "date": "2026-12-21",
-   "tipoff": "2026-12-22T00:30:00Z",
-   "away": "CHI",
-   "home": "MIA",
+   "tipoff": "2026-12-22T00:00:00Z",
+   "away": "NY",
+   "home": "CLE",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -4618,6 +4608,26 @@
    "tipoff": "2026-12-22T00:30:00Z",
    "away": "POR",
    "home": "BKN",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2026-12-21_CHI_MIA",
+   "date": "2026-12-21",
+   "tipoff": "2026-12-22T00:30:00Z",
+   "away": "CHI",
+   "home": "MIA",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2026-12-21_PHX_MIN",
+   "date": "2026-12-21",
+   "tipoff": "2026-12-22T01:00:00Z",
+   "away": "PHX",
+   "home": "MIN",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -4638,16 +4648,6 @@
    "tipoff": "2026-12-22T01:00:00Z",
    "away": "MEM",
    "home": "NO",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
-   "id": "2026-12-21_PHX_MIN",
-   "date": "2026-12-21",
-   "tipoff": "2026-12-22T01:00:00Z",
-   "away": "PHX",
-   "home": "MIN",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -4703,16 +4703,6 @@
    "score": null
   },
   {
-   "id": "2026-12-23_CHA_ORL",
-   "date": "2026-12-23",
-   "tipoff": "2026-12-24T00:00:00Z",
-   "away": "CHA",
-   "home": "ORL",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2026-12-23_DET_ATL",
    "date": "2026-12-23",
    "tipoff": "2026-12-24T00:00:00Z",
@@ -4733,31 +4723,11 @@
    "score": null
   },
   {
-   "id": "2026-12-23_HOU_PHI",
+   "id": "2026-12-23_CHA_ORL",
    "date": "2026-12-23",
-   "tipoff": "2026-12-24T00:30:00Z",
-   "away": "HOU",
-   "home": "PHI",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
-   "id": "2026-12-23_CHI_MIA",
-   "date": "2026-12-23",
-   "tipoff": "2026-12-24T00:30:00Z",
-   "away": "CHI",
-   "home": "MIA",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
-   "id": "2026-12-23_SA_BKN",
-   "date": "2026-12-23",
-   "tipoff": "2026-12-24T00:30:00Z",
-   "away": "SA",
-   "home": "BKN",
+   "tipoff": "2026-12-24T00:00:00Z",
+   "away": "CHA",
+   "home": "ORL",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -4773,11 +4743,41 @@
    "score": null
   },
   {
+   "id": "2026-12-23_SA_BKN",
+   "date": "2026-12-23",
+   "tipoff": "2026-12-24T00:30:00Z",
+   "away": "SA",
+   "home": "BKN",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2026-12-23_HOU_PHI",
+   "date": "2026-12-23",
+   "tipoff": "2026-12-24T00:30:00Z",
+   "away": "HOU",
+   "home": "PHI",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
    "id": "2026-12-23_UTAH_NY",
    "date": "2026-12-23",
    "tipoff": "2026-12-24T00:30:00Z",
    "away": "UTAH",
    "home": "NY",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2026-12-23_CHI_MIA",
+   "date": "2026-12-23",
+   "tipoff": "2026-12-24T00:30:00Z",
+   "away": "CHI",
+   "home": "MIA",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -4793,21 +4793,21 @@
    "score": null
   },
   {
-   "id": "2026-12-23_OKC_NO",
-   "date": "2026-12-23",
-   "tipoff": "2026-12-24T01:00:00Z",
-   "away": "OKC",
-   "home": "NO",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2026-12-23_MIN_MIL",
    "date": "2026-12-23",
    "tipoff": "2026-12-24T01:00:00Z",
    "away": "MIN",
    "home": "MIL",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2026-12-23_OKC_NO",
+   "date": "2026-12-23",
+   "tipoff": "2026-12-24T01:00:00Z",
+   "away": "OKC",
+   "home": "NO",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -4953,21 +4953,21 @@
    "score": null
   },
   {
-   "id": "2026-12-26_DET_CHI",
-   "date": "2026-12-26",
-   "tipoff": "2026-12-27T01:00:00Z",
-   "away": "DET",
-   "home": "CHI",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2026-12-26_PHX_DAL",
    "date": "2026-12-26",
    "tipoff": "2026-12-27T01:00:00Z",
    "away": "PHX",
    "home": "DAL",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2026-12-26_DET_CHI",
+   "date": "2026-12-26",
+   "tipoff": "2026-12-27T01:00:00Z",
+   "away": "DET",
+   "home": "CHI",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -4993,21 +4993,11 @@
    "score": null
   },
   {
-   "id": "2026-12-27_WSH_CLE",
+   "id": "2026-12-27_UTAH_SAC",
    "date": "2026-12-27",
    "tipoff": "2026-12-27T23:00:00Z",
-   "away": "WSH",
-   "home": "CLE",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
-   "id": "2026-12-27_CHA_MIA",
-   "date": "2026-12-27",
-   "tipoff": "2026-12-27T23:00:00Z",
-   "away": "CHA",
-   "home": "MIA",
+   "away": "UTAH",
+   "home": "SAC",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -5033,11 +5023,21 @@
    "score": null
   },
   {
-   "id": "2026-12-27_UTAH_SAC",
+   "id": "2026-12-27_CHA_MIA",
    "date": "2026-12-27",
    "tipoff": "2026-12-27T23:00:00Z",
-   "away": "UTAH",
-   "home": "SAC",
+   "away": "CHA",
+   "home": "MIA",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2026-12-27_WSH_CLE",
+   "date": "2026-12-27",
+   "tipoff": "2026-12-27T23:00:00Z",
+   "away": "WSH",
+   "home": "CLE",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -5143,6 +5143,16 @@
    "score": null
   },
   {
+   "id": "2026-12-29_CHI_ATL",
+   "date": "2026-12-29",
+   "tipoff": "2026-12-30T00:00:00Z",
+   "away": "CHI",
+   "home": "ATL",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
    "id": "2026-12-29_LAC_IND",
    "date": "2026-12-29",
    "tipoff": "2026-12-30T00:00:00Z",
@@ -5163,31 +5173,11 @@
    "score": null
   },
   {
-   "id": "2026-12-29_CHI_ATL",
-   "date": "2026-12-29",
-   "tipoff": "2026-12-30T00:00:00Z",
-   "away": "CHI",
-   "home": "ATL",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2026-12-29_MIA_DAL",
    "date": "2026-12-29",
    "tipoff": "2026-12-30T01:00:00Z",
    "away": "MIA",
    "home": "DAL",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
-   "id": "2026-12-29_SA_MEM",
-   "date": "2026-12-29",
-   "tipoff": "2026-12-30T01:00:00Z",
-   "away": "SA",
-   "home": "MEM",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -5203,11 +5193,11 @@
    "score": null
   },
   {
-   "id": "2026-12-29_BKN_POR",
+   "id": "2026-12-29_SA_MEM",
    "date": "2026-12-29",
-   "tipoff": "2026-12-30T03:00:00Z",
-   "away": "BKN",
-   "home": "POR",
+   "tipoff": "2026-12-30T01:00:00Z",
+   "away": "SA",
+   "home": "MEM",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -5218,6 +5208,16 @@
    "tipoff": "2026-12-30T03:00:00Z",
    "away": "PHI",
    "home": "SAC",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2026-12-29_BKN_POR",
+   "date": "2026-12-29",
+   "tipoff": "2026-12-30T03:00:00Z",
+   "away": "BKN",
+   "home": "POR",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -5303,11 +5303,11 @@
    "score": null
   },
   {
-   "id": "2026-12-31_ORL_IND",
+   "id": "2026-12-31_LAC_CLE",
    "date": "2026-12-31",
    "tipoff": "2026-12-31T20:00:00Z",
-   "away": "ORL",
-   "home": "IND",
+   "away": "LAC",
+   "home": "CLE",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -5323,11 +5323,11 @@
    "score": null
   },
   {
-   "id": "2026-12-31_LAC_CLE",
+   "id": "2026-12-31_ORL_IND",
    "date": "2026-12-31",
    "tipoff": "2026-12-31T20:00:00Z",
-   "away": "LAC",
-   "home": "CLE",
+   "away": "ORL",
+   "home": "IND",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -5573,21 +5573,21 @@
    "score": null
   },
   {
-   "id": "2027-01-03_SA_MIN",
-   "date": "2027-01-03",
-   "tipoff": "2027-01-04T00:00:00Z",
-   "away": "SA",
-   "home": "MIN",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2027-01-03_CLE_HOU",
    "date": "2027-01-03",
    "tipoff": "2027-01-04T00:00:00Z",
    "away": "CLE",
    "home": "HOU",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2027-01-03_SA_MIN",
+   "date": "2027-01-03",
+   "tipoff": "2027-01-04T00:00:00Z",
+   "away": "SA",
+   "home": "MIN",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -6093,21 +6093,31 @@
    "score": null
   },
   {
-   "id": "2027-01-10_DAL_MEM",
-   "date": "2027-01-10",
-   "tipoff": "2027-01-10T23:00:00Z",
-   "away": "DAL",
-   "home": "MEM",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2027-01-10_PHI_TOR",
    "date": "2027-01-10",
    "tipoff": "2027-01-10T23:00:00Z",
    "away": "PHI",
    "home": "TOR",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2027-01-10_UTAH_DET",
+   "date": "2027-01-10",
+   "tipoff": "2027-01-10T23:00:00Z",
+   "away": "UTAH",
+   "home": "DET",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2027-01-10_DAL_MEM",
+   "date": "2027-01-10",
+   "tipoff": "2027-01-10T23:00:00Z",
+   "away": "DAL",
+   "home": "MEM",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -6128,16 +6138,6 @@
    "tipoff": "2027-01-10T23:00:00Z",
    "away": "NO",
    "home": "MIA",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
-   "id": "2027-01-10_UTAH_DET",
-   "date": "2027-01-10",
-   "tipoff": "2027-01-10T23:00:00Z",
-   "away": "UTAH",
-   "home": "DET",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -6183,21 +6183,21 @@
    "score": null
   },
   {
-   "id": "2027-01-11_DEN_NY",
-   "date": "2027-01-11",
-   "tipoff": "2027-01-12T00:30:00Z",
-   "away": "DEN",
-   "home": "NY",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2027-01-11_HOU_BOS",
    "date": "2027-01-11",
    "tipoff": "2027-01-12T00:30:00Z",
    "away": "HOU",
    "home": "BOS",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2027-01-11_DEN_NY",
+   "date": "2027-01-11",
+   "tipoff": "2027-01-12T00:30:00Z",
+   "away": "DEN",
+   "home": "NY",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -6303,16 +6303,6 @@
    "score": null
   },
   {
-   "id": "2027-01-13_MIL_IND",
-   "date": "2027-01-13",
-   "tipoff": "2027-01-14T00:00:00Z",
-   "away": "MIL",
-   "home": "IND",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2027-01-13_NY_BOS",
    "date": "2027-01-13",
    "tipoff": "2027-01-14T00:00:00Z",
@@ -6328,6 +6318,16 @@
    "tipoff": "2027-01-14T00:00:00Z",
    "away": "CLE",
    "home": "ATL",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2027-01-13_MIL_IND",
+   "date": "2027-01-13",
+   "tipoff": "2027-01-14T00:00:00Z",
+   "away": "MIL",
+   "home": "IND",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -6353,21 +6353,21 @@
    "score": null
   },
   {
-   "id": "2027-01-13_CHA_GS",
-   "date": "2027-01-13",
-   "tipoff": "2027-01-14T03:00:00Z",
-   "away": "CHA",
-   "home": "GS",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2027-01-13_LAL_POR",
    "date": "2027-01-13",
    "tipoff": "2027-01-14T03:00:00Z",
    "away": "LAL",
    "home": "POR",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2027-01-13_CHA_GS",
+   "date": "2027-01-13",
+   "tipoff": "2027-01-14T03:00:00Z",
+   "away": "CHA",
+   "home": "GS",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -6463,21 +6463,21 @@
    "score": null
   },
   {
-   "id": "2027-01-15_PHX_IND",
-   "date": "2027-01-15",
-   "tipoff": "2027-01-16T00:00:00Z",
-   "away": "PHX",
-   "home": "IND",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2027-01-15_GS_ATL",
    "date": "2027-01-15",
    "tipoff": "2027-01-16T00:00:00Z",
    "away": "GS",
    "home": "ATL",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2027-01-15_PHX_IND",
+   "date": "2027-01-15",
+   "tipoff": "2027-01-16T00:00:00Z",
+   "away": "PHX",
+   "home": "IND",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -6753,6 +6753,16 @@
    "score": null
   },
   {
+   "id": "2027-01-19_CHI_TOR",
+   "date": "2027-01-19",
+   "tipoff": "2027-01-20T00:00:00Z",
+   "away": "CHI",
+   "home": "TOR",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
    "id": "2027-01-19_IND_PHI",
    "date": "2027-01-19",
    "tipoff": "2027-01-20T00:00:00Z",
@@ -6768,16 +6778,6 @@
    "tipoff": "2027-01-20T00:00:00Z",
    "away": "GS",
    "home": "ORL",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
-   "id": "2027-01-19_CHI_TOR",
-   "date": "2027-01-19",
-   "tipoff": "2027-01-20T00:00:00Z",
-   "away": "CHI",
-   "home": "TOR",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -6823,21 +6823,21 @@
    "score": null
   },
   {
-   "id": "2027-01-20_CHI_BKN",
-   "date": "2027-01-20",
-   "tipoff": "2027-01-21T00:00:00Z",
-   "away": "CHI",
-   "home": "BKN",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2027-01-20_POR_ATL",
    "date": "2027-01-20",
    "tipoff": "2027-01-21T00:00:00Z",
    "away": "POR",
    "home": "ATL",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2027-01-20_CHI_BKN",
+   "date": "2027-01-20",
+   "tipoff": "2027-01-21T00:00:00Z",
+   "away": "CHI",
+   "home": "BKN",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -6863,21 +6863,21 @@
    "score": null
   },
   {
-   "id": "2027-01-20_OKC_NO",
-   "date": "2027-01-20",
-   "tipoff": "2027-01-21T01:00:00Z",
-   "away": "OKC",
-   "home": "NO",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2027-01-20_HOU_MIN",
    "date": "2027-01-20",
    "tipoff": "2027-01-21T01:00:00Z",
    "away": "HOU",
    "home": "MIN",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2027-01-20_OKC_NO",
+   "date": "2027-01-20",
+   "tipoff": "2027-01-21T01:00:00Z",
+   "away": "OKC",
+   "home": "NO",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -7003,21 +7003,21 @@
    "score": null
   },
   {
-   "id": "2027-01-22_DAL_NO",
-   "date": "2027-01-22",
-   "tipoff": "2027-01-23T01:00:00Z",
-   "away": "DAL",
-   "home": "NO",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2027-01-22_MEM_OKC",
    "date": "2027-01-22",
    "tipoff": "2027-01-23T01:00:00Z",
    "away": "MEM",
    "home": "OKC",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2027-01-22_DAL_NO",
+   "date": "2027-01-22",
+   "tipoff": "2027-01-23T01:00:00Z",
+   "away": "DAL",
+   "home": "NO",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -7043,21 +7043,21 @@
    "score": null
   },
   {
-   "id": "2027-01-22_MIL_GS",
-   "date": "2027-01-22",
-   "tipoff": "2027-01-23T03:00:00Z",
-   "away": "MIL",
-   "home": "GS",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2027-01-22_SAC_LAL",
    "date": "2027-01-22",
    "tipoff": "2027-01-23T03:00:00Z",
    "away": "SAC",
    "home": "LAL",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2027-01-22_MIL_GS",
+   "date": "2027-01-22",
+   "tipoff": "2027-01-23T03:00:00Z",
+   "away": "MIL",
+   "home": "GS",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -7103,21 +7103,21 @@
    "score": null
   },
   {
-   "id": "2027-01-23_ATL_MIA",
-   "date": "2027-01-23",
-   "tipoff": "2027-01-24T01:00:00Z",
-   "away": "ATL",
-   "home": "MIA",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2027-01-23_CLE_DAL",
    "date": "2027-01-23",
    "tipoff": "2027-01-24T01:00:00Z",
    "away": "CLE",
    "home": "DAL",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2027-01-23_ATL_MIA",
+   "date": "2027-01-23",
+   "tipoff": "2027-01-24T01:00:00Z",
+   "away": "ATL",
+   "home": "MIA",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -7163,21 +7163,21 @@
    "score": null
   },
   {
-   "id": "2027-01-24_MIN_DET",
-   "date": "2027-01-24",
-   "tipoff": "2027-01-24T23:00:00Z",
-   "away": "MIN",
-   "home": "DET",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2027-01-24_HOU_ORL",
    "date": "2027-01-24",
    "tipoff": "2027-01-24T23:00:00Z",
    "away": "HOU",
    "home": "ORL",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2027-01-24_MIN_DET",
+   "date": "2027-01-24",
+   "tipoff": "2027-01-24T23:00:00Z",
+   "away": "MIN",
+   "home": "DET",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -7243,11 +7243,11 @@
    "score": null
   },
   {
-   "id": "2027-01-25_DAL_CHI",
+   "id": "2027-01-25_CLE_NO",
    "date": "2027-01-25",
    "tipoff": "2027-01-26T01:00:00Z",
-   "away": "DAL",
-   "home": "CHI",
+   "away": "CLE",
+   "home": "NO",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -7263,11 +7263,11 @@
    "score": null
   },
   {
-   "id": "2027-01-25_CLE_NO",
+   "id": "2027-01-25_DAL_CHI",
    "date": "2027-01-25",
    "tipoff": "2027-01-26T01:00:00Z",
-   "away": "CLE",
-   "home": "NO",
+   "away": "DAL",
+   "home": "CHI",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -7373,16 +7373,6 @@
    "score": null
   },
   {
-   "id": "2027-01-27_DAL_TOR",
-   "date": "2027-01-27",
-   "tipoff": "2027-01-28T00:30:00Z",
-   "away": "DAL",
-   "home": "TOR",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2027-01-27_LAC_BOS",
    "date": "2027-01-27",
    "tipoff": "2027-01-28T00:30:00Z",
@@ -7398,6 +7388,16 @@
    "tipoff": "2027-01-28T00:30:00Z",
    "away": "PHX",
    "home": "BKN",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2027-01-27_DAL_TOR",
+   "date": "2027-01-27",
+   "tipoff": "2027-01-28T00:30:00Z",
+   "away": "DAL",
+   "home": "TOR",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -7443,31 +7443,11 @@
    "score": null
   },
   {
-   "id": "2027-01-28_SAC_WSH",
-   "date": "2027-01-28",
-   "tipoff": "2027-01-29T00:00:00Z",
-   "away": "SAC",
-   "home": "WSH",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2027-01-28_CHI_ORL",
    "date": "2027-01-28",
    "tipoff": "2027-01-29T00:00:00Z",
    "away": "CHI",
    "home": "ORL",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
-   "id": "2027-01-28_LAL_IND",
-   "date": "2027-01-28",
-   "tipoff": "2027-01-29T00:00:00Z",
-   "away": "LAL",
-   "home": "IND",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -7483,11 +7463,21 @@
    "score": null
   },
   {
-   "id": "2027-01-28_MEM_OKC",
+   "id": "2027-01-28_LAL_IND",
    "date": "2027-01-28",
-   "tipoff": "2027-01-29T01:00:00Z",
-   "away": "MEM",
-   "home": "OKC",
+   "tipoff": "2027-01-29T00:00:00Z",
+   "away": "LAL",
+   "home": "IND",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2027-01-28_SAC_WSH",
+   "date": "2027-01-28",
+   "tipoff": "2027-01-29T00:00:00Z",
+   "away": "SAC",
+   "home": "WSH",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -7498,6 +7488,16 @@
    "tipoff": "2027-01-29T01:00:00Z",
    "away": "PHI",
    "home": "NO",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2027-01-28_MEM_OKC",
+   "date": "2027-01-28",
+   "tipoff": "2027-01-29T01:00:00Z",
+   "away": "MEM",
+   "home": "OKC",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -7673,21 +7673,21 @@
    "score": null
   },
   {
-   "id": "2027-01-31_PHX_MIN",
-   "date": "2027-01-31",
-   "tipoff": "2027-01-31T23:00:00Z",
-   "away": "PHX",
-   "home": "MIN",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2027-01-31_BKN_ORL",
    "date": "2027-01-31",
    "tipoff": "2027-01-31T23:00:00Z",
    "away": "BKN",
    "home": "ORL",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2027-01-31_PHX_MIN",
+   "date": "2027-01-31",
+   "tipoff": "2027-01-31T23:00:00Z",
+   "away": "PHX",
+   "home": "MIN",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -7743,16 +7743,6 @@
    "score": null
   },
   {
-   "id": "2027-02-01_NO_PHI",
-   "date": "2027-02-01",
-   "tipoff": "2027-02-02T00:00:00Z",
-   "away": "NO",
-   "home": "PHI",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2027-02-01_WSH_ATL",
    "date": "2027-02-01",
    "tipoff": "2027-02-02T00:00:00Z",
@@ -7763,11 +7753,11 @@
    "score": null
   },
   {
-   "id": "2027-02-01_NY_BKN",
+   "id": "2027-02-01_NO_PHI",
    "date": "2027-02-01",
-   "tipoff": "2027-02-02T00:30:00Z",
-   "away": "NY",
-   "home": "BKN",
+   "tipoff": "2027-02-02T00:00:00Z",
+   "away": "NO",
+   "home": "PHI",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -7778,6 +7768,16 @@
    "tipoff": "2027-02-02T00:30:00Z",
    "away": "MIA",
    "home": "IND",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2027-02-01_NY_BKN",
+   "date": "2027-02-01",
+   "tipoff": "2027-02-02T00:30:00Z",
+   "away": "NY",
+   "home": "BKN",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -8393,11 +8393,11 @@
    "score": null
   },
   {
-   "id": "2027-02-09_SA_DAL",
+   "id": "2027-02-09_SAC_MIL",
    "date": "2027-02-09",
    "tipoff": "2027-02-10T01:00:00Z",
-   "away": "SA",
-   "home": "DAL",
+   "away": "SAC",
+   "home": "MIL",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -8423,11 +8423,11 @@
    "score": null
   },
   {
-   "id": "2027-02-09_SAC_MIL",
+   "id": "2027-02-09_SA_DAL",
    "date": "2027-02-09",
    "tipoff": "2027-02-10T01:00:00Z",
-   "away": "SAC",
-   "home": "MIL",
+   "away": "SA",
+   "home": "DAL",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -8523,11 +8523,11 @@
    "score": null
   },
   {
-   "id": "2027-02-11_MIL_CHA",
+   "id": "2027-02-11_UTAH_IND",
    "date": "2027-02-11",
    "tipoff": "2027-02-12T00:00:00Z",
-   "away": "MIL",
-   "home": "CHA",
+   "away": "UTAH",
+   "home": "IND",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -8543,11 +8543,11 @@
    "score": null
   },
   {
-   "id": "2027-02-11_UTAH_IND",
+   "id": "2027-02-11_MIL_CHA",
    "date": "2027-02-11",
    "tipoff": "2027-02-12T00:00:00Z",
-   "away": "UTAH",
-   "home": "IND",
+   "away": "MIL",
+   "home": "CHA",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -8633,16 +8633,6 @@
    "score": null
   },
   {
-   "id": "2027-02-12_HOU_NO",
-   "date": "2027-02-12",
-   "tipoff": "2027-02-13T01:00:00Z",
-   "away": "HOU",
-   "home": "NO",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2027-02-12_LAC_MEM",
    "date": "2027-02-12",
    "tipoff": "2027-02-13T01:00:00Z",
@@ -8658,6 +8648,16 @@
    "tipoff": "2027-02-13T01:00:00Z",
    "away": "MIN",
    "home": "BOS",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2027-02-12_HOU_NO",
+   "date": "2027-02-12",
+   "tipoff": "2027-02-13T01:00:00Z",
+   "away": "HOU",
+   "home": "NO",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -8753,6 +8753,16 @@
    "score": null
   },
   {
+   "id": "2027-02-14_TOR_BOS",
+   "date": "2027-02-14",
+   "tipoff": "2027-02-14T18:00:00Z",
+   "away": "TOR",
+   "home": "BOS",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
    "id": "2027-02-14_SAC_ATL",
    "date": "2027-02-14",
    "tipoff": "2027-02-14T18:00:00Z",
@@ -8768,16 +8778,6 @@
    "tipoff": "2027-02-14T18:00:00Z",
    "away": "BKN",
    "home": "MIA",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
-   "id": "2027-02-14_TOR_BOS",
-   "date": "2027-02-14",
-   "tipoff": "2027-02-14T18:00:00Z",
-   "away": "TOR",
-   "home": "BOS",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -8943,26 +8943,6 @@
    "score": null
   },
   {
-   "id": "2027-02-17_NY_DET",
-   "date": "2027-02-17",
-   "tipoff": "2027-02-18T00:00:00Z",
-   "away": "NY",
-   "home": "DET",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
-   "id": "2027-02-17_DAL_ORL",
-   "date": "2027-02-17",
-   "tipoff": "2027-02-18T00:00:00Z",
-   "away": "DAL",
-   "home": "ORL",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2027-02-17_MIA_WSH",
    "date": "2027-02-17",
    "tipoff": "2027-02-18T00:00:00Z",
@@ -8983,6 +8963,26 @@
    "score": null
   },
   {
+   "id": "2027-02-17_MIL_CLE",
+   "date": "2027-02-17",
+   "tipoff": "2027-02-18T00:00:00Z",
+   "away": "MIL",
+   "home": "CLE",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2027-02-17_DAL_ORL",
+   "date": "2027-02-17",
+   "tipoff": "2027-02-18T00:00:00Z",
+   "away": "DAL",
+   "home": "ORL",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
    "id": "2027-02-17_PHX_PHI",
    "date": "2027-02-17",
    "tipoff": "2027-02-18T00:00:00Z",
@@ -8993,11 +8993,11 @@
    "score": null
   },
   {
-   "id": "2027-02-17_MIL_CLE",
+   "id": "2027-02-17_NY_DET",
    "date": "2027-02-17",
    "tipoff": "2027-02-18T00:00:00Z",
-   "away": "MIL",
-   "home": "CLE",
+   "away": "NY",
+   "home": "DET",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -9093,21 +9093,21 @@
    "score": null
   },
   {
-   "id": "2027-02-18_HOU_LAL",
-   "date": "2027-02-18",
-   "tipoff": "2027-02-19T03:00:00Z",
-   "away": "HOU",
-   "home": "LAL",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2027-02-18_IND_POR",
    "date": "2027-02-18",
    "tipoff": "2027-02-19T03:00:00Z",
    "away": "IND",
    "home": "POR",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2027-02-18_HOU_LAL",
+   "date": "2027-02-18",
+   "tipoff": "2027-02-19T03:00:00Z",
+   "away": "HOU",
+   "home": "LAL",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -9123,16 +9123,6 @@
    "score": null
   },
   {
-   "id": "2027-02-25_CHA_ORL",
-   "date": "2027-02-25",
-   "tipoff": "2027-02-26T00:00:00Z",
-   "away": "CHA",
-   "home": "ORL",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2027-02-25_MIA_DET",
    "date": "2027-02-25",
    "tipoff": "2027-02-26T00:00:00Z",
@@ -9143,11 +9133,11 @@
    "score": null
   },
   {
-   "id": "2027-02-25_OKC_NY",
+   "id": "2027-02-25_CHA_ORL",
    "date": "2027-02-25",
-   "tipoff": "2027-02-26T00:30:00Z",
-   "away": "OKC",
-   "home": "NY",
+   "tipoff": "2027-02-26T00:00:00Z",
+   "away": "CHA",
+   "home": "ORL",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -9158,6 +9148,16 @@
    "tipoff": "2027-02-26T00:30:00Z",
    "away": "PHI",
    "home": "BKN",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2027-02-25_OKC_NY",
+   "date": "2027-02-25",
+   "tipoff": "2027-02-26T00:30:00Z",
+   "away": "OKC",
+   "home": "NY",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -9213,16 +9213,6 @@
    "score": null
   },
   {
-   "id": "2027-02-26_CLE_BOS",
-   "date": "2027-02-26",
-   "tipoff": "2027-02-27T00:30:00Z",
-   "away": "CLE",
-   "home": "BOS",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2027-02-26_ATL_TOR",
    "date": "2027-02-26",
    "tipoff": "2027-02-27T00:30:00Z",
@@ -9233,11 +9223,11 @@
    "score": null
   },
   {
-   "id": "2027-02-26_IND_MIN",
+   "id": "2027-02-26_CLE_BOS",
    "date": "2027-02-26",
-   "tipoff": "2027-02-27T01:00:00Z",
-   "away": "IND",
-   "home": "MIN",
+   "tipoff": "2027-02-27T00:30:00Z",
+   "away": "CLE",
+   "home": "BOS",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -9248,6 +9238,16 @@
    "tipoff": "2027-02-27T01:00:00Z",
    "away": "MEM",
    "home": "SA",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2027-02-26_IND_MIN",
+   "date": "2027-02-26",
+   "tipoff": "2027-02-27T01:00:00Z",
+   "away": "IND",
+   "home": "MIN",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
