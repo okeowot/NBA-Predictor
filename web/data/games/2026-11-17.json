@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-11-17",
- "generatedAt": "2026-11-17T23:29:13Z",
+ "generatedAt": "2026-11-18T01:38:11Z",
  "games": [
   {
    "id": "2026-11-17_NY_TOR",
@@ -9,7 +9,7 @@
    "seasonType": "regular",
    "away": "NY",
    "home": "TOR",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261116_192058",
     "frozenAt": "2026-11-17T23:29:13Z",
@@ -45,7 +45,7 @@
    "seasonType": "regular",
    "away": "DET",
    "home": "SA",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261116_192058",
     "frozenAt": "2026-11-17T23:29:13Z",
@@ -81,7 +81,7 @@
    "seasonType": "regular",
    "away": "POR",
    "home": "MIN",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261116_192058",
     "frozenAt": "2026-11-17T23:29:13Z",
@@ -120,7 +120,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261116_192058",
-    "frozenAt": "2026-11-17T23:29:13Z",
+    "frozenAt": "2026-11-18T01:38:11Z",
     "homeWinProb": 0.7059,
     "projectedScore": {
      "away": 113.0,
@@ -128,21 +128,21 @@
     },
     "spread": {
      "pick": "LAC",
-     "line": -6.5,
-     "prob": 0.5004
+     "line": -5.5,
+     "prob": 0.5309
     },
     "total": {
      "pick": "over",
-     "line": 225.5,
-     "prob": 0.647
+     "line": 226.5,
+     "prob": 0.6268
     }
    },
    "book": {
-    "homeWinProb": 0.6765,
-    "spreadHome": -6.5,
-    "total": 225.5,
+    "homeWinProb": 0.6687,
+    "spreadHome": -5.5,
+    "total": 226.5,
     "provider": "Draft Kings",
-    "asOf": "2026-11-17T23:29:13Z"
+    "asOf": "2026-11-18T01:38:11Z"
    },
    "result": null,
    "injuries": []
@@ -156,7 +156,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261116_192058",
-    "frozenAt": "2026-11-17T23:29:13Z",
+    "frozenAt": "2026-11-18T01:38:11Z",
     "homeWinProb": 0.8195,
     "projectedScore": {
      "away": 105.1,
@@ -164,8 +164,8 @@
     },
     "spread": {
      "pick": "LAL",
-     "line": -7.5,
-     "prob": 0.6075
+     "line": -6.5,
+     "prob": 0.6365
     },
     "total": {
      "pick": "under",
@@ -174,11 +174,11 @@
     }
    },
    "book": {
-    "homeWinProb": 0.7199,
-    "spreadHome": -7.5,
+    "homeWinProb": 0.7132,
+    "spreadHome": -6.5,
     "total": 223.5,
     "provider": "Draft Kings",
-    "asOf": "2026-11-17T23:29:13Z"
+    "asOf": "2026-11-18T01:38:11Z"
    },
    "result": null,
    "injuries": []
