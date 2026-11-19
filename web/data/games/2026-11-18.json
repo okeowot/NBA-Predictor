@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-11-18",
- "generatedAt": "2026-11-19T01:14:10Z",
+ "generatedAt": "2026-11-19T03:20:08Z",
  "games": [
   {
    "id": "2026-11-18_HOU_IND",
@@ -9,7 +9,7 @@
    "seasonType": "regular",
    "away": "HOU",
    "home": "IND",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261116_192058",
     "frozenAt": "2026-11-18T22:56:52Z",
@@ -36,7 +36,17 @@
     "provider": "Draft Kings",
     "asOf": "2026-11-18T22:56:52Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 119,
+     "home": 104
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "miss",
+     "total": "miss"
+    }
+   },
    "injuries": []
   },
   {
@@ -45,7 +55,7 @@
    "seasonType": "regular",
    "away": "MEM",
    "home": "CLE",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261116_192058",
     "frozenAt": "2026-11-18T22:56:52Z",
@@ -72,7 +82,17 @@
     "provider": "Draft Kings",
     "asOf": "2026-11-18T22:56:52Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 124,
+     "home": 121
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "miss",
+     "total": "miss"
+    }
+   },
    "injuries": []
   },
   {
@@ -81,7 +101,7 @@
    "seasonType": "regular",
    "away": "MIL",
    "home": "MIA",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261116_192058",
     "frozenAt": "2026-11-18T22:56:52Z",
@@ -108,7 +128,17 @@
     "provider": "Draft Kings",
     "asOf": "2026-11-18T22:56:52Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 130,
+     "home": 137
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "miss",
+     "total": "miss"
+    }
+   },
    "injuries": []
   },
   {
@@ -117,7 +147,7 @@
    "seasonType": "regular",
    "away": "PHI",
    "home": "ORL",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261116_192058",
     "frozenAt": "2026-11-18T22:56:52Z",
@@ -144,7 +174,17 @@
     "provider": "Draft Kings",
     "asOf": "2026-11-18T22:56:52Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 121,
+     "home": 116
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "hit",
+     "total": "hit"
+    }
+   },
    "injuries": []
   },
   {
@@ -153,7 +193,7 @@
    "seasonType": "regular",
    "away": "CHI",
    "home": "BKN",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261116_192058",
     "frozenAt": "2026-11-18T22:56:52Z",
@@ -180,7 +220,17 @@
     "provider": "Draft Kings",
     "asOf": "2026-11-18T22:56:52Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 137,
+     "home": 107
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "hit",
+     "total": "miss"
+    }
+   },
    "injuries": []
   },
   {
@@ -189,7 +239,7 @@
    "seasonType": "regular",
    "away": "WSH",
    "home": "TOR",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261116_192058",
     "frozenAt": "2026-11-18T22:56:52Z",
@@ -216,7 +266,17 @@
     "provider": "Draft Kings",
     "asOf": "2026-11-18T22:56:52Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 103,
+     "home": 99
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "miss",
+     "total": "miss"
+    }
+   },
    "injuries": []
   },
   {
@@ -225,7 +285,7 @@
    "seasonType": "regular",
    "away": "ATL",
    "home": "OKC",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261116_192058",
     "frozenAt": "2026-11-18T22:56:52Z",
@@ -252,7 +312,17 @@
     "provider": "Draft Kings",
     "asOf": "2026-11-18T22:56:52Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 117,
+     "home": 112
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "miss",
+     "total": "miss"
+    }
+   },
    "injuries": []
   },
   {
@@ -333,7 +403,7 @@
    "seasonType": "regular",
    "away": "BOS",
    "home": "DEN",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261116_192058",
     "frozenAt": "2026-11-19T01:14:10Z",
@@ -369,7 +439,7 @@
    "seasonType": "regular",
    "away": "PHX",
    "home": "SAC",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261116_192058",
     "frozenAt": "2026-11-19T01:14:10Z",
@@ -405,7 +475,7 @@
    "seasonType": "regular",
    "away": "UTAH",
    "home": "LAL",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261116_192058",
     "frozenAt": "2026-11-19T01:14:10Z",
