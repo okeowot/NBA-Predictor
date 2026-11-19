@@ -1,16 +1,16 @@
 {
  "date": "2026-11-19",
- "capturedAt": "2026-11-19T21:42:15Z",
+ "capturedAt": "2026-11-19T23:01:14Z",
  "players": [
   {
    "team": "ATL",
    "playerId": "espn:None",
    "player": "Jock Landale",
    "position": "C",
-   "status": "Day-To-Day",
-   "note": "Landale (hip) won't play Wednesday in Oklahoma City.",
-   "returnDate": "2026-11-20",
-   "updated": "2026-11-19T14:50Z"
+   "status": "Out",
+   "note": "Landale (hip) won't play in Friday's game against the Hornets, Brad Rowland of the Locked On Podcast Network reports.",
+   "returnDate": "2026-11-22",
+   "updated": "2026-11-19T22:07Z"
   },
   {
    "team": "ATL",
@@ -18,9 +18,9 @@
    "player": "Kingston Flemings",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Flemings (back) is out for Wednesday's game against the Thunder.",
+   "note": "Flemings (back) is questionable for Friday's game against the Hornets, Brad Rowland of the Locked On Podcast Network reports.",
    "returnDate": "2026-11-20",
-   "updated": "2026-11-19T14:50Z"
+   "updated": "2026-11-19T22:05Z"
   },
   {
    "team": "ATL",
@@ -75,12 +75,22 @@
   {
    "team": "CHA",
    "playerId": "espn:None",
+   "player": "Grant Williams",
+   "position": "F",
+   "status": "Out",
+   "note": "Williams (hamstring) is listed as out for Friday's game versus the Hawks.",
+   "returnDate": "2026-11-23",
+   "updated": "2026-11-19T22:21Z"
+  },
+  {
+   "team": "CHA",
+   "playerId": "espn:None",
    "player": "Grayson Allen",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Allen (concussion-like symptoms) has been ruled out for Tuesday's game against the Lakers.",
-   "returnDate": "2026-11-20",
-   "updated": "2026-11-18T15:07Z"
+   "status": "Out",
+   "note": "Allen (concussion) has been ruled out for Friday's game against Atlanta.",
+   "returnDate": "2026-11-23",
+   "updated": "2026-11-19T22:02Z"
   },
   {
    "team": "CHA",
@@ -101,6 +111,16 @@
    "note": "Schroder has been diagnosed with a left hamstring strain and will be reevaluated in two weeks, Michael Scotto of HoopsHype.com reports.",
    "returnDate": "2026-11-25",
    "updated": "2026-11-08T22:26Z"
+  },
+  {
+   "team": "CHI",
+   "playerId": "espn:None",
+   "player": "Noa Essengue",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Essengue is listed as probable for Friday's game against Washington due to bilateral wrist soreness.",
+   "returnDate": "2026-11-20",
+   "updated": "2026-11-19T22:12Z"
   },
   {
    "team": "CHI",
@@ -127,10 +147,10 @@
    "playerId": "espn:None",
    "player": "Jaylon Tyson",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Tyson (ankle) has been ruled out for Wednesday's game against Memphis.",
-   "returnDate": "2026-11-20",
-   "updated": "2026-11-19T14:45Z"
+   "status": "Out",
+   "note": "Tyson (ankle) has been ruled out for Friday's game against Indiana.",
+   "returnDate": "2026-11-23",
+   "updated": "2026-11-19T21:55Z"
   },
   {
    "team": "CLE",
@@ -138,9 +158,9 @@
    "player": "Peyton Watson",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Watson (back) is out for Wednesday's game versus Memphis.",
+   "note": "Watson (back) is questionable for Friday's game against the Pacers.",
    "returnDate": "2026-11-20",
-   "updated": "2026-11-19T14:44Z"
+   "updated": "2026-11-19T21:50Z"
   },
   {
    "team": "CLE",
@@ -215,32 +235,32 @@
   {
    "team": "DET",
    "playerId": "espn:None",
-   "player": "Ugonna Onyenso",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Onyenso agreed to a two-way contract with the Pistons on Thursday.",
-   "returnDate": "2026-11-21",
-   "updated": "2026-11-19T16:15Z"
+   "player": "Taurean Prince",
+   "position": "F",
+   "status": "Out",
+   "note": "Prince underwent right knee surgery and is listed as out for Friday's game against the Raptors.",
+   "returnDate": "2026-12-13",
+   "updated": "2026-11-19T21:53Z"
   },
   {
    "team": "DET",
    "playerId": "espn:None",
-   "player": "Taurean Prince",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Prince (knee) is out for Wednesday's game against the Pelicans.",
-   "returnDate": "2026-11-20",
-   "updated": "2026-11-19T14:49Z"
+   "player": "Ebuka Okorie",
+   "position": "G",
+   "status": "Out",
+   "note": "Okorie (oblique) has been ruled out for Friday's game against Toronto.",
+   "returnDate": "2026-11-22",
+   "updated": "2026-11-19T21:43Z"
   },
   {
    "team": "DET",
    "playerId": "espn:None",
    "player": "Ronald Holland II",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Holland (knee) is out for Wednesday's game against the Pelicans.",
-   "returnDate": "2026-11-20",
-   "updated": "2026-11-19T14:49Z"
+   "status": "Out",
+   "note": "Holland (knee) won't play in Friday's game against the Raptors, Blake Murphy of Sportsnet.ca reports.",
+   "returnDate": "2026-11-22",
+   "updated": "2026-11-19T21:41Z"
   },
   {
    "team": "DET",
@@ -248,9 +268,19 @@
    "player": "Cade Cunningham",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Cunningham (knee) won't play in Wednesday's game against New Orleans.",
+   "note": "Cunningham (knee) is expected to play in Friday's game against the Raptors, Blake Murphy of Sportsnet.ca reports.",
    "returnDate": "2026-11-20",
-   "updated": "2026-11-19T14:49Z"
+   "updated": "2026-11-19T21:36Z"
+  },
+  {
+   "team": "DET",
+   "playerId": "espn:None",
+   "player": "Ugonna Onyenso",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Onyenso agreed to a two-way contract with the Pistons on Thursday.",
+   "returnDate": "2026-11-21",
+   "updated": "2026-11-19T16:15Z"
   },
   {
    "team": "DET",
@@ -365,12 +395,22 @@
   {
    "team": "IND",
    "playerId": "espn:None",
+   "player": "T.J. McConnell",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "McConnell (hamstring) is listed as probable for Friday's game in Cleveland.",
+   "returnDate": "2026-11-20",
+   "updated": "2026-11-19T22:14Z"
+  },
+  {
+   "team": "IND",
+   "playerId": "espn:None",
    "player": "Andrew Nembhard",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Nembhard (hip) won't play in Wednesday's game against the Rockets, Tony East of Forbes.com reports.",
+   "note": "Nembhard (hip) is questionable for Friday's game in Cleveland.",
    "returnDate": "2026-11-20",
-   "updated": "2026-11-19T14:45Z"
+   "updated": "2026-11-19T22:07Z"
   },
   {
    "team": "IND",
@@ -378,9 +418,9 @@
    "player": "Braden Smith",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Smith suffered a right ankle sprain during Wednesday's game against the Wizards, Tony East of Forbes.com reports.",
+   "note": "Smith (ankle) is listed as questionable for Friday's game against Cleveland.",
    "returnDate": "2026-11-20",
-   "updated": "2026-11-19T02:52Z"
+   "updated": "2026-11-19T22:05Z"
   },
   {
    "team": "IND",
@@ -925,32 +965,22 @@
   {
    "team": "TOR",
    "playerId": "espn:None",
+   "player": "Collin Murray-Boyles",
+   "position": "F",
+   "status": "Out",
+   "note": "Murray-Boyles (concussion) has been ruled out for Friday's game against the Pistons.",
+   "returnDate": "2026-11-23",
+   "updated": "2026-11-19T21:41Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
    "player": "RJ Barrett",
    "position": "F",
    "status": "Out",
    "note": "Barrett has been diagnosed with a right hamstring strain and will be re-evaluated in two weeks, Brett Siegel of ClutchPoints.com reports.",
    "returnDate": "2026-12-13",
    "updated": "2026-11-19T21:13Z"
-  },
-  {
-   "team": "TOR",
-   "playerId": "espn:None",
-   "player": "Scottie Barnes",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Barnes (injury management) has been ruled out for Wednesday's game against Washington, Esfandiar Baraheni of The Athletic reports.",
-   "returnDate": "2026-11-20",
-   "updated": "2026-11-19T14:48Z"
-  },
-  {
-   "team": "TOR",
-   "playerId": "espn:None",
-   "player": "Collin Murray-Boyles",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Murray-Boyles will not return to Wednesday's game against the Wizards due to an illness, Blake Murphy of Sportsnet.ca reports.",
-   "returnDate": "2026-11-23",
-   "updated": "2026-11-19T01:34Z"
   },
   {
    "team": "TOR",
