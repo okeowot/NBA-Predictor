@@ -1,6 +1,6 @@
 {
  "date": "2026-11-19",
- "capturedAt": "2026-11-19T15:59:07Z",
+ "capturedAt": "2026-11-19T21:42:15Z",
  "players": [
   {
    "team": "ATL",
@@ -67,10 +67,10 @@
    "playerId": "espn:None",
    "player": "Grant Nelson",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Nelson signed a two-way contract with the Nets on Friday, Michael Scotto of HoopsHype.com reports.",
-   "returnDate": "2026-11-24",
-   "updated": "2026-11-19T15:45Z"
+   "status": "Out",
+   "note": "Nelson (ankle) has been ruled out for Friday's game against Orlando.",
+   "returnDate": "2026-11-23",
+   "updated": "2026-11-19T21:18Z"
   },
   {
    "team": "CHA",
@@ -215,6 +215,16 @@
   {
    "team": "DET",
    "playerId": "espn:None",
+   "player": "Ugonna Onyenso",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Onyenso agreed to a two-way contract with the Pistons on Thursday.",
+   "returnDate": "2026-11-21",
+   "updated": "2026-11-19T16:15Z"
+  },
+  {
+   "team": "DET",
+   "playerId": "espn:None",
    "player": "Taurean Prince",
    "position": "F",
    "status": "Day-To-Day",
@@ -267,20 +277,20 @@
    "playerId": "espn:None",
    "player": "Draymond Green",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Green (elbow) is available for Wednesday's game against the Mavericks.",
-   "returnDate": "2026-11-19",
-   "updated": "2026-11-19T14:59Z"
+   "status": "Out",
+   "note": "Green (elbow) is out for Thursday's game against the Grizzlies.",
+   "returnDate": "2026-11-22",
+   "updated": "2026-11-19T18:51Z"
   },
   {
    "team": "GS",
    "playerId": "espn:None",
-   "player": "Al Horford",
-   "position": "C",
+   "player": "LJ Cryer",
+   "position": "G",
    "status": "Day-To-Day",
-   "note": "Horford (back) is out for Wednesday's game against the Mavericks, but will play Thursday against the Grizzlies, Nick Friedell of The Athletic reports.",
+   "note": "Cryer (back) is questionable for Thursday's game against Memphis.",
    "returnDate": "2026-11-19",
-   "updated": "2026-11-19T14:51Z"
+   "updated": "2026-11-19T18:46Z"
   },
   {
    "team": "GS",
@@ -448,9 +458,29 @@
    "player": "Isaiah Stewart",
    "position": "C",
    "status": "Day-To-Day",
-   "note": "Stewart (illness) won't play Wednesday against the Cavs.",
+   "note": "Stewart is questionable for Thursday's game against the Warriors due to an illness.",
    "returnDate": "2026-11-19",
-   "updated": "2026-11-19T14:44Z"
+   "updated": "2026-11-19T19:11Z"
+  },
+  {
+   "team": "MEM",
+   "playerId": "espn:None",
+   "player": "Zach Edey",
+   "position": "C",
+   "status": "Out",
+   "note": "Edey (hip) has been ruled out for Thursday's game against the Warriors.",
+   "returnDate": "2026-11-21",
+   "updated": "2026-11-19T19:09Z"
+  },
+  {
+   "team": "MEM",
+   "playerId": "espn:None",
+   "player": "Ty Jerome",
+   "position": "G",
+   "status": "Out",
+   "note": "Jerome (hip) has been ruled out for Thursday's game against the Warriors.",
+   "returnDate": "2026-11-21",
+   "updated": "2026-11-19T19:07Z"
   },
   {
    "team": "MEM",
@@ -461,16 +491,6 @@
    "note": "Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.",
    "returnDate": "2027-01-18",
    "updated": "2026-11-17T23:18Z"
-  },
-  {
-   "team": "MEM",
-   "playerId": "espn:None",
-   "player": "Ty Jerome",
-   "position": "G",
-   "status": "Out",
-   "note": "Jerome (hip) has been ruled out for Wednesday's game in Cleveland.",
-   "returnDate": "2026-11-19",
-   "updated": "2026-11-17T22:07Z"
   },
   {
    "team": "MEM",
@@ -505,12 +525,22 @@
   {
    "team": "MIL",
    "playerId": "espn:None",
-   "player": "Ryan Rollins",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Rollins (illness) has been ruled out for Wednesday's game at Miami.",
-   "returnDate": "2026-11-19",
-   "updated": "2026-11-19T14:45Z"
+   "player": "Kyle Kuzma",
+   "position": "F",
+   "status": "Out",
+   "note": "Kuzma (shoulder) has been ruled out for Thursday's game against Portland due to a right shoulder contusion.",
+   "returnDate": "2026-11-21",
+   "updated": "2026-11-19T19:20Z"
+  },
+  {
+   "team": "MIL",
+   "playerId": "espn:None",
+   "player": "Myles Turner",
+   "position": "C",
+   "status": "Out",
+   "note": "Turner (shoulder) has been ruled out for Thursday's game against Portland due to a left shoulder contusion,",
+   "returnDate": "2026-11-21",
+   "updated": "2026-11-19T19:15Z"
   },
   {
    "team": "MIL",
@@ -521,16 +551,6 @@
    "note": "Dieng will undergo a procedure to repair a fractured left finger Monday, Justin Garcia of the Milwaukee Bucks Radio Network reports.",
    "returnDate": "2026-12-14",
    "updated": "2026-11-15T23:46Z"
-  },
-  {
-   "team": "MIN",
-   "playerId": "espn:None",
-   "player": "Zyon Pullin",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Pullin (quadriceps) is listed as questionable for Thursday's game against the Knicks.",
-   "returnDate": "2026-11-19",
-   "updated": "2026-11-18T23:11Z"
   },
   {
    "team": "MIN",
@@ -575,22 +595,12 @@
   {
    "team": "NO",
    "playerId": "espn:None",
-   "player": "Bennedict Mathurin",
-   "position": "G",
-   "status": "Out",
-   "note": "Mathurin (foot) has been ruled out for Wednesday's game against Detroit.",
-   "returnDate": "2026-11-20",
-   "updated": "2026-11-17T20:59Z"
-  },
-  {
-   "team": "NO",
-   "playerId": "espn:None",
    "player": "Bryce McGowens",
    "position": "G",
    "status": "Out",
-   "note": "McGowens (elbow) has been ruled out for Wednesday's game against Detroit.",
-   "returnDate": "2026-11-20",
-   "updated": "2026-11-17T20:57Z"
+   "note": "McGowens (elbow) has been ruled out for Friday's game against the Thunder.",
+   "returnDate": "2026-11-27",
+   "updated": "2026-11-19T21:15Z"
   },
   {
    "team": "NO",
@@ -598,9 +608,19 @@
    "player": "Trendon Watford",
    "position": "F",
    "status": "Out",
-   "note": "Watford (ankle) has been ruled out for Wednesday's game against Detroit.",
-   "returnDate": "2026-11-20",
-   "updated": "2026-11-17T20:55Z"
+   "note": "Watford (ankle) has been ruled out for Friday's game against Oklahoma City.",
+   "returnDate": "2026-11-27",
+   "updated": "2026-11-19T21:09Z"
+  },
+  {
+   "team": "NO",
+   "playerId": "espn:None",
+   "player": "Bennedict Mathurin",
+   "position": "G",
+   "status": "Out",
+   "note": "Mathurin (foot) has been ruled out for Friday's game against the Thunder.",
+   "returnDate": "2026-11-27",
+   "updated": "2026-11-19T21:07Z"
   },
   {
    "team": "NO",
@@ -608,9 +628,9 @@
    "player": "Trey Murphy III",
    "position": "F",
    "status": "Out",
-   "note": "Murphy (knee) has been ruled out for Wednesday's game against Detroit.",
+   "note": "Murphy (knee) is questionable for Friday's game against the Thunder.",
    "returnDate": "2026-11-20",
-   "updated": "2026-11-17T20:51Z"
+   "updated": "2026-11-19T21:05Z"
   },
   {
    "team": "NO",
@@ -619,7 +639,7 @@
    "position": "G",
    "status": "Out",
    "note": "Murray (ankle) is out for Friday's game against Memphis.",
-   "returnDate": "2026-11-20",
+   "returnDate": "2026-11-27",
    "updated": "2026-11-13T20:19Z"
   },
   {
@@ -878,9 +898,9 @@
    "player": "Dylan Harper",
    "position": "G",
    "status": "Out",
-   "note": "Harper (hip) won't play in Thursday's game against the Clippers, Jeff McDonald of the San Antonio Express-News reports.",
-   "returnDate": "2026-11-21",
-   "updated": "2026-11-18T23:05Z"
+   "note": "Harper (hip) is expected to miss two to three weeks, Brett Siegel of ClutchPoints.com reports.",
+   "returnDate": "2026-12-13",
+   "updated": "2026-11-19T20:07Z"
   },
   {
    "team": "SA",
@@ -907,10 +927,10 @@
    "playerId": "espn:None",
    "player": "RJ Barrett",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Barrett (hamstring) is out for Wednesday's game against the Wizards, Michael Grange of Sportsnet.ca reports.",
-   "returnDate": "2026-11-20",
-   "updated": "2026-11-19T14:48Z"
+   "status": "Out",
+   "note": "Barrett has been diagnosed with a right hamstring strain and will be re-evaluated in two weeks, Brett Siegel of ClutchPoints.com reports.",
+   "returnDate": "2026-12-13",
+   "updated": "2026-11-19T21:13Z"
   },
   {
    "team": "TOR",
@@ -929,7 +949,7 @@
    "position": "F",
    "status": "Day-To-Day",
    "note": "Murray-Boyles will not return to Wednesday's game against the Wizards due to an illness, Blake Murphy of Sportsnet.ca reports.",
-   "returnDate": "2026-11-20",
+   "returnDate": "2026-11-23",
    "updated": "2026-11-19T01:34Z"
   },
   {
