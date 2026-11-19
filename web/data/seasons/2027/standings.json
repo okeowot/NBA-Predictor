@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-19T03:20:42Z",
+ "updatedAt": "2026-11-19T04:08:52Z",
  "teams": [
   {
    "team": "LAL",
@@ -61,10 +61,10 @@
   {
    "team": "DET",
    "conference": "East",
-   "w": 9,
+   "w": 10,
    "l": 4,
-   "pf": 1493,
-   "pa": 1416
+   "pf": 1615,
+   "pa": 1525
   },
   {
    "team": "POR",
@@ -118,9 +118,17 @@
    "team": "GS",
    "conference": "West",
    "w": 8,
-   "l": 6,
-   "pf": 1611,
-   "pa": 1576
+   "l": 7,
+   "pf": 1705,
+   "pa": 1692
+  },
+  {
+   "team": "DAL",
+   "conference": "West",
+   "w": 8,
+   "l": 7,
+   "pf": 1685,
+   "pa": 1698
   },
   {
    "team": "CLE",
@@ -129,14 +137,6 @@
    "l": 8,
    "pf": 1892,
    "pa": 1861
-  },
-  {
-   "team": "DAL",
-   "conference": "West",
-   "w": 7,
-   "l": 7,
-   "pf": 1569,
-   "pa": 1604
   },
   {
    "team": "PHX",
@@ -171,20 +171,20 @@
    "pa": 1722
   },
   {
-   "team": "NO",
-   "conference": "West",
-   "w": 5,
-   "l": 10,
-   "pf": 1737,
-   "pa": 1843
-  },
-  {
    "team": "WSH",
    "conference": "East",
    "w": 5,
    "l": 11,
    "pf": 1772,
    "pa": 1887
+  },
+  {
+   "team": "NO",
+   "conference": "West",
+   "w": 5,
+   "l": 11,
+   "pf": 1846,
+   "pa": 1965
   },
   {
    "team": "LAC",
