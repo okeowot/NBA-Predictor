@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-20T10:03:07Z",
+ "updatedAt": "2026-11-20T15:42:55Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -3211,21 +3211,21 @@
    "score": null
   },
   {
-   "id": "2026-11-23_CLE_CHI",
-   "date": "2026-11-23",
-   "tipoff": "2026-11-24T01:00:00Z",
-   "away": "CLE",
-   "home": "CHI",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2026-11-23_PHX_NO",
    "date": "2026-11-23",
    "tipoff": "2026-11-24T01:00:00Z",
    "away": "PHX",
    "home": "NO",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2026-11-23_CLE_CHI",
+   "date": "2026-11-23",
+   "tipoff": "2026-11-24T01:00:00Z",
+   "away": "CLE",
+   "home": "CHI",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -3401,21 +3401,21 @@
    "score": null
   },
   {
-   "id": "2026-11-27_PHI_IND",
-   "date": "2026-11-27",
-   "tipoff": "2026-11-28T00:30:00Z",
-   "away": "PHI",
-   "home": "IND",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2026-11-27_BKN_TOR",
    "date": "2026-11-27",
    "tipoff": "2026-11-28T00:30:00Z",
    "away": "BKN",
    "home": "TOR",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2026-11-27_PHI_IND",
+   "date": "2026-11-27",
+   "tipoff": "2026-11-28T00:30:00Z",
+   "away": "PHI",
+   "home": "IND",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -3511,16 +3511,6 @@
    "score": null
   },
   {
-   "id": "2026-11-28_OKC_MIL",
-   "date": "2026-11-28",
-   "tipoff": "2026-11-29T01:00:00Z",
-   "away": "OKC",
-   "home": "MIL",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2026-11-28_IND_CHI",
    "date": "2026-11-28",
    "tipoff": "2026-11-29T01:00:00Z",
@@ -3531,11 +3521,31 @@
    "score": null
   },
   {
+   "id": "2026-11-28_OKC_MIL",
+   "date": "2026-11-28",
+   "tipoff": "2026-11-29T01:00:00Z",
+   "away": "OKC",
+   "home": "MIL",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
    "id": "2026-11-28_PHI_HOU",
    "date": "2026-11-28",
    "tipoff": "2026-11-29T01:30:00Z",
    "away": "PHI",
    "home": "HOU",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2026-11-29_MIA_CLE",
+   "date": "2026-11-29",
+   "tipoff": "2026-11-29T20:30:00Z",
+   "away": "MIA",
+   "home": "CLE",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -3571,21 +3581,11 @@
    "score": null
   },
   {
-   "id": "2026-11-29_ATL_NY",
+   "id": "2026-11-29_NO_POR",
    "date": "2026-11-29",
    "tipoff": "2026-11-29T23:00:00Z",
-   "away": "ATL",
-   "home": "NY",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
-   "id": "2026-11-29_MIA_CLE",
-   "date": "2026-11-29",
-   "tipoff": "2026-11-29T23:00:00Z",
-   "away": "MIA",
-   "home": "CLE",
+   "away": "NO",
+   "home": "POR",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -3601,21 +3601,21 @@
    "score": null
   },
   {
-   "id": "2026-11-29_DEN_TOR",
+   "id": "2026-11-29_ATL_NY",
    "date": "2026-11-29",
    "tipoff": "2026-11-29T23:00:00Z",
-   "away": "DEN",
-   "home": "TOR",
+   "away": "ATL",
+   "home": "NY",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
   },
   {
-   "id": "2026-11-29_NO_POR",
+   "id": "2026-11-29_DEN_TOR",
    "date": "2026-11-29",
    "tipoff": "2026-11-29T23:00:00Z",
-   "away": "NO",
-   "home": "POR",
+   "away": "DEN",
+   "home": "TOR",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -3641,16 +3641,6 @@
    "score": null
   },
   {
-   "id": "2026-11-30_DEN_DET",
-   "date": "2026-11-30",
-   "tipoff": "2026-12-01T00:00:00Z",
-   "away": "DEN",
-   "home": "DET",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2026-11-30_WSH_CHA",
    "date": "2026-11-30",
    "tipoff": "2026-12-01T00:00:00Z",
@@ -3661,11 +3651,11 @@
    "score": null
   },
   {
-   "id": "2026-11-30_OKC_BKN",
+   "id": "2026-11-30_DEN_DET",
    "date": "2026-11-30",
-   "tipoff": "2026-12-01T00:30:00Z",
-   "away": "OKC",
-   "home": "BKN",
+   "tipoff": "2026-12-01T00:00:00Z",
+   "away": "DEN",
+   "home": "DET",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
@@ -3676,6 +3666,16 @@
    "tipoff": "2026-12-01T00:30:00Z",
    "away": "LAL",
    "home": "HOU",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2026-11-30_OKC_BKN",
+   "date": "2026-11-30",
+   "tipoff": "2026-12-01T00:30:00Z",
+   "away": "OKC",
+   "home": "BKN",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
