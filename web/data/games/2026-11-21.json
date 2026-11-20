@@ -1,0 +1,139 @@
+{
+ "season": 2027,
+ "date": "2026-11-21",
+ "generatedAt": "2026-11-20T07:16:49Z",
+ "games": [
+  {
+   "id": "2026-11-21_MIL_PHI",
+   "tipoff": "2026-11-21T18:00Z",
+   "seasonType": "regular",
+   "away": "MIL",
+   "home": "PHI",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261116_192058",
+    "frozenAt": "2026-11-20T07:16:49Z",
+    "homeWinProb": 0.8717,
+    "projectedScore": {
+     "away": 107.9,
+     "home": 121.5
+    },
+    "spread": null,
+    "total": null
+   },
+   "book": null,
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-11-21_POR_NY",
+   "tipoff": "2026-11-22T00:30Z",
+   "seasonType": "regular",
+   "away": "POR",
+   "home": "NY",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261116_192058",
+    "frozenAt": "2026-11-20T07:16:49Z",
+    "homeWinProb": 0.6336,
+    "projectedScore": {
+     "away": 106.7,
+     "home": 111.6
+    },
+    "spread": null,
+    "total": null
+   },
+   "book": null,
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-11-21_LAC_DAL",
+   "tipoff": "2026-11-22T01:00Z",
+   "seasonType": "regular",
+   "away": "LAC",
+   "home": "DAL",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261116_192058",
+    "frozenAt": "2026-11-20T07:16:49Z",
+    "homeWinProb": 0.6513,
+    "projectedScore": {
+     "away": 112.4,
+     "home": 117.7
+    },
+    "spread": null,
+    "total": null
+   },
+   "book": null,
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-11-21_MEM_MIN",
+   "tipoff": "2026-11-22T01:00Z",
+   "seasonType": "regular",
+   "away": "MEM",
+   "home": "MIN",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261116_192058",
+    "frozenAt": "2026-11-20T07:16:49Z",
+    "homeWinProb": 0.6597,
+    "projectedScore": {
+     "away": 112.5,
+     "home": 117.7
+    },
+    "spread": null,
+    "total": null
+   },
+   "book": null,
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-11-21_NO_SA",
+   "tipoff": "2026-11-22T01:00Z",
+   "seasonType": "regular",
+   "away": "NO",
+   "home": "SA",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261116_192058",
+    "frozenAt": "2026-11-20T07:16:49Z",
+    "homeWinProb": 0.9267,
+    "projectedScore": {
+     "away": 107.4,
+     "home": 124.6
+    },
+    "spread": null,
+    "total": null
+   },
+   "book": null,
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-11-21_BOS_SAC",
+   "tipoff": "2026-11-22T03:00Z",
+   "seasonType": "regular",
+   "away": "BOS",
+   "home": "SAC",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261116_192058",
+    "frozenAt": "2026-11-20T07:16:49Z",
+    "homeWinProb": 0.1583,
+    "projectedScore": {
+     "away": 116.7,
+     "home": 104.5
+    },
+    "spread": null,
+    "total": null
+   },
+   "book": null,
+   "result": null,
+   "injuries": []
+  }
+ ]
+}
