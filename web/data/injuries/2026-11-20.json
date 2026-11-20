@@ -1,7 +1,17 @@
 {
  "date": "2026-11-20",
- "capturedAt": "2026-11-20T21:24:10Z",
+ "capturedAt": "2026-11-20T22:39:30Z",
  "players": [
+  {
+   "team": "ATL",
+   "playerId": "espn:None",
+   "player": "Kingston Flemings",
+   "position": "G",
+   "status": "Out",
+   "note": "Flemings (back) is out for Friday's game against the Hornets, Brad Rowland of the Locked On Podcast Network reports.",
+   "returnDate": "2026-11-22",
+   "updated": "2026-11-20T22:15Z"
+  },
   {
    "team": "ATL",
    "playerId": "espn:None",
@@ -11,16 +21,6 @@
    "note": "Landale (hip) won't play in Friday's game against the Hornets, Brad Rowland of the Locked On Podcast Network reports.",
    "returnDate": "2026-11-22",
    "updated": "2026-11-19T22:07Z"
-  },
-  {
-   "team": "ATL",
-   "playerId": "espn:None",
-   "player": "Kingston Flemings",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Flemings (back) is questionable for Friday's game against the Hornets, Brad Rowland of the Locked On Podcast Network reports.",
-   "returnDate": "2026-11-20",
-   "updated": "2026-11-19T22:05Z"
   },
   {
    "team": "ATL",
@@ -575,26 +575,6 @@
   {
    "team": "MIL",
    "playerId": "espn:None",
-   "player": "Myles Turner",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Turner (shoulder) has been ruled out for Thursday's game against Portland due to a left shoulder contusion,",
-   "returnDate": "2026-11-21",
-   "updated": "2026-11-20T03:55Z"
-  },
-  {
-   "team": "MIL",
-   "playerId": "espn:None",
-   "player": "Kyle Kuzma",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Kuzma (shoulder) has been ruled out for Thursday's game against Portland due to a right shoulder contusion.",
-   "returnDate": "2026-11-21",
-   "updated": "2026-11-20T03:55Z"
-  },
-  {
-   "team": "MIL",
-   "playerId": "espn:None",
    "player": "Ousmane Dieng",
    "position": "F",
    "status": "Out",
@@ -681,6 +661,26 @@
    "note": "Murray (ankle) is out for Friday's game against Memphis.",
    "returnDate": "2026-11-27",
    "updated": "2026-11-13T20:19Z"
+  },
+  {
+   "team": "NY",
+   "playerId": "espn:None",
+   "player": "Jordan Clarkson",
+   "position": "G",
+   "status": "Out",
+   "note": "Clarkson (foot) won't play in Saturday's game against Portland.",
+   "returnDate": "2026-11-22",
+   "updated": "2026-11-20T22:21Z"
+  },
+  {
+   "team": "NY",
+   "playerId": "espn:None",
+   "player": "OG Anunoby",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Anunoby (calf) is questionable for Saturday's game against Portland.",
+   "returnDate": "2026-11-21",
+   "updated": "2026-11-20T22:10Z"
   },
   {
    "team": "OKC",
@@ -785,6 +785,36 @@
   {
    "team": "PHI",
    "playerId": "espn:None",
+   "player": "Dominick Barlow",
+   "position": "F",
+   "status": "Out",
+   "note": "Barlow (back) is probable for Saturday's game versus the Bucks.",
+   "returnDate": "2026-11-21",
+   "updated": "2026-11-20T22:13Z"
+  },
+  {
+   "team": "PHI",
+   "playerId": "espn:None",
+   "player": "Dean Wade",
+   "position": "F",
+   "status": "Out",
+   "note": "Wade (hamstring) won't play Saturday against the Bucks.",
+   "returnDate": "2026-11-23",
+   "updated": "2026-11-20T22:11Z"
+  },
+  {
+   "team": "PHI",
+   "playerId": "espn:None",
+   "player": "Tyrese Maxey",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Maxey (foot) is questionable for Saturday's game against the Bucks.",
+   "returnDate": "2026-11-21",
+   "updated": "2026-11-20T22:07Z"
+  },
+  {
+   "team": "PHI",
+   "playerId": "espn:None",
    "player": "Adem Bona",
    "position": "C",
    "status": "Out",
@@ -795,32 +825,12 @@
   {
    "team": "PHI",
    "playerId": "espn:None",
-   "player": "Tyrese Maxey",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Maxey (foot) was a full participant in Friday's practice, Tony Jones of The Athletic reports.",
-   "returnDate": "2026-11-21",
-   "updated": "2026-11-20T17:28Z"
-  },
-  {
-   "team": "PHI",
-   "playerId": "espn:None",
    "player": "Jaylen Brown",
    "position": "G",
    "status": "Out",
    "note": "Brown (hamstring) went through individual work during Friday's practice, Tony Jones of The Athletic reports.",
    "returnDate": "2026-11-23",
    "updated": "2026-11-20T17:26Z"
-  },
-  {
-   "team": "PHI",
-   "playerId": "espn:None",
-   "player": "Dominick Barlow",
-   "position": "F",
-   "status": "Out",
-   "note": "Barlow (back) is trending toward making his season debut in Saturday's game against the Bucks, Tony Jones of The Athletic reports.",
-   "returnDate": "2026-11-21",
-   "updated": "2026-11-20T17:20Z"
   },
   {
    "team": "PHI",
@@ -845,12 +855,12 @@
   {
    "team": "POR",
    "playerId": "espn:None",
-   "player": "Robert Williams III",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Williams (rest) is listed as out for Thursday's game versus the Bucks.",
-   "returnDate": "2026-11-21",
-   "updated": "2026-11-20T03:55Z"
+   "player": "Chris Youngblood",
+   "position": "G",
+   "status": "Out",
+   "note": "Youngblood (heel) has been ruled out for Saturday's game against the Knicks.",
+   "returnDate": "2026-11-27",
+   "updated": "2026-11-20T22:18Z"
   },
   {
    "team": "POR",
@@ -858,19 +868,9 @@
    "player": "Deni Avdija",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Avdija (foot) is listed as out for Thursday's game against the Bucks.",
+   "note": "Avdija (foot) is listed as questionable for Saturday's game against the Knicks.",
    "returnDate": "2026-11-21",
-   "updated": "2026-11-20T03:55Z"
-  },
-  {
-   "team": "POR",
-   "playerId": "espn:None",
-   "player": "Chris Youngblood",
-   "position": "G",
-   "status": "Out",
-   "note": "Youngblood (heel) has been ruled out for Thursday's game against the Bucks.",
-   "returnDate": "2026-11-21",
-   "updated": "2026-11-19T15:06Z"
+   "updated": "2026-11-20T22:08Z"
   },
   {
    "team": "POR",
@@ -907,10 +907,10 @@
    "playerId": "espn:None",
    "player": "Precious Achiuwa",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Achiuwa is doubtful for Friday's game against the Lakers due to a left lower leg bruise.",
-   "returnDate": "2026-11-20",
-   "updated": "2026-11-20T01:22Z"
+   "status": "Out",
+   "note": "Achiuwa (lower leg) has been ruled out for Friday's game against the Lakers.",
+   "returnDate": "2026-11-21",
+   "updated": "2026-11-20T21:21Z"
   },
   {
    "team": "SAC",
