@@ -12,7 +12,7 @@
    "projection": 19.0,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Cormac Ryan",
@@ -23,7 +23,7 @@
    "projection": 10.5,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Cormac Ryan",
@@ -34,7 +34,7 @@
    "projection": 2.0,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Cormac Ryan",
@@ -45,7 +45,7 @@
    "projection": 1.5,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Cormac Ryan",
@@ -56,7 +56,7 @@
    "projection": 14.0,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Jaime Jaquez Jr.",
@@ -66,8 +66,8 @@
    "stat": "min",
    "projection": 25.6,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 25.0,
+   "grade": "miss"
   },
   {
    "player": "Jaime Jaquez Jr.",
@@ -77,8 +77,8 @@
    "stat": "pts",
    "projection": 13.5,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 9.0,
+   "grade": "miss",
    "line": 12.5
   },
   {
@@ -89,8 +89,8 @@
    "stat": "reb",
    "projection": 4.3,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 0.0,
+   "grade": "miss",
    "line": 4.5
   },
   {
@@ -101,8 +101,8 @@
    "stat": "ast",
    "projection": 3.2,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 1.0,
+   "grade": "miss",
    "line": 2.5
   },
   {
@@ -113,8 +113,8 @@
    "stat": "pra",
    "projection": 21.0,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 10.0,
+   "grade": "miss",
    "line": 20.5
   },
   {
@@ -125,8 +125,8 @@
    "stat": "min",
    "projection": 25.1,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 33.0,
+   "grade": "hit"
   },
   {
    "player": "Kyle Kuzma",
@@ -136,8 +136,8 @@
    "stat": "pts",
    "projection": 11.8,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 12.0,
+   "grade": "hit",
    "line": 11.5
   },
   {
@@ -148,8 +148,8 @@
    "stat": "reb",
    "projection": 4.5,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 5.0,
+   "grade": "hit",
    "line": 4.5
   },
   {
@@ -160,8 +160,8 @@
    "stat": "ast",
    "projection": 2.4,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 1.0,
+   "grade": "miss",
    "line": 2.5
   },
   {
@@ -172,8 +172,8 @@
    "stat": "pra",
    "projection": 18.6,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 18.0,
+   "grade": "miss",
    "line": 18.5
   },
   {
@@ -184,8 +184,8 @@
    "stat": "min",
    "projection": 23.9,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 28.0,
+   "grade": "hit"
   },
   {
    "player": "Ryan Rollins",
@@ -195,8 +195,8 @@
    "stat": "pts",
    "projection": 11.8,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 8.0,
+   "grade": "miss",
    "line": 10.5
   },
   {
@@ -207,8 +207,8 @@
    "stat": "reb",
    "projection": 4.3,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 6.0,
+   "grade": "hit"
   },
   {
    "player": "Ryan Rollins",
@@ -218,8 +218,8 @@
    "stat": "ast",
    "projection": 4.2,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 1.0,
+   "grade": "miss"
   },
   {
    "player": "Ryan Rollins",
@@ -229,8 +229,8 @@
    "stat": "pra",
    "projection": 20.3,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 15.0,
+   "grade": "miss"
   },
   {
    "player": "Tyler Herro",
@@ -240,8 +240,8 @@
    "stat": "min",
    "projection": 28.9,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 40.0,
+   "grade": "hit"
   },
   {
    "player": "Tyler Herro",
@@ -251,8 +251,8 @@
    "stat": "pts",
    "projection": 17.4,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 50.0,
+   "grade": "hit",
    "line": 19.5
   },
   {
@@ -263,8 +263,8 @@
    "stat": "reb",
    "projection": 3.7,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 11.0,
+   "grade": "hit",
    "line": 4.5
   },
   {
@@ -275,8 +275,8 @@
    "stat": "ast",
    "projection": 4.1,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 7.0,
+   "grade": "hit",
    "line": 4.5
   },
   {
@@ -287,8 +287,8 @@
    "stat": "pra",
    "projection": 25.2,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 68.0,
+   "grade": "hit",
    "line": 28.5
   },
   {
@@ -300,7 +300,7 @@
    "projection": 32.7,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Jaylen Brown",
@@ -311,7 +311,7 @@
    "projection": 23.1,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Jaylen Brown",
@@ -322,7 +322,7 @@
    "projection": 6.2,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Jaylen Brown",
@@ -333,7 +333,7 @@
    "projection": 3.8,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Jaylen Brown",
@@ -344,7 +344,7 @@
    "projection": 33.2,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Joel Embiid",
@@ -354,8 +354,8 @@
    "stat": "min",
    "projection": 30.1,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 34.0,
+   "grade": "hit"
   },
   {
    "player": "Joel Embiid",
@@ -365,8 +365,8 @@
    "stat": "pts",
    "projection": 22.3,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 26.0,
+   "grade": "hit",
    "line": 25.5
   },
   {
@@ -377,8 +377,8 @@
    "stat": "reb",
    "projection": 7.9,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 17.0,
+   "grade": "hit",
    "line": 8.5
   },
   {
@@ -389,8 +389,8 @@
    "stat": "ast",
    "projection": 4.0,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 9.0,
+   "grade": "hit",
    "line": 3.5
   },
   {
@@ -401,8 +401,8 @@
    "stat": "pra",
    "projection": 34.2,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 52.0,
+   "grade": "hit",
    "line": 37.5
   },
   {
@@ -413,8 +413,8 @@
    "stat": "min",
    "projection": 30.6,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 35.0,
+   "grade": "hit"
   },
   {
    "player": "LeBron James",
@@ -424,8 +424,8 @@
    "stat": "pts",
    "projection": 17.2,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 21.0,
+   "grade": "hit",
    "line": 18.5
   },
   {
@@ -436,8 +436,8 @@
    "stat": "reb",
    "projection": 6.3,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 6.0,
+   "grade": "miss",
    "line": 6.5
   },
   {
@@ -448,8 +448,8 @@
    "stat": "ast",
    "projection": 7.0,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 6.0,
+   "grade": "miss",
    "line": 7.5
   },
   {
@@ -460,8 +460,8 @@
    "stat": "pra",
    "projection": 30.5,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 33.0,
+   "grade": "hit",
    "line": 32.5
   },
   {
@@ -472,8 +472,8 @@
    "stat": "min",
    "projection": 34.8,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 36.0,
+   "grade": "hit"
   },
   {
    "player": "Tyrese Maxey",
@@ -483,8 +483,8 @@
    "stat": "pts",
    "projection": 24.7,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 17.0,
+   "grade": "miss",
    "line": 24.5
   },
   {
@@ -495,8 +495,8 @@
    "stat": "reb",
    "projection": 3.2,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 4.0,
+   "grade": "hit",
    "line": 3.5
   },
   {
@@ -507,8 +507,8 @@
    "stat": "ast",
    "projection": 6.1,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 4.0,
+   "grade": "miss",
    "line": 5.5
   },
   {
@@ -519,8 +519,8 @@
    "stat": "pra",
    "projection": 34.0,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 25.0,
+   "grade": "miss",
    "line": 34.5
   },
   {
@@ -531,8 +531,8 @@
    "stat": "min",
    "projection": 32.9,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 38.0,
+   "grade": "hit"
   },
   {
    "player": "VJ Edgecombe",
@@ -542,8 +542,8 @@
    "stat": "pts",
    "projection": 14.2,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 16.0,
+   "grade": "hit",
    "line": 14.5
   },
   {
@@ -554,8 +554,8 @@
    "stat": "reb",
    "projection": 6.0,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 3.0,
+   "grade": "miss",
    "line": 6.5
   },
   {
@@ -566,8 +566,8 @@
    "stat": "ast",
    "projection": 4.3,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 6.0,
+   "grade": "hit",
    "line": 3.5
   },
   {
@@ -578,8 +578,8 @@
    "stat": "pra",
    "projection": 24.4,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 25.0,
+   "grade": "hit",
    "line": 24.5
   }
  ]

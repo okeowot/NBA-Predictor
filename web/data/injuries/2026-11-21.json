@@ -1,6 +1,6 @@
 {
  "date": "2026-11-21",
- "capturedAt": "2026-11-21T20:11:53Z",
+ "capturedAt": "2026-11-21T21:37:53Z",
  "players": [
   {
    "team": "ATL",
@@ -65,22 +65,32 @@
   {
    "team": "BOS",
    "playerId": "espn:None",
-   "player": "Jayson Tatum",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Tatum (rest) is listed as questionable for Saturday's game against Sacramento.",
-   "returnDate": "2026-11-21",
-   "updated": "2026-11-21T01:07Z"
+   "player": "Mitchell Robinson",
+   "position": "C",
+   "status": "Out",
+   "note": "Robinson (illness) has been ruled out for Saturday's game against the Kings, Keith Smith of Spotrac.com reports.",
+   "returnDate": "2026-11-22",
+   "updated": "2026-11-21T20:55Z"
   },
   {
    "team": "BOS",
    "playerId": "espn:None",
    "player": "Derrick White",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "White (shoulder) is questionable to play in Saturday's game against Sacramento.",
-   "returnDate": "2026-11-21",
-   "updated": "2026-11-21T01:00Z"
+   "status": "Out",
+   "note": "White (shoulder) has been ruled out for Saturday's game against Sacramento.",
+   "returnDate": "2026-11-22",
+   "updated": "2026-11-21T20:53Z"
+  },
+  {
+   "team": "BOS",
+   "playerId": "espn:None",
+   "player": "Jayson Tatum",
+   "position": "F",
+   "status": "Out",
+   "note": "Tatum (rest) has been ruled out for Saturday's game against the Kings.",
+   "returnDate": "2026-11-22",
+   "updated": "2026-11-21T20:51Z"
   },
   {
    "team": "BKN",
@@ -548,9 +558,19 @@
    "player": "Myron Gardner",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Gardner (hamstring) is out for Wednesday's game against the Bucks.",
+   "note": "Gardner (hamstring) is probable for Sunday's game against the Thunder.",
    "returnDate": "2026-11-22",
-   "updated": "2026-11-19T14:45Z"
+   "updated": "2026-11-21T20:35Z"
+  },
+  {
+   "team": "MIA",
+   "playerId": "espn:None",
+   "player": "Giannis Antetokounmpo",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Antetokounmpo (groin) is listed as questionable for Sunday's game against Oklahoma City, Ira Winderman of the South Florida Sun Sentinel reports.",
+   "returnDate": "2026-11-22",
+   "updated": "2026-11-21T20:33Z"
   },
   {
    "team": "MIL",
@@ -735,6 +755,16 @@
   {
    "team": "ORL",
    "playerId": "espn:None",
+   "player": "Jonathan Isaac",
+   "position": "F",
+   "status": "Out",
+   "note": "Isaac (knee) is out for Sunday's game against the Wizards.",
+   "returnDate": "2026-11-29",
+   "updated": "2026-11-21T21:09Z"
+  },
+  {
+   "team": "ORL",
+   "playerId": "espn:None",
    "player": "Izaiyah Nelson",
    "position": "F",
    "status": "Out",
@@ -745,21 +775,11 @@
   {
    "team": "ORL",
    "playerId": "espn:None",
-   "player": "Jonathan Isaac",
-   "position": "F",
-   "status": "Out",
-   "note": "Isaac (knee) has been ruled out for Monday's game against the Celtics.",
-   "returnDate": "2026-11-22",
-   "updated": "2026-11-15T18:22Z"
-  },
-  {
-   "team": "ORL",
-   "playerId": "espn:None",
    "player": "Noah Penda",
    "position": "F",
    "status": "Out",
    "note": "Penda (hamstring) is making progress but remains without a timetable to return to game action, Jason Beede of the Orlando Sentinel reports.",
-   "returnDate": "2026-11-22",
+   "returnDate": "2026-11-29",
    "updated": "2026-11-14T17:33Z"
   },
   {
@@ -888,9 +908,9 @@
    "player": "Precious Achiuwa",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Achiuwa (lower leg) has been ruled out for Friday's game against the Lakers.",
+   "note": "Achiuwa (lower leg) is questionable for Saturday's game against the Celtics.",
    "returnDate": "2026-11-21",
-   "updated": "2026-11-21T14:55Z"
+   "updated": "2026-11-21T21:19Z"
   },
   {
    "team": "SAC",
