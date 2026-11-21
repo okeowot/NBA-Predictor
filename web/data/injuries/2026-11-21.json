@@ -1,6 +1,6 @@
 {
  "date": "2026-11-21",
- "capturedAt": "2026-11-21T14:52:30Z",
+ "capturedAt": "2026-11-21T20:11:53Z",
  "players": [
   {
    "team": "ATL",
@@ -87,20 +87,20 @@
    "playerId": "espn:None",
    "player": "Nolan Traore",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Traore (hamstring) won't return to Friday's game against Orlando, Meghan Triplett of YES Network reports. He finished with four points (2-6 FG, 0-2 3Pt) and two assists over 18 minutes.",
    "returnDate": "2026-11-23",
-   "updated": "2026-11-21T02:25Z"
+   "updated": "2026-11-21T14:51Z"
   },
   {
    "team": "BKN",
    "playerId": "espn:None",
    "player": "Grant Nelson",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Nelson (ankle) has been ruled out for Friday's game against Orlando.",
    "returnDate": "2026-11-23",
-   "updated": "2026-11-19T21:18Z"
+   "updated": "2026-11-21T14:51Z"
   },
   {
    "team": "CHA",
@@ -147,10 +147,10 @@
    "playerId": "espn:None",
    "player": "Jalen Smith",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Smith (illness) is out for Friday's game against the Wizards, Joel Lorenzi of The Athletic reports.",
    "returnDate": "2026-11-22",
-   "updated": "2026-11-20T23:19Z"
+   "updated": "2026-11-21T14:54Z"
   },
   {
    "team": "CHI",
@@ -208,9 +208,19 @@
    "player": "P.J. Washington",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Washington (shoulder) is listed as questionable for Saturday's game versus the Clippers.",
+   "note": "Washington (illness/shoulder) has been downgraded from questionable to doubtful ahead of Saturday's game against the Clippers.",
    "returnDate": "2026-11-21",
-   "updated": "2026-11-20T22:40Z"
+   "updated": "2026-11-21T19:22Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
+   "player": "Tobi Lawal",
+   "position": "F",
+   "status": "Out",
+   "note": "Lawal (groin) is out for Saturday's game against the Clippers.",
+   "returnDate": "2026-11-22",
+   "updated": "2026-11-21T15:08Z"
   },
   {
    "team": "DAL",
@@ -231,16 +241,6 @@
    "note": "Head coach Dusty May said Friday that Lively (foot) is moving well and progressing in his recovery, and the big man told May he's \"close\" to returning, Mike Curtis of The Dallas Morning News reports.",
    "returnDate": "2026-11-27",
    "updated": "2026-11-20T19:31Z"
-  },
-  {
-   "team": "DAL",
-   "playerId": "espn:None",
-   "player": "Tobi Lawal",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Lawal is out for Wednesday's game against the Warriors due to tightness in his right groin.",
-   "returnDate": "2026-11-21",
-   "updated": "2026-11-19T14:51Z"
   },
   {
    "team": "DAL",
@@ -275,6 +275,16 @@
   {
    "team": "DET",
    "playerId": "espn:None",
+   "player": "Ebuka Okorie",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Okorie (oblique) has been ruled out for Friday's game against Toronto.",
+   "returnDate": "2026-11-22",
+   "updated": "2026-11-21T14:53Z"
+  },
+  {
+   "team": "DET",
+   "playerId": "espn:None",
    "player": "Ronald Holland II",
    "position": "F",
    "status": "Out",
@@ -291,16 +301,6 @@
    "note": "Prince (knee) underwent surgery to address lingering issues and has no timeline for a return, Hunter Patterson of The Athletic reports.",
    "returnDate": "2026-12-13",
    "updated": "2026-11-20T23:02Z"
-  },
-  {
-   "team": "DET",
-   "playerId": "espn:None",
-   "player": "Ebuka Okorie",
-   "position": "G",
-   "status": "Out",
-   "note": "Okorie (oblique) has been ruled out for Friday's game against Toronto.",
-   "returnDate": "2026-11-22",
-   "updated": "2026-11-19T21:43Z"
   },
   {
    "team": "DET",
@@ -407,10 +407,10 @@
    "playerId": "espn:None",
    "player": "T.J. McConnell",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Rick Carlisle revealed during his postgame interview that McConnell exited Friday's 128-119 loss with a left hamstring issue, Tony East of Forbes.com reports.",
    "returnDate": "2026-11-22",
-   "updated": "2026-11-21T04:58Z"
+   "updated": "2026-11-21T14:51Z"
   },
   {
    "team": "IND",
@@ -515,16 +515,6 @@
   {
    "team": "MEM",
    "playerId": "espn:None",
-   "player": "Ty Jerome",
-   "position": "G",
-   "status": "Out",
-   "note": "Jerome (hip) is probable for Saturday's game in Minnesota.",
-   "returnDate": "2026-11-21",
-   "updated": "2026-11-20T23:11Z"
-  },
-  {
-   "team": "MEM",
-   "playerId": "espn:None",
    "player": "GG Jackson",
    "position": "F",
    "status": "Out",
@@ -605,12 +595,12 @@
   {
    "team": "NO",
    "playerId": "espn:None",
-   "player": "Bryce McGowens",
-   "position": "G",
+   "player": "Trey Murphy III",
+   "position": "F",
    "status": "Out",
-   "note": "McGowens (elbow) has been ruled out for Friday's game against the Thunder.",
-   "returnDate": "2026-11-27",
-   "updated": "2026-11-19T21:15Z"
+   "note": "Murphy (knee) has been ruled out for Saturday's game against the Spurs.",
+   "returnDate": "2026-11-23",
+   "updated": "2026-11-21T18:22Z"
   },
   {
    "team": "NO",
@@ -618,9 +608,19 @@
    "player": "Trendon Watford",
    "position": "F",
    "status": "Out",
-   "note": "Watford (ankle) has been ruled out for Friday's game against Oklahoma City.",
+   "note": "Watford (ankle) is out for Saturday's game against the Spurs.",
    "returnDate": "2026-11-27",
-   "updated": "2026-11-19T21:09Z"
+   "updated": "2026-11-21T18:21Z"
+  },
+  {
+   "team": "NO",
+   "playerId": "espn:None",
+   "player": "Bryce McGowens",
+   "position": "G",
+   "status": "Out",
+   "note": "McGowens (elbow) has been ruled out for Friday's game against the Thunder.",
+   "returnDate": "2026-11-27",
+   "updated": "2026-11-19T21:15Z"
   },
   {
    "team": "NO",
@@ -645,6 +645,26 @@
   {
    "team": "NY",
    "playerId": "espn:None",
+   "player": "OG Anunoby",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Anunoby (calf) has been downgraded to doubtful for Saturday's game against the Trail Bllazers.",
+   "returnDate": "2026-11-21",
+   "updated": "2026-11-21T16:09Z"
+  },
+  {
+   "team": "NY",
+   "playerId": "espn:None",
+   "player": "Karl-Anthony Towns",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Towns is questionable for Saturday's game against the Trail Blazers due to an illness.",
+   "returnDate": "2026-11-21",
+   "updated": "2026-11-21T16:05Z"
+  },
+  {
+   "team": "NY",
+   "playerId": "espn:None",
    "player": "Jordan Clarkson",
    "position": "G",
    "status": "Out",
@@ -653,34 +673,24 @@
    "updated": "2026-11-20T22:21Z"
   },
   {
-   "team": "NY",
+   "team": "OKC",
    "playerId": "espn:None",
-   "player": "OG Anunoby",
-   "position": "F",
+   "player": "Nikola Topic",
+   "position": "G",
    "status": "Day-To-Day",
-   "note": "Anunoby (calf) is questionable for Saturday's game against Portland.",
-   "returnDate": "2026-11-21",
-   "updated": "2026-11-20T22:10Z"
+   "note": "Topic (hip) is out for Friday's game against New Orleans.",
+   "returnDate": "2026-11-22",
+   "updated": "2026-11-21T14:54Z"
   },
   {
    "team": "OKC",
    "playerId": "espn:None",
    "player": "Alex Caruso",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Caruso (hip) is listed as out for Friday's game against the Pelicans.",
    "returnDate": "2026-11-22",
-   "updated": "2026-11-20T23:24Z"
-  },
-  {
-   "team": "OKC",
-   "playerId": "espn:None",
-   "player": "Nikola Topic",
-   "position": "G",
-   "status": "Out",
-   "note": "Topic (hip) is out for Friday's game against New Orleans.",
-   "returnDate": "2026-11-22",
-   "updated": "2026-11-20T17:02Z"
+   "updated": "2026-11-21T14:54Z"
   },
   {
    "team": "OKC",
@@ -765,32 +775,12 @@
   {
    "team": "PHI",
    "playerId": "espn:None",
-   "player": "Dominick Barlow",
-   "position": "F",
-   "status": "Out",
-   "note": "Barlow (back) is probable for Saturday's game versus the Bucks.",
-   "returnDate": "2026-11-21",
-   "updated": "2026-11-20T22:13Z"
-  },
-  {
-   "team": "PHI",
-   "playerId": "espn:None",
    "player": "Dean Wade",
    "position": "F",
    "status": "Out",
    "note": "Wade (hamstring) won't play Saturday against the Bucks.",
    "returnDate": "2026-11-23",
    "updated": "2026-11-20T22:11Z"
-  },
-  {
-   "team": "PHI",
-   "playerId": "espn:None",
-   "player": "Tyrese Maxey",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Maxey (foot) is questionable for Saturday's game against the Bucks.",
-   "returnDate": "2026-11-21",
-   "updated": "2026-11-20T22:07Z"
   },
   {
    "team": "PHI",
@@ -827,10 +817,10 @@
    "playerId": "espn:None",
    "player": "Ryan Dunn",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Dunn won't return to Friday's game against the Jazz due to a right quad injury, Amanda Pflugrad of 3TV Phoenix reports.",
    "returnDate": "2026-11-23",
-   "updated": "2026-11-21T04:06Z"
+   "updated": "2026-11-21T14:55Z"
   },
   {
    "team": "PHX",
@@ -897,10 +887,10 @@
    "playerId": "espn:None",
    "player": "Precious Achiuwa",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Achiuwa (lower leg) has been ruled out for Friday's game against the Lakers.",
    "returnDate": "2026-11-21",
-   "updated": "2026-11-20T21:21Z"
+   "updated": "2026-11-21T14:55Z"
   },
   {
    "team": "SAC",
@@ -955,22 +945,22 @@
   {
    "team": "TOR",
    "playerId": "espn:None",
+   "player": "Collin Murray-Boyles",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Murray-Boyles (concussion) has been ruled out for Friday's game against the Pistons.",
+   "returnDate": "2026-11-23",
+   "updated": "2026-11-21T14:52Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
    "player": "Kawhi Leonard",
    "position": "F",
    "status": "Out",
    "note": "Leonard (knee) could return in the next few weeks, per Shams Charania of ESPN.",
    "returnDate": "2026-12-03",
    "updated": "2026-11-20T20:42Z"
-  },
-  {
-   "team": "TOR",
-   "playerId": "espn:None",
-   "player": "Collin Murray-Boyles",
-   "position": "F",
-   "status": "Out",
-   "note": "Murray-Boyles (concussion) has been ruled out for Friday's game against the Pistons.",
-   "returnDate": "2026-11-23",
-   "updated": "2026-11-19T21:41Z"
   },
   {
    "team": "TOR",
@@ -1021,16 +1011,6 @@
    "note": "Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN.",
    "returnDate": "2026-12-14",
    "updated": "2026-10-27T19:25Z"
-  },
-  {
-   "team": "WSH",
-   "playerId": "espn:None",
-   "player": "Felix Okpara",
-   "position": "F",
-   "status": "Out",
-   "note": "Okpara (illness) is available for Friday's game against Toronto.",
-   "returnDate": "2026-11-22",
-   "updated": "2026-11-21T00:43Z"
   },
   {
    "team": "WSH",
