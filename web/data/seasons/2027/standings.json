@@ -1,7 +1,15 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-21T03:56:27Z",
+ "updatedAt": "2026-11-21T07:09:18Z",
  "teams": [
+  {
+   "team": "LAL",
+   "conference": "West",
+   "w": 14,
+   "l": 3,
+   "pf": 2040,
+   "pa": 1935
+  },
   {
    "team": "SA",
    "conference": "West",
@@ -9,14 +17,6 @@
    "l": 3,
    "pf": 1880,
    "pa": 1700
-  },
-  {
-   "team": "LAL",
-   "conference": "West",
-   "w": 13,
-   "l": 3,
-   "pf": 1934,
-   "pa": 1831
   },
   {
    "team": "PHI",
@@ -35,20 +35,20 @@
    "pa": 1791
   },
   {
-   "team": "HOU",
-   "conference": "West",
-   "w": 12,
-   "l": 4,
-   "pf": 1886,
-   "pa": 1747
-  },
-  {
    "team": "BOS",
    "conference": "East",
    "w": 11,
    "l": 4,
    "pf": 1708,
    "pa": 1551
+  },
+  {
+   "team": "HOU",
+   "conference": "West",
+   "w": 12,
+   "l": 5,
+   "pf": 2010,
+   "pa": 1880
   },
   {
    "team": "MIN",
@@ -75,6 +75,14 @@
    "pa": 1630
   },
   {
+   "team": "DEN",
+   "conference": "West",
+   "w": 9,
+   "l": 5,
+   "pf": 1604,
+   "pa": 1583
+  },
+  {
    "team": "OKC",
    "conference": "West",
    "w": 10,
@@ -89,14 +97,6 @@
    "l": 6,
    "pf": 1877,
    "pa": 1834
-  },
-  {
-   "team": "DEN",
-   "conference": "West",
-   "w": 8,
-   "l": 5,
-   "pf": 1471,
-   "pa": 1459
   },
   {
    "team": "NY",
@@ -123,6 +123,14 @@
    "pa": 1698
   },
   {
+   "team": "PHX",
+   "conference": "West",
+   "w": 8,
+   "l": 7,
+   "pf": 1708,
+   "pa": 1721
+  },
+  {
    "team": "CLE",
    "conference": "East",
    "w": 9,
@@ -137,14 +145,6 @@
    "l": 8,
    "pf": 1803,
    "pa": 1818
-  },
-  {
-   "team": "PHX",
-   "conference": "West",
-   "w": 7,
-   "l": 7,
-   "pf": 1597,
-   "pa": 1620
   },
   {
    "team": "ORL",
@@ -222,17 +222,17 @@
    "team": "UTAH",
    "conference": "West",
    "w": 3,
-   "l": 13,
-   "pf": 1740,
-   "pa": 1856
+   "l": 14,
+   "pf": 1841,
+   "pa": 1967
   },
   {
    "team": "SAC",
    "conference": "West",
    "w": 1,
-   "l": 13,
-   "pf": 1508,
-   "pa": 1704
+   "l": 14,
+   "pf": 1612,
+   "pa": 1810
   },
   {
    "team": "MIL",

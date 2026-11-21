@@ -1,7 +1,7 @@
 {
  "gameId": "2026-11-21_BOS_SAC",
  "modelVersion": "20261116_192925",
- "frozenAt": "2026-11-21T03:55:57Z",
+ "frozenAt": "2026-11-21T07:08:48Z",
  "props": [
   {
    "player": "Derrick White",
@@ -42,7 +42,7 @@
    "team": "BOS",
    "position": "G",
    "stat": "ast",
-   "projection": 4.6,
+   "projection": 4.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -75,7 +75,7 @@
    "team": "BOS",
    "position": "G",
    "stat": "pts",
-   "projection": 7.1,
+   "projection": 7.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -130,7 +130,7 @@
    "team": "BOS",
    "position": "F",
    "stat": "pts",
-   "projection": 25.9,
+   "projection": 25.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -163,7 +163,7 @@
    "team": "BOS",
    "position": "F",
    "stat": "pra",
-   "projection": 39.6,
+   "projection": 39.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -174,7 +174,7 @@
    "team": "BOS",
    "position": "F",
    "stat": "min",
-   "projection": 29.6,
+   "projection": 29.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -185,7 +185,7 @@
    "team": "BOS",
    "position": "F",
    "stat": "pts",
-   "projection": 18.1,
+   "projection": 18.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -229,7 +229,7 @@
    "team": "BOS",
    "position": "G",
    "stat": "min",
-   "projection": 27.2,
+   "projection": 27.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -284,7 +284,7 @@
    "team": "SAC",
    "position": "G",
    "stat": "min",
-   "projection": 35.6,
+   "projection": 35.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -295,7 +295,7 @@
    "team": "SAC",
    "position": "G",
    "stat": "pts",
-   "projection": 25.1,
+   "projection": 24.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -306,7 +306,7 @@
    "team": "SAC",
    "position": "G",
    "stat": "reb",
-   "projection": 3.4,
+   "projection": 3.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -317,7 +317,7 @@
    "team": "SAC",
    "position": "G",
    "stat": "ast",
-   "projection": 7.0,
+   "projection": 7.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -328,62 +328,7 @@
    "team": "SAC",
    "position": "G",
    "stat": "pra",
-   "projection": 35.5,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "De'Andre Hunter",
-   "playerId": "espn:4065732",
-   "team": "SAC",
-   "position": "F",
-   "stat": "min",
-   "projection": 29.1,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "De'Andre Hunter",
-   "playerId": "espn:4065732",
-   "team": "SAC",
-   "position": "F",
-   "stat": "pts",
-   "projection": 12.4,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "De'Andre Hunter",
-   "playerId": "espn:4065732",
-   "team": "SAC",
-   "position": "F",
-   "stat": "reb",
-   "projection": 3.7,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "De'Andre Hunter",
-   "playerId": "espn:4065732",
-   "team": "SAC",
-   "position": "F",
-   "stat": "ast",
-   "projection": 1.6,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "De'Andre Hunter",
-   "playerId": "espn:4065732",
-   "team": "SAC",
-   "position": "F",
-   "stat": "pra",
-   "projection": 17.7,
+   "projection": 35.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -394,7 +339,7 @@
    "team": "SAC",
    "position": "F",
    "stat": "min",
-   "projection": 30.5,
+   "projection": 31.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -405,7 +350,7 @@
    "team": "SAC",
    "position": "F",
    "stat": "pts",
-   "projection": 12.9,
+   "projection": 13.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -416,7 +361,7 @@
    "team": "SAC",
    "position": "F",
    "stat": "reb",
-   "projection": 11.6,
+   "projection": 11.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -427,7 +372,7 @@
    "team": "SAC",
    "position": "F",
    "stat": "ast",
-   "projection": 5.2,
+   "projection": 4.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -438,7 +383,62 @@
    "team": "SAC",
    "position": "F",
    "stat": "pra",
-   "projection": 29.6,
+   "projection": 29.8,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Keegan Murray",
+   "playerId": "espn:4594327",
+   "team": "SAC",
+   "position": "F",
+   "stat": "min",
+   "projection": 29.0,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Keegan Murray",
+   "playerId": "espn:4594327",
+   "team": "SAC",
+   "position": "F",
+   "stat": "pts",
+   "projection": 10.8,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Keegan Murray",
+   "playerId": "espn:4594327",
+   "team": "SAC",
+   "position": "F",
+   "stat": "reb",
+   "projection": 4.3,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Keegan Murray",
+   "playerId": "espn:4594327",
+   "team": "SAC",
+   "position": "F",
+   "stat": "ast",
+   "projection": 1.7,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Keegan Murray",
+   "playerId": "espn:4594327",
+   "team": "SAC",
+   "position": "F",
+   "stat": "pra",
+   "projection": 16.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -449,7 +449,7 @@
    "team": "SAC",
    "position": "C",
    "stat": "min",
-   "projection": 24.3,
+   "projection": 23.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -460,7 +460,7 @@
    "team": "SAC",
    "position": "C",
    "stat": "pts",
-   "projection": 12.1,
+   "projection": 12.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -471,7 +471,7 @@
    "team": "SAC",
    "position": "C",
    "stat": "reb",
-   "projection": 6.7,
+   "projection": 6.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -493,7 +493,7 @@
    "team": "SAC",
    "position": "C",
    "stat": "pra",
-   "projection": 20.2,
+   "projection": 20.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -504,7 +504,7 @@
    "team": "SAC",
    "position": "G",
    "stat": "min",
-   "projection": 31.2,
+   "projection": 31.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -526,7 +526,7 @@
    "team": "SAC",
    "position": "G",
    "stat": "reb",
-   "projection": 3.1,
+   "projection": 3.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -537,7 +537,7 @@
    "team": "SAC",
    "position": "G",
    "stat": "ast",
-   "projection": 2.8,
+   "projection": 2.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -548,7 +548,7 @@
    "team": "SAC",
    "position": "G",
    "stat": "pra",
-   "projection": 23.8,
+   "projection": 24.1,
    "basis": "model",
    "actual": null,
    "grade": null
