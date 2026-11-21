@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-21T00:49:56Z",
+ "updatedAt": "2026-11-21T03:11:37Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -2947,8 +2947,11 @@
    "away": "CHA",
    "home": "ATL",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 97,
+    "home": 111
+   }
   },
   {
    "id": "2026-11-20_TOR_DET",
@@ -2957,8 +2960,11 @@
    "away": "TOR",
    "home": "DET",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 105,
+    "home": 102
+   }
   },
   {
    "id": "2026-11-20_IND_CLE",
@@ -2967,8 +2973,11 @@
    "away": "IND",
    "home": "CLE",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 119,
+    "home": 128
+   }
   },
   {
    "id": "2026-11-20_ORL_BKN",
@@ -2977,8 +2986,11 @@
    "away": "ORL",
    "home": "BKN",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 113,
+    "home": 111
+   }
   },
   {
    "id": "2026-11-20_NO_OKC",
