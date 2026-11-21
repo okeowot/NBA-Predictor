@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-21T03:11:37Z",
+ "updatedAt": "2026-11-21T03:56:27Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -2999,8 +2999,11 @@
    "away": "NO",
    "home": "OKC",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 120,
+    "home": 126
+   }
   },
   {
    "id": "2026-11-20_WSH_CHI",
@@ -3009,8 +3012,11 @@
    "away": "WSH",
    "home": "CHI",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 98,
+    "home": 94
+   }
   },
   {
    "id": "2026-11-20_PHX_UTAH",

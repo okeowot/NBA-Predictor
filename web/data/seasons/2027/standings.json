@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-21T03:11:37Z",
+ "updatedAt": "2026-11-21T03:56:27Z",
  "teams": [
   {
    "team": "SA",
@@ -75,6 +75,14 @@
    "pa": 1630
   },
   {
+   "team": "OKC",
+   "conference": "West",
+   "w": 10,
+   "l": 6,
+   "pf": 1808,
+   "pa": 1736
+  },
+  {
    "team": "ATL",
    "conference": "East",
    "w": 10,
@@ -97,14 +105,6 @@
    "l": 6,
    "pf": 1642,
    "pa": 1553
-  },
-  {
-   "team": "OKC",
-   "conference": "West",
-   "w": 9,
-   "l": 6,
-   "pf": 1682,
-   "pa": 1616
   },
   {
    "team": "MIA",
@@ -163,6 +163,14 @@
    "pa": 1782
   },
   {
+   "team": "WSH",
+   "conference": "East",
+   "w": 6,
+   "l": 11,
+   "pf": 1870,
+   "pa": 1981
+  },
+  {
    "team": "IND",
    "conference": "East",
    "w": 5,
@@ -171,20 +179,12 @@
    "pa": 1850
   },
   {
-   "team": "WSH",
-   "conference": "East",
-   "w": 5,
-   "l": 11,
-   "pf": 1772,
-   "pa": 1887
-  },
-  {
    "team": "NO",
    "conference": "West",
    "w": 5,
-   "l": 11,
-   "pf": 1846,
-   "pa": 1965
+   "l": 12,
+   "pf": 1966,
+   "pa": 2091
   },
   {
    "team": "LAC",
@@ -198,9 +198,9 @@
    "team": "CHI",
    "conference": "East",
    "w": 4,
-   "l": 10,
-   "pf": 1627,
-   "pa": 1744
+   "l": 11,
+   "pf": 1721,
+   "pa": 1842
   },
   {
    "team": "CHA",
