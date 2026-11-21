@@ -1,7 +1,7 @@
 {
  "gameId": "2026-11-21_NO_SA",
  "modelVersion": "20261116_192925",
- "frozenAt": "2026-11-21T09:50:23Z",
+ "frozenAt": "2026-11-21T14:52:30Z",
  "props": [
   {
    "player": "Dejounte Murray",
@@ -64,7 +64,7 @@
    "team": "NO",
    "position": "G",
    "stat": "min",
-   "projection": 29.4,
+   "projection": 29.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -78,7 +78,8 @@
    "projection": 15.8,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 16.5
   },
   {
    "player": "Jeremiah Fears",
@@ -89,7 +90,8 @@
    "projection": 4.5,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 4.5
   },
   {
    "player": "Jeremiah Fears",
@@ -100,7 +102,8 @@
    "projection": 4.8,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 5.5
   },
   {
    "player": "Jeremiah Fears",
@@ -111,7 +114,8 @@
    "projection": 25.1,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 27.5
   },
   {
    "player": "Saddiq Bey",
@@ -119,7 +123,7 @@
    "team": "NO",
    "position": "F",
    "stat": "min",
-   "projection": 30.3,
+   "projection": 30.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -243,7 +247,8 @@
    "projection": 19.2,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 19.5
   },
   {
    "player": "Zion Williamson",
@@ -254,7 +259,8 @@
    "projection": 5.4,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 5.5
   },
   {
    "player": "Zion Williamson",
@@ -262,10 +268,11 @@
    "team": "NO",
    "position": "F",
    "stat": "ast",
-   "projection": 2.6,
+   "projection": 2.5,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 2.5
   },
   {
    "player": "Zion Williamson",
@@ -273,10 +280,11 @@
    "team": "NO",
    "position": "F",
    "stat": "pra",
-   "projection": 27.2,
+   "projection": 27.1,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 28.5
   },
   {
    "player": "Devin Vassell",
@@ -298,7 +306,8 @@
    "projection": 11.9,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 12.5
   },
   {
    "player": "Devin Vassell",
@@ -309,7 +318,8 @@
    "projection": 4.1,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 4.5
   },
   {
    "player": "Devin Vassell",
@@ -320,7 +330,8 @@
    "projection": 3.0,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 2.5
   },
   {
    "player": "Devin Vassell",
@@ -331,7 +342,8 @@
    "projection": 19.0,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 19.5
   },
   {
    "player": "Dylan Harper",
@@ -408,7 +420,8 @@
    "projection": 16.2,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 18.5
   },
   {
    "player": "Stephon Castle",
@@ -419,7 +432,8 @@
    "projection": 4.9,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 4.5
   },
   {
    "player": "Stephon Castle",
@@ -430,7 +444,8 @@
    "projection": 6.5,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 7.5
   },
   {
    "player": "Stephon Castle",
@@ -441,7 +456,8 @@
    "projection": 27.5,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 30.5
   },
   {
    "player": "Tobias Harris",
@@ -518,7 +534,8 @@
    "projection": 27.9,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 29.5
   },
   {
    "player": "Victor Wembanyama",
@@ -529,7 +546,8 @@
    "projection": 11.6,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 11.5
   },
   {
    "player": "Victor Wembanyama",
@@ -540,7 +558,8 @@
    "projection": 3.5,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 3.5
   },
   {
    "player": "Victor Wembanyama",
@@ -551,7 +570,8 @@
    "projection": 43.1,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 43.5
   }
  ]
 }
