@@ -1,17 +1,7 @@
 {
  "date": "2026-11-22",
- "capturedAt": "2026-11-22T14:49:11Z",
+ "capturedAt": "2026-11-22T20:25:59Z",
  "players": [
-  {
-   "team": "ATL",
-   "playerId": "espn:None",
-   "player": "Kingston Flemings",
-   "position": "G",
-   "status": "Out",
-   "note": "Flemings (back) is questionable to play Sunday against the Pistons.",
-   "returnDate": "2026-11-22",
-   "updated": "2026-11-21T22:16Z"
-  },
   {
    "team": "ATL",
    "playerId": "espn:None",
@@ -65,32 +55,32 @@
   {
    "team": "BOS",
    "playerId": "espn:None",
-   "player": "Mitchell Robinson",
-   "position": "C",
-   "status": "Out",
-   "note": "Robinson (illness) has been ruled out for Saturday's game against the Kings, Keith Smith of Spotrac.com reports.",
+   "player": "Derrick White",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "White (shoulder) has been ruled out for Saturday's game against Sacramento.",
    "returnDate": "2026-11-22",
-   "updated": "2026-11-21T20:55Z"
+   "updated": "2026-11-22T15:03Z"
   },
   {
    "team": "BOS",
    "playerId": "espn:None",
-   "player": "Derrick White",
-   "position": "G",
-   "status": "Out",
-   "note": "White (shoulder) has been ruled out for Saturday's game against Sacramento.",
+   "player": "Mitchell Robinson",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Robinson (illness) has been ruled out for Saturday's game against the Kings, Keith Smith of Spotrac.com reports.",
    "returnDate": "2026-11-22",
-   "updated": "2026-11-21T20:53Z"
+   "updated": "2026-11-22T15:03Z"
   },
   {
    "team": "BOS",
    "playerId": "espn:None",
    "player": "Jayson Tatum",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Tatum (rest) has been ruled out for Saturday's game against the Kings.",
    "returnDate": "2026-11-22",
-   "updated": "2026-11-21T20:51Z"
+   "updated": "2026-11-22T15:02Z"
   },
   {
    "team": "BKN",
@@ -155,22 +145,12 @@
   {
    "team": "CHI",
    "playerId": "espn:None",
-   "player": "Patrick Williams",
-   "position": "F",
+   "player": "Nic Claxton",
+   "position": "C",
    "status": "Day-To-Day",
-   "note": "Williams is probable for Sunday's game against the Nuggets due to a left thumb sprain.",
+   "note": "Claxton (illness) is questionable to play in Sunday's game against the Nuggets.",
    "returnDate": "2026-11-22",
-   "updated": "2026-11-22T06:06Z"
-  },
-  {
-   "team": "CHI",
-   "playerId": "espn:None",
-   "player": "Norman Powell",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Powell is questionable for Sunday's game against the Nuggets due to a right hamstring strain.",
-   "returnDate": "2026-11-22",
-   "updated": "2026-11-22T00:11Z"
+   "updated": "2026-11-22T17:24Z"
   },
   {
    "team": "CHI",
@@ -178,19 +158,29 @@
    "player": "Jalen Smith",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Smith (illness) is out for Friday's game against the Wizards, Joel Lorenzi of The Athletic reports.",
+   "note": "Smith (illness) has been upgraded to probable for Sunday's game against the Nuggets.",
    "returnDate": "2026-11-22",
-   "updated": "2026-11-21T14:54Z"
+   "updated": "2026-11-22T17:22Z"
   },
   {
    "team": "CHI",
    "playerId": "espn:None",
-   "player": "Tobe Awaka",
-   "position": "F",
+   "player": "Norman Powell",
+   "position": "G",
    "status": "Out",
-   "note": "Awaka (back) has been ruled out for Wednesday's game against the Nets.",
-   "returnDate": "2026-11-25",
-   "updated": "2026-11-17T20:53Z"
+   "note": "Powell has been diagnosed with a mild right hamstring strain and will be re-evaluated later this week.",
+   "returnDate": "2026-11-28",
+   "updated": "2026-11-22T15:25Z"
+  },
+  {
+   "team": "CHI",
+   "playerId": "espn:None",
+   "player": "Patrick Williams",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Williams is probable for Sunday's game against the Nuggets due to a left thumb sprain.",
+   "returnDate": "2026-11-22",
+   "updated": "2026-11-22T06:06Z"
   },
   {
    "team": "CHI",
@@ -237,10 +227,20 @@
    "playerId": "espn:None",
    "player": "P.J. Washington",
    "position": "F",
-   "status": "Out",
-   "note": "Washington (illness/shoulder) is listed as out for Saturday's game against the Clippers.",
+   "status": "Day-To-Day",
+   "note": "Washington (illness) is doubtful to play Sunday's game against the Jazz.",
    "returnDate": "2026-11-22",
-   "updated": "2026-11-21T23:14Z"
+   "updated": "2026-11-22T19:07Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
+   "player": "Walter Clayton Jr.",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Clayton (knee) is listed as questionable for Sunday's game against the Jazz.",
+   "returnDate": "2026-11-22",
+   "updated": "2026-11-22T19:07Z"
   },
   {
    "team": "DAL",
@@ -248,9 +248,9 @@
    "player": "Tobi Lawal",
    "position": "F",
    "status": "Out",
-   "note": "Lawal (groin) is out for Saturday's game against the Clippers.",
-   "returnDate": "2026-11-22",
-   "updated": "2026-11-21T15:08Z"
+   "note": "Lawal (groin) has been ruled out for Sunday's game against the Jazz.",
+   "returnDate": "2026-11-24",
+   "updated": "2026-11-22T19:04Z"
   },
   {
    "team": "DAL",
@@ -295,16 +295,6 @@
   {
    "team": "DET",
    "playerId": "espn:None",
-   "player": "Ronald Holland II",
-   "position": "F",
-   "status": "Out",
-   "note": "Holland (knee) is listed as questionable for Sunday's game against Atlanta.",
-   "returnDate": "2026-11-22",
-   "updated": "2026-11-21T23:05Z"
-  },
-  {
-   "team": "DET",
-   "playerId": "espn:None",
    "player": "Ebuka Okorie",
    "position": "G",
    "status": "Out",
@@ -315,32 +305,12 @@
   {
    "team": "DET",
    "playerId": "espn:None",
-   "player": "Cade Cunningham",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Cunningham (knee) is probable to play Sunday in Atlanta.",
-   "returnDate": "2026-11-22",
-   "updated": "2026-11-21T22:23Z"
-  },
-  {
-   "team": "DET",
-   "playerId": "espn:None",
    "player": "Taurean Prince",
    "position": "F",
    "status": "Out",
    "note": "Prince (knee) underwent surgery to address lingering issues and has no timeline for a return, Hunter Patterson of The Athletic reports.",
    "returnDate": "2026-12-13",
    "updated": "2026-11-20T23:02Z"
-  },
-  {
-   "team": "DET",
-   "playerId": "espn:None",
-   "player": "Ugonna Onyenso",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Onyenso agreed to a two-way contract with the Pistons on Thursday.",
-   "returnDate": "2026-11-21",
-   "updated": "2026-11-19T16:15Z"
   },
   {
    "team": "DET",
@@ -515,32 +485,32 @@
   {
    "team": "MEM",
    "playerId": "espn:None",
-   "player": "Jerami Grant",
-   "position": "F",
-   "status": "Out",
-   "note": "Grant (calf) is out for Saturday's game against the Timberwolves.",
-   "returnDate": "2026-11-23",
-   "updated": "2026-11-21T08:08Z"
-  },
-  {
-   "team": "MEM",
-   "playerId": "espn:None",
    "player": "Javon Small",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Small won't play Saturday against the Timberwolves due to personal reasons.",
    "returnDate": "2026-11-23",
-   "updated": "2026-11-20T23:14Z"
+   "updated": "2026-11-22T15:09Z"
   },
   {
    "team": "MEM",
    "playerId": "espn:None",
    "player": "Cameron Boozer",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Boozer is out for Saturday's game against Minnesota due to a right ankle sprain.",
    "returnDate": "2026-11-23",
-   "updated": "2026-11-20T23:12Z"
+   "updated": "2026-11-22T15:09Z"
+  },
+  {
+   "team": "MEM",
+   "playerId": "espn:None",
+   "player": "Jerami Grant",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Grant (calf) is out for Saturday's game against the Timberwolves.",
+   "returnDate": "2026-11-23",
+   "updated": "2026-11-22T15:08Z"
   },
   {
    "team": "MEM",
@@ -637,20 +607,20 @@
    "playerId": "espn:None",
    "player": "Zion Williamson",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Williamson is out for Saturday's game against the Spurs due to a left thigh contusion.",
    "returnDate": "2026-11-23",
-   "updated": "2026-11-22T00:39Z"
+   "updated": "2026-11-22T15:07Z"
   },
   {
    "team": "NO",
    "playerId": "espn:None",
    "player": "Trey Murphy III",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Murphy (knee) has been ruled out for Saturday's game against the Spurs.",
    "returnDate": "2026-11-23",
-   "updated": "2026-11-21T18:22Z"
+   "updated": "2026-11-22T15:07Z"
   },
   {
    "team": "NO",
@@ -695,32 +665,32 @@
   {
    "team": "NY",
    "playerId": "espn:None",
+   "player": "OG Anunoby",
+   "position": "F",
+   "status": "Out",
+   "note": "Anunoby (calf) won't play Sunday against the Pacers.",
+   "returnDate": "2026-11-25",
+   "updated": "2026-11-22T18:13Z"
+  },
+  {
+   "team": "NY",
+   "playerId": "espn:None",
    "player": "Karl-Anthony Towns",
    "position": "C",
    "status": "Day-To-Day",
-   "note": "Towns (illness) won't play in Saturday's game versus the Trail Blazers.",
+   "note": "Towns (illness) is questionable to play in Sunday's game against the Pacers.",
    "returnDate": "2026-11-22",
-   "updated": "2026-11-22T03:05Z"
+   "updated": "2026-11-22T18:09Z"
   },
   {
    "team": "NY",
    "playerId": "espn:None",
    "player": "Jordan Clarkson",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Clarkson (foot) won't play in Saturday's game against Portland.",
-   "returnDate": "2026-11-22",
-   "updated": "2026-11-22T03:05Z"
-  },
-  {
-   "team": "NY",
-   "playerId": "espn:None",
-   "player": "OG Anunoby",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Anunoby (calf) has been ruled out for Saturday's game against the Trail Blazers.",
-   "returnDate": "2026-11-22",
-   "updated": "2026-11-22T03:04Z"
+   "status": "Out",
+   "note": "Clarkson (foot) has been ruled out for Sunday's game against Indiana.",
+   "returnDate": "2026-11-25",
+   "updated": "2026-11-22T18:05Z"
   },
   {
    "team": "OKC",
@@ -847,10 +817,20 @@
    "playerId": "espn:None",
    "player": "Dean Wade",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Wade (hamstring) won't play Saturday against the Bucks.",
    "returnDate": "2026-11-23",
-   "updated": "2026-11-20T22:11Z"
+   "updated": "2026-11-22T15:06Z"
+  },
+  {
+   "team": "PHI",
+   "playerId": "espn:None",
+   "player": "Jaylen Brown",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Brown (hamstring) went through individual work during Friday's practice, Tony Jones of The Athletic reports.",
+   "returnDate": "2026-11-23",
+   "updated": "2026-11-22T15:05Z"
   },
   {
    "team": "PHI",
@@ -861,16 +841,6 @@
    "note": "Bona (back) participated in Friday's practice, though he still needs to go through a full practice with contact before being cleared to return to game action, Adam Aaronson of PhillyVoice.com reports.",
    "returnDate": "2026-11-23",
    "updated": "2026-11-20T17:33Z"
-  },
-  {
-   "team": "PHI",
-   "playerId": "espn:None",
-   "player": "Jaylen Brown",
-   "position": "G",
-   "status": "Out",
-   "note": "Brown (hamstring) went through individual work during Friday's practice, Tony Jones of The Athletic reports.",
-   "returnDate": "2026-11-23",
-   "updated": "2026-11-20T17:26Z"
   },
   {
    "team": "PHI",
@@ -888,9 +858,9 @@
    "player": "Ryan Dunn",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Dunn won't return to Friday's game against the Jazz due to a right quad injury, Amanda Pflugrad of 3TV Phoenix reports.",
+   "note": "Dunn (quadriceps) was a full participant in Sunday's practice, Duane Rankin of The Arizona Republic reports.",
    "returnDate": "2026-11-23",
-   "updated": "2026-11-21T14:55Z"
+   "updated": "2026-11-22T18:34Z"
   },
   {
    "team": "PHX",
@@ -998,9 +968,9 @@
    "player": "Collin Murray-Boyles",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Murray-Boyles (concussion) has been ruled out for Friday's game against the Pistons.",
+   "note": "Murray-Boyles (concussion) participated in Sunday's practice, Michael Grange of Sportsnet.ca reports.",
    "returnDate": "2026-11-23",
-   "updated": "2026-11-21T14:52Z"
+   "updated": "2026-11-22T17:10Z"
   },
   {
    "team": "TOR",
@@ -1061,6 +1031,26 @@
    "note": "Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN.",
    "returnDate": "2026-12-14",
    "updated": "2026-10-27T19:25Z"
+  },
+  {
+   "team": "WSH",
+   "playerId": "espn:None",
+   "player": "Bub Carrington",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Carrington (illness) has been downgraded to questionable for Sunday's game against the Magic.",
+   "returnDate": "2026-11-22",
+   "updated": "2026-11-22T18:21Z"
+  },
+  {
+   "team": "WSH",
+   "playerId": "espn:None",
+   "player": "Deandre Ayton",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Ayton (illness) is questionable to play in Sunday's game against Orlando.",
+   "returnDate": "2026-11-22",
+   "updated": "2026-11-22T17:28Z"
   },
   {
    "team": "WSH",
