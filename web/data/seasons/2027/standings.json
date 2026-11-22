@@ -1,7 +1,15 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-22T03:04:44Z",
+ "updatedAt": "2026-11-22T06:49:03Z",
  "teams": [
+  {
+   "team": "SA",
+   "conference": "West",
+   "w": 14,
+   "l": 3,
+   "pf": 1994,
+   "pa": 1791
+  },
   {
    "team": "LAL",
    "conference": "West",
@@ -19,28 +27,20 @@
    "pa": 1914
   },
   {
-   "team": "SA",
+   "team": "MIN",
    "conference": "West",
-   "w": 13,
-   "l": 3,
-   "pf": 1880,
-   "pa": 1700
+   "w": 12,
+   "l": 5,
+   "pf": 1953,
+   "pa": 1788
   },
   {
    "team": "MEM",
    "conference": "West",
    "w": 12,
-   "l": 4,
-   "pf": 1954,
-   "pa": 1791
-  },
-  {
-   "team": "BOS",
-   "conference": "East",
-   "w": 11,
-   "l": 4,
-   "pf": 1708,
-   "pa": 1551
+   "l": 5,
+   "pf": 2049,
+   "pa": 1895
   },
   {
    "team": "HOU",
@@ -51,12 +51,12 @@
    "pa": 1880
   },
   {
-   "team": "MIN",
-   "conference": "West",
+   "team": "BOS",
+   "conference": "East",
    "w": 11,
    "l": 5,
-   "pf": 1849,
-   "pa": 1693
+   "pf": 1804,
+   "pa": 1648
   },
   {
    "team": "DET",
@@ -117,10 +117,10 @@
   {
    "team": "DAL",
    "conference": "West",
-   "w": 8,
+   "w": 9,
    "l": 7,
-   "pf": 1685,
-   "pa": 1698
+   "pf": 1795,
+   "pa": 1798
   },
   {
    "team": "PHX",
@@ -182,17 +182,17 @@
    "team": "NO",
    "conference": "West",
    "w": 5,
-   "l": 12,
-   "pf": 1966,
-   "pa": 2091
+   "l": 13,
+   "pf": 2057,
+   "pa": 2205
   },
   {
    "team": "LAC",
    "conference": "West",
    "w": 4,
-   "l": 10,
-   "pf": 1567,
-   "pa": 1654
+   "l": 11,
+   "pf": 1667,
+   "pa": 1764
   },
   {
    "team": "CHI",
@@ -229,10 +229,10 @@
   {
    "team": "SAC",
    "conference": "West",
-   "w": 1,
+   "w": 2,
    "l": 14,
-   "pf": 1612,
-   "pa": 1810
+   "pf": 1709,
+   "pa": 1906
   },
   {
    "team": "MIL",

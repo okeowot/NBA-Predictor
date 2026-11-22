@@ -1,7 +1,7 @@
 {
  "gameId": "2026-11-22_DAL_UTAH",
  "modelVersion": "20261116_192925",
- "frozenAt": "2026-11-22T03:04:09Z",
+ "frozenAt": "2026-11-22T06:48:36Z",
  "props": [
   {
    "player": "Cooper Flagg",
@@ -9,7 +9,7 @@
    "team": "DAL",
    "position": "F",
    "stat": "min",
-   "projection": 32.6,
+   "projection": 32.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -20,7 +20,7 @@
    "team": "DAL",
    "position": "F",
    "stat": "pts",
-   "projection": 23.9,
+   "projection": 23.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -31,7 +31,7 @@
    "team": "DAL",
    "position": "F",
    "stat": "reb",
-   "projection": 6.7,
+   "projection": 6.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -42,7 +42,7 @@
    "team": "DAL",
    "position": "F",
    "stat": "ast",
-   "projection": 6.0,
+   "projection": 6.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -53,7 +53,62 @@
    "team": "DAL",
    "position": "F",
    "stat": "pra",
-   "projection": 36.6,
+   "projection": 36.4,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Daniel Gafford",
+   "playerId": "espn:4278049",
+   "team": "DAL",
+   "position": "F",
+   "stat": "min",
+   "projection": 20.8,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Daniel Gafford",
+   "playerId": "espn:4278049",
+   "team": "DAL",
+   "position": "F",
+   "stat": "pts",
+   "projection": 8.3,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Daniel Gafford",
+   "playerId": "espn:4278049",
+   "team": "DAL",
+   "position": "F",
+   "stat": "reb",
+   "projection": 5.7,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Daniel Gafford",
+   "playerId": "espn:4278049",
+   "team": "DAL",
+   "position": "F",
+   "stat": "ast",
+   "projection": 1.6,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Daniel Gafford",
+   "playerId": "espn:4278049",
+   "team": "DAL",
+   "position": "F",
+   "stat": "pra",
+   "projection": 15.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -75,7 +130,7 @@
    "team": "DAL",
    "position": "G",
    "stat": "pts",
-   "projection": 22.2,
+   "projection": 22.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -85,171 +140,6 @@
    "playerId": "espn:6442",
    "team": "DAL",
    "position": "G",
-   "stat": "reb",
-   "projection": 4.0,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Kyrie Irving",
-   "playerId": "espn:6442",
-   "team": "DAL",
-   "position": "G",
-   "stat": "ast",
-   "projection": 4.3,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Kyrie Irving",
-   "playerId": "espn:6442",
-   "team": "DAL",
-   "position": "G",
-   "stat": "pra",
-   "projection": 30.6,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Naji Marshall",
-   "playerId": "espn:4278594",
-   "team": "DAL",
-   "position": "F",
-   "stat": "min",
-   "projection": 24.2,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Naji Marshall",
-   "playerId": "espn:4278594",
-   "team": "DAL",
-   "position": "F",
-   "stat": "pts",
-   "projection": 11.9,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Naji Marshall",
-   "playerId": "espn:4278594",
-   "team": "DAL",
-   "position": "F",
-   "stat": "reb",
-   "projection": 3.3,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Naji Marshall",
-   "playerId": "espn:4278594",
-   "team": "DAL",
-   "position": "F",
-   "stat": "ast",
-   "projection": 3.7,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Naji Marshall",
-   "playerId": "espn:4278594",
-   "team": "DAL",
-   "position": "F",
-   "stat": "pra",
-   "projection": 18.8,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "P.J. Washington",
-   "playerId": "espn:4278078",
-   "team": "DAL",
-   "position": "F",
-   "stat": "min",
-   "projection": 28.7,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "P.J. Washington",
-   "playerId": "espn:4278078",
-   "team": "DAL",
-   "position": "F",
-   "stat": "pts",
-   "projection": 13.3,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "P.J. Washington",
-   "playerId": "espn:4278078",
-   "team": "DAL",
-   "position": "F",
-   "stat": "reb",
-   "projection": 6.2,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "P.J. Washington",
-   "playerId": "espn:4278078",
-   "team": "DAL",
-   "position": "F",
-   "stat": "ast",
-   "projection": 1.4,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "P.J. Washington",
-   "playerId": "espn:4278078",
-   "team": "DAL",
-   "position": "F",
-   "stat": "pra",
-   "projection": 20.9,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Santi Aldama",
-   "playerId": "espn:4593125",
-   "team": "DAL",
-   "position": "F",
-   "stat": "min",
-   "projection": 16.5,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Santi Aldama",
-   "playerId": "espn:4593125",
-   "team": "DAL",
-   "position": "F",
-   "stat": "pts",
-   "projection": 8.4,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Santi Aldama",
-   "playerId": "espn:4593125",
-   "team": "DAL",
-   "position": "F",
    "stat": "reb",
    "projection": 4.1,
    "basis": "model",
@@ -257,23 +147,133 @@
    "grade": null
   },
   {
-   "player": "Santi Aldama",
-   "playerId": "espn:4593125",
+   "player": "Kyrie Irving",
+   "playerId": "espn:6442",
    "team": "DAL",
-   "position": "F",
+   "position": "G",
    "stat": "ast",
-   "projection": 1.4,
+   "projection": 4.2,
    "basis": "model",
    "actual": null,
    "grade": null
   },
   {
-   "player": "Santi Aldama",
-   "playerId": "espn:4593125",
+   "player": "Kyrie Irving",
+   "playerId": "espn:6442",
+   "team": "DAL",
+   "position": "G",
+   "stat": "pra",
+   "projection": 30.7,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Naji Marshall",
+   "playerId": "espn:4278594",
+   "team": "DAL",
+   "position": "F",
+   "stat": "min",
+   "projection": 23.3,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Naji Marshall",
+   "playerId": "espn:4278594",
+   "team": "DAL",
+   "position": "F",
+   "stat": "pts",
+   "projection": 11.3,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Naji Marshall",
+   "playerId": "espn:4278594",
+   "team": "DAL",
+   "position": "F",
+   "stat": "reb",
+   "projection": 3.2,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Naji Marshall",
+   "playerId": "espn:4278594",
+   "team": "DAL",
+   "position": "F",
+   "stat": "ast",
+   "projection": 3.4,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Naji Marshall",
+   "playerId": "espn:4278594",
    "team": "DAL",
    "position": "F",
    "stat": "pra",
-   "projection": 13.9,
+   "projection": 17.9,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "P.J. Washington",
+   "playerId": "espn:4278078",
+   "team": "DAL",
+   "position": "F",
+   "stat": "min",
+   "projection": 28.5,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "P.J. Washington",
+   "playerId": "espn:4278078",
+   "team": "DAL",
+   "position": "F",
+   "stat": "pts",
+   "projection": 13.2,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "P.J. Washington",
+   "playerId": "espn:4278078",
+   "team": "DAL",
+   "position": "F",
+   "stat": "reb",
+   "projection": 6.1,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "P.J. Washington",
+   "playerId": "espn:4278078",
+   "team": "DAL",
+   "position": "F",
+   "stat": "ast",
+   "projection": 1.3,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "P.J. Washington",
+   "playerId": "espn:4278078",
+   "team": "DAL",
+   "position": "F",
+   "stat": "pra",
+   "projection": 20.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -284,7 +284,7 @@
    "team": "UTAH",
    "position": "G",
    "stat": "min",
-   "projection": 28.4,
+   "projection": 28.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -295,7 +295,7 @@
    "team": "UTAH",
    "position": "G",
    "stat": "pts",
-   "projection": 13.7,
+   "projection": 13.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -306,7 +306,7 @@
    "team": "UTAH",
    "position": "G",
    "stat": "reb",
-   "projection": 5.6,
+   "projection": 5.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -328,7 +328,7 @@
    "team": "UTAH",
    "position": "G",
    "stat": "pra",
-   "projection": 21.4,
+   "projection": 21.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -350,7 +350,7 @@
    "team": "UTAH",
    "position": "G",
    "stat": "pts",
-   "projection": 17.3,
+   "projection": 17.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -361,7 +361,7 @@
    "team": "UTAH",
    "position": "G",
    "stat": "reb",
-   "projection": 4.6,
+   "projection": 4.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -383,7 +383,7 @@
    "team": "UTAH",
    "position": "G",
    "stat": "pra",
-   "projection": 25.9,
+   "projection": 25.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -394,7 +394,7 @@
    "team": "UTAH",
    "position": "F",
    "stat": "min",
-   "projection": 24.1,
+   "projection": 23.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -405,7 +405,7 @@
    "team": "UTAH",
    "position": "F",
    "stat": "pts",
-   "projection": 16.9,
+   "projection": 16.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -438,7 +438,7 @@
    "team": "UTAH",
    "position": "F",
    "stat": "pra",
-   "projection": 23.8,
+   "projection": 23.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -471,7 +471,7 @@
    "team": "UTAH",
    "position": "G",
    "stat": "reb",
-   "projection": 3.6,
+   "projection": 3.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -493,7 +493,7 @@
    "team": "UTAH",
    "position": "G",
    "stat": "pra",
-   "projection": 31.3,
+   "projection": 31.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -504,7 +504,7 @@
    "team": "UTAH",
    "position": "F",
    "stat": "min",
-   "projection": 28.2,
+   "projection": 27.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -515,7 +515,7 @@
    "team": "UTAH",
    "position": "F",
    "stat": "pts",
-   "projection": 18.7,
+   "projection": 18.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -548,7 +548,7 @@
    "team": "UTAH",
    "position": "F",
    "stat": "pra",
-   "projection": 26.6,
+   "projection": 26.5,
    "basis": "model",
    "actual": null,
    "grade": null
