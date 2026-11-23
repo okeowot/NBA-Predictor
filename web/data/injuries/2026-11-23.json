@@ -1,6 +1,6 @@
 {
  "date": "2026-11-23",
- "capturedAt": "2026-11-23T10:46:57Z",
+ "capturedAt": "2026-11-23T18:39:37Z",
  "players": [
   {
    "team": "ATL",
@@ -55,6 +55,16 @@
   {
    "team": "BOS",
    "playerId": "espn:None",
+   "player": "Paul George",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "George (rest) has been ruled out for Sunday's game against Golden State, Justin Turpin of WEEI.com reports.",
+   "returnDate": "2026-11-24",
+   "updated": "2026-11-23T15:07Z"
+  },
+  {
+   "team": "BOS",
+   "playerId": "espn:None",
    "player": "Mitchell Robinson",
    "position": "C",
    "status": "Out",
@@ -63,34 +73,14 @@
    "updated": "2026-11-22T20:58Z"
   },
   {
-   "team": "BOS",
-   "playerId": "espn:None",
-   "player": "Paul George",
-   "position": "F",
-   "status": "Out",
-   "note": "George (rest) has been ruled out for Sunday's game against Golden State, Justin Turpin of WEEI.com reports.",
-   "returnDate": "2026-11-24",
-   "updated": "2026-11-22T20:56Z"
-  },
-  {
-   "team": "BKN",
-   "playerId": "espn:None",
-   "player": "Grant Nelson",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Nelson (ankle) is probable for Monday's game against the Timberwolves.",
-   "returnDate": "2026-11-23",
-   "updated": "2026-11-22T20:39Z"
-  },
-  {
    "team": "BKN",
    "playerId": "espn:None",
    "player": "Nolan Traore",
    "position": "G",
    "status": "Out",
-   "note": "Traore (hamstring) has been ruled out for Monday's game against the Timberwolves.",
-   "returnDate": "2026-11-25",
-   "updated": "2026-11-22T20:37Z"
+   "note": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",
+   "returnDate": "2027-01-27",
+   "updated": "2026-11-23T15:22Z"
   },
   {
    "team": "CHA",
@@ -145,12 +135,22 @@
   {
    "team": "CHI",
    "playerId": "espn:None",
+   "player": "Jalen Smith",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Smith amassed 26 points (10-14 FG, 6-7 3Pt), four rebounds, one assist, two blocks and two steals across 34 minutes before fouling out of Sunday's 151-145 overtime loss to the Nuggets.",
+   "returnDate": "2026-11-23",
+   "updated": "2026-11-23T18:37Z"
+  },
+  {
+   "team": "CHI",
+   "playerId": "espn:None",
    "player": "Nic Claxton",
    "position": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Claxton (illness) won't play in Sunday's game against the Nuggets.",
    "returnDate": "2026-11-23",
-   "updated": "2026-11-22T20:22Z"
+   "updated": "2026-11-23T15:06Z"
   },
   {
    "team": "CHI",
@@ -207,10 +207,10 @@
    "playerId": "espn:None",
    "player": "P.J. Washington",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Washington (illness) has been ruled out for Sunday's game against the Jazz.",
    "returnDate": "2026-11-24",
-   "updated": "2026-11-22T22:24Z"
+   "updated": "2026-11-23T15:05Z"
   },
   {
    "team": "DAL",
@@ -355,12 +355,32 @@
   {
    "team": "IND",
    "playerId": "espn:None",
+   "player": "Aaron Nesmith",
+   "position": "G",
+   "status": "Out",
+   "note": "Nesmith finished with two points (1-7 FG, 0-3 3Pt), three rebounds, three assists, one block and one steal in 29 minutes during Wednesday's 119-104 loss to Houston.",
+   "returnDate": "2026-11-27",
+   "updated": "2026-11-23T18:21Z"
+  },
+  {
+   "team": "IND",
+   "playerId": "espn:None",
    "player": "T.J. McConnell",
    "position": "G",
    "status": "Out",
    "note": "McConnell (hamstring) is listed as out for Sunday's game in New York.",
+   "returnDate": "2026-11-27",
+   "updated": "2026-11-23T18:21Z"
+  },
+  {
+   "team": "IND",
+   "playerId": "espn:None",
+   "player": "Pascal Siakam",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Siakam supplied 25 points (9-22 FG, 3-6 3Pt, 4-4 FT), six rebounds, one assist and two steals over 33 minutes during Sunday's 113-106 loss to the Knicks.",
    "returnDate": "2026-11-23",
-   "updated": "2026-11-21T22:29Z"
+   "updated": "2026-11-23T18:20Z"
   },
   {
    "team": "IND",
@@ -477,20 +497,10 @@
    "playerId": "espn:None",
    "player": "Giannis Antetokounmpo",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Antetokounmpo (groin) won't play in Sunday's game against Oklahoma City, Clemente Almanza of USA Today reports.",
    "returnDate": "2026-11-25",
-   "updated": "2026-11-22T22:09Z"
-  },
-  {
-   "team": "MIL",
-   "playerId": "espn:None",
-   "player": "Ousmane Dieng",
-   "position": "F",
-   "status": "Out",
-   "note": "Dieng (finger) is questionable for Monday's game against the Raptors.",
-   "returnDate": "2026-11-23",
-   "updated": "2026-11-22T21:37Z"
+   "updated": "2026-11-23T15:04Z"
   },
   {
    "team": "MIN",
@@ -587,20 +597,20 @@
    "playerId": "espn:None",
    "player": "Miles McBride",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "McBride (abdomen) has been ruled out for Sunday's game against the Pacers.",
    "returnDate": "2026-11-25",
-   "updated": "2026-11-23T00:04Z"
+   "updated": "2026-11-23T15:07Z"
   },
   {
    "team": "NY",
    "playerId": "espn:None",
    "player": "OG Anunoby",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Anunoby (calf) won't play Sunday against the Pacers.",
    "returnDate": "2026-11-25",
-   "updated": "2026-11-22T18:13Z"
+   "updated": "2026-11-23T15:07Z"
   },
   {
    "team": "NY",
@@ -615,52 +625,42 @@
   {
    "team": "OKC",
    "playerId": "espn:None",
+   "player": "Alex Caruso",
+   "position": "G",
+   "status": "Out",
+   "note": "Caruso (hip) won't play Sunday against the Heat.",
+   "returnDate": "2026-11-23",
+   "updated": "2026-11-23T18:35Z"
+  },
+  {
+   "team": "OKC",
+   "playerId": "espn:None",
    "player": "Aday Mara",
    "position": "C",
    "status": "Out",
    "note": "Mara (shin) is listed as out for Sunday's game versus Miami.",
-   "returnDate": "2026-11-23",
-   "updated": "2026-11-22T22:35Z"
-  },
-  {
-   "team": "OKC",
-   "playerId": "espn:None",
-   "player": "Shai Gilgeous-Alexander",
-   "position": "G",
-   "status": "Out",
-   "note": "Gilgeous-Alexander (back/neck) is listed as out for Sunday's game against the Heat.",
-   "returnDate": "2026-11-23",
-   "updated": "2026-11-22T21:35Z"
-  },
-  {
-   "team": "OKC",
-   "playerId": "espn:None",
-   "player": "Nikola Topic",
-   "position": "G",
-   "status": "Out",
-   "note": "Topic (hip) is listed as out for Sunday's game versus the Heat.",
-   "returnDate": "2026-11-23",
-   "updated": "2026-11-21T22:39Z"
+   "returnDate": "2026-11-25",
+   "updated": "2026-11-23T18:34Z"
   },
   {
    "team": "OKC",
    "playerId": "espn:None",
    "player": "Jaylin Williams",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Williams (back) is listed as out for Sunday's game against Miami.",
    "returnDate": "2026-11-23",
-   "updated": "2026-11-21T22:34Z"
+   "updated": "2026-11-23T15:03Z"
   },
   {
    "team": "OKC",
    "playerId": "espn:None",
-   "player": "Alex Caruso",
+   "player": "Nikola Topic",
    "position": "G",
-   "status": "Out",
-   "note": "Caruso (hip) won't play Sunday against the Heat.",
+   "status": "Day-To-Day",
+   "note": "Topic (hip) is listed as out for Sunday's game versus the Heat.",
    "returnDate": "2026-11-23",
-   "updated": "2026-11-21T22:29Z"
+   "updated": "2026-11-23T15:03Z"
   },
   {
    "team": "OKC",
@@ -709,7 +709,7 @@
    "position": "F",
    "status": "Out",
    "note": "Isaac (knee) is out for Sunday's game against the Wizards.",
-   "returnDate": "2026-11-28",
+   "returnDate": "2026-11-29",
    "updated": "2026-11-21T21:09Z"
   },
   {
@@ -741,6 +741,16 @@
    "note": "Banchero is expected to be sidelined for the next four-to-six weeks due to a right high-ankle sprain, Shams Charania of ESPN reports.",
    "returnDate": "2026-11-29",
    "updated": "2026-10-24T16:47Z"
+  },
+  {
+   "team": "PHI",
+   "playerId": "espn:None",
+   "player": "Joel Embiid",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Embiid (knee) has been downgraded to questionable for Monday's game against Portland.",
+   "returnDate": "2026-11-23",
+   "updated": "2026-11-23T16:49Z"
   },
   {
    "team": "PHI",
@@ -925,6 +935,16 @@
   {
    "team": "TOR",
    "playerId": "espn:None",
+   "player": "Jaden Bradley",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Bradley is questionable for Monday's game against the Bucks due to an ankle sprain, Blake Murphy of Sportsnet.ca reports.",
+   "returnDate": "2026-11-23",
+   "updated": "2026-11-23T17:37Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
    "player": "Collin Murray-Boyles",
    "position": "F",
    "status": "Day-To-Day",
@@ -967,10 +987,10 @@
    "playerId": "espn:None",
    "player": "Jaxson Hayes",
    "position": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Hayes (knee) has been ruled out for the remainder of Sunday's game against the Mavericks, Grant Afseth of DallasHoopsJournal.com reports.",
    "returnDate": "2026-11-23",
-   "updated": "2026-11-23T01:16Z"
+   "updated": "2026-11-23T15:06Z"
   },
   {
    "team": "UTAH",
