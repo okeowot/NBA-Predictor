@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-23T00:20:20Z",
+ "updatedAt": "2026-11-23T02:42:52Z",
  "teams": [
   {
    "team": "SA",
@@ -59,20 +59,20 @@
    "pa": 1648
   },
   {
+   "team": "DEN",
+   "conference": "West",
+   "w": 10,
+   "l": 5,
+   "pf": 1755,
+   "pa": 1728
+  },
+  {
    "team": "ATL",
    "conference": "East",
    "w": 11,
    "l": 6,
    "pf": 1984,
    "pa": 1931
-  },
-  {
-   "team": "DEN",
-   "conference": "West",
-   "w": 9,
-   "l": 5,
-   "pf": 1604,
-   "pa": 1583
   },
   {
    "team": "POR",
@@ -99,28 +99,28 @@
    "pa": 1737
   },
   {
+   "team": "MIA",
+   "conference": "East",
+   "w": 10,
+   "l": 6,
+   "pf": 1931,
+   "pa": 1911
+  },
+  {
    "team": "OKC",
    "conference": "West",
    "w": 10,
-   "l": 6,
-   "pf": 1808,
-   "pa": 1736
-  },
-  {
-   "team": "MIA",
-   "conference": "East",
-   "w": 9,
-   "l": 6,
-   "pf": 1808,
-   "pa": 1798
+   "l": 7,
+   "pf": 1921,
+   "pa": 1859
   },
   {
    "team": "DAL",
    "conference": "West",
-   "w": 9,
+   "w": 10,
    "l": 7,
-   "pf": 1795,
-   "pa": 1798
+   "pf": 1911,
+   "pa": 1912
   },
   {
    "team": "PHX",
@@ -150,9 +150,17 @@
    "team": "ORL",
    "conference": "East",
    "w": 7,
-   "l": 8,
-   "pf": 1644,
-   "pa": 1690
+   "l": 9,
+   "pf": 1740,
+   "pa": 1806
+  },
+  {
+   "team": "WSH",
+   "conference": "East",
+   "w": 7,
+   "l": 11,
+   "pf": 1986,
+   "pa": 2077
   },
   {
    "team": "TOR",
@@ -161,14 +169,6 @@
    "l": 10,
    "pf": 1785,
    "pa": 1782
-  },
-  {
-   "team": "WSH",
-   "conference": "East",
-   "w": 6,
-   "l": 11,
-   "pf": 1870,
-   "pa": 1981
   },
   {
    "team": "IND",
@@ -195,20 +195,20 @@
    "pa": 1764
   },
   {
-   "team": "CHI",
-   "conference": "East",
-   "w": 4,
-   "l": 11,
-   "pf": 1721,
-   "pa": 1842
-  },
-  {
    "team": "CHA",
    "conference": "East",
    "w": 4,
    "l": 11,
    "pf": 1499,
    "pa": 1657
+  },
+  {
+   "team": "CHI",
+   "conference": "East",
+   "w": 4,
+   "l": 12,
+   "pf": 1866,
+   "pa": 1993
   },
   {
    "team": "BKN",
@@ -222,9 +222,9 @@
    "team": "UTAH",
    "conference": "West",
    "w": 3,
-   "l": 14,
-   "pf": 1841,
-   "pa": 1967
+   "l": 15,
+   "pf": 1955,
+   "pa": 2083
   },
   {
    "team": "SAC",
