@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-23T02:42:52Z",
+ "updatedAt": "2026-11-23T03:42:32Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -3207,8 +3207,11 @@
    "away": "IND",
    "home": "NY",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 106,
+    "home": 113
+   }
   },
   {
    "id": "2026-11-22_BOS_GS",
