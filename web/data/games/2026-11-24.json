@@ -1,0 +1,73 @@
+{
+ "season": 2027,
+ "date": "2026-11-24",
+ "generatedAt": "2026-11-23T07:39:43Z",
+ "games": [
+  {
+   "id": "2026-11-24_DET_ORL",
+   "tipoff": "2026-11-25T00:00Z",
+   "seasonType": "regular",
+   "away": "DET",
+   "home": "ORL",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261116_192058",
+    "frozenAt": "2026-11-23T07:39:43Z",
+    "homeWinProb": 0.406,
+    "projectedScore": {
+     "away": 110.8,
+     "home": 108.7
+    },
+    "spread": null,
+    "total": null
+   },
+   "book": null,
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-11-24_BOS_WSH",
+   "tipoff": "2026-11-25T01:00Z",
+   "seasonType": "regular",
+   "away": "BOS",
+   "home": "WSH",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261116_192058",
+    "frozenAt": "2026-11-23T07:39:43Z",
+    "homeWinProb": 0.2118,
+    "projectedScore": {
+     "away": 116.8,
+     "home": 107.9
+    },
+    "spread": null,
+    "total": null
+   },
+   "book": null,
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-11-24_DAL_DEN",
+   "tipoff": "2026-11-25T03:00Z",
+   "seasonType": "regular",
+   "away": "DAL",
+   "home": "DEN",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261116_192058",
+    "frozenAt": "2026-11-23T07:39:43Z",
+    "homeWinProb": 0.767,
+    "projectedScore": {
+     "away": 114.3,
+     "home": 122.6
+    },
+    "spread": null,
+    "total": null
+   },
+   "book": null,
+   "result": null,
+   "injuries": []
+  }
+ ]
+}

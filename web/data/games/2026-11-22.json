@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-11-22",
- "generatedAt": "2026-11-23T03:41:59Z",
+ "generatedAt": "2026-11-23T07:39:43Z",
  "games": [
   {
    "id": "2026-11-22_DET_ATL",
@@ -285,7 +285,7 @@
    "seasonType": "regular",
    "away": "BOS",
    "home": "GS",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261116_192058",
     "frozenAt": "2026-11-23T00:19:36Z",
@@ -312,7 +312,17 @@
     "provider": "DraftKings",
     "asOf": "2026-11-23T00:19:36Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 87,
+     "home": 88
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "hit",
+     "total": "miss"
+    }
+   },
    "injuries": []
   }
  ]
