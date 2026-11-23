@@ -1,6 +1,6 @@
 {
  "date": "2026-11-22",
- "capturedAt": "2026-11-22T21:44:26Z",
+ "capturedAt": "2026-11-23T00:19:36Z",
  "players": [
   {
    "team": "ATL",
@@ -95,22 +95,32 @@
   {
    "team": "CHA",
    "playerId": "espn:None",
-   "player": "Grant Williams",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Williams (hamstring) is listed as out for Friday's game versus the Hawks.",
-   "returnDate": "2026-11-23",
-   "updated": "2026-11-21T14:49Z"
+   "player": "Grayson Allen",
+   "position": "G",
+   "status": "Out",
+   "note": "Allen (concussion) has been ruled out for Monday's game against the Grizzlies.",
+   "returnDate": "2026-11-25",
+   "updated": "2026-11-22T22:08Z"
   },
   {
    "team": "CHA",
    "playerId": "espn:None",
-   "player": "Grayson Allen",
-   "position": "G",
+   "player": "Brandon Miller",
+   "position": "F",
    "status": "Day-To-Day",
-   "note": "Allen (concussion) has been ruled out for Friday's game against Atlanta.",
+   "note": "Miller is probable for Monday's game against the Grizzlies due to a right knee contusion.",
    "returnDate": "2026-11-23",
-   "updated": "2026-11-21T14:49Z"
+   "updated": "2026-11-22T22:08Z"
+  },
+  {
+   "team": "CHA",
+   "playerId": "espn:None",
+   "player": "Grant Williams",
+   "position": "F",
+   "status": "Out",
+   "note": "Williams (hamstring) won't play Monday's game against the Grizzlies.",
+   "returnDate": "2026-11-25",
+   "updated": "2026-11-22T22:05Z"
   },
   {
    "team": "CHA",
@@ -145,32 +155,12 @@
   {
    "team": "CHI",
    "playerId": "espn:None",
-   "player": "Jalen Smith",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Smith (illness) has been upgraded to probable for Sunday's game against the Nuggets.",
-   "returnDate": "2026-11-22",
-   "updated": "2026-11-22T17:22Z"
-  },
-  {
-   "team": "CHI",
-   "playerId": "espn:None",
    "player": "Norman Powell",
    "position": "G",
    "status": "Out",
    "note": "Powell has been diagnosed with a mild right hamstring strain and will be re-evaluated later this week.",
    "returnDate": "2026-11-28",
    "updated": "2026-11-22T15:25Z"
-  },
-  {
-   "team": "CHI",
-   "playerId": "espn:None",
-   "player": "Patrick Williams",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Williams is probable for Sunday's game against the Nuggets due to a left thumb sprain.",
-   "returnDate": "2026-11-22",
-   "updated": "2026-11-22T06:06Z"
   },
   {
    "team": "CHI",
@@ -188,9 +178,9 @@
    "player": "Jaylon Tyson",
    "position": "G",
    "status": "Out",
-   "note": "Tyson (ankle) has been ruled out for Friday's game against Indiana.",
+   "note": "Tyson (ankle) is probable for Monday's game against the Bulls.",
    "returnDate": "2026-11-23",
-   "updated": "2026-11-19T21:55Z"
+   "updated": "2026-11-22T21:51Z"
   },
   {
    "team": "CLE",
@@ -217,20 +207,10 @@
    "playerId": "espn:None",
    "player": "P.J. Washington",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Washington (illness) is doubtful to play Sunday's game against the Jazz.",
-   "returnDate": "2026-11-22",
-   "updated": "2026-11-22T19:07Z"
-  },
-  {
-   "team": "DAL",
-   "playerId": "espn:None",
-   "player": "Walter Clayton Jr.",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Clayton (knee) is listed as questionable for Sunday's game against the Jazz.",
-   "returnDate": "2026-11-22",
-   "updated": "2026-11-22T19:07Z"
+   "status": "Out",
+   "note": "Washington (illness) has been ruled out for Sunday's game against the Jazz.",
+   "returnDate": "2026-11-24",
+   "updated": "2026-11-22T22:24Z"
   },
   {
    "team": "DAL",
@@ -287,10 +267,10 @@
    "playerId": "espn:None",
    "player": "Ebuka Okorie",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Okorie (oblique) is out for Sunday's game in Atlanta.",
    "returnDate": "2026-11-24",
-   "updated": "2026-11-21T22:34Z"
+   "updated": "2026-11-22T22:57Z"
   },
   {
    "team": "DET",
@@ -425,16 +405,6 @@
   {
    "team": "LAC",
    "playerId": "espn:None",
-   "player": "Brandon Ingram",
-   "position": "F",
-   "status": "Out",
-   "note": "Ingram (Achilles) is expected to make his season and team debut Monday against the Rockets, per Shams Charania of ESPN.",
-   "returnDate": "2026-11-23",
-   "updated": "2026-11-20T20:20Z"
-  },
-  {
-   "team": "LAC",
-   "playerId": "espn:None",
    "player": "Bradley Beal",
    "position": "G",
    "status": "Out",
@@ -465,32 +435,22 @@
   {
    "team": "MEM",
    "playerId": "espn:None",
-   "player": "Javon Small",
-   "position": "G",
+   "player": "Jerami Grant",
+   "position": "F",
    "status": "Day-To-Day",
-   "note": "Small won't play Saturday against the Timberwolves due to personal reasons.",
+   "note": "Grant (calf) has been ruled out for Monday's game against the Hornets.",
    "returnDate": "2026-11-23",
-   "updated": "2026-11-22T15:09Z"
+   "updated": "2026-11-22T22:21Z"
   },
   {
    "team": "MEM",
    "playerId": "espn:None",
    "player": "Cameron Boozer",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Boozer is out for Saturday's game against Minnesota due to a right ankle sprain.",
-   "returnDate": "2026-11-23",
-   "updated": "2026-11-22T15:09Z"
-  },
-  {
-   "team": "MEM",
-   "playerId": "espn:None",
-   "player": "Jerami Grant",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Grant (calf) is out for Saturday's game against the Timberwolves.",
-   "returnDate": "2026-11-23",
-   "updated": "2026-11-22T15:08Z"
+   "status": "Out",
+   "note": "Boozer (ankle) won't play Monday's game against the Hornets.",
+   "returnDate": "2026-11-25",
+   "updated": "2026-11-22T22:18Z"
   },
   {
    "team": "MEM",
@@ -527,10 +487,10 @@
    "playerId": "espn:None",
    "player": "Giannis Antetokounmpo",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Antetokounmpo (groin) is listed as questionable for Sunday's game against Oklahoma City, Ira Winderman of the South Florida Sun Sentinel reports.",
-   "returnDate": "2026-11-22",
-   "updated": "2026-11-21T20:33Z"
+   "status": "Out",
+   "note": "Antetokounmpo (groin) won't play in Sunday's game against Oklahoma City, Clemente Almanza of USA Today reports.",
+   "returnDate": "2026-11-25",
+   "updated": "2026-11-22T22:09Z"
   },
   {
    "team": "MIL",
@@ -538,9 +498,9 @@
    "player": "Ousmane Dieng",
    "position": "F",
    "status": "Out",
-   "note": "Dieng will undergo a procedure to repair a fractured left finger Monday, Justin Garcia of the Milwaukee Bucks Radio Network reports.",
+   "note": "Dieng (finger) is questionable for Monday's game against the Raptors.",
    "returnDate": "2026-11-23",
-   "updated": "2026-11-15T23:46Z"
+   "updated": "2026-11-22T21:37Z"
   },
   {
    "team": "MIN",
@@ -635,6 +595,16 @@
   {
    "team": "NY",
    "playerId": "espn:None",
+   "player": "Miles McBride",
+   "position": "G",
+   "status": "Out",
+   "note": "McBride (abdomen) has been ruled out for Sunday's game against the Pacers.",
+   "returnDate": "2026-11-25",
+   "updated": "2026-11-23T00:04Z"
+  },
+  {
+   "team": "NY",
+   "playerId": "espn:None",
    "player": "OG Anunoby",
    "position": "F",
    "status": "Out",
@@ -661,6 +631,16 @@
    "note": "Clarkson (foot) has been ruled out for Sunday's game against Indiana.",
    "returnDate": "2026-11-25",
    "updated": "2026-11-22T18:05Z"
+  },
+  {
+   "team": "OKC",
+   "playerId": "espn:None",
+   "player": "Aday Mara",
+   "position": "C",
+   "status": "Out",
+   "note": "Mara (shin) is listed as out for Sunday's game versus Miami.",
+   "returnDate": "2026-11-23",
+   "updated": "2026-11-22T22:35Z"
   },
   {
    "team": "OKC",
@@ -785,12 +765,12 @@
   {
    "team": "PHI",
    "playerId": "espn:None",
-   "player": "Dean Wade",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Wade (hamstring) won't play Saturday against the Bucks.",
+   "player": "Adem Bona",
+   "position": "C",
+   "status": "Out",
+   "note": "Bona (back) is listed as probable for Monday's game against the Trail Blazers.",
    "returnDate": "2026-11-23",
-   "updated": "2026-11-22T15:06Z"
+   "updated": "2026-11-22T22:22Z"
   },
   {
    "team": "PHI",
@@ -798,19 +778,19 @@
    "player": "Jaylen Brown",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Brown (hamstring) went through individual work during Friday's practice, Tony Jones of The Athletic reports.",
+   "note": "Brown (hamstring) is listed as probable for Monday's game versus Portland.",
    "returnDate": "2026-11-23",
-   "updated": "2026-11-22T15:05Z"
+   "updated": "2026-11-22T22:17Z"
   },
   {
    "team": "PHI",
    "playerId": "espn:None",
-   "player": "Adem Bona",
-   "position": "C",
-   "status": "Out",
-   "note": "Bona (back) participated in Friday's practice, though he still needs to go through a full practice with contact before being cleared to return to game action, Adam Aaronson of PhillyVoice.com reports.",
+   "player": "Dean Wade",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Wade (hamstring) is listed as probable for Monday's game against Portland.",
    "returnDate": "2026-11-23",
-   "updated": "2026-11-20T17:33Z"
+   "updated": "2026-11-22T22:15Z"
   },
   {
    "team": "PHI",
@@ -828,9 +808,9 @@
    "player": "Ryan Dunn",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Dunn (quadriceps) was a full participant in Sunday's practice, Duane Rankin of The Arizona Republic reports.",
+   "note": "Dunn (quadriceps) is listed as questionable for Monday's game against the Pelicans.",
    "returnDate": "2026-11-23",
-   "updated": "2026-11-22T18:34Z"
+   "updated": "2026-11-22T23:24Z"
   },
   {
    "team": "PHX",
@@ -1001,26 +981,6 @@
    "note": "Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN.",
    "returnDate": "2026-12-14",
    "updated": "2026-10-27T19:25Z"
-  },
-  {
-   "team": "WSH",
-   "playerId": "espn:None",
-   "player": "Bub Carrington",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Carrington (illness) has been downgraded to questionable for Sunday's game against the Magic.",
-   "returnDate": "2026-11-22",
-   "updated": "2026-11-22T18:21Z"
-  },
-  {
-   "team": "WSH",
-   "playerId": "espn:None",
-   "player": "Deandre Ayton",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Ayton (illness) is questionable to play in Sunday's game against Orlando.",
-   "returnDate": "2026-11-22",
-   "updated": "2026-11-22T17:28Z"
   },
   {
    "team": "WSH",

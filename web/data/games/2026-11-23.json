@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-11-23",
- "generatedAt": "2026-11-22T21:44:26Z",
+ "generatedAt": "2026-11-23T00:19:36Z",
  "games": [
   {
    "id": "2026-11-23_MEM_CHA",
@@ -12,7 +12,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261116_192058",
-    "frozenAt": "2026-11-22T21:44:26Z",
+    "frozenAt": "2026-11-23T00:19:36Z",
     "homeWinProb": 0.4045,
     "projectedScore": {
      "away": 112.6,
@@ -34,16 +34,30 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261116_192058",
-    "frozenAt": "2026-11-22T21:44:26Z",
+    "frozenAt": "2026-11-23T00:19:36Z",
     "homeWinProb": 0.5581,
     "projectedScore": {
      "away": 114.6,
      "home": 116.3
     },
-    "spread": null,
-    "total": null
+    "spread": {
+     "pick": "POR",
+     "line": 2.5,
+     "prob": 0.5233
+    },
+    "total": {
+     "pick": "over",
+     "line": 228.5,
+     "prob": 0.5523
+    }
    },
-   "book": null,
+   "book": {
+    "homeWinProb": 0.566,
+    "spreadHome": -2.5,
+    "total": 228.5,
+    "provider": "DraftKings",
+    "asOf": "2026-11-23T00:19:36Z"
+   },
    "result": null,
    "injuries": []
   },
@@ -56,7 +70,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261116_192058",
-    "frozenAt": "2026-11-22T21:44:26Z",
+    "frozenAt": "2026-11-23T00:19:36Z",
     "homeWinProb": 0.8471,
     "projectedScore": {
      "away": 104.5,
@@ -78,7 +92,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261116_192058",
-    "frozenAt": "2026-11-22T21:44:26Z",
+    "frozenAt": "2026-11-23T00:19:36Z",
     "homeWinProb": 0.8115,
     "projectedScore": {
      "away": 107.1,
@@ -100,11 +114,11 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261116_192058",
-    "frozenAt": "2026-11-22T21:44:26Z",
-    "homeWinProb": 0.2963,
+    "frozenAt": "2026-11-23T00:19:36Z",
+    "homeWinProb": 0.2527,
     "projectedScore": {
-     "away": 117.4,
-     "home": 112.7
+     "away": 118.3,
+     "home": 111.7
     },
     "spread": null,
     "total": null
@@ -122,11 +136,11 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261116_192058",
-    "frozenAt": "2026-11-22T21:44:26Z",
-    "homeWinProb": 0.2994,
+    "frozenAt": "2026-11-23T00:19:36Z",
+    "homeWinProb": 0.3295,
     "projectedScore": {
-     "away": 121.6,
-     "home": 116.0
+     "away": 121.1,
+     "home": 116.8
     },
     "spread": null,
     "total": null
@@ -144,7 +158,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261116_192058",
-    "frozenAt": "2026-11-22T21:44:26Z",
+    "frozenAt": "2026-11-23T00:19:36Z",
     "homeWinProb": 0.3491,
     "projectedScore": {
      "away": 117.6,
@@ -166,16 +180,30 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261116_192058",
-    "frozenAt": "2026-11-22T21:44:26Z",
+    "frozenAt": "2026-11-23T00:19:36Z",
     "homeWinProb": 0.8269,
     "projectedScore": {
      "away": 107.2,
      "home": 118.8
     },
-    "spread": null,
-    "total": null
+    "spread": {
+     "pick": "LAC",
+     "line": 13.5,
+     "prob": 0.5578
+    },
+    "total": {
+     "pick": "over",
+     "line": 225.5,
+     "prob": 0.5124
+    }
    },
-   "book": null,
+   "book": {
+    "homeWinProb": 0.8248,
+    "spreadHome": -13.5,
+    "total": 225.5,
+    "provider": "DraftKings",
+    "asOf": "2026-11-23T00:19:36Z"
+   },
    "result": null,
    "injuries": []
   },
@@ -188,7 +216,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261116_192058",
-    "frozenAt": "2026-11-22T21:44:26Z",
+    "frozenAt": "2026-11-23T00:19:36Z",
     "homeWinProb": 0.1316,
     "projectedScore": {
      "away": 118.4,
@@ -210,11 +238,11 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261116_192058",
-    "frozenAt": "2026-11-22T21:44:26Z",
-    "homeWinProb": 0.8907,
+    "frozenAt": "2026-11-23T00:19:36Z",
+    "homeWinProb": 0.8694,
     "projectedScore": {
-     "away": 109.4,
-     "home": 122.7
+     "away": 110.2,
+     "home": 122.0
     },
     "spread": null,
     "total": null

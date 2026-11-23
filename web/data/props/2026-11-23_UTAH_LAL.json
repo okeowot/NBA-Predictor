@@ -1,7 +1,7 @@
 {
  "gameId": "2026-11-23_UTAH_LAL",
  "modelVersion": "20261116_192925",
- "frozenAt": "2026-11-22T21:44:26Z",
+ "frozenAt": "2026-11-23T00:19:36Z",
  "props": [
   {
    "player": "Austin Reaves",
@@ -75,7 +75,7 @@
    "team": "LAL",
    "position": "F",
    "stat": "pts",
-   "projection": 5.3,
+   "projection": 5.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -97,7 +97,7 @@
    "team": "LAL",
    "position": "F",
    "stat": "ast",
-   "projection": 1.9,
+   "projection": 1.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -119,7 +119,7 @@
    "team": "LAL",
    "position": "G",
    "stat": "min",
-   "projection": 35.2,
+   "projection": 35.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -130,7 +130,7 @@
    "team": "LAL",
    "position": "G",
    "stat": "pts",
-   "projection": 33.7,
+   "projection": 33.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -174,7 +174,7 @@
    "team": "LAL",
    "position": "G",
    "stat": "min",
-   "projection": 26.6,
+   "projection": 26.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -207,7 +207,7 @@
    "team": "LAL",
    "position": "G",
    "stat": "ast",
-   "projection": 2.9,
+   "projection": 2.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -218,7 +218,7 @@
    "team": "LAL",
    "position": "G",
    "stat": "pra",
-   "projection": 17.9,
+   "projection": 17.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -262,7 +262,7 @@
    "team": "LAL",
    "position": "C",
    "stat": "ast",
-   "projection": 2.1,
+   "projection": 2.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -284,7 +284,7 @@
    "team": "UTAH",
    "position": "G",
    "stat": "min",
-   "projection": 28.1,
+   "projection": 28.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -295,7 +295,7 @@
    "team": "UTAH",
    "position": "G",
    "stat": "pts",
-   "projection": 12.8,
+   "projection": 12.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -328,7 +328,7 @@
    "team": "UTAH",
    "position": "G",
    "stat": "pra",
-   "projection": 20.0,
+   "projection": 20.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -339,7 +339,7 @@
    "team": "UTAH",
    "position": "G",
    "stat": "min",
-   "projection": 29.2,
+   "projection": 29.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -350,7 +350,7 @@
    "team": "UTAH",
    "position": "G",
    "stat": "pts",
-   "projection": 16.2,
+   "projection": 16.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -372,7 +372,7 @@
    "team": "UTAH",
    "position": "G",
    "stat": "ast",
-   "projection": 3.7,
+   "projection": 3.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -383,7 +383,7 @@
    "team": "UTAH",
    "position": "G",
    "stat": "pra",
-   "projection": 24.2,
+   "projection": 24.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -394,7 +394,7 @@
    "team": "UTAH",
    "position": "F",
    "stat": "min",
-   "projection": 23.7,
+   "projection": 24.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -405,7 +405,7 @@
    "team": "UTAH",
    "position": "F",
    "stat": "pts",
-   "projection": 15.9,
+   "projection": 16.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -416,7 +416,7 @@
    "team": "UTAH",
    "position": "F",
    "stat": "reb",
-   "projection": 4.7,
+   "projection": 4.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -424,6 +424,116 @@
   {
    "player": "Jaren Jackson Jr.",
    "playerId": "espn:4277961",
+   "team": "UTAH",
+   "position": "F",
+   "stat": "ast",
+   "projection": 1.8,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Jaren Jackson Jr.",
+   "playerId": "espn:4277961",
+   "team": "UTAH",
+   "position": "F",
+   "stat": "pra",
+   "projection": 22.6,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Keyonte George",
+   "playerId": "espn:4433627",
+   "team": "UTAH",
+   "position": "G",
+   "stat": "min",
+   "projection": 31.9,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Keyonte George",
+   "playerId": "espn:4433627",
+   "team": "UTAH",
+   "position": "G",
+   "stat": "pts",
+   "projection": 19.9,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Keyonte George",
+   "playerId": "espn:4433627",
+   "team": "UTAH",
+   "position": "G",
+   "stat": "reb",
+   "projection": 3.3,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Keyonte George",
+   "playerId": "espn:4433627",
+   "team": "UTAH",
+   "position": "G",
+   "stat": "ast",
+   "projection": 6.4,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Keyonte George",
+   "playerId": "espn:4433627",
+   "team": "UTAH",
+   "position": "G",
+   "stat": "pra",
+   "projection": 29.5,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Lauri Markkanen",
+   "playerId": "espn:4066336",
+   "team": "UTAH",
+   "position": "F",
+   "stat": "min",
+   "projection": 28.0,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Lauri Markkanen",
+   "playerId": "espn:4066336",
+   "team": "UTAH",
+   "position": "F",
+   "stat": "pts",
+   "projection": 17.7,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Lauri Markkanen",
+   "playerId": "espn:4066336",
+   "team": "UTAH",
+   "position": "F",
+   "stat": "reb",
+   "projection": 5.8,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Lauri Markkanen",
+   "playerId": "espn:4066336",
    "team": "UTAH",
    "position": "F",
    "stat": "ast",
@@ -433,122 +543,12 @@
    "grade": null
   },
   {
-   "player": "Jaren Jackson Jr.",
-   "playerId": "espn:4277961",
-   "team": "UTAH",
-   "position": "F",
-   "stat": "pra",
-   "projection": 22.4,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Keyonte George",
-   "playerId": "espn:4433627",
-   "team": "UTAH",
-   "position": "G",
-   "stat": "min",
-   "projection": 31.7,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Keyonte George",
-   "playerId": "espn:4433627",
-   "team": "UTAH",
-   "position": "G",
-   "stat": "pts",
-   "projection": 19.8,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Keyonte George",
-   "playerId": "espn:4433627",
-   "team": "UTAH",
-   "position": "G",
-   "stat": "reb",
-   "projection": 3.2,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Keyonte George",
-   "playerId": "espn:4433627",
-   "team": "UTAH",
-   "position": "G",
-   "stat": "ast",
-   "projection": 6.3,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Keyonte George",
-   "playerId": "espn:4433627",
-   "team": "UTAH",
-   "position": "G",
-   "stat": "pra",
-   "projection": 29.3,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Lauri Markkanen",
-   "playerId": "espn:4066336",
-   "team": "UTAH",
-   "position": "F",
-   "stat": "min",
-   "projection": 27.8,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Lauri Markkanen",
-   "playerId": "espn:4066336",
-   "team": "UTAH",
-   "position": "F",
-   "stat": "pts",
-   "projection": 17.6,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Lauri Markkanen",
-   "playerId": "espn:4066336",
-   "team": "UTAH",
-   "position": "F",
-   "stat": "reb",
-   "projection": 5.7,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Lauri Markkanen",
-   "playerId": "espn:4066336",
-   "team": "UTAH",
-   "position": "F",
-   "stat": "ast",
-   "projection": 1.6,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
    "player": "Lauri Markkanen",
    "playerId": "espn:4066336",
    "team": "UTAH",
    "position": "F",
    "stat": "pra",
-   "projection": 25.0,
+   "projection": 25.1,
    "basis": "model",
    "actual": null,
    "grade": null
