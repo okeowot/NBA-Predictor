@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-11-23",
- "generatedAt": "2026-11-24T04:18:25Z",
+ "generatedAt": "2026-11-24T05:58:26Z",
  "games": [
   {
    "id": "2026-11-23_MEM_CHA",
@@ -377,7 +377,7 @@
    "seasonType": "regular",
    "away": "SA",
    "home": "SAC",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261123_205704",
     "frozenAt": "2026-11-24T02:53:40Z",
@@ -404,7 +404,17 @@
     "provider": "DraftKings",
     "asOf": "2026-11-24T02:53:40Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 123,
+     "home": 107
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "hit",
+     "total": "hit"
+    }
+   },
    "injuries": []
   },
   {
@@ -413,7 +423,7 @@
    "seasonType": "regular",
    "away": "UTAH",
    "home": "LAL",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261123_205704",
     "frozenAt": "2026-11-24T02:53:40Z",
@@ -440,7 +450,17 @@
     "provider": "DraftKings",
     "asOf": "2026-11-24T02:53:40Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 94,
+     "home": 109
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "miss",
+     "total": "miss"
+    }
+   },
    "injuries": []
   }
  ]
