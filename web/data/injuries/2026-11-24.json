@@ -1,6 +1,6 @@
 {
  "date": "2026-11-24",
- "capturedAt": "2026-11-24T18:08:34Z",
+ "capturedAt": "2026-11-24T23:10:37Z",
  "players": [
   {
    "team": "ATL",
@@ -75,22 +75,32 @@
   {
    "team": "CHA",
    "playerId": "espn:None",
-   "player": "Grant Williams",
-   "position": "F",
+   "player": "Ryan Kalkbrenner",
+   "position": "C",
    "status": "Day-To-Day",
-   "note": "Williams (hamstring) won't play Monday's game against the Grizzlies.",
+   "note": "Kalkbrenner (hip) is doubtful to play Wednesday against the Bulls.",
    "returnDate": "2026-11-25",
-   "updated": "2026-11-24T04:32Z"
+   "updated": "2026-11-24T22:33Z"
   },
   {
    "team": "CHA",
    "playerId": "espn:None",
-   "player": "Ryan Kalkbrenner",
-   "position": "C",
+   "player": "Dennis Schroder",
+   "position": "G",
+   "status": "Out",
+   "note": "Schroder (hamstring) is out for Wednesday's game the Bulls.",
+   "returnDate": "2026-12-12",
+   "updated": "2026-11-24T22:32Z"
+  },
+  {
+   "team": "CHA",
+   "playerId": "espn:None",
+   "player": "Sion James",
+   "position": "G",
    "status": "Day-To-Day",
-   "note": "Kalkbrenner has been ruled out for the rest of Monday's game against Memphis due to left hip soreness. He'll end with two rebounds in nine minutes.",
+   "note": "James is probable for Wednesday's game against the Bulls due to general soreness.",
    "returnDate": "2026-11-25",
-   "updated": "2026-11-24T02:14Z"
+   "updated": "2026-11-24T22:30Z"
   },
   {
    "team": "CHA",
@@ -98,9 +108,9 @@
    "player": "Grayson Allen",
    "position": "G",
    "status": "Out",
-   "note": "Allen (concussion) has been ruled out for Monday's game against the Grizzlies.",
+   "note": "Allen (concussion) is listed as questionable for Wednesday's game versus Chicago.",
    "returnDate": "2026-11-25",
-   "updated": "2026-11-22T22:08Z"
+   "updated": "2026-11-24T22:29Z"
   },
   {
    "team": "CHA",
@@ -113,14 +123,14 @@
    "updated": "2026-11-08T22:31Z"
   },
   {
-   "team": "CHA",
+   "team": "CHI",
    "playerId": "espn:None",
-   "player": "Dennis Schroder",
-   "position": "G",
-   "status": "Out",
-   "note": "Schroder has been diagnosed with a left hamstring strain and will be reevaluated in two weeks, Michael Scotto of HoopsHype.com reports.",
+   "player": "Jalen Smith",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Smith (illness) is listed as questionable for Wednesday's game against the Hornets.",
    "returnDate": "2026-11-25",
-   "updated": "2026-11-08T22:26Z"
+   "updated": "2026-11-24T18:21Z"
   },
   {
    "team": "CHI",
@@ -218,9 +228,29 @@
    "player": "Ebuka Okorie",
    "position": "G",
    "status": "Out",
-   "note": "Okorie (oblique) won't play Tuesday in Orlando.",
-   "returnDate": "2026-11-30",
-   "updated": "2026-11-23T22:10Z"
+   "note": "The Pistons announced Tuesday that Okorie (oblique) will miss at least two weeks, per Eric Vincent of ClutchPoints.com.",
+   "returnDate": "2026-12-13",
+   "updated": "2026-11-24T18:37Z"
+  },
+  {
+   "team": "DET",
+   "playerId": "espn:None",
+   "player": "Taurean Prince",
+   "position": "F",
+   "status": "Out",
+   "note": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
+   "returnDate": "2026-12-26",
+   "updated": "2026-11-24T18:33Z"
+  },
+  {
+   "team": "DET",
+   "playerId": "espn:None",
+   "player": "Duncan Robinson",
+   "position": "F",
+   "status": "Out",
+   "note": "Robinson (quadriceps) is considered day-to-day as he progresses in his rehab, Eric Vincent of ClutchPoints.com reports.",
+   "returnDate": "2026-11-27",
+   "updated": "2026-11-24T18:30Z"
   },
   {
    "team": "DET",
@@ -228,9 +258,9 @@
    "player": "Jalen Duren",
    "position": "C",
    "status": "Out",
-   "note": "Duren (hamstring) has been ruled out for Tuesday's game against the Magic.",
+   "note": "Duren (hamstring) is being assigned to the Motor City Cruise on Wednesday for practice as he ramps up for a return, Eric Vincent of ClutchPoints.com reports.",
    "returnDate": "2026-11-30",
-   "updated": "2026-11-23T22:08Z"
+   "updated": "2026-11-24T18:27Z"
   },
   {
    "team": "DET",
@@ -243,34 +273,14 @@
    "updated": "2026-11-23T22:07Z"
   },
   {
-   "team": "DET",
-   "playerId": "espn:None",
-   "player": "Taurean Prince",
-   "position": "F",
-   "status": "Out",
-   "note": "Prince (knee) underwent surgery to address lingering issues and has no timeline for a return, Hunter Patterson of The Athletic reports.",
-   "returnDate": "2026-12-13",
-   "updated": "2026-11-20T23:02Z"
-  },
-  {
-   "team": "DET",
-   "playerId": "espn:None",
-   "player": "Duncan Robinson",
-   "position": "F",
-   "status": "Out",
-   "note": "Robinson will be re-evaluated in one week due to a left quadriceps strain, Coty M. Davis of The Detroit News reports.",
-   "returnDate": "2026-11-27",
-   "updated": "2026-11-17T16:25Z"
-  },
-  {
    "team": "GS",
    "playerId": "espn:None",
    "player": "Brandon Williams",
    "position": "G",
    "status": "Out",
-   "note": "Head coach Steve Kerr said Monday that Williams (hamstring) is on track to return Wednesday against the Kings, Kenzo Fukuda of ClutchPoints.com reports.",
+   "note": "Head coach Steve Kerr said Tuesday that Williams (hamstring) is questionable to play Wednesday against the Kings, per Dalton Johnson of NBC Sports Bay Area.",
    "returnDate": "2026-11-25",
-   "updated": "2026-11-23T20:52Z"
+   "updated": "2026-11-24T20:58Z"
   },
   {
    "team": "GS",
@@ -318,9 +328,9 @@
    "player": "T.J. McConnell",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "McConnell (hamstring) was assigned to the G League's Noblesville Boom on Tuesday.",
+   "note": "McConnell (hamstring) was recalled from the G League's Noblesville Boom on Tuesday, Shams Charania of ESPN reports.",
    "returnDate": "2026-11-27",
-   "updated": "2026-11-24T16:02Z"
+   "updated": "2026-11-24T19:43Z"
   },
   {
    "team": "IND",
@@ -328,9 +338,9 @@
    "player": "Tyrese Haliburton",
    "position": "G",
    "status": "Out",
-   "note": "Haliburton (hamstring) was assigned to the G League's Noblesville Boom on Tuesday.",
+   "note": "Haliburton (hamstring) was recalled from the G League's Noblesville Boom on Tuesday, Tony East of Forbes.com reports.",
    "returnDate": "2026-12-13",
-   "updated": "2026-11-24T15:57Z"
+   "updated": "2026-11-24T19:41Z"
   },
   {
    "team": "IND",
@@ -395,6 +405,16 @@
   {
    "team": "MEM",
    "playerId": "espn:None",
+   "player": "Scotty Pippen Jr.",
+   "position": "G",
+   "status": "Out",
+   "note": "Pippen (back) is out for Wednesday's game against the Clippers.",
+   "returnDate": "2026-12-12",
+   "updated": "2026-11-24T23:04Z"
+  },
+  {
+   "team": "MEM",
+   "playerId": "espn:None",
    "player": "Cameron Boozer",
    "position": "F",
    "status": "Out",
@@ -425,16 +445,6 @@
   {
    "team": "MEM",
    "playerId": "espn:None",
-   "player": "Scotty Pippen Jr.",
-   "position": "G",
-   "status": "Out",
-   "note": "Pippen (back) is progressing in his recovery but is still considered week-to-week.",
-   "returnDate": "2026-11-25",
-   "updated": "2026-11-16T17:16Z"
-  },
-  {
-   "team": "MEM",
-   "playerId": "espn:None",
    "player": "Richie Saunders",
    "position": "G",
    "status": "Out",
@@ -448,9 +458,9 @@
    "player": "Giannis Antetokounmpo",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Antetokounmpo (groin) won't play in Sunday's game against Oklahoma City, Clemente Almanza of USA Today reports.",
+   "note": "Antetokounmpo (groin) is questionable for Wednesday's game in Philadelphia.",
    "returnDate": "2026-11-25",
-   "updated": "2026-11-23T15:04Z"
+   "updated": "2026-11-24T22:07Z"
   },
   {
    "team": "MIN",
@@ -518,19 +528,9 @@
    "player": "Miles McBride",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "McBride (abdomen) has been ruled out for Sunday's game against the Pacers.",
+   "note": "McBride (adductor) is listed as questionable for Wednesday's game versus Cleveland.",
    "returnDate": "2026-11-25",
-   "updated": "2026-11-23T15:07Z"
-  },
-  {
-   "team": "NY",
-   "playerId": "espn:None",
-   "player": "OG Anunoby",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Anunoby (calf) won't play Sunday against the Pacers.",
-   "returnDate": "2026-11-25",
-   "updated": "2026-11-23T15:07Z"
+   "updated": "2026-11-24T21:56Z"
   },
   {
    "team": "NY",
@@ -538,9 +538,39 @@
    "player": "Jordan Clarkson",
    "position": "G",
    "status": "Out",
-   "note": "Clarkson (foot) has been ruled out for Sunday's game against Indiana.",
+   "note": "Clarkson (foot) is out for Wednesday's game against Cleveland.",
+   "returnDate": "2026-11-27",
+   "updated": "2026-11-24T21:56Z"
+  },
+  {
+   "team": "NY",
+   "playerId": "espn:None",
+   "player": "Josh Hart",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Hart (shoulder) is listed as questionable for Wednesday's game against Cleveland.",
    "returnDate": "2026-11-25",
-   "updated": "2026-11-22T18:05Z"
+   "updated": "2026-11-24T21:54Z"
+  },
+  {
+   "team": "NY",
+   "playerId": "espn:None",
+   "player": "OG Anunoby",
+   "position": "F",
+   "status": "Out",
+   "note": "Anunoby (calf) is out for Wednesday's game against Cleveland.",
+   "returnDate": "2026-11-27",
+   "updated": "2026-11-24T21:53Z"
+  },
+  {
+   "team": "NY",
+   "playerId": "espn:None",
+   "player": "Karl-Anthony Towns",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Towns (knee) is questionable for Wednesday's game against Cleveland.",
+   "returnDate": "2026-11-25",
+   "updated": "2026-11-24T21:50Z"
   },
   {
    "team": "OKC",
@@ -668,9 +698,9 @@
    "player": "Joel Embiid",
    "position": "C",
    "status": "Day-To-Day",
-   "note": "Embiid (illness) is out for Monday's game against Portland, Austin Krell of OnPattison.com reports.",
-   "returnDate": "2026-11-25",
-   "updated": "2026-11-24T04:33Z"
+   "note": "Embiid (illness) is listed as doubtful for Wednesday's game versus Miami.",
+   "returnDate": "2026-11-27",
+   "updated": "2026-11-24T22:09Z"
   },
   {
    "team": "PHI",
@@ -805,22 +835,22 @@
   {
    "team": "TOR",
    "playerId": "espn:None",
+   "player": "Kawhi Leonard",
+   "position": "F",
+   "status": "Out",
+   "note": "Leonard has begun individual on-court workouts following treatment to address swelling in his left knee, and he will be re-evaluated in one week, Marc J. Spears of ESPN.com reports.",
+   "returnDate": "2026-12-03",
+   "updated": "2026-11-24T21:15Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
    "player": "Nate Bittle",
    "position": "C",
    "status": "Out",
    "note": "Bittle (foot) has been ruled out for Monday's game against the Bucks, Blake Murphy of Sportsnet.ca reports.",
    "returnDate": "2026-11-27",
    "updated": "2026-11-22T21:13Z"
-  },
-  {
-   "team": "TOR",
-   "playerId": "espn:None",
-   "player": "Kawhi Leonard",
-   "position": "F",
-   "status": "Out",
-   "note": "Leonard (knee) could return in the next few weeks, per Shams Charania of ESPN.",
-   "returnDate": "2026-12-03",
-   "updated": "2026-11-20T20:42Z"
   },
   {
    "team": "TOR",
