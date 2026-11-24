@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-24T01:06:16Z",
+ "updatedAt": "2026-11-24T02:54:12Z",
  "teams": [
   {
    "team": "SA",
@@ -22,9 +22,17 @@
    "team": "PHI",
    "conference": "East",
    "w": 14,
-   "l": 3,
-   "pf": 1964,
-   "pa": 1914
+   "l": 4,
+   "pf": 2075,
+   "pa": 2042
+  },
+  {
+   "team": "MEM",
+   "conference": "West",
+   "w": 13,
+   "l": 5,
+   "pf": 2166,
+   "pa": 2006
   },
   {
    "team": "MIN",
@@ -33,14 +41,6 @@
    "l": 5,
    "pf": 1953,
    "pa": 1788
-  },
-  {
-   "team": "MEM",
-   "conference": "West",
-   "w": 12,
-   "l": 5,
-   "pf": 2049,
-   "pa": 1895
   },
   {
    "team": "HOU",
@@ -67,6 +67,14 @@
    "pa": 1736
   },
   {
+   "team": "POR",
+   "conference": "West",
+   "w": 11,
+   "l": 6,
+   "pf": 1986,
+   "pa": 1876
+  },
+  {
    "team": "NY",
    "conference": "East",
    "w": 11,
@@ -81,14 +89,6 @@
    "l": 6,
    "pf": 1984,
    "pa": 1931
-  },
-  {
-   "team": "POR",
-   "conference": "West",
-   "w": 10,
-   "l": 6,
-   "pf": 1858,
-   "pa": 1765
   },
   {
    "team": "DET",
@@ -195,20 +195,20 @@
    "pa": 1764
   },
   {
-   "team": "CHA",
-   "conference": "East",
-   "w": 4,
-   "l": 11,
-   "pf": 1499,
-   "pa": 1657
-  },
-  {
    "team": "CHI",
    "conference": "East",
    "w": 4,
    "l": 12,
    "pf": 1866,
    "pa": 1993
+  },
+  {
+   "team": "CHA",
+   "conference": "East",
+   "w": 4,
+   "l": 12,
+   "pf": 1610,
+   "pa": 1774
   },
   {
    "team": "BKN",
