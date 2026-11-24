@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-11-24",
- "generatedAt": "2026-11-24T05:58:26Z",
+ "generatedAt": "2026-11-24T06:56:08Z",
  "games": [
   {
    "id": "2026-11-24_DET_ORL",
@@ -12,16 +12,16 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261123_205704",
-    "frozenAt": "2026-11-24T05:58:26Z",
+    "frozenAt": "2026-11-24T06:56:08Z",
     "homeWinProb": 0.4049,
     "projectedScore": {
      "away": 110.7,
      "home": 108.6
     },
     "spread": {
-     "pick": "DET",
-     "line": -1.5,
-     "prob": 0.5196
+     "pick": "ORL",
+     "line": 2.5,
+     "prob": 0.5108
     },
     "total": {
      "pick": "over",
@@ -31,10 +31,10 @@
    },
    "book": {
     "homeWinProb": 0.4573,
-    "spreadHome": 1.5,
+    "spreadHome": 2.5,
     "total": 213.5,
-    "provider": "DraftKings",
-    "asOf": "2026-11-24T05:58:26Z"
+    "provider": "Draft Kings",
+    "asOf": "2026-11-24T06:56:08Z"
    },
    "result": null,
    "injuries": []
@@ -48,7 +48,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261123_205704",
-    "frozenAt": "2026-11-24T05:58:26Z",
+    "frozenAt": "2026-11-24T06:56:08Z",
     "homeWinProb": 0.2158,
     "projectedScore": {
      "away": 116.7,
@@ -69,8 +69,8 @@
     "homeWinProb": 0.213,
     "spreadHome": 10.5,
     "total": 217.5,
-    "provider": "DraftKings",
-    "asOf": "2026-11-24T05:58:26Z"
+    "provider": "Draft Kings",
+    "asOf": "2026-11-24T06:56:08Z"
    },
    "result": null,
    "injuries": []
@@ -84,7 +84,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261123_205704",
-    "frozenAt": "2026-11-24T05:58:26Z",
+    "frozenAt": "2026-11-24T06:56:08Z",
     "homeWinProb": 0.7633,
     "projectedScore": {
      "away": 114.3,
@@ -102,11 +102,11 @@
     }
    },
    "book": {
-    "homeWinProb": 0.7331,
+    "homeWinProb": 0.741,
     "spreadHome": -8.5,
     "total": 232.5,
-    "provider": "DraftKings",
-    "asOf": "2026-11-24T05:58:26Z"
+    "provider": "Draft Kings",
+    "asOf": "2026-11-24T06:56:08Z"
    },
    "result": null,
    "injuries": []
