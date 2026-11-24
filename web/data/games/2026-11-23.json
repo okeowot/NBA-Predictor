@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-11-23",
- "generatedAt": "2026-11-23T18:39:37Z",
+ "generatedAt": "2026-11-24T01:05:45Z",
  "games": [
   {
    "id": "2026-11-23_MEM_CHA",
@@ -9,7 +9,7 @@
    "seasonType": "regular",
    "away": "MEM",
    "home": "CHA",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261116_192058",
     "frozenAt": "2026-11-23T18:39:37Z",
@@ -45,7 +45,7 @@
    "seasonType": "regular",
    "away": "POR",
    "home": "PHI",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261116_192058",
     "frozenAt": "2026-11-23T18:39:37Z",
@@ -81,7 +81,7 @@
    "seasonType": "regular",
    "away": "BKN",
    "home": "MIN",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261116_192058",
     "frozenAt": "2026-11-23T18:39:37Z",
@@ -117,7 +117,7 @@
    "seasonType": "regular",
    "away": "MIL",
    "home": "TOR",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261116_192058",
     "frozenAt": "2026-11-23T18:39:37Z",
@@ -153,7 +153,7 @@
    "seasonType": "regular",
    "away": "OKC",
    "home": "IND",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261116_192058",
     "frozenAt": "2026-11-23T18:39:37Z",
@@ -263,30 +263,30 @@
    "home": "HOU",
    "status": "scheduled",
    "prediction": {
-    "modelVersion": "20261116_192058",
-    "frozenAt": "2026-11-23T18:39:37Z",
-    "homeWinProb": 0.8269,
+    "modelVersion": "20261123_205704",
+    "frozenAt": "2026-11-24T01:05:45Z",
+    "homeWinProb": 0.8237,
     "projectedScore": {
-     "away": 107.2,
+     "away": 107.3,
      "home": 118.8
     },
     "spread": {
      "pick": "LAC",
-     "line": 12.5,
-     "prob": 0.5275
+     "line": 13.5,
+     "prob": 0.5615
     },
     "total": {
      "pick": "over",
      "line": 223.5,
-     "prob": 0.5551
+     "prob": 0.5554
     }
    },
    "book": {
-    "homeWinProb": 0.8316,
-    "spreadHome": -12.5,
+    "homeWinProb": 0.8409,
+    "spreadHome": -13.5,
     "total": 223.5,
     "provider": "Draft Kings",
-    "asOf": "2026-11-23T18:39:37Z"
+    "asOf": "2026-11-24T01:05:45Z"
    },
    "result": null,
    "injuries": []
@@ -299,30 +299,30 @@
    "home": "SAC",
    "status": "scheduled",
    "prediction": {
-    "modelVersion": "20261116_192058",
-    "frozenAt": "2026-11-23T18:39:37Z",
-    "homeWinProb": 0.1316,
+    "modelVersion": "20261123_205704",
+    "frozenAt": "2026-11-24T01:05:45Z",
+    "homeWinProb": 0.1324,
     "projectedScore": {
      "away": 118.4,
      "home": 105.2
     },
     "spread": {
      "pick": "SA",
-     "line": -10.5,
-     "prob": 0.582
+     "line": -12.5,
+     "prob": 0.5214
     },
     "total": {
-     "pick": "over",
-     "line": 223.5,
-     "prob": 0.5024
+     "pick": "under",
+     "line": 225.5,
+     "prob": 0.5415
     }
    },
    "book": {
-    "homeWinProb": 0.2039,
-    "spreadHome": 10.5,
-    "total": 223.5,
+    "homeWinProb": 0.1694,
+    "spreadHome": 12.5,
+    "total": 225.5,
     "provider": "Draft Kings",
-    "asOf": "2026-11-23T18:39:37Z"
+    "asOf": "2026-11-24T01:05:45Z"
    },
    "result": null,
    "injuries": []
@@ -335,30 +335,30 @@
    "home": "LAL",
    "status": "scheduled",
    "prediction": {
-    "modelVersion": "20261116_192058",
-    "frozenAt": "2026-11-23T18:39:37Z",
-    "homeWinProb": 0.8878,
+    "modelVersion": "20261123_205704",
+    "frozenAt": "2026-11-24T01:05:45Z",
+    "homeWinProb": 0.8845,
     "projectedScore": {
      "away": 109.4,
-     "home": 122.6
+     "home": 122.4
     },
     "spread": {
      "pick": "UTAH",
      "line": 13.5,
-     "prob": 0.5094
+     "prob": 0.5157
     },
     "total": {
      "pick": "over",
-     "line": 224.5,
-     "prob": 0.656
+     "line": 225.5,
+     "prob": 0.6338
     }
    },
    "book": {
     "homeWinProb": 0.854,
     "spreadHome": -13.5,
-    "total": 224.5,
+    "total": 225.5,
     "provider": "Draft Kings",
-    "asOf": "2026-11-23T18:39:37Z"
+    "asOf": "2026-11-24T01:05:45Z"
    },
    "result": null,
    "injuries": []
