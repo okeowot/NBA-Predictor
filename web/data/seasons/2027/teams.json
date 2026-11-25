@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-25T03:04:02Z",
+ "updatedAt": "2026-11-25T04:53:27Z",
  "teams": {
   "ATL": {
    "gp": 17,
@@ -28,7 +28,7 @@
     "ortg": 17,
     "drtg": 6,
     "efg": 21,
-    "tov": 10,
+    "tov": 11,
     "orb": 9,
     "ftr": 30,
     "fg3p": 21,
@@ -203,38 +203,38 @@
    }
   },
   "BOS": {
-   "gp": 17,
-   "w": 11,
+   "gp": 18,
+   "w": 12,
    "l": 6,
-   "pts": 111.2,
-   "oppPts": 102.1,
-   "ortg": 112.7,
-   "drtg": 103.6,
-   "pace": 98.6,
-   "efg": 0.5325,
-   "tov": 0.127,
-   "orb": 0.3081,
-   "ftr": 0.2465,
-   "fg3p": 0.3578,
-   "fg3r": 0.5049,
-   "d_efg": 0.5032,
-   "d_tov": 0.1534,
-   "d_orb": 0.2902,
-   "d_ftr": 0.2705,
-   "d_fg3p": 0.3305,
-   "d_fg3r": 0.4845,
-   "net": 9.1,
+   "pts": 112.3,
+   "oppPts": 102.9,
+   "ortg": 113.4,
+   "drtg": 103.9,
+   "pace": 99.0,
+   "efg": 0.5346,
+   "tov": 0.1245,
+   "orb": 0.3064,
+   "ftr": 0.2467,
+   "fg3p": 0.3619,
+   "fg3r": 0.5052,
+   "d_efg": 0.5037,
+   "d_tov": 0.1515,
+   "d_orb": 0.2906,
+   "d_ftr": 0.2711,
+   "d_fg3p": 0.3307,
+   "d_fg3r": 0.4793,
+   "net": 9.4,
    "ranks": {
     "ortg": 10,
     "drtg": 2,
-    "efg": 19,
-    "tov": 11,
+    "efg": 18,
+    "tov": 8,
     "orb": 3,
     "ftr": 25,
-    "fg3p": 12,
+    "fg3p": 11,
     "d_efg": 1,
-    "d_tov": 4,
-    "d_orb": 21,
+    "d_tov": 5,
+    "d_orb": 22,
     "d_ftr": 13,
     "d_fg3p": 3,
     "net": 3
@@ -244,60 +244,60 @@
      {
       "player": "Jayson Tatum",
       "playerId": "espn:4065648",
-      "value": 26.4,
-      "gp": 15
+      "value": 27.3,
+      "gp": 16
      },
      {
       "player": "Paul George",
       "playerId": "espn:4251",
-      "value": 19.9,
-      "gp": 14
+      "value": 20.4,
+      "gp": 15
      },
      {
       "player": "Payton Pritchard",
       "playerId": "espn:4066354",
-      "value": 12.9,
-      "gp": 17
+      "value": 13.0,
+      "gp": 18
      }
     ],
     "reb": [
      {
       "player": "Neemias Queta",
       "playerId": "espn:4397424",
-      "value": 7.1,
-      "gp": 16
+      "value": 6.9,
+      "gp": 17
      },
      {
       "player": "Jayson Tatum",
       "playerId": "espn:4065648",
-      "value": 6.9,
-      "gp": 15
+      "value": 6.8,
+      "gp": 16
      },
      {
       "player": "Paul George",
       "playerId": "espn:4251",
-      "value": 5.6,
-      "gp": 14
+      "value": 5.5,
+      "gp": 15
      }
     ],
     "ast": [
      {
       "player": "Jayson Tatum",
       "playerId": "espn:4065648",
-      "value": 6.7,
-      "gp": 15
+      "value": 6.8,
+      "gp": 16
      },
      {
       "player": "Derrick White",
       "playerId": "espn:3078576",
       "value": 5.0,
-      "gp": 16
+      "gp": 17
      },
      {
-      "player": "Payton Pritchard",
-      "playerId": "espn:4066354",
+      "player": "Paul George",
+      "playerId": "espn:4251",
       "value": 4.1,
-      "gp": 17
+      "gp": 15
      }
     ]
    }
@@ -427,7 +427,7 @@
    "ranks": {
     "ortg": 20,
     "drtg": 26,
-    "efg": 18,
+    "efg": 19,
     "tov": 19,
     "orb": 15,
     "ftr": 11,
@@ -531,7 +531,7 @@
     "tov": 5,
     "orb": 18,
     "ftr": 16,
-    "fg3p": 11,
+    "fg3p": 12,
     "d_efg": 11,
     "d_tov": 30,
     "d_orb": 8,
@@ -634,7 +634,7 @@
     "fg3p": 18,
     "d_efg": 14,
     "d_tov": 9,
-    "d_orb": 22,
+    "d_orb": 21,
     "d_ftr": 10,
     "d_fg3p": 5,
     "net": 16
@@ -726,7 +726,7 @@
    "net": 1.5,
    "ranks": {
     "ortg": 7,
-    "drtg": 22,
+    "drtg": 21,
     "efg": 8,
     "tov": 6,
     "orb": 23,
@@ -833,7 +833,7 @@
     "ftr": 18,
     "fg3p": 5,
     "d_efg": 3,
-    "d_tov": 5,
+    "d_tov": 4,
     "d_orb": 23,
     "d_ftr": 18,
     "d_fg3p": 1,
@@ -1229,7 +1229,7 @@
     "drtg": 25,
     "efg": 10,
     "tov": 28,
-    "orb": 27,
+    "orb": 28,
     "ftr": 14,
     "fg3p": 2,
     "d_efg": 29,
@@ -1528,7 +1528,7 @@
     "ortg": 5,
     "drtg": 23,
     "efg": 5,
-    "tov": 8,
+    "tov": 9,
     "orb": 25,
     "ftr": 5,
     "fg3p": 15,
@@ -2137,7 +2137,7 @@
     "d_orb": 3,
     "d_ftr": 20,
     "d_fg3p": 29,
-    "net": 22
+    "net": 21
    },
    "leaders": {
     "pts": [
@@ -2328,7 +2328,7 @@
     "ortg": 12,
     "drtg": 20,
     "efg": 9,
-    "tov": 9,
+    "tov": 10,
     "orb": 19,
     "ftr": 26,
     "fg3p": 8,
@@ -2436,7 +2436,7 @@
     "d_tov": 23,
     "d_orb": 7,
     "d_ftr": 22,
-    "d_fg3p": 7,
+    "d_fg3p": 6,
     "net": 6
    },
    "leaders": {
@@ -2903,69 +2903,69 @@
    }
   },
   "WSH": {
-   "gp": 18,
+   "gp": 19,
    "w": 7,
-   "l": 11,
-   "pts": 110.3,
-   "oppPts": 115.4,
-   "ortg": 108.2,
-   "drtg": 113.0,
-   "pace": 101.9,
-   "efg": 0.525,
-   "tov": 0.1314,
-   "orb": 0.2383,
-   "ftr": 0.3012,
-   "fg3p": 0.3341,
-   "fg3r": 0.3798,
-   "d_efg": 0.5259,
-   "d_tov": 0.1164,
-   "d_orb": 0.3001,
-   "d_ftr": 0.2236,
-   "d_fg3p": 0.3326,
-   "d_fg3r": 0.4042,
-   "net": -4.7,
+   "l": 12,
+   "pts": 110.6,
+   "oppPts": 116.2,
+   "ortg": 108.3,
+   "drtg": 113.5,
+   "pace": 102.1,
+   "efg": 0.5243,
+   "tov": 0.1307,
+   "orb": 0.2414,
+   "ftr": 0.3003,
+   "fg3p": 0.334,
+   "fg3r": 0.3804,
+   "d_efg": 0.5282,
+   "d_tov": 0.1147,
+   "d_orb": 0.2988,
+   "d_ftr": 0.225,
+   "d_fg3p": 0.3378,
+   "d_fg3r": 0.4097,
+   "net": -5.2,
    "ranks": {
     "ortg": 25,
-    "drtg": 21,
+    "drtg": 22,
     "efg": 26,
     "tov": 14,
-    "orb": 28,
+    "orb": 27,
     "ftr": 8,
     "fg3p": 27,
     "d_efg": 10,
     "d_tov": 29,
     "d_orb": 26,
     "d_ftr": 2,
-    "d_fg3p": 6,
-    "net": 21
+    "d_fg3p": 7,
+    "net": 22
    },
    "leaders": {
     "pts": [
      {
       "player": "Anthony Davis",
       "playerId": "espn:6583",
-      "value": 25.1,
-      "gp": 16
+      "value": 25.6,
+      "gp": 17
      },
      {
       "player": "Kyshawn George",
       "playerId": "espn:5174563",
-      "value": 17.8,
-      "gp": 18
+      "value": 18.1,
+      "gp": 19
      },
      {
       "player": "Trae Young",
       "playerId": "espn:4277905",
       "value": 17.1,
-      "gp": 18
+      "gp": 19
      }
     ],
     "reb": [
      {
       "player": "Anthony Davis",
       "playerId": "espn:6583",
-      "value": 9.9,
-      "gp": 16
+      "value": 10.1,
+      "gp": 17
      },
      {
       "player": "Justin Champagnie",
@@ -2976,28 +2976,28 @@
      {
       "player": "AJ Dybantsa",
       "playerId": "espn:5142718",
-      "value": 6.9,
-      "gp": 14
+      "value": 7.2,
+      "gp": 15
      }
     ],
     "ast": [
      {
       "player": "Trae Young",
       "playerId": "espn:4277905",
-      "value": 8.8,
-      "gp": 18
+      "value": 8.9,
+      "gp": 19
      },
      {
       "player": "Kyshawn George",
       "playerId": "espn:5174563",
       "value": 4.4,
-      "gp": 18
+      "gp": 19
      },
      {
       "player": "AJ Dybantsa",
       "playerId": "espn:5142718",
-      "value": 2.8,
-      "gp": 14
+      "value": 3.1,
+      "gp": 15
      }
     ]
    }
