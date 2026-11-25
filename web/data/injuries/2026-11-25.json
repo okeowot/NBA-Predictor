@@ -1,6 +1,6 @@
 {
  "date": "2026-11-25",
- "capturedAt": "2026-11-25T17:31:11Z",
+ "capturedAt": "2026-11-25T22:39:07Z",
  "players": [
   {
    "team": "ATL",
@@ -77,10 +77,20 @@
    "playerId": "espn:None",
    "player": "Ryan Kalkbrenner",
    "position": "C",
-   "status": "Day-To-Day",
-   "note": "Kalkbrenner (hip) is doubtful to play Wednesday against the Bulls.",
-   "returnDate": "2026-11-25",
-   "updated": "2026-11-24T22:33Z"
+   "status": "Out",
+   "note": "Kalkbrenner (hip) has been ruled out for Wednesday's matchup with Chicago.",
+   "returnDate": "2026-11-28",
+   "updated": "2026-11-25T17:41Z"
+  },
+  {
+   "team": "CHA",
+   "playerId": "espn:None",
+   "player": "Grayson Allen",
+   "position": "G",
+   "status": "Out",
+   "note": "Allen (concussion) has been ruled out for Wednesday's game against Chicago.",
+   "returnDate": "2026-11-28",
+   "updated": "2026-11-25T17:39Z"
   },
   {
    "team": "CHA",
@@ -91,26 +101,6 @@
    "note": "Schroder (hamstring) is out for Wednesday's game the Bulls.",
    "returnDate": "2026-12-12",
    "updated": "2026-11-24T22:32Z"
-  },
-  {
-   "team": "CHA",
-   "playerId": "espn:None",
-   "player": "Sion James",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "James is probable for Wednesday's game against the Bulls due to general soreness.",
-   "returnDate": "2026-11-25",
-   "updated": "2026-11-24T22:30Z"
-  },
-  {
-   "team": "CHA",
-   "playerId": "espn:None",
-   "player": "Grayson Allen",
-   "position": "G",
-   "status": "Out",
-   "note": "Allen (concussion) is listed as questionable for Wednesday's game versus Chicago.",
-   "returnDate": "2026-11-25",
-   "updated": "2026-11-24T22:29Z"
   },
   {
    "team": "CHA",
@@ -127,10 +117,10 @@
    "playerId": "espn:None",
    "player": "Jalen Smith",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Smith (illness) is listed as questionable for Wednesday's game against the Hornets.",
-   "returnDate": "2026-11-25",
-   "updated": "2026-11-24T18:21Z"
+   "status": "Out",
+   "note": "Smith (illness) is listed as out for Wednesday's game against Charlotte.",
+   "returnDate": "2026-11-28",
+   "updated": "2026-11-25T22:07Z"
   },
   {
    "team": "CHI",
@@ -217,10 +207,10 @@
    "playerId": "espn:None",
    "player": "Cade Cunningham",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Cunningham (knee) is listed as out for Tuesday's game against Orlando.",
    "returnDate": "2026-11-27",
-   "updated": "2026-11-24T23:36Z"
+   "updated": "2026-11-25T19:00Z"
   },
   {
    "team": "DET",
@@ -398,9 +388,9 @@
    "player": "Austin Reaves",
    "position": "G",
    "status": "Out",
-   "note": "Coach JJ Redick stated Monday that the team is optimistic Reaves (heel) will return for Friday's game against San Antonio, Daniel Starkand of LakersNation.com reports.",
+   "note": "Reaves (heel) was a full participant in Wednesday's practice, Daniel Starkand of LakersNation.com reports.",
    "returnDate": "2026-11-27",
-   "updated": "2026-11-24T01:31Z"
+   "updated": "2026-11-25T20:33Z"
   },
   {
    "team": "MEM",
@@ -451,16 +441,6 @@
    "note": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
    "returnDate": "2026-12-01",
    "updated": "2026-11-07T17:24Z"
-  },
-  {
-   "team": "MIA",
-   "playerId": "espn:None",
-   "player": "Giannis Antetokounmpo",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Antetokounmpo (groin) is questionable for Wednesday's game in Philadelphia.",
-   "returnDate": "2026-11-25",
-   "updated": "2026-11-24T22:07Z"
   },
   {
    "team": "MIN",
@@ -535,12 +515,42 @@
   {
    "team": "NY",
    "playerId": "espn:None",
-   "player": "Miles McBride",
+   "player": "Jalen Brunson",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "McBride (adductor) is listed as questionable for Wednesday's game versus Cleveland.",
+   "note": "Brunson (illness) is probable for Wednesday's game against Cleveland.",
    "returnDate": "2026-11-25",
-   "updated": "2026-11-24T21:56Z"
+   "updated": "2026-11-25T21:35Z"
+  },
+  {
+   "team": "NY",
+   "playerId": "espn:None",
+   "player": "Josh Hart",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Hart (shoulder) has been upgraded to probable for Wednesday's game against the Cavaliers.",
+   "returnDate": "2026-11-25",
+   "updated": "2026-11-25T17:57Z"
+  },
+  {
+   "team": "NY",
+   "playerId": "espn:None",
+   "player": "Miles McBride",
+   "position": "G",
+   "status": "Out",
+   "note": "McBride (adductor) has been ruled out for Wednesday's game against the Cavaliers.",
+   "returnDate": "2026-11-27",
+   "updated": "2026-11-25T17:57Z"
+  },
+  {
+   "team": "NY",
+   "playerId": "espn:None",
+   "player": "Karl-Anthony Towns",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Towns (knee) is probable for Wednesday's game against Cleveland.",
+   "returnDate": "2026-11-25",
+   "updated": "2026-11-25T17:54Z"
   },
   {
    "team": "NY",
@@ -555,32 +565,12 @@
   {
    "team": "NY",
    "playerId": "espn:None",
-   "player": "Josh Hart",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Hart (shoulder) is listed as questionable for Wednesday's game against Cleveland.",
-   "returnDate": "2026-11-25",
-   "updated": "2026-11-24T21:54Z"
-  },
-  {
-   "team": "NY",
-   "playerId": "espn:None",
    "player": "OG Anunoby",
    "position": "F",
    "status": "Out",
    "note": "Anunoby (calf) is out for Wednesday's game against Cleveland.",
    "returnDate": "2026-11-27",
    "updated": "2026-11-24T21:53Z"
-  },
-  {
-   "team": "NY",
-   "playerId": "espn:None",
-   "player": "Karl-Anthony Towns",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Towns (knee) is questionable for Wednesday's game against Cleveland.",
-   "returnDate": "2026-11-25",
-   "updated": "2026-11-24T21:50Z"
   },
   {
    "team": "OKC",
@@ -697,10 +687,10 @@
    "playerId": "espn:None",
    "player": "Joel Embiid",
    "position": "C",
-   "status": "Day-To-Day",
-   "note": "Embiid (illness) is listed as doubtful for Wednesday's game versus Miami.",
+   "status": "Out",
+   "note": "Embiid (illness) is out for Wednesday's game against Miami, Ira Winderman of the South Florida Sun Sentinel reports.",
    "returnDate": "2026-11-27",
-   "updated": "2026-11-24T22:09Z"
+   "updated": "2026-11-25T20:07Z"
   },
   {
    "team": "PHI",
@@ -768,9 +758,19 @@
    "player": "Maxime Raynaud",
    "position": "C",
    "status": "Out",
-   "note": "Raynaud (knee) was assigned to the G League's Stockton Kings on Wednesday, James Ham of ESPN 1320 Sacramento reports.",
+   "note": "Raynaud (knee) was recalled from the G League's Stockton Kings on Wednesday, Marc J. Spears of ESPN.com reports.",
    "returnDate": "2026-12-02",
-   "updated": "2026-11-25T16:25Z"
+   "updated": "2026-11-25T21:38Z"
+  },
+  {
+   "team": "SAC",
+   "playerId": "espn:None",
+   "player": "Zach LaVine",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "LaVine (knee) has been downgraded to questionable for Wednesday's game against Golden State.",
+   "returnDate": "2026-11-25",
+   "updated": "2026-11-25T20:49Z"
   },
   {
    "team": "SAC",
