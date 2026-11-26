@@ -1,15 +1,7 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-26T04:58:49Z",
+ "updatedAt": "2026-11-26T08:19:22Z",
  "teams": [
-  {
-   "team": "SA",
-   "conference": "West",
-   "w": 15,
-   "l": 3,
-   "pf": 2117,
-   "pa": 1898
-  },
   {
    "team": "LAL",
    "conference": "West",
@@ -17,6 +9,14 @@
    "l": 3,
    "pf": 2149,
    "pa": 2029
+  },
+  {
+   "team": "SA",
+   "conference": "West",
+   "w": 15,
+   "l": 4,
+   "pf": 2228,
+   "pa": 2014
   },
   {
    "team": "PHI",
@@ -69,10 +69,10 @@
   {
    "team": "POR",
    "conference": "West",
-   "w": 11,
+   "w": 12,
    "l": 6,
-   "pf": 1986,
-   "pa": 1876
+   "pf": 2102,
+   "pa": 1987
   },
   {
    "team": "DET",
@@ -117,10 +117,10 @@
   {
    "team": "GS",
    "conference": "West",
-   "w": 9,
+   "w": 10,
    "l": 8,
-   "pf": 1891,
-   "pa": 1905
+   "pf": 2020,
+   "pa": 2015
   },
   {
    "team": "PHX",
@@ -230,9 +230,9 @@
    "team": "SAC",
    "conference": "West",
    "w": 2,
-   "l": 15,
-   "pf": 1816,
-   "pa": 2029
+   "l": 16,
+   "pf": 1926,
+   "pa": 2158
   },
   {
    "team": "MIL",
