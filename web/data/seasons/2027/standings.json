@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-26T02:15:00Z",
+ "updatedAt": "2026-11-26T04:08:13Z",
  "teams": [
   {
    "team": "SA",
@@ -29,26 +29,26 @@
   {
    "team": "MIN",
    "conference": "West",
-   "w": 13,
+   "w": 14,
    "l": 5,
-   "pf": 2095,
-   "pa": 1904
+   "pf": 2208,
+   "pa": 2010
   },
   {
    "team": "MEM",
    "conference": "West",
-   "w": 13,
+   "w": 14,
    "l": 5,
-   "pf": 2166,
-   "pa": 2006
+   "pf": 2281,
+   "pa": 2103
   },
   {
    "team": "HOU",
    "conference": "West",
-   "w": 13,
+   "w": 14,
    "l": 5,
-   "pf": 2126,
-   "pa": 1984
+   "pf": 2242,
+   "pa": 2088
   },
   {
    "team": "BOS",
@@ -59,20 +59,20 @@
    "pa": 1852
   },
   {
+   "team": "NY",
+   "conference": "East",
+   "w": 12,
+   "l": 6,
+   "pf": 1973,
+   "pa": 1857
+  },
+  {
    "team": "POR",
    "conference": "West",
    "w": 11,
    "l": 6,
    "pf": 1986,
    "pa": 1876
-  },
-  {
-   "team": "NY",
-   "conference": "East",
-   "w": 11,
-   "l": 6,
-   "pf": 1852,
-   "pa": 1755
   },
   {
    "team": "DET",
@@ -115,22 +115,6 @@
    "pa": 2022
   },
   {
-   "team": "PHX",
-   "conference": "West",
-   "w": 9,
-   "l": 7,
-   "pf": 1831,
-   "pa": 1840
-  },
-  {
-   "team": "OKC",
-   "conference": "West",
-   "w": 10,
-   "l": 8,
-   "pf": 2041,
-   "pa": 1984
-  },
-  {
    "team": "GS",
    "conference": "West",
    "w": 9,
@@ -139,12 +123,28 @@
    "pa": 1905
   },
   {
+   "team": "PHX",
+   "conference": "West",
+   "w": 9,
+   "l": 8,
+   "pf": 1935,
+   "pa": 1956
+  },
+  {
+   "team": "OKC",
+   "conference": "West",
+   "w": 10,
+   "l": 9,
+   "pf": 2147,
+   "pa": 2097
+  },
+  {
    "team": "CLE",
    "conference": "East",
    "w": 9,
-   "l": 9,
-   "pf": 2128,
-   "pa": 2102
+   "l": 10,
+   "pf": 2230,
+   "pa": 2223
   },
   {
    "team": "ORL",
@@ -181,10 +181,10 @@
   {
    "team": "CHI",
    "conference": "East",
-   "w": 5,
+   "w": 6,
    "l": 12,
-   "pf": 1988,
-   "pa": 2101
+   "pf": 2095,
+   "pa": 2206
   },
   {
    "team": "NO",
@@ -198,25 +198,25 @@
    "team": "LAC",
    "conference": "West",
    "w": 4,
-   "l": 12,
-   "pf": 1771,
-   "pa": 1880
+   "l": 13,
+   "pf": 1868,
+   "pa": 1995
+  },
+  {
+   "team": "BKN",
+   "conference": "East",
+   "w": 4,
+   "l": 13,
+   "pf": 1883,
+   "pa": 2021
   },
   {
    "team": "CHA",
    "conference": "East",
    "w": 4,
-   "l": 12,
-   "pf": 1610,
-   "pa": 1774
-  },
-  {
-   "team": "BKN",
-   "conference": "East",
-   "w": 3,
    "l": 13,
-   "pf": 1779,
-   "pa": 1924
+   "pf": 1715,
+   "pa": 1881
   },
   {
    "team": "UTAH",
@@ -238,9 +238,9 @@
    "team": "MIL",
    "conference": "East",
    "w": 2,
-   "l": 16,
-   "pf": 1975,
-   "pa": 2180
+   "l": 17,
+   "pf": 2072,
+   "pa": 2284
   }
  ]
 }
