@@ -1,6 +1,6 @@
 {
  "date": "2026-11-27",
- "capturedAt": "2026-11-27T16:55:03Z",
+ "capturedAt": "2026-11-27T22:12:11Z",
  "players": [
   {
    "team": "ATL",
@@ -58,9 +58,9 @@
    "player": "Mitchell Robinson",
    "position": "C",
    "status": "Out",
-   "note": "Robinson (illness) is questionable for Friday's game against the Hawks.",
-   "returnDate": "2026-11-27",
-   "updated": "2026-11-26T19:00Z"
+   "note": "Robinson has been ruled out Marc D'Amico of the Celtics' official sitefor Friday's game.",
+   "returnDate": "2026-11-29",
+   "updated": "2026-11-27T17:31Z"
   },
   {
    "team": "BKN",
@@ -88,9 +88,9 @@
    "player": "Ryan Kalkbrenner",
    "position": "C",
    "status": "Day-To-Day",
-   "note": "Kalkbrenner (hip) has been ruled out for Wednesday's matchup with Chicago.",
+   "note": "Kalkbrenner (hip) is probable for Saturday's matchup with Brooklyn.",
    "returnDate": "2026-11-28",
-   "updated": "2026-11-26T05:30Z"
+   "updated": "2026-11-27T22:04Z"
   },
   {
    "team": "CHA",
@@ -125,12 +125,22 @@
   {
    "team": "CHI",
    "playerId": "espn:None",
+   "player": "Noa Essengue",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Essengue (thumb) is probable to play Saturday against the Pacers.",
+   "returnDate": "2026-11-28",
+   "updated": "2026-11-27T19:06Z"
+  },
+  {
+   "team": "CHI",
+   "playerId": "espn:None",
    "player": "Jalen Smith",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Smith (illness) is listed as out for Wednesday's game against Charlotte.",
+   "note": "Smith (illness) is listed as probable for Saturday's game against Indiana.",
    "returnDate": "2026-11-28",
-   "updated": "2026-11-26T05:29Z"
+   "updated": "2026-11-27T18:36Z"
   },
   {
    "team": "CHI",
@@ -171,6 +181,16 @@
    "note": "Mobley will receive treatment and participate in rehab after the team confirmed a diagnosis of a right great toe sprain, and he'll be re-evaluated in the next 7-to-10 days.",
    "returnDate": "2026-11-29",
    "updated": "2026-11-16T22:06Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
+   "player": "Kyrie Irving",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Irving (knee) is listed as questionable for Friday's game against the Suns due to left knee injury management.",
+   "returnDate": "2026-11-27",
+   "updated": "2026-11-27T19:07Z"
   },
   {
    "team": "DAL",
@@ -303,6 +323,26 @@
    "updated": "2026-10-16T16:11Z"
   },
   {
+   "team": "HOU",
+   "playerId": "espn:None",
+   "player": "Steven Adams",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Adams (knee) is questionable for Saturday's game against the 76ers.",
+   "returnDate": "2026-11-28",
+   "updated": "2026-11-27T22:06Z"
+  },
+  {
+   "team": "IND",
+   "playerId": "espn:None",
+   "player": "Larry Nance Jr.",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Nance (ankle) is probable for Friday's game against the 76ers.",
+   "returnDate": "2026-11-27",
+   "updated": "2026-11-27T18:07Z"
+  },
+  {
    "team": "IND",
    "playerId": "espn:None",
    "player": "Tyrese Haliburton",
@@ -321,16 +361,6 @@
    "note": "Oubre is questionable for Friday's game against the 76ers due to a right hand laceration.",
    "returnDate": "2026-11-27",
    "updated": "2026-11-27T00:42Z"
-  },
-  {
-   "team": "IND",
-   "playerId": "espn:None",
-   "player": "Larry Nance Jr.",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Nance (ankle) is questionable for Friday's game against the 76ers.",
-   "returnDate": "2026-11-27",
-   "updated": "2026-11-26T22:43Z"
   },
   {
    "team": "IND",
@@ -371,16 +401,6 @@
    "note": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
    "returnDate": "2027-03-02",
    "updated": "2026-08-26T20:04Z"
-  },
-  {
-   "team": "LAL",
-   "playerId": "espn:None",
-   "player": "Austin Reaves",
-   "position": "G",
-   "status": "Out",
-   "note": "Reaves (heel) is questionable for Friday's game against the Spurs.",
-   "returnDate": "2026-11-27",
-   "updated": "2026-11-26T23:21Z"
   },
   {
    "team": "MEM",
@@ -463,24 +483,24 @@
    "updated": "2026-11-26T21:15Z"
   },
   {
-   "team": "MIA",
+   "team": "MIL",
    "playerId": "espn:None",
-   "player": "Andrew Wiggins",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Wiggins is probable for Friday's game against the Knicks due to a right ankle sprain.",
-   "returnDate": "2026-11-27",
-   "updated": "2026-11-26T21:08Z"
+   "player": "Kasparas Jakucionis",
+   "position": "G",
+   "status": "Out",
+   "note": "Jakucionis (ankle) won't play Friday's game against the Pistons.",
+   "returnDate": "2026-11-28",
+   "updated": "2026-11-27T17:58Z"
   },
   {
    "team": "MIN",
    "playerId": "espn:None",
    "player": "LaMelo Ball",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Ball (ankle) is questionable for Friday's game against the Grizzlies.",
-   "returnDate": "2026-11-27",
-   "updated": "2026-11-26T23:14Z"
+   "status": "Out",
+   "note": "Ball (ankle) has been ruled out for Friday's game against the Grizzlies. The guard was previously questionable after spraining his left ankle during Wednesday's win over Oklahoma City.",
+   "returnDate": "2026-11-29",
+   "updated": "2026-11-27T18:52Z"
   },
   {
    "team": "MIN",
@@ -555,32 +575,12 @@
   {
    "team": "NY",
    "playerId": "espn:None",
-   "player": "Andre Drummond",
-   "position": "C",
-   "status": "Out",
-   "note": "Drummond (concussion) has been ruled out for Friday's game against the Heat.",
-   "returnDate": "2026-11-29",
-   "updated": "2026-11-27T15:36Z"
-  },
-  {
-   "team": "NY",
-   "playerId": "espn:None",
    "player": "Miles McBride",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "McBride (groin) is questionable for Friday's game against the Heat.",
-   "returnDate": "2026-11-27",
-   "updated": "2026-11-26T22:11Z"
-  },
-  {
-   "team": "NY",
-   "playerId": "espn:None",
-   "player": "Jordan Clarkson",
-   "position": "G",
    "status": "Out",
-   "note": "Clarkson (foot) is questionable for Friday's game against the Heat.",
-   "returnDate": "2026-11-27",
-   "updated": "2026-11-26T22:03Z"
+   "note": "McBride (groin) is out for Friday's game against the Heat.",
+   "returnDate": "2026-11-29",
+   "updated": "2026-11-27T18:21Z"
   },
   {
    "team": "NY",
@@ -588,9 +588,39 @@
    "player": "OG Anunoby",
    "position": "F",
    "status": "Out",
-   "note": "Anunoby (calf) is doubtful for Friday's game against the Heat.",
+   "note": "Anunoby (calf) has been ruled out for Friday's game against the Heat. The forward was previously listed as doubtful and will miss his third consecutive contest due to a left calf strain.",
+   "returnDate": "2026-11-29",
+   "updated": "2026-11-27T18:20Z"
+  },
+  {
+   "team": "NY",
+   "playerId": "espn:None",
+   "player": "Jordan Clarkson",
+   "position": "G",
+   "status": "Out",
+   "note": "Clarkson (foot) is out for Friday's game against the Heat.",
+   "returnDate": "2026-11-29",
+   "updated": "2026-11-27T18:19Z"
+  },
+  {
+   "team": "NY",
+   "playerId": "espn:None",
+   "player": "Karl-Anthony Towns",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Towns is questionable for Friday's game against the Heat due to a right abdominal contusion.",
    "returnDate": "2026-11-27",
-   "updated": "2026-11-26T21:57Z"
+   "updated": "2026-11-27T16:51Z"
+  },
+  {
+   "team": "NY",
+   "playerId": "espn:None",
+   "player": "Andre Drummond",
+   "position": "C",
+   "status": "Out",
+   "note": "Drummond (concussion) has been ruled out for Friday's game against the Heat.",
+   "returnDate": "2026-11-29",
+   "updated": "2026-11-27T15:36Z"
   },
   {
    "team": "OKC",
@@ -661,6 +691,26 @@
    "note": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",
    "returnDate": "2027-01-02",
    "updated": "2026-10-31T01:02Z"
+  },
+  {
+   "team": "ORL",
+   "playerId": "espn:None",
+   "player": "Kevin Porter Jr.",
+   "position": "G",
+   "status": "Out",
+   "note": "Porter won't play Saturday against the Wizards as he's still in the process of getting up to speed on his conditioning.",
+   "returnDate": "2026-11-29",
+   "updated": "2026-11-27T21:08Z"
+  },
+  {
+   "team": "ORL",
+   "playerId": "espn:None",
+   "player": "Anthony Black",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Black (back) is questionable for Saturday's game against the Wizards.",
+   "returnDate": "2026-11-28",
+   "updated": "2026-11-27T21:05Z"
   },
   {
    "team": "ORL",
@@ -755,6 +805,16 @@
   {
    "team": "POR",
    "playerId": "espn:None",
+   "player": "Damian Lillard",
+   "position": "G",
+   "status": "Out",
+   "note": "Lillard (calf) has been ruled out for Friday's game against the Warriors. The veteran guard is dealing with right calf tightness and soreness.",
+   "returnDate": "2026-11-29",
+   "updated": "2026-11-27T18:38Z"
+  },
+  {
+   "team": "POR",
+   "playerId": "espn:None",
    "player": "Chris Youngblood",
    "position": "G",
    "status": "Out",
@@ -828,9 +888,9 @@
    "player": "Dylan Harper",
    "position": "G",
    "status": "Out",
-   "note": "Harper (hip) is questionable for Friday's game against the Lakers.",
+   "note": "Harper (hip) participated in Friday's morning shootaround, per Matt Guzman of SI.com.",
    "returnDate": "2026-11-27",
-   "updated": "2026-11-26T23:41Z"
+   "updated": "2026-11-27T18:51Z"
   },
   {
    "team": "SA",
@@ -909,7 +969,7 @@
    "position": "C",
    "status": "Day-To-Day",
    "note": "Bamba (illness) is listed as questionable for Friday's game against the Nuggets, according to the Jazz's injury report.",
-   "returnDate": "2026-11-29",
+   "returnDate": "2026-11-27",
    "updated": "2026-11-27T16:41Z"
   },
   {
