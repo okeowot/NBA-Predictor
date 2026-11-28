@@ -1,7 +1,7 @@
 {
  "gameId": "2026-11-29_ORL_DET",
  "modelVersion": "20261123_210601",
- "frozenAt": "2026-11-28T21:09:19Z",
+ "frozenAt": "2026-11-28T22:29:10Z",
  "props": [
   {
    "player": "Ausar Thompson",
@@ -9,7 +9,7 @@
    "team": "DET",
    "position": "G",
    "stat": "min",
-   "projection": 28.8,
+   "projection": 28.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -64,7 +64,7 @@
    "team": "DET",
    "position": "G",
    "stat": "min",
-   "projection": 33.8,
+   "projection": 34.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -119,7 +119,7 @@
    "team": "DET",
    "position": "G",
    "stat": "min",
-   "projection": 29.5,
+   "projection": 29.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -130,7 +130,7 @@
    "team": "DET",
    "position": "G",
    "stat": "pts",
-   "projection": 13.4,
+   "projection": 13.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -174,7 +174,7 @@
    "team": "DET",
    "position": "F",
    "stat": "min",
-   "projection": 26.3,
+   "projection": 26.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -229,7 +229,7 @@
    "team": "DET",
    "position": "C",
    "stat": "min",
-   "projection": 20.0,
+   "projection": 20.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -251,7 +251,7 @@
    "team": "DET",
    "position": "C",
    "stat": "reb",
-   "projection": 7.3,
+   "projection": 7.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -284,7 +284,7 @@
    "team": "ORL",
    "position": "G",
    "stat": "min",
-   "projection": 33.9,
+   "projection": 34.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -295,7 +295,7 @@
    "team": "ORL",
    "position": "G",
    "stat": "pts",
-   "projection": 16.7,
+   "projection": 17.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -306,7 +306,7 @@
    "team": "ORL",
    "position": "G",
    "stat": "reb",
-   "projection": 3.3,
+   "projection": 3.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -317,7 +317,7 @@
    "team": "ORL",
    "position": "G",
    "stat": "ast",
-   "projection": 3.1,
+   "projection": 3.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -328,7 +328,7 @@
    "team": "ORL",
    "position": "G",
    "stat": "pra",
-   "projection": 23.1,
+   "projection": 23.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -339,7 +339,7 @@
    "team": "ORL",
    "position": "F",
    "stat": "min",
-   "projection": 33.8,
+   "projection": 34.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -350,7 +350,7 @@
    "team": "ORL",
    "position": "F",
    "stat": "pts",
-   "projection": 22.6,
+   "projection": 22.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -361,7 +361,7 @@
    "team": "ORL",
    "position": "F",
    "stat": "reb",
-   "projection": 6.3,
+   "projection": 6.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -372,117 +372,117 @@
    "team": "ORL",
    "position": "F",
    "stat": "ast",
-   "projection": 6.7,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Franz Wagner",
-   "playerId": "espn:4566434",
-   "team": "ORL",
-   "position": "F",
-   "stat": "pra",
-   "projection": 35.6,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Kevin Porter Jr.",
-   "playerId": "espn:4397140",
-   "team": "ORL",
-   "position": "G",
-   "stat": "min",
-   "projection": 23.9,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Kevin Porter Jr.",
-   "playerId": "espn:4397140",
-   "team": "ORL",
-   "position": "G",
-   "stat": "pts",
-   "projection": 12.2,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Kevin Porter Jr.",
-   "playerId": "espn:4397140",
-   "team": "ORL",
-   "position": "G",
-   "stat": "reb",
-   "projection": 3.7,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Kevin Porter Jr.",
-   "playerId": "espn:4397140",
-   "team": "ORL",
-   "position": "G",
-   "stat": "ast",
-   "projection": 5.0,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Kevin Porter Jr.",
-   "playerId": "espn:4397140",
-   "team": "ORL",
-   "position": "G",
-   "stat": "pra",
-   "projection": 20.9,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Paolo Banchero",
-   "playerId": "espn:4432573",
-   "team": "ORL",
-   "position": "F",
-   "stat": "min",
-   "projection": 31.6,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Paolo Banchero",
-   "playerId": "espn:4432573",
-   "team": "ORL",
-   "position": "F",
-   "stat": "pts",
-   "projection": 22.5,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Paolo Banchero",
-   "playerId": "espn:4432573",
-   "team": "ORL",
-   "position": "F",
-   "stat": "reb",
    "projection": 6.8,
    "basis": "model",
    "actual": null,
    "grade": null
   },
   {
+   "player": "Franz Wagner",
+   "playerId": "espn:4566434",
+   "team": "ORL",
+   "position": "F",
+   "stat": "pra",
+   "projection": 36.1,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Kevin Porter Jr.",
+   "playerId": "espn:4397140",
+   "team": "ORL",
+   "position": "G",
+   "stat": "min",
+   "projection": 25.3,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Kevin Porter Jr.",
+   "playerId": "espn:4397140",
+   "team": "ORL",
+   "position": "G",
+   "stat": "pts",
+   "projection": 12.8,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Kevin Porter Jr.",
+   "playerId": "espn:4397140",
+   "team": "ORL",
+   "position": "G",
+   "stat": "reb",
+   "projection": 4.0,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Kevin Porter Jr.",
+   "playerId": "espn:4397140",
+   "team": "ORL",
+   "position": "G",
+   "stat": "ast",
+   "projection": 5.2,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Kevin Porter Jr.",
+   "playerId": "espn:4397140",
+   "team": "ORL",
+   "position": "G",
+   "stat": "pra",
+   "projection": 22.0,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Paolo Banchero",
+   "playerId": "espn:4432573",
+   "team": "ORL",
+   "position": "F",
+   "stat": "min",
+   "projection": 32.7,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Paolo Banchero",
+   "playerId": "espn:4432573",
+   "team": "ORL",
+   "position": "F",
+   "stat": "pts",
+   "projection": 23.1,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Paolo Banchero",
+   "playerId": "espn:4432573",
+   "team": "ORL",
+   "position": "F",
+   "stat": "reb",
+   "projection": 7.0,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
    "player": "Paolo Banchero",
    "playerId": "espn:4432573",
    "team": "ORL",
    "position": "F",
    "stat": "ast",
-   "projection": 5.9,
+   "projection": 6.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -493,7 +493,7 @@
    "team": "ORL",
    "position": "F",
    "stat": "pra",
-   "projection": 35.2,
+   "projection": 36.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -504,7 +504,7 @@
    "team": "ORL",
    "position": "C",
    "stat": "min",
-   "projection": 30.4,
+   "projection": 31.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -515,7 +515,7 @@
    "team": "ORL",
    "position": "C",
    "stat": "pts",
-   "projection": 10.6,
+   "projection": 10.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -526,7 +526,7 @@
    "team": "ORL",
    "position": "C",
    "stat": "reb",
-   "projection": 7.9,
+   "projection": 8.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -537,7 +537,7 @@
    "team": "ORL",
    "position": "C",
    "stat": "ast",
-   "projection": 1.5,
+   "projection": 1.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -548,7 +548,7 @@
    "team": "ORL",
    "position": "C",
    "stat": "pra",
-   "projection": 19.9,
+   "projection": 20.5,
    "basis": "model",
    "actual": null,
    "grade": null
