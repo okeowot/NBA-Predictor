@@ -1,6 +1,6 @@
 {
  "date": "2026-11-27",
- "capturedAt": "2026-11-28T00:01:02Z",
+ "capturedAt": "2026-11-28T02:00:18Z",
  "players": [
   {
    "team": "ATL",
@@ -187,10 +187,10 @@
    "playerId": "espn:None",
    "player": "Kyrie Irving",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Irving (knee) is listed as questionable for Friday's game against the Suns due to left knee injury management.",
-   "returnDate": "2026-11-27",
-   "updated": "2026-11-27T19:07Z"
+   "status": "Out",
+   "note": "Irving (knee) has been ruled out for Friday's game against the Suns, Noah Weber of TheSmokingCuban.com reports.",
+   "returnDate": "2026-11-30",
+   "updated": "2026-11-28T00:30Z"
   },
   {
    "team": "DAL",
@@ -288,9 +288,9 @@
    "player": "Stephen Curry",
    "position": "G",
    "status": "Out",
-   "note": "Curry (abdomen) will be re-evaluated Friday after Thanksgiving, Anthony Slater of ESPN.com reports.",
+   "note": "Curry (abdomen/oblique) has been ruled out for each of the Warriors' next three games, Anthony Slater of ESPN.com reports",
    "returnDate": "2026-12-12",
-   "updated": "2026-11-26T01:36Z"
+   "updated": "2026-11-28T00:47Z"
   },
   {
    "team": "GS",
@@ -387,20 +387,10 @@
    "playerId": "espn:None",
    "player": "Isaiah Stewart",
    "position": "C",
-   "status": "Day-To-Day",
-   "note": "Stewart is questionable for Friday's game against the Timberwolves due to right hip soreness.",
-   "returnDate": "2026-11-27",
-   "updated": "2026-11-26T23:27Z"
-  },
-  {
-   "team": "MEM",
-   "playerId": "espn:None",
-   "player": "Zach Edey",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Edey (ankle) is questionable for Friday's game against the Timberwolves.",
-   "returnDate": "2026-11-27",
-   "updated": "2026-11-26T23:24Z"
+   "status": "Out",
+   "note": "Stewart (hip) is out for Friday's game against the Timberwolves, Jon Krawczynski of The Athletic reports.",
+   "returnDate": "2026-11-29",
+   "updated": "2026-11-28T00:26Z"
   },
   {
    "team": "MEM",
@@ -505,22 +495,12 @@
   {
    "team": "NO",
    "playerId": "espn:None",
-   "player": "Trendon Watford",
-   "position": "F",
-   "status": "Out",
-   "note": "Watford (ankle) is probable for Friday's game against the Clippers.",
-   "returnDate": "2026-11-27",
-   "updated": "2026-11-26T21:22Z"
-  },
-  {
-   "team": "NO",
-   "playerId": "espn:None",
    "player": "Bennedict Mathurin",
    "position": "G",
    "status": "Out",
-   "note": "Mathurin (foot) is doubtful for Friday's game against the Clippers.",
-   "returnDate": "2026-11-27",
-   "updated": "2026-11-26T21:21Z"
+   "note": "Mathurin (foot) is out for Friday's game against the Clippers.",
+   "returnDate": "2026-11-29",
+   "updated": "2026-11-28T01:22Z"
   },
   {
    "team": "NO",
@@ -655,6 +635,16 @@
   {
    "team": "ORL",
    "playerId": "espn:None",
+   "player": "Colin Castleton",
+   "position": "C",
+   "status": "Out",
+   "note": "Castleton totaled five points (2-4 FG, 1-1 3Pt) and four rebounds in seven minutes during Tuesday's 132-116 preseason win over the Cavaliers.",
+   "returnDate": "2026-11-29",
+   "updated": "2026-11-28T01:53Z"
+  },
+  {
+   "team": "ORL",
+   "playerId": "espn:None",
    "player": "Kevin Porter Jr.",
    "position": "G",
    "status": "Out",
@@ -671,16 +661,6 @@
    "note": "Black (back) is questionable for Saturday's game against the Wizards.",
    "returnDate": "2026-11-28",
    "updated": "2026-11-27T21:05Z"
-  },
-  {
-   "team": "ORL",
-   "playerId": "espn:None",
-   "player": "Colin Castleton",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Castleton totaled five points (2-4 FG, 1-1 3Pt) and four rebounds in seven minutes during Tuesday's 132-116 preseason win over the Cavaliers.",
-   "returnDate": "2026-11-27",
-   "updated": "2026-11-26T16:10Z"
   },
   {
    "team": "ORL",
@@ -741,16 +721,6 @@
    "note": "Brown (hamstring) underwent an MRI that showed no signs of a new injury or re-aggravation, but he didn't travel with the team for the road trip, so he will miss the team's next two games, Kris Rhim of ESPN reports.",
    "returnDate": "2026-12-01",
    "updated": "2026-11-27T23:15Z"
-  },
-  {
-   "team": "PHI",
-   "playerId": "espn:None",
-   "player": "Joel Embiid",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Embiid (illness) was at shootaround for the 76ers on Friday, Chris Hine of The Philly Inquirer reports.",
-   "returnDate": "2026-11-27",
-   "updated": "2026-11-27T16:32Z"
   },
   {
    "team": "PHI",
@@ -855,26 +825,6 @@
   {
    "team": "SA",
    "playerId": "espn:None",
-   "player": "Dylan Harper",
-   "position": "G",
-   "status": "Out",
-   "note": "Harper (hip) participated in Friday's morning shootaround, per Matt Guzman of SI.com.",
-   "returnDate": "2026-11-27",
-   "updated": "2026-11-27T18:51Z"
-  },
-  {
-   "team": "SA",
-   "playerId": "espn:None",
-   "player": "De'Aaron Fox",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Fox (shin) is questionable for Friday's game against the Lakers.",
-   "returnDate": "2026-11-27",
-   "updated": "2026-11-26T23:35Z"
-  },
-  {
-   "team": "SA",
-   "playerId": "espn:None",
    "player": "Tobias Harris",
    "position": "F",
    "status": "Out",
@@ -927,30 +877,10 @@
    "playerId": "espn:None",
    "player": "Mo Bamba",
    "position": "C",
-   "status": "Day-To-Day",
-   "note": "Bamba (illness) is listed as questionable for Friday's game against the Nuggets, according to the Jazz's injury report.",
-   "returnDate": "2026-11-27",
-   "updated": "2026-11-27T16:41Z"
-  },
-  {
-   "team": "UTAH",
-   "playerId": "espn:None",
-   "player": "Jaxson Hayes",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Hayes (knee) is questionable for Friday's game against the Nuggets.",
-   "returnDate": "2026-11-27",
-   "updated": "2026-11-27T00:11Z"
-  },
-  {
-   "team": "UTAH",
-   "playerId": "espn:None",
-   "player": "Jusuf Nurkic",
-   "position": "C",
    "status": "Out",
-   "note": "Nurkic (foot) is questionable for Friday's game against the Nuggets.",
-   "returnDate": "2026-11-27",
-   "updated": "2026-11-27T00:08Z"
+   "note": "Bamba (illness) has been ruled out for Friday's game against the Nuggets.",
+   "returnDate": "2026-11-29",
+   "updated": "2026-11-28T01:37Z"
   },
   {
    "team": "UTAH",
