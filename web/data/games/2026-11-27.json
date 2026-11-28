@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-11-27",
- "generatedAt": "2026-11-28T04:42:55Z",
+ "generatedAt": "2026-11-28T07:49:41Z",
  "games": [
   {
    "id": "2026-11-27_MIA_NY",
@@ -331,7 +331,7 @@
    "seasonType": "regular",
    "away": "DEN",
    "home": "UTAH",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261123_205704",
     "frozenAt": "2026-11-28T02:00:18Z",
@@ -358,7 +358,17 @@
     "provider": "Draft Kings",
     "asOf": "2026-11-28T02:00:18Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 120,
+     "home": 107
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "miss",
+     "total": "miss"
+    }
+   },
    "injuries": []
   },
   {
@@ -367,7 +377,7 @@
    "seasonType": "regular",
    "away": "GS",
    "home": "POR",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261123_205704",
     "frozenAt": "2026-11-28T02:00:18Z",
@@ -394,7 +404,17 @@
     "provider": "Draft Kings",
     "asOf": "2026-11-28T02:00:18Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 94,
+     "home": 116
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "miss",
+     "total": "miss"
+    }
+   },
    "injuries": []
   },
   {
@@ -403,7 +423,7 @@
    "seasonType": "regular",
    "away": "LAL",
    "home": "SA",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261123_205704",
     "frozenAt": "2026-11-28T02:00:18Z",
@@ -430,7 +450,17 @@
     "provider": "Draft Kings",
     "asOf": "2026-11-28T02:00:18Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 96,
+     "home": 99
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "miss",
+     "total": "hit"
+    }
+   },
    "injuries": []
   },
   {
@@ -439,7 +469,7 @@
    "seasonType": "regular",
    "away": "NO",
    "home": "LAC",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261123_205704",
     "frozenAt": "2026-11-28T02:00:18Z",
@@ -466,7 +496,17 @@
     "provider": "Draft Kings",
     "asOf": "2026-11-28T02:00:18Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 105,
+     "home": 104
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "miss",
+     "total": "miss"
+    }
+   },
    "injuries": []
   }
  ]
