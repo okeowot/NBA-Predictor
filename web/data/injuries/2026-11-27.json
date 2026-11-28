@@ -1,6 +1,6 @@
 {
  "date": "2026-11-27",
- "capturedAt": "2026-11-27T22:12:11Z",
+ "capturedAt": "2026-11-28T00:01:02Z",
  "players": [
   {
    "team": "ATL",
@@ -85,22 +85,22 @@
   {
    "team": "CHA",
    "playerId": "espn:None",
+   "player": "Grayson Allen",
+   "position": "G",
+   "status": "Out",
+   "note": "Allen (concussion) is questionable for Saturday's game against the Nets.",
+   "returnDate": "2026-11-28",
+   "updated": "2026-11-27T22:17Z"
+  },
+  {
+   "team": "CHA",
+   "playerId": "espn:None",
    "player": "Ryan Kalkbrenner",
    "position": "C",
    "status": "Day-To-Day",
    "note": "Kalkbrenner (hip) is probable for Saturday's matchup with Brooklyn.",
    "returnDate": "2026-11-28",
    "updated": "2026-11-27T22:04Z"
-  },
-  {
-   "team": "CHA",
-   "playerId": "espn:None",
-   "player": "Grayson Allen",
-   "position": "G",
-   "status": "Out",
-   "note": "Allen (concussion) has been ruled out for Wednesday's game against Chicago.",
-   "returnDate": "2026-11-28",
-   "updated": "2026-11-25T17:39Z"
   },
   {
    "team": "CHA",
@@ -335,12 +335,12 @@
   {
    "team": "IND",
    "playerId": "espn:None",
-   "player": "Larry Nance Jr.",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Nance (ankle) is probable for Friday's game against the 76ers.",
-   "returnDate": "2026-11-27",
-   "updated": "2026-11-27T18:07Z"
+   "player": "T.J. McConnell",
+   "position": "G",
+   "status": "Out",
+   "note": "McConnell (hamstring) has been ruled out for Friday's game against the 76ers, Alex Golden of SI.com reports.",
+   "returnDate": "2026-11-28",
+   "updated": "2026-11-27T23:02Z"
   },
   {
    "team": "IND",
@@ -351,26 +351,6 @@
    "note": "Haliburton (hamstring) has been ruled out per Scott Agness of FieldhouseFiles.com for Friday's game against the 76ers. The guard participated in practice activities earlier this week as he continues working toward his return.",
    "returnDate": "2026-12-13",
    "updated": "2026-11-27T16:20Z"
-  },
-  {
-   "team": "IND",
-   "playerId": "espn:None",
-   "player": "Kelly Oubre Jr.",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Oubre is questionable for Friday's game against the 76ers due to a right hand laceration.",
-   "returnDate": "2026-11-27",
-   "updated": "2026-11-27T00:42Z"
-  },
-  {
-   "team": "IND",
-   "playerId": "espn:None",
-   "player": "T.J. McConnell",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "McConnell (hamstring) is questionable for Friday's game against the 76ers.",
-   "returnDate": "2026-11-27",
-   "updated": "2026-11-26T22:29Z"
   },
   {
    "team": "IND",
@@ -471,16 +451,6 @@
    "note": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
    "returnDate": "2026-12-01",
    "updated": "2026-11-07T17:24Z"
-  },
-  {
-   "team": "MIA",
-   "playerId": "espn:None",
-   "player": "Giannis Antetokounmpo",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Antetokounmpo is probable for Friday's game against the Knicks due to right groin tendinitis.",
-   "returnDate": "2026-11-27",
-   "updated": "2026-11-26T21:15Z"
   },
   {
    "team": "MIL",
@@ -605,16 +575,6 @@
   {
    "team": "NY",
    "playerId": "espn:None",
-   "player": "Karl-Anthony Towns",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Towns is questionable for Friday's game against the Heat due to a right abdominal contusion.",
-   "returnDate": "2026-11-27",
-   "updated": "2026-11-27T16:51Z"
-  },
-  {
-   "team": "NY",
-   "playerId": "espn:None",
    "player": "Andre Drummond",
    "position": "C",
    "status": "Out",
@@ -628,9 +588,19 @@
    "player": "Nikola Topic",
    "position": "G",
    "status": "Out",
-   "note": "Topic (hip) is listed as out for Wednesday's game versus Minnesota.",
-   "returnDate": "2026-11-28",
-   "updated": "2026-11-24T23:29Z"
+   "note": "Topic (hip) is out for Saturday's game against the Bucks, Brandon Rahbar of DailyThunder.com reports.",
+   "returnDate": "2026-12-13",
+   "updated": "2026-11-27T23:49Z"
+  },
+  {
+   "team": "OKC",
+   "playerId": "espn:None",
+   "player": "Aday Mara",
+   "position": "C",
+   "status": "Out",
+   "note": "Mara (leg) is out for Saturday's game versus the Bucks, per Clemente Almanza of USA Today.",
+   "returnDate": "2026-11-30",
+   "updated": "2026-11-27T23:10Z"
   },
   {
    "team": "OKC",
@@ -641,16 +611,6 @@
    "note": "Williams (back) is listed as out for Wednesday's game against Minnesota.",
    "returnDate": "2026-11-28",
    "updated": "2026-11-24T23:24Z"
-  },
-  {
-   "team": "OKC",
-   "playerId": "espn:None",
-   "player": "Aday Mara",
-   "position": "C",
-   "status": "Out",
-   "note": "Mara (leg) is out for Wednesday's game versus the Timberwolves.",
-   "returnDate": "2026-11-28",
-   "updated": "2026-11-24T23:19Z"
   },
   {
    "team": "OKC",
@@ -765,12 +725,12 @@
   {
    "team": "PHI",
    "playerId": "espn:None",
-   "player": "Joel Embiid",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Embiid (illness) was at shootaround for the 76ers on Friday, Chris Hine of The Philly Inquirer reports.",
-   "returnDate": "2026-11-27",
-   "updated": "2026-11-27T16:32Z"
+   "player": "Dean Wade",
+   "position": "F",
+   "status": "Out",
+   "note": "Wade (hamstring) is out for Friday's game against the Pacers, Austin Krell of Vertical 76 reports.",
+   "returnDate": "2026-11-28",
+   "updated": "2026-11-27T23:33Z"
   },
   {
    "team": "PHI",
@@ -778,9 +738,19 @@
    "player": "Jaylen Brown",
    "position": "G",
    "status": "Out",
-   "note": "Brown (hamstring) is out for Friday's game against the Pacers.",
-   "returnDate": "2026-11-28",
-   "updated": "2026-11-26T22:13Z"
+   "note": "Brown (hamstring) underwent an MRI that showed no signs of a new injury or re-aggravation, but he didn't travel with the team for the road trip, so he will miss the team's next two games, Kris Rhim of ESPN reports.",
+   "returnDate": "2026-12-01",
+   "updated": "2026-11-27T23:15Z"
+  },
+  {
+   "team": "PHI",
+   "playerId": "espn:None",
+   "player": "Joel Embiid",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Embiid (illness) was at shootaround for the 76ers on Friday, Chris Hine of The Philly Inquirer reports.",
+   "returnDate": "2026-11-27",
+   "updated": "2026-11-27T16:32Z"
   },
   {
    "team": "PHI",
@@ -921,16 +891,6 @@
    "note": "Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports.",
    "returnDate": "2026-12-03",
    "updated": "2026-10-05T21:43Z"
-  },
-  {
-   "team": "TOR",
-   "playerId": "espn:None",
-   "player": "Alijah Martin",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Martin is questionable for Friday's game against the Nets due to left knee soreness.",
-   "returnDate": "2026-11-27",
-   "updated": "2026-11-26T21:18Z"
   },
   {
    "team": "TOR",
