@@ -1,7 +1,7 @@
 {
  "gameId": "2026-11-28_IND_CHI",
  "modelVersion": "20261123_210601",
- "frozenAt": "2026-11-28T02:00:18Z",
+ "frozenAt": "2026-11-28T03:53:03Z",
  "props": [
   {
    "player": "Caleb Wilson",
@@ -9,7 +9,7 @@
    "team": "CHI",
    "position": "F",
    "stat": "min",
-   "projection": 26.4,
+   "projection": 26.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -53,7 +53,7 @@
    "team": "CHI",
    "position": "F",
    "stat": "pra",
-   "projection": 24.3,
+   "projection": 24.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -64,7 +64,7 @@
    "team": "CHI",
    "position": "F",
    "stat": "min",
-   "projection": 24.6,
+   "projection": 24.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -78,7 +78,8 @@
    "projection": 8.2,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 11.5
   },
   {
    "player": "Isaac Okoro",
@@ -89,7 +90,8 @@
    "projection": 2.9,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 2.5
   },
   {
    "player": "Isaac Okoro",
@@ -100,7 +102,8 @@
    "projection": 1.7,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 1.5
   },
   {
    "player": "Isaac Okoro",
@@ -111,7 +114,8 @@
    "projection": 12.8,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 16.5
   },
   {
    "player": "Josh Giddey",
@@ -119,7 +123,7 @@
    "team": "CHI",
    "position": "G",
    "stat": "min",
-   "projection": 27.8,
+   "projection": 27.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -133,7 +137,8 @@
    "projection": 11.5,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 13.5
   },
   {
    "player": "Josh Giddey",
@@ -144,7 +149,8 @@
    "projection": 6.6,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 7.5
   },
   {
    "player": "Josh Giddey",
@@ -152,10 +158,11 @@
    "team": "CHI",
    "position": "G",
    "stat": "ast",
-   "projection": 9.4,
+   "projection": 9.5,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 8.5
   },
   {
    "player": "Josh Giddey",
@@ -166,7 +173,8 @@
    "projection": 27.6,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 29.5
   },
   {
    "player": "Matas Buzelis",
@@ -174,7 +182,7 @@
    "team": "CHI",
    "position": "F",
    "stat": "min",
-   "projection": 28.2,
+   "projection": 28.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -188,7 +196,8 @@
    "projection": 16.1,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 18.5
   },
   {
    "player": "Matas Buzelis",
@@ -196,10 +205,11 @@
    "team": "CHI",
    "position": "F",
    "stat": "reb",
-   "projection": 5.3,
+   "projection": 5.2,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 5.5
   },
   {
    "player": "Matas Buzelis",
@@ -210,7 +220,8 @@
    "projection": 1.8,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 1.5
   },
   {
    "player": "Matas Buzelis",
@@ -221,7 +232,8 @@
    "projection": 23.2,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 26.5
   },
   {
    "player": "Norman Powell",
@@ -229,7 +241,7 @@
    "team": "CHI",
    "position": "G",
    "stat": "min",
-   "projection": 27.0,
+   "projection": 26.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -284,7 +296,7 @@
    "team": "IND",
    "position": "G",
    "stat": "min",
-   "projection": 26.6,
+   "projection": 26.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -295,7 +307,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pts",
-   "projection": 10.6,
+   "projection": 10.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -317,7 +329,7 @@
    "team": "IND",
    "position": "G",
    "stat": "ast",
-   "projection": 2.1,
+   "projection": 2.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -328,7 +340,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pra",
-   "projection": 15.9,
+   "projection": 15.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -339,7 +351,7 @@
    "team": "IND",
    "position": "G",
    "stat": "min",
-   "projection": 31.1,
+   "projection": 30.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -350,7 +362,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pts",
-   "projection": 15.5,
+   "projection": 15.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -361,7 +373,7 @@
    "team": "IND",
    "position": "G",
    "stat": "reb",
-   "projection": 2.4,
+   "projection": 2.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -372,7 +384,7 @@
    "team": "IND",
    "position": "G",
    "stat": "ast",
-   "projection": 7.6,
+   "projection": 7.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -383,7 +395,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pra",
-   "projection": 25.5,
+   "projection": 25.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -394,7 +406,7 @@
    "team": "IND",
    "position": "G",
    "stat": "min",
-   "projection": 24.9,
+   "projection": 24.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -405,7 +417,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pts",
-   "projection": 12.1,
+   "projection": 11.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -416,7 +428,7 @@
    "team": "IND",
    "position": "G",
    "stat": "reb",
-   "projection": 3.9,
+   "projection": 3.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -427,7 +439,7 @@
    "team": "IND",
    "position": "G",
    "stat": "ast",
-   "projection": 1.1,
+   "projection": 1.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -438,7 +450,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pra",
-   "projection": 17.1,
+   "projection": 16.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -449,7 +461,7 @@
    "team": "IND",
    "position": "F",
    "stat": "min",
-   "projection": 31.4,
+   "projection": 30.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -460,7 +472,7 @@
    "team": "IND",
    "position": "F",
    "stat": "pts",
-   "projection": 22.4,
+   "projection": 21.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -471,7 +483,7 @@
    "team": "IND",
    "position": "F",
    "stat": "reb",
-   "projection": 6.0,
+   "projection": 5.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -482,7 +494,7 @@
    "team": "IND",
    "position": "F",
    "stat": "ast",
-   "projection": 3.4,
+   "projection": 3.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -493,7 +505,7 @@
    "team": "IND",
    "position": "F",
    "stat": "pra",
-   "projection": 31.8,
+   "projection": 30.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -504,7 +516,7 @@
    "team": "IND",
    "position": "G",
    "stat": "min",
-   "projection": 29.9,
+   "projection": 28.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -515,7 +527,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pts",
-   "projection": 17.2,
+   "projection": 16.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -526,7 +538,7 @@
    "team": "IND",
    "position": "G",
    "stat": "reb",
-   "projection": 4.3,
+   "projection": 4.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -537,7 +549,7 @@
    "team": "IND",
    "position": "G",
    "stat": "ast",
-   "projection": 8.1,
+   "projection": 7.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -548,7 +560,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pra",
-   "projection": 29.6,
+   "projection": 28.6,
    "basis": "model",
    "actual": null,
    "grade": null
