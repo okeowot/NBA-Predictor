@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "capturedAt": "2026-11-29T00:40:24Z",
+ "capturedAt": "2026-11-29T03:01:43Z",
  "players": [
   {
    "team": "ATL",
@@ -8,9 +8,9 @@
    "player": "Jock Landale",
    "position": "C",
    "status": "Out",
-   "note": "Landale (hip) is out for Friday's game against the Celtics.",
-   "returnDate": "2026-11-29",
-   "updated": "2026-11-26T22:44Z"
+   "note": "Landale (toe) has been ruled out for Sunday's game against the Knicks.",
+   "returnDate": "2026-12-01",
+   "updated": "2026-11-29T02:13Z"
   },
   {
    "team": "ATL",
@@ -158,9 +158,9 @@
    "player": "Nae'Qwan Tomlin",
    "position": "F",
    "status": "Out",
-   "note": "Tomlin (back) will remain on the inactive list for Wednesday's game against the Grizzlies.",
-   "returnDate": "2026-11-29",
-   "updated": "2026-11-17T22:18Z"
+   "note": "Tomlin (back) will remain on the inactive list for Sunday's game against the Heat.",
+   "returnDate": "2026-12-15",
+   "updated": "2026-11-29T01:45Z"
   },
   {
    "team": "CLE",
@@ -288,9 +288,9 @@
    "player": "Gui Santos",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Santos exited Friday's game against the Trail Blazers with a knee injury in the second half and won't return.",
+   "note": "Santos (knee) is questionable for Sunday's game against the Clippers.",
    "returnDate": "2026-11-29",
-   "updated": "2026-11-28T16:15Z"
+   "updated": "2026-11-29T01:06Z"
   },
   {
    "team": "GS",
@@ -388,9 +388,9 @@
    "player": "Yanic Konan Niederhauser",
    "position": "C",
    "status": "Day-To-Day",
-   "note": "Niederhauser suffered a right toe injury during Friday's game against the Pelicans and won't return, Joey Linn of SI.com reports.",
+   "note": "Niederhauser (toe) is questionable to suit up for Sunday's game against the Warriors.",
    "returnDate": "2026-11-29",
-   "updated": "2026-11-28T13:57Z"
+   "updated": "2026-11-29T01:11Z"
   },
   {
    "team": "LAC",
@@ -485,6 +485,16 @@
   {
    "team": "MIL",
    "playerId": "espn:None",
+   "player": "Myles Turner",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Turner (leg) exited Saturday's game versus the Thunder, Steve McGehee of News 9 Oklahoma City reports.",
+   "returnDate": "2026-11-28",
+   "updated": "2026-11-29T02:39Z"
+  },
+  {
+   "team": "MIL",
+   "playerId": "espn:None",
    "player": "Kasparas Jakucionis",
    "position": "G",
    "status": "Out",
@@ -525,12 +535,22 @@
   {
    "team": "MIN",
    "playerId": "espn:None",
+   "player": "Rudy Gobert",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Gobert (foot) is questionable for Sunday's game against the Kings.",
+   "returnDate": "2026-11-29",
+   "updated": "2026-11-29T01:19Z"
+  },
+  {
+   "team": "MIN",
+   "playerId": "espn:None",
    "player": "LaMelo Ball",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Ball (ankle) has been ruled out for Friday's game against the Grizzlies. The guard was previously questionable after spraining his left ankle during Wednesday's win over Oklahoma City.",
-   "returnDate": "2026-11-29",
-   "updated": "2026-11-28T16:15Z"
+   "status": "Out",
+   "note": "Ball (ankle) is out for Sunday's game against the Kings.",
+   "returnDate": "2026-12-01",
+   "updated": "2026-11-29T01:13Z"
   },
   {
    "team": "MIN",
@@ -568,9 +588,9 @@
    "player": "Bennedict Mathurin",
    "position": "G",
    "status": "Out",
-   "note": "Mathurin (foot) is out for Friday's game against the Clippers.",
+   "note": "Mathurin (foot) is questionable for Sunday's game against Portland.",
    "returnDate": "2026-11-29",
-   "updated": "2026-11-28T01:22Z"
+   "updated": "2026-11-29T02:50Z"
   },
   {
    "team": "NO",
@@ -715,22 +735,22 @@
   {
    "team": "ORL",
    "playerId": "espn:None",
-   "player": "Anthony Black",
+   "player": "Kevin Porter Jr.",
    "position": "G",
-   "status": "Out",
-   "note": "Black (back soreness) has been ruled out for Saturday's game at Washington, Jason Beede of the Orlando Sentinel reports.",
+   "status": "Day-To-Day",
+   "note": "Porter won't play Saturday against the Wizards as he's still in the process of getting up to speed on his conditioning.",
    "returnDate": "2026-11-29",
-   "updated": "2026-11-28T20:31Z"
+   "updated": "2026-11-29T00:52Z"
   },
   {
    "team": "ORL",
    "playerId": "espn:None",
-   "player": "Kevin Porter Jr.",
+   "player": "Anthony Black",
    "position": "G",
-   "status": "Out",
-   "note": "Porter won't play Saturday against the Wizards as he's still in the process of getting up to speed on his conditioning.",
+   "status": "Day-To-Day",
+   "note": "Black (back soreness) has been ruled out for Saturday's game at Washington, Jason Beede of the Orlando Sentinel reports.",
    "returnDate": "2026-11-29",
-   "updated": "2026-11-27T21:08Z"
+   "updated": "2026-11-29T00:52Z"
   },
   {
    "team": "ORL",
@@ -845,12 +865,32 @@
   {
    "team": "POR",
    "playerId": "espn:None",
+   "player": "Ja Morant",
+   "position": "G",
+   "status": "Out",
+   "note": "Morant (hamstring) is listed as questionable for Sunday's game against New Orleans.",
+   "returnDate": "2026-11-29",
+   "updated": "2026-11-29T01:16Z"
+  },
+  {
+   "team": "POR",
+   "playerId": "espn:None",
+   "player": "Yang Hansen",
+   "position": "C",
+   "status": "Out",
+   "note": "Yang (ankle) has been ruled out for Sunday's game against the Pelicans.",
+   "returnDate": "2026-12-01",
+   "updated": "2026-11-29T01:16Z"
+  },
+  {
+   "team": "POR",
+   "playerId": "espn:None",
    "player": "Damian Lillard",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Lillard (calf) has been ruled out for Friday's game against the Warriors. The veteran guard is dealing with right calf tightness and soreness.",
-   "returnDate": "2026-11-29",
-   "updated": "2026-11-28T16:13Z"
+   "status": "Out",
+   "note": "Lillard (calf) is out for Sunday's game against the Pelicans.",
+   "returnDate": "2026-12-01",
+   "updated": "2026-11-29T01:08Z"
   },
   {
    "team": "POR",
@@ -875,16 +915,6 @@
   {
    "team": "POR",
    "playerId": "espn:None",
-   "player": "Ja Morant",
-   "position": "G",
-   "status": "Out",
-   "note": "Head coach Micah Nori said Morant met with a doctor in Los Angeles, who gave him a positive outlook on his recovery from the hamstring injury. While Nori declined to update Morant's timetable, he added Morant \"may not be out for as long as we thought,\" Trail Blazers Insider Sean Highkin reports.",
-   "returnDate": "2026-12-01",
-   "updated": "2026-11-08T02:18Z"
-  },
-  {
-   "team": "POR",
-   "playerId": "espn:None",
    "player": "Shaedon Sharpe",
    "position": "G",
    "status": "Out",
@@ -898,9 +928,9 @@
    "player": "Zach LaVine",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "LaVine (knee) is listed as out for Wednesday's game versus the Warriors.",
+   "note": "LaVine (knee) is questionable for Sunday's game against the Timberwolves.",
    "returnDate": "2026-11-29",
-   "updated": "2026-11-26T05:33Z"
+   "updated": "2026-11-29T01:29Z"
   },
   {
    "team": "SAC",
@@ -951,6 +981,26 @@
    "note": "Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports.",
    "returnDate": "2026-12-03",
    "updated": "2026-10-05T21:43Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
+   "player": "Immanuel Quickley",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Quickley (foot) is questionable to play Sunday's game against Denver, Josh Lewenberg of TSN.ca reports.",
+   "returnDate": "2026-11-29",
+   "updated": "2026-11-29T00:36Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
+   "player": "Collin Murray-Boyles",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Murray-Boyles is questionable for Sunday's game against the Nuggets due to a left knee contusion, Josh Lewenberg of TSN.ca reports.",
+   "returnDate": "2026-11-29",
+   "updated": "2026-11-29T00:32Z"
   },
   {
    "team": "TOR",
@@ -1027,10 +1077,10 @@
    "playerId": "espn:None",
    "player": "Anthony Davis",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Davis (illness) has been ruled out for Saturday's game against Orlando.",
    "returnDate": "2026-11-30",
-   "updated": "2026-11-28T21:09Z"
+   "updated": "2026-11-29T00:53Z"
   },
   {
    "team": "WSH",
