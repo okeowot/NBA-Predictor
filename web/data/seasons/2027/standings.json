@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-11-29T03:02:17Z",
+ "updatedAt": "2026-11-29T07:28:52Z",
  "teams": [
   {
    "team": "SA",
@@ -11,14 +11,6 @@
    "pa": 2110
   },
   {
-   "team": "PHI",
-   "conference": "East",
-   "w": 16,
-   "l": 4,
-   "pf": 2297,
-   "pa": 2233
-  },
-  {
    "team": "LAL",
    "conference": "West",
    "w": 15,
@@ -27,20 +19,28 @@
    "pa": 2128
   },
   {
+   "team": "PHI",
+   "conference": "East",
+   "w": 16,
+   "l": 5,
+   "pf": 2390,
+   "pa": 2364
+  },
+  {
+   "team": "HOU",
+   "conference": "West",
+   "w": 15,
+   "l": 5,
+   "pf": 2373,
+   "pa": 2181
+  },
+  {
    "team": "MEM",
    "conference": "West",
    "w": 15,
    "l": 5,
    "pf": 2395,
    "pa": 2212
-  },
-  {
-   "team": "HOU",
-   "conference": "West",
-   "w": 14,
-   "l": 5,
-   "pf": 2242,
-   "pa": 2088
   },
   {
    "team": "MIN",
@@ -115,20 +115,20 @@
    "pa": 2127
   },
   {
-   "team": "OKC",
-   "conference": "West",
-   "w": 10,
-   "l": 9,
-   "pf": 2147,
-   "pa": 2097
-  },
-  {
    "team": "GS",
    "conference": "West",
    "w": 10,
    "l": 9,
    "pf": 2114,
    "pa": 2131
+  },
+  {
+   "team": "OKC",
+   "conference": "West",
+   "w": 10,
+   "l": 10,
+   "pf": 2258,
+   "pa": 2216
   },
   {
    "team": "PHX",
@@ -163,6 +163,14 @@
    "pa": 1998
   },
   {
+   "team": "CHI",
+   "conference": "East",
+   "w": 7,
+   "l": 12,
+   "pf": 2203,
+   "pa": 2313
+  },
+  {
    "team": "WSH",
    "conference": "East",
    "w": 7,
@@ -171,20 +179,12 @@
    "pa": 2324
   },
   {
-   "team": "CHI",
-   "conference": "East",
-   "w": 6,
-   "l": 12,
-   "pf": 2095,
-   "pa": 2206
-  },
-  {
    "team": "IND",
    "conference": "East",
    "w": 6,
-   "l": 13,
-   "pf": 2110,
-   "pa": 2194
+   "l": 14,
+   "pf": 2217,
+   "pa": 2302
   },
   {
    "team": "NO",
@@ -227,20 +227,20 @@
    "pa": 2312
   },
   {
+   "team": "MIL",
+   "conference": "East",
+   "w": 3,
+   "l": 18,
+   "pf": 2289,
+   "pa": 2508
+  },
+  {
    "team": "SAC",
    "conference": "West",
    "w": 2,
    "l": 16,
    "pf": 1926,
    "pa": 2158
-  },
-  {
-   "team": "MIL",
-   "conference": "East",
-   "w": 2,
-   "l": 18,
-   "pf": 2170,
-   "pa": 2397
   }
  ]
 }
