@@ -1,5 +1,5 @@
 {
-  "trainedOnGames": 31062,
+  "trainedOnGames": 31212,
   "featureCount": 128,
   "features": [
     "season_day",
@@ -146,18 +146,18 @@
     "seasons": "2015-2026",
     "scope": "regular season",
     "games": 14440,
-    "logLoss": 0.60352450961074,
-    "brier": 0.2084203599862719,
-    "winnerAccuracy": 0.6716066481994459,
-    "marginRmse": 13.075336779751346,
+    "logLoss": 0.6035135133286178,
+    "brier": 0.2084152844104671,
+    "winnerAccuracy": 0.6717451523545707,
+    "marginRmse": 13.075315255140225,
     "totalRmse": 18.628447511195468,
     "bookGames": 7309,
     "bookLogLoss": 0.596568345624609,
-    "modelLogLossOnBookGames": 0.6076315823552343,
+    "modelLogLossOnBookGames": 0.6076311689042893,
     "bookWinnerAccuracy": 0.680394034751676,
     "modelAccuracyOnBookGames": 0.6695854426050075,
     "bookSpreadRmse": 13.4450012988515,
-    "modelSpreadRmseOnBookGames": 13.682316174484583,
+    "modelSpreadRmseOnBookGames": 13.682309732018442,
     "atsWinRate": 0.5010421008753647,
     "atsGames": 7197,
     "bookTotalRmse": 18.0262716640283,
@@ -168,55 +168,55 @@
     "calibration": [
       {
         "bin": "0.0-0.2",
-        "predicted": 0.16563206295180818,
+        "predicted": 0.1656717942786938,
         "actual": 0.13793103448275862,
         "n": 464
       },
       {
         "bin": "0.2-0.3",
-        "predicted": 0.2550016710408387,
+        "predicted": 0.2550435542520088,
         "actual": 0.2687296416938111,
         "n": 1228
       },
       {
         "bin": "0.3-0.4",
-        "predicted": 0.35184777120257255,
-        "actual": 0.3620159803318992,
-        "n": 1627
+        "predicted": 0.35181140989130655,
+        "actual": 0.36123076923076924,
+        "n": 1625
       },
       {
         "bin": "0.4-0.5",
-        "predicted": 0.4505272058515332,
-        "actual": 0.4565425023877746,
-        "n": 2094
+        "predicted": 0.4505016204830267,
+        "actual": 0.45658396946564883,
+        "n": 2096
       },
       {
         "bin": "0.5-0.6",
-        "predicted": 0.5508687842938373,
-        "actual": 0.5479148181011535,
-        "n": 2254
+        "predicted": 0.5509066443649503,
+        "actual": 0.5485587583148559,
+        "n": 2255
       },
       {
         "bin": "0.6-0.7",
-        "predicted": 0.6494727794970734,
-        "actual": 0.6516103692065985,
-        "n": 2546
+        "predicted": 0.649433455510265,
+        "actual": 0.6514555468135327,
+        "n": 2542
       },
       {
         "bin": "0.7-0.8",
-        "predicted": 0.7495178357227532,
-        "actual": 0.7382032667876588,
-        "n": 2204
+        "predicted": 0.7494392882405485,
+        "actual": 0.7379873073436083,
+        "n": 2206
       },
       {
         "bin": "0.8-0.9",
-        "predicted": 0.845793111639744,
-        "actual": 0.8199052132701422,
-        "n": 1688
+        "predicted": 0.8457845723390078,
+        "actual": 0.8200118413262285,
+        "n": 1689
       },
       {
         "bin": "0.9-1.0",
-        "predicted": 0.9184894389187239,
+        "predicted": 0.9185060229239979,
         "actual": 0.9522388059701492,
         "n": 335
       }
@@ -225,43 +225,43 @@
       {
         "season": 2015,
         "games": 1230,
-        "logLoss": 0.583549606731702,
+        "logLoss": 0.5835496067311576,
         "winnerAccuracy": 0.6951219512195121
       },
       {
         "season": 2016,
         "games": 1230,
-        "logLoss": 0.577737747551676,
+        "logLoss": 0.57773774755488,
         "winnerAccuracy": 0.6886178861788618
       },
       {
         "season": 2017,
         "games": 1229,
-        "logLoss": 0.6208401169062145,
+        "logLoss": 0.6208401169062251,
         "winnerAccuracy": 0.6541903986981286
       },
       {
         "season": 2018,
         "games": 1229,
-        "logLoss": 0.6037623916107835,
+        "logLoss": 0.603762391610754,
         "winnerAccuracy": 0.6647681041497152
       },
       {
         "season": 2019,
         "games": 1230,
-        "logLoss": 0.6005023212331666,
+        "logLoss": 0.6005023224273833,
         "winnerAccuracy": 0.6691056910569105
       },
       {
         "season": 2020,
         "games": 1059,
-        "logLoss": 0.6180634082869628,
-        "winnerAccuracy": 0.6647780925401322
+        "logLoss": 0.6179134670118364,
+        "winnerAccuracy": 0.6666666666666666
       },
       {
         "season": 2021,
         "games": 1080,
-        "logLoss": 0.6258679900651304,
+        "logLoss": 0.6258679900648451,
         "winnerAccuracy": 0.6537037037037037,
         "bookWinnerAccuracy": 0.6570093457943925,
         "atsWinRate": 0.48530805687203793
@@ -269,7 +269,7 @@
       {
         "season": 2022,
         "games": 1230,
-        "logLoss": 0.6172274009705069,
+        "logLoss": 0.6172274009704409,
         "winnerAccuracy": 0.6585365853658537,
         "bookWinnerAccuracy": 0.6794141578519122,
         "atsWinRate": 0.5008278145695364
@@ -277,7 +277,7 @@
       {
         "season": 2023,
         "games": 1230,
-        "logLoss": 0.6323342805002807,
+        "logLoss": 0.6323342805000475,
         "winnerAccuracy": 0.6552845528455284,
         "bookWinnerAccuracy": 0.660699755899105,
         "atsWinRate": 0.5020781379883624
@@ -285,7 +285,7 @@
       {
         "season": 2024,
         "games": 1231,
-        "logLoss": 0.5947602486209158,
+        "logLoss": 0.5947602486206831,
         "winnerAccuracy": 0.6734362307067425,
         "bookWinnerAccuracy": 0.6929325751421609,
         "atsWinRate": 0.5012366034624897
@@ -293,7 +293,7 @@
       {
         "season": 2025,
         "games": 1231,
-        "logLoss": 0.5933318074369867,
+        "logLoss": 0.5933318074385386,
         "winnerAccuracy": 0.6815597075548334,
         "bookWinnerAccuracy": 0.6953696181965882,
         "atsWinRate": 0.4909240924092409
@@ -301,7 +301,7 @@
       {
         "season": 2026,
         "games": 1231,
-        "logLoss": 0.5791124021639031,
+        "logLoss": 0.5791124021829362,
         "winnerAccuracy": 0.6969943135662063,
         "bookWinnerAccuracy": 0.6953696181965882,
         "atsWinRate": 0.5250205086136177
@@ -309,77 +309,77 @@
     ],
     "postseason": {
       "games": 1031,
-      "logLoss": 0.6337651346381746,
-      "brier": 0.22139274344112955,
+      "logLoss": 0.6338323142475656,
+      "brier": 0.22142065117857163,
       "winnerAccuracy": 0.6440349175557711,
-      "marginRmse": 14.553125855575322,
+      "marginRmse": 14.55312052379192,
       "totalRmse": 18.34820490037548,
       "bookGames": 621,
       "bookLogLoss": 0.6418419993383268,
-      "modelLogLossOnBookGames": 0.6576719552776652,
+      "modelLogLossOnBookGames": 0.657783488836042,
       "bookWinnerAccuracy": 0.6344605475040258,
       "modelAccuracyOnBookGames": 0.6119162640901772,
       "bookSpreadRmse": 14.657588731009184,
-      "modelSpreadRmseOnBookGames": 14.858018928668217,
+      "modelSpreadRmseOnBookGames": 14.858010258350975,
       "atsWinRate": 0.49837662337662336,
       "atsGames": 616,
       "bookTotalRmse": 18.068185846248017,
-      "modelTotalRmseOnBookGames": 18.714217064424798,
+      "modelTotalRmseOnBookGames": 18.7142170644248,
       "ouWinRate": 0.5146579804560261,
       "ouGames": 614,
       "breakEven": 0.524,
       "calibration": [
         {
           "bin": "0.0-0.2",
-          "predicted": 0.18906595624728117,
+          "predicted": 0.18906595625463388,
           "actual": 0.0,
           "n": 3
         },
         {
           "bin": "0.2-0.3",
-          "predicted": 0.25976287725997993,
+          "predicted": 0.26006255594364625,
           "actual": 0.0625,
           "n": 16
         },
         {
           "bin": "0.3-0.4",
-          "predicted": 0.36003927923641205,
+          "predicted": 0.3601176300175068,
           "actual": 0.3411764705882353,
           "n": 85
         },
         {
           "bin": "0.4-0.5",
-          "predicted": 0.4545373568988374,
+          "predicted": 0.4546137638083432,
           "actual": 0.4583333333333333,
           "n": 144
         },
         {
           "bin": "0.5-0.6",
-          "predicted": 0.5515640918381209,
+          "predicted": 0.551653672213541,
           "actual": 0.5441176470588235,
           "n": 204
         },
         {
           "bin": "0.6-0.7",
-          "predicted": 0.6498900001687853,
-          "actual": 0.6278195488721805,
-          "n": 266
+          "predicted": 0.6501043110649357,
+          "actual": 0.6292134831460674,
+          "n": 267
         },
         {
           "bin": "0.7-0.8",
-          "predicted": 0.7441430336396457,
-          "actual": 0.728110599078341,
-          "n": 217
+          "predicted": 0.7443645726848384,
+          "actual": 0.7268518518518519,
+          "n": 216
         },
         {
           "bin": "0.8-0.9",
-          "predicted": 0.8374366297417015,
+          "predicted": 0.8375147229222336,
           "actual": 0.782608695652174,
           "n": 92
         },
         {
           "bin": "0.9-1.0",
-          "predicted": 0.9138529076488154,
+          "predicted": 0.9138529076487876,
           "actual": 1.0,
           "n": 4
         }
@@ -387,30 +387,38 @@
     }
   },
   "drift": {
-    "psiMax": 5.053108345041926,
+    "psiMax": 5.236398570635904,
     "flagged": [
-      "away_elo",
       "away_ew_ast_r",
-      "away_ew_d_efg",
       "away_ew_d_fg3r",
       "away_ew_d_ftr",
       "away_ew_d_orb",
-      "away_ew_drtg",
-      "away_ew_margin",
-      "away_ew_net",
+      "away_ew_d_tov",
+      "away_ew_efg",
+      "away_ew_fg3r",
+      "away_ew_ftr",
       "away_ew_orb",
+      "away_ew_tov",
       "away_gp",
+      "away_prev_net",
       "away_win_pct",
       "home_ew_ast_r",
       "home_ew_d_fg3r",
       "home_ew_d_ftr",
       "home_ew_d_orb",
-      "home_ew_margin",
-      "home_ew_net",
+      "home_ew_d_tov",
+      "home_ew_efg",
+      "home_ew_fg3p",
+      "home_ew_fg3r",
+      "home_ew_ftr",
       "home_ew_orb",
+      "home_ew_tov",
       "home_gp",
-      "season_day"
+      "home_prev_net",
+      "home_win_pct",
+      "season_day",
+      "win_pct_diff"
     ]
   },
-  "version": "20261109_193555"
+  "version": "20261130_220416"
 }
