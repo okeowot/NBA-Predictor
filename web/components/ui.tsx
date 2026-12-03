@@ -85,6 +85,7 @@ export function SectionTitle({ children, id }: { children: React.ReactNode; id?:
 
 const STATUS_TONE: Record<string, string> = {
   Out: "bg-miss-soft text-miss",
+  Suspension: "bg-miss-soft text-miss",
   Doubtful: "bg-miss-soft text-miss",
   Questionable: "bg-push-soft text-push",
   "Day-To-Day": "bg-push-soft text-push",

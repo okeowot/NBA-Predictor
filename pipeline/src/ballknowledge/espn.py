@@ -22,7 +22,7 @@ from .teams import is_nba_team, normalize_team
 
 BASE = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba"
 WEB_DATA = Path(__file__).resolve().parents[3] / "web" / "data"
-INJURY_STATUSES = {"Out", "Doubtful", "Questionable", "Day-To-Day", "Probable"}
+INJURY_STATUSES = {"Out", "Suspension", "Doubtful", "Questionable", "Day-To-Day", "Probable"}  # Suspension: ESPN lists it as its own status; the player does not play
 
 
 class ESPNError(RuntimeError):

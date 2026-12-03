@@ -370,7 +370,7 @@ def availability_report_like(pg: pd.DataFrame) -> pd.DataFrame:
 # How likely a player is to play given ESPN's injury status. These are judgment values, not fitted: ESPN keeps no
 # injury history, so they cannot be backtested. The frozen injury list stored with each game lets us calibrate them
 # against what actually happened after a few weeks of games.
-P_PLAY = {"Out": 0.0, "Doubtful": 0.1, "Questionable": 0.5, "Day-To-Day": 0.7, "Probable": 0.9}
+P_PLAY = {"Out": 0.0, "Suspension": 0.0, "Doubtful": 0.1, "Questionable": 0.5, "Day-To-Day": 0.7, "Probable": 0.9}
 
 
 def availability_from_injuries(candidates: pd.DataFrame, injuries: list[dict], probs: dict[str, float] = P_PLAY) -> pd.DataFrame:
