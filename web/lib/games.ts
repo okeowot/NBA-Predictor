@@ -43,7 +43,7 @@ export const STAT_LABELS: Record<string, string> = {
 };
 
 /** Injury statuses that mean the player is unlikely to play, for sorting and tone. */
-export const OUT_STATUSES = ["Out", "Doubtful"];
+export const OUT_STATUSES = ["Out", "Suspension", "Doubtful"];
 
 /** Hit, miss and push counts over a set of games, for the record tiles of any window. */
 export function tallyGames(games: Game[]): Tallies {

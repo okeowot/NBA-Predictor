@@ -73,6 +73,13 @@ def test_parse_injuries():
                   "note": "ACL", "returnDate": "2027-07-01", "updated": "2026-09-21T19:50Z"}]
 
 
+def test_parse_injuries_accepts_suspension_as_not_playing():
+    p = parse_injuries(_injuries_doc("Suspension"))
+    assert p[0]["status"] == "Suspension"
+    from ballknowledge.features import P_PLAY
+    assert P_PLAY["Suspension"] == 0.0
+
+
 def test_parse_injuries_rejects_unknown_status():
     with pytest.raises(ESPNError):
         parse_injuries(_injuries_doc("Suspended"))
