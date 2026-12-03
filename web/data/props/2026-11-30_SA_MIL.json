@@ -12,7 +12,7 @@
    "projection": 19.0,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Cormac Ryan",
@@ -23,7 +23,7 @@
    "projection": 10.3,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Cormac Ryan",
@@ -34,7 +34,7 @@
    "projection": 2.0,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Cormac Ryan",
@@ -45,7 +45,7 @@
    "projection": 1.5,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Cormac Ryan",
@@ -56,7 +56,7 @@
    "projection": 13.8,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Jaime Jaquez Jr.",
@@ -67,7 +67,7 @@
    "projection": 26.5,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Jaime Jaquez Jr.",
@@ -78,7 +78,7 @@
    "projection": 13.0,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Jaime Jaquez Jr.",
@@ -89,7 +89,7 @@
    "projection": 4.6,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Jaime Jaquez Jr.",
@@ -100,7 +100,7 @@
    "projection": 2.9,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Jaime Jaquez Jr.",
@@ -111,7 +111,7 @@
    "projection": 20.5,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Kyle Kuzma",
@@ -121,8 +121,8 @@
    "stat": "min",
    "projection": 26.4,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 26.0,
+   "grade": "miss"
   },
   {
    "player": "Kyle Kuzma",
@@ -132,8 +132,8 @@
    "stat": "pts",
    "projection": 12.0,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 18.0,
+   "grade": "hit"
   },
   {
    "player": "Kyle Kuzma",
@@ -143,8 +143,8 @@
    "stat": "reb",
    "projection": 4.3,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 9.0,
+   "grade": "hit"
   },
   {
    "player": "Kyle Kuzma",
@@ -154,8 +154,8 @@
    "stat": "ast",
    "projection": 2.2,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 2.0,
+   "grade": "miss"
   },
   {
    "player": "Kyle Kuzma",
@@ -165,8 +165,8 @@
    "stat": "pra",
    "projection": 18.5,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 29.0,
+   "grade": "hit"
   },
   {
    "player": "Ryan Rollins",
@@ -176,8 +176,8 @@
    "stat": "min",
    "projection": 24.9,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 34.0,
+   "grade": "hit"
   },
   {
    "player": "Ryan Rollins",
@@ -187,8 +187,8 @@
    "stat": "pts",
    "projection": 11.6,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 21.0,
+   "grade": "hit"
   },
   {
    "player": "Ryan Rollins",
@@ -198,8 +198,8 @@
    "stat": "reb",
    "projection": 4.0,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 7.0,
+   "grade": "hit"
   },
   {
    "player": "Ryan Rollins",
@@ -209,8 +209,8 @@
    "stat": "ast",
    "projection": 4.1,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 8.0,
+   "grade": "hit"
   },
   {
    "player": "Ryan Rollins",
@@ -220,8 +220,8 @@
    "stat": "pra",
    "projection": 19.8,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 36.0,
+   "grade": "hit"
   },
   {
    "player": "Tyler Herro",
@@ -231,8 +231,8 @@
    "stat": "min",
    "projection": 31.5,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 32.0,
+   "grade": "hit"
   },
   {
    "player": "Tyler Herro",
@@ -242,8 +242,8 @@
    "stat": "pts",
    "projection": 20.6,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 19.0,
+   "grade": "miss"
   },
   {
    "player": "Tyler Herro",
@@ -253,8 +253,8 @@
    "stat": "reb",
    "projection": 4.1,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 4.0,
+   "grade": "miss"
   },
   {
    "player": "Tyler Herro",
@@ -264,8 +264,8 @@
    "stat": "ast",
    "projection": 4.7,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 6.0,
+   "grade": "hit"
   },
   {
    "player": "Tyler Herro",
@@ -275,8 +275,8 @@
    "stat": "pra",
    "projection": 29.4,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 29.0,
+   "grade": "miss"
   },
   {
    "player": "Devin Vassell",
@@ -286,8 +286,8 @@
    "stat": "min",
    "projection": 30.2,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 36.0,
+   "grade": "hit"
   },
   {
    "player": "Devin Vassell",
@@ -297,8 +297,8 @@
    "stat": "pts",
    "projection": 11.5,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 17.0,
+   "grade": "hit"
   },
   {
    "player": "Devin Vassell",
@@ -308,8 +308,8 @@
    "stat": "reb",
    "projection": 3.9,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 4.0,
+   "grade": "hit"
   },
   {
    "player": "Devin Vassell",
@@ -319,8 +319,8 @@
    "stat": "ast",
    "projection": 2.6,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 9.0,
+   "grade": "hit"
   },
   {
    "player": "Devin Vassell",
@@ -330,8 +330,8 @@
    "stat": "pra",
    "projection": 18.1,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 30.0,
+   "grade": "hit"
   },
   {
    "player": "Dylan Harper",
@@ -342,7 +342,7 @@
    "projection": 28.6,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Dylan Harper",
@@ -353,7 +353,7 @@
    "projection": 16.6,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Dylan Harper",
@@ -364,7 +364,7 @@
    "projection": 4.8,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Dylan Harper",
@@ -375,7 +375,7 @@
    "projection": 4.0,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Dylan Harper",
@@ -386,7 +386,7 @@
    "projection": 25.4,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Stephon Castle",
@@ -396,8 +396,8 @@
    "stat": "min",
    "projection": 30.2,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 36.0,
+   "grade": "hit"
   },
   {
    "player": "Stephon Castle",
@@ -407,8 +407,8 @@
    "stat": "pts",
    "projection": 17.4,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 27.0,
+   "grade": "hit"
   },
   {
    "player": "Stephon Castle",
@@ -418,8 +418,8 @@
    "stat": "reb",
    "projection": 4.7,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 11.0,
+   "grade": "hit"
   },
   {
    "player": "Stephon Castle",
@@ -429,8 +429,8 @@
    "stat": "ast",
    "projection": 6.8,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 8.0,
+   "grade": "hit"
   },
   {
    "player": "Stephon Castle",
@@ -440,8 +440,8 @@
    "stat": "pra",
    "projection": 29.0,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 46.0,
+   "grade": "hit"
   },
   {
    "player": "Tobias Harris",
@@ -452,7 +452,7 @@
    "projection": 23.3,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Tobias Harris",
@@ -463,7 +463,7 @@
    "projection": 12.3,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Tobias Harris",
@@ -474,7 +474,7 @@
    "projection": 4.6,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Tobias Harris",
@@ -485,7 +485,7 @@
    "projection": 1.6,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Tobias Harris",
@@ -496,7 +496,7 @@
    "projection": 18.5,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Victor Wembanyama",
@@ -507,7 +507,7 @@
    "projection": 31.6,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Victor Wembanyama",
@@ -518,7 +518,7 @@
    "projection": 29.2,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Victor Wembanyama",
@@ -529,7 +529,7 @@
    "projection": 12.6,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Victor Wembanyama",
@@ -540,7 +540,7 @@
    "projection": 3.2,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Victor Wembanyama",
@@ -551,7 +551,7 @@
    "projection": 44.9,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   }
  ]
 }

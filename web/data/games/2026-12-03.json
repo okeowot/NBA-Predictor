@@ -1,0 +1,115 @@
+{
+ "season": 2027,
+ "date": "2026-12-03",
+ "generatedAt": "2026-12-03T08:03:19Z",
+ "games": [
+  {
+   "id": "2026-12-03_WSH_MIA",
+   "tipoff": "2026-12-04T00:30Z",
+   "seasonType": "regular",
+   "away": "WSH",
+   "home": "MIA",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261130_220416",
+    "frozenAt": "2026-12-03T08:03:19Z",
+    "homeWinProb": 0.8593,
+    "projectedScore": {
+     "away": 110.8,
+     "home": 123.8
+    },
+    "spread": {
+     "pick": "MIA",
+     "line": -10.5,
+     "prob": 0.5751
+    },
+    "total": {
+     "pick": "over",
+     "line": 230.5,
+     "prob": 0.5861
+    }
+   },
+   "book": {
+    "homeWinProb": 0.7947,
+    "spreadHome": -10.5,
+    "total": 230.5,
+    "provider": "DraftKings",
+    "asOf": "2026-12-03T08:03:19Z"
+   },
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-12-03_CLE_CHI",
+   "tipoff": "2026-12-04T01:00Z",
+   "seasonType": "regular",
+   "away": "CLE",
+   "home": "CHI",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261130_220416",
+    "frozenAt": "2026-12-03T08:03:19Z",
+    "homeWinProb": 0.4438,
+    "projectedScore": {
+     "away": 119.3,
+     "home": 118.9
+    },
+    "spread": {
+     "pick": "CHI",
+     "line": 3.5,
+     "prob": 0.5932
+    },
+    "total": {
+     "pick": "over",
+     "line": 237.5,
+     "prob": 0.5165
+    }
+   },
+   "book": {
+    "homeWinProb": 0.4269,
+    "spreadHome": 3.5,
+    "total": 237.5,
+    "provider": "DraftKings",
+    "asOf": "2026-12-03T08:03:19Z"
+   },
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-12-03_UTAH_POR",
+   "tipoff": "2026-12-04T03:00Z",
+   "seasonType": "regular",
+   "away": "UTAH",
+   "home": "POR",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261130_220416",
+    "frozenAt": "2026-12-03T08:03:19Z",
+    "homeWinProb": 0.8595,
+    "projectedScore": {
+     "away": 107.9,
+     "home": 120.4
+    },
+    "spread": {
+     "pick": "POR",
+     "line": -10.5,
+     "prob": 0.5628
+    },
+    "total": {
+     "pick": "over",
+     "line": 224.5,
+     "prob": 0.581
+    }
+   },
+   "book": {
+    "homeWinProb": 0.7707,
+    "spreadHome": -10.5,
+    "total": 224.5,
+    "provider": "DraftKings",
+    "asOf": "2026-12-03T08:03:19Z"
+   },
+   "result": null,
+   "injuries": []
+  }
+ ]
+}
