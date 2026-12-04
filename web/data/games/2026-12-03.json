@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-12-03",
- "generatedAt": "2026-12-04T01:06:30Z",
+ "generatedAt": "2026-12-04T01:59:28Z",
  "games": [
   {
    "id": "2026-12-03_WSH_MIA",
@@ -45,7 +45,7 @@
    "seasonType": "regular",
    "away": "CLE",
    "home": "CHI",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261130_220416",
     "frozenAt": "2026-12-03T22:05:27Z",
@@ -84,7 +84,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261130_220416",
-    "frozenAt": "2026-12-04T01:06:30Z",
+    "frozenAt": "2026-12-04T01:59:28Z",
     "homeWinProb": 0.8595,
     "projectedScore": {
      "away": 107.9,
@@ -105,8 +105,8 @@
     "homeWinProb": 0.7771,
     "spreadHome": -10.5,
     "total": 226.5,
-    "provider": "Draft Kings",
-    "asOf": "2026-12-04T01:06:30Z"
+    "provider": "DraftKings",
+    "asOf": "2026-12-04T01:59:28Z"
    },
    "result": null,
    "injuries": []
