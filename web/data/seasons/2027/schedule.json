@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-04T03:12:19Z",
+ "updatedAt": "2026-12-04T11:02:20Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -4208,8 +4208,11 @@
    "away": "CLE",
    "home": "CHI",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 116,
+    "home": 104
+   }
   },
   {
    "id": "2026-12-03_UTAH_POR",
@@ -4218,8 +4221,11 @@
    "away": "UTAH",
    "home": "POR",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 109,
+    "home": 118
+   }
   },
   {
    "id": "2026-12-04_PHI_ATL",

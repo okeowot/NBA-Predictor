@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-12-03",
- "generatedAt": "2026-12-04T03:11:47Z",
+ "generatedAt": "2026-12-04T11:01:56Z",
  "games": [
   {
    "id": "2026-12-03_WSH_MIA",
@@ -55,7 +55,7 @@
    "seasonType": "regular",
    "away": "CLE",
    "home": "CHI",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261130_220416",
     "frozenAt": "2026-12-03T22:05:27Z",
@@ -82,7 +82,17 @@
     "provider": "Draft Kings",
     "asOf": "2026-12-03T22:05:27Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 116,
+     "home": 104
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "miss",
+     "total": "miss"
+    }
+   },
    "injuries": []
   },
   {
@@ -91,7 +101,7 @@
    "seasonType": "regular",
    "away": "UTAH",
    "home": "POR",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261130_220416",
     "frozenAt": "2026-12-04T01:59:28Z",
@@ -118,7 +128,17 @@
     "provider": "DraftKings",
     "asOf": "2026-12-04T01:59:28Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 109,
+     "home": 118
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "miss",
+     "total": "hit"
+    }
+   },
    "injuries": []
   }
  ]
