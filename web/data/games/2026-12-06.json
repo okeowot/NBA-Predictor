@@ -1,0 +1,231 @@
+{
+ "season": 2027,
+ "date": "2026-12-06",
+ "generatedAt": "2026-12-05T07:46:57Z",
+ "games": [
+  {
+   "id": "2026-12-06_PHX_HOU",
+   "tipoff": "2026-12-06T20:30Z",
+   "seasonType": "regular",
+   "away": "PHX",
+   "home": "HOU",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261130_220416",
+    "frozenAt": "2026-12-05T07:46:57Z",
+    "homeWinProb": 0.7941,
+    "projectedScore": {
+     "away": 106.5,
+     "home": 116.6
+    },
+    "spread": {
+     "pick": "HOU",
+     "line": -8.5,
+     "prob": 0.5494
+    },
+    "total": {
+     "pick": "over",
+     "line": 220.5,
+     "prob": 0.5571
+    }
+   },
+   "book": {
+    "homeWinProb": 0.7598,
+    "spreadHome": -8.5,
+    "total": 220.5,
+    "provider": "Draft Kings",
+    "asOf": "2026-12-05T07:46:57Z"
+   },
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-12-06_MIL_UTAH",
+   "tipoff": "2026-12-06T22:00Z",
+   "seasonType": "regular",
+   "away": "MIL",
+   "home": "UTAH",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261130_220416",
+    "frozenAt": "2026-12-05T07:46:57Z",
+    "homeWinProb": 0.5407,
+    "projectedScore": {
+     "away": 112.7,
+     "home": 115.1
+    },
+    "spread": {
+     "pick": "MIL",
+     "line": 2.5,
+     "prob": 0.5024
+    },
+    "total": {
+     "pick": "under",
+     "line": 232.5,
+     "prob": 0.5995
+    }
+   },
+   "book": {
+    "homeWinProb": 0.5624,
+    "spreadHome": -2.5,
+    "total": 232.5,
+    "provider": "Draft Kings",
+    "asOf": "2026-12-05T07:46:57Z"
+   },
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-12-06_ORL_CLE",
+   "tipoff": "2026-12-06T23:00Z",
+   "seasonType": "regular",
+   "away": "ORL",
+   "home": "CLE",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261130_220416",
+    "frozenAt": "2026-12-05T07:46:57Z",
+    "homeWinProb": 0.565,
+    "projectedScore": {
+     "away": 110.2,
+     "home": 113.0
+    },
+    "spread": {
+     "pick": "ORL",
+     "line": 3.5,
+     "prob": 0.5232
+    },
+    "total": {
+     "pick": "over",
+     "line": 221.5,
+     "prob": 0.536
+    }
+   },
+   "book": {
+    "homeWinProb": 0.5731,
+    "spreadHome": -3.5,
+    "total": 221.5,
+    "provider": "Draft Kings",
+    "asOf": "2026-12-05T07:46:57Z"
+   },
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-12-06_WSH_NY",
+   "tipoff": "2026-12-06T23:00Z",
+   "seasonType": "regular",
+   "away": "WSH",
+   "home": "NY",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261130_220416",
+    "frozenAt": "2026-12-05T07:46:57Z",
+    "homeWinProb": 0.8336,
+    "projectedScore": {
+     "away": 105.5,
+     "home": 117.2
+    },
+    "spread": {
+     "pick": "WSH",
+     "line": 12.5,
+     "prob": 0.5216
+    },
+    "total": {
+     "pick": "over",
+     "line": 215.5,
+     "prob": 0.6508
+    }
+   },
+   "book": {
+    "homeWinProb": 0.8123,
+    "spreadHome": -12.5,
+    "total": 215.5,
+    "provider": "Draft Kings",
+    "asOf": "2026-12-05T07:46:57Z"
+   },
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-12-06_LAC_MIN",
+   "tipoff": "2026-12-07T00:00Z",
+   "seasonType": "regular",
+   "away": "LAC",
+   "home": "MIN",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261130_220416",
+    "frozenAt": "2026-12-05T07:46:57Z",
+    "homeWinProb": 0.7737,
+    "projectedScore": {
+     "away": 107.0,
+     "home": 116.2
+    },
+    "spread": null,
+    "total": null
+   },
+   "book": null,
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-12-06_LAL_OKC",
+   "tipoff": "2026-12-07T00:00Z",
+   "seasonType": "regular",
+   "away": "LAL",
+   "home": "OKC",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261130_220416",
+    "frozenAt": "2026-12-05T07:46:57Z",
+    "homeWinProb": 0.505,
+    "projectedScore": {
+     "away": 112.5,
+     "home": 113.3
+    },
+    "spread": {
+     "pick": "OKC",
+     "line": 2.5,
+     "prob": 0.5994
+    },
+    "total": {
+     "pick": "over",
+     "line": 223.5,
+     "prob": 0.551
+    }
+   },
+   "book": {
+    "homeWinProb": 0.4466,
+    "spreadHome": 2.5,
+    "total": 223.5,
+    "provider": "Draft Kings",
+    "asOf": "2026-12-05T07:46:57Z"
+   },
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-12-06_SAC_DEN",
+   "tipoff": "2026-12-07T02:00Z",
+   "seasonType": "regular",
+   "away": "SAC",
+   "home": "DEN",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261130_220416",
+    "frozenAt": "2026-12-05T07:46:57Z",
+    "homeWinProb": 0.8607,
+    "projectedScore": {
+     "away": 108.6,
+     "home": 121.1
+    },
+    "spread": null,
+    "total": null
+   },
+   "book": null,
+   "result": null,
+   "injuries": []
+  }
+ ]
+}
