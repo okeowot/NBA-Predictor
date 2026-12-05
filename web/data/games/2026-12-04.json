@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-12-04",
- "generatedAt": "2026-12-04T23:13:22Z",
+ "generatedAt": "2026-12-05T01:49:36Z",
  "games": [
   {
    "id": "2026-12-04_PHI_ATL",
@@ -9,7 +9,7 @@
    "seasonType": "regular",
    "away": "PHI",
    "home": "ATL",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261130_220416",
     "frozenAt": "2026-12-04T23:13:22Z",
@@ -48,7 +48,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261130_220416",
-    "frozenAt": "2026-12-04T23:13:22Z",
+    "frozenAt": "2026-12-05T01:49:36Z",
     "homeWinProb": 0.2603,
     "projectedScore": {
      "away": 117.9,
@@ -69,8 +69,8 @@
     "homeWinProb": 0.2646,
     "spreadHome": 8.5,
     "total": 224.5,
-    "provider": "Draft Kings",
-    "asOf": "2026-12-04T23:13:22Z"
+    "provider": "DraftKings",
+    "asOf": "2026-12-05T01:49:36Z"
    },
    "result": null,
    "injuries": []
