@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "capturedAt": "2026-12-06T21:25:01Z",
+ "capturedAt": "2026-12-06T22:46:10Z",
  "players": [
   {
    "team": "ATL",
@@ -85,12 +85,12 @@
   {
    "team": "CHA",
    "playerId": "espn:None",
-   "player": "Dennis Schroder",
+   "player": "Coby White",
    "position": "G",
-   "status": "Out",
-   "note": "Schroder (hamstring) is out for Wednesday's game the Bulls.",
-   "returnDate": "2026-12-12",
-   "updated": "2026-11-24T22:32Z"
+   "status": "Day-To-Day",
+   "note": "White (back) is listed as questionable for Monday's game in Toronto.",
+   "returnDate": "2026-12-07",
+   "updated": "2026-12-06T22:22Z"
   },
   {
    "team": "CHA",
@@ -127,20 +127,10 @@
    "playerId": "espn:None",
    "player": "Meleek Thomas",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando.",
-   "returnDate": "2026-12-06",
-   "updated": "2026-12-06T17:49Z"
-  },
-  {
-   "team": "CLE",
-   "playerId": "espn:None",
-   "player": "Jarrett Allen",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Allen (oblique) is listed as questionable for Sunday's game versus Orlando.",
-   "returnDate": "2026-12-06",
-   "updated": "2026-12-05T22:07Z"
+   "status": "Out",
+   "note": "Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
+   "returnDate": "2026-12-10",
+   "updated": "2026-12-06T22:12Z"
   },
   {
    "team": "CLE",
@@ -325,32 +315,22 @@
   {
    "team": "IND",
    "playerId": "espn:None",
+   "player": "Johnny Furphy",
+   "position": "G",
+   "status": "Out",
+   "note": "Furphy (reconditioning) has been ruled out for Monday's game against the Heat.",
+   "returnDate": "2026-12-10",
+   "updated": "2026-12-06T22:20Z"
+  },
+  {
+   "team": "IND",
+   "playerId": "espn:None",
    "player": "Quenton Jackson",
    "position": "G",
    "status": "Out",
    "note": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
    "returnDate": "2027-02-26",
    "updated": "2026-12-04T18:42Z"
-  },
-  {
-   "team": "IND",
-   "playerId": "espn:None",
-   "player": "T.J. McConnell",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports.",
-   "returnDate": "2026-12-07",
-   "updated": "2026-12-03T05:38Z"
-  },
-  {
-   "team": "IND",
-   "playerId": "espn:None",
-   "player": "Tyrese Haliburton",
-   "position": "G",
-   "status": "Out",
-   "note": "Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks.",
-   "returnDate": "2026-12-07",
-   "updated": "2026-12-02T18:24Z"
   },
   {
    "team": "IND",
@@ -477,10 +457,10 @@
    "playerId": "espn:None",
    "player": "Jaden McDaniels",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "McDaniels (illness) has been downgraded to questionable for Sunday's game against the Clippers.",
-   "returnDate": "2026-12-06",
-   "updated": "2026-12-06T17:27Z"
+   "status": "Out",
+   "note": "McDaniels (illness) has been ruled out for Sunday's game against the Clippers.",
+   "returnDate": "2026-12-10",
+   "updated": "2026-12-06T22:25Z"
   },
   {
    "team": "MIN",
@@ -525,22 +505,22 @@
   {
    "team": "NO",
    "playerId": "espn:None",
-   "player": "Karlo Matkovic",
-   "position": "F",
+   "player": "Bennedict Mathurin",
+   "position": "G",
    "status": "Day-To-Day",
-   "note": "Matkovic notched five points (2-3 FG, 1-2 3Pt), four rebounds, one assist and one steal in 13 minutes during Monday's 123-119 overtime loss to the Suns.",
+   "note": "Mathurin (foot) is questionable to play in Monday's game against the Warriors.",
    "returnDate": "2026-12-07",
-   "updated": "2026-12-06T21:24Z"
+   "updated": "2026-12-06T21:29Z"
   },
   {
    "team": "NO",
    "playerId": "espn:None",
-   "player": "Bennedict Mathurin",
-   "position": "G",
+   "player": "Karlo Matkovic",
+   "position": "F",
    "status": "Day-To-Day",
-   "note": "Mathurin (foot) is out for Wednesday's game against the Lakers.",
+   "note": "Matkovic (Achilles) is listed as probable for Monday's game against the Warriors.",
    "returnDate": "2026-12-07",
-   "updated": "2026-12-03T05:51Z"
+   "updated": "2026-12-06T21:27Z"
   },
   {
    "team": "NO",
@@ -555,22 +535,22 @@
   {
    "team": "NY",
    "playerId": "espn:None",
+   "player": "OG Anunoby",
+   "position": "F",
+   "status": "Out",
+   "note": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
+   "returnDate": "2026-12-10",
+   "updated": "2026-12-06T21:31Z"
+  },
+  {
+   "team": "NY",
+   "playerId": "espn:None",
    "player": "Jordan Clarkson",
    "position": "G",
    "status": "Out",
    "note": "Clarkson (foot) has been ruled out for Sunday's game against Washington.",
    "returnDate": "2026-12-10",
    "updated": "2026-12-05T22:13Z"
-  },
-  {
-   "team": "NY",
-   "playerId": "espn:None",
-   "player": "OG Anunoby",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Anunoby is questionable for Sunday's game against the Wizards due to right hamstring tightness.",
-   "returnDate": "2026-12-06",
-   "updated": "2026-12-05T22:06Z"
   },
   {
    "team": "NY",
