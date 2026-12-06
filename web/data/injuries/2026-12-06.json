@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "capturedAt": "2026-12-06T15:54:24Z",
+ "capturedAt": "2026-12-06T21:25:01Z",
  "players": [
   {
    "team": "ATL",
@@ -55,12 +55,22 @@
   {
    "team": "BKN",
    "playerId": "espn:None",
+   "player": "Egor Demin",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Demin (back) is listed as probable for Monday's game against the Bulls.",
+   "returnDate": "2026-12-07",
+   "updated": "2026-12-06T20:41Z"
+  },
+  {
+   "team": "BKN",
+   "playerId": "espn:None",
    "player": "Moritz Wagner",
    "position": "C",
    "status": "Out",
-   "note": "Wagner (knee) has been ruled out for Wednesday's game against the Thunder, Erik Slater of ClutchPoints.com reports.",
-   "returnDate": "2026-12-07",
-   "updated": "2026-11-30T23:18Z"
+   "note": "Wagner (knee) has been ruled out for Monday's game against the Bulls.",
+   "returnDate": "2026-12-10",
+   "updated": "2026-12-06T20:36Z"
   },
   {
    "team": "BKN",
@@ -98,9 +108,9 @@
    "player": "Norman Powell",
    "position": "G",
    "status": "Out",
-   "note": "Head coach Tiago Splitter said Saturday that Powell (hamstring) has resumed participating in portions of practice but will remain out for Monday's game against the Nets, K.C. Johnson of Chicago Sports Network reports.",
-   "returnDate": "2026-12-10",
-   "updated": "2026-12-05T18:26Z"
+   "note": "Powell (hamstring) is listed as doubtful for Monday's game against the Nets.",
+   "returnDate": "2026-12-07",
+   "updated": "2026-12-06T19:08Z"
   },
   {
    "team": "CHI",
@@ -111,6 +121,16 @@
    "note": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",
    "returnDate": "2026-12-13",
    "updated": "2026-11-12T21:35Z"
+  },
+  {
+   "team": "CLE",
+   "playerId": "espn:None",
+   "player": "Meleek Thomas",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando.",
+   "returnDate": "2026-12-06",
+   "updated": "2026-12-06T17:49Z"
   },
   {
    "team": "CLE",
@@ -157,10 +177,10 @@
    "playerId": "espn:None",
    "player": "Marcus Sasser",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Sasser (leg) won't play Friday against the Spurs.",
-   "returnDate": "2026-12-14",
-   "updated": "2026-12-05T01:44Z"
+   "returnDate": "2026-12-10",
+   "updated": "2026-12-06T19:01Z"
   },
   {
    "team": "DAL",
@@ -169,7 +189,7 @@
    "position": "F",
    "status": "Out",
    "note": "Martin (ankle) has been ruled out for Friday's game against the Spurs.",
-   "returnDate": "2026-12-14",
+   "returnDate": "2026-12-10",
    "updated": "2026-12-05T01:43Z"
   },
   {
@@ -303,26 +323,6 @@
    "updated": "2026-10-16T16:11Z"
   },
   {
-   "team": "HOU",
-   "playerId": "espn:None",
-   "player": "Tari Eason",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Eason (illness) is questionable for Sunday's game against the Suns.",
-   "returnDate": "2026-12-06",
-   "updated": "2026-12-05T23:21Z"
-  },
-  {
-   "team": "HOU",
-   "playerId": "espn:None",
-   "player": "Isaiah Crawford",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Crawford (knee) is listed as questionable Sunday's game against Phoenix.",
-   "returnDate": "2026-12-06",
-   "updated": "2026-12-05T23:18Z"
-  },
-  {
    "team": "IND",
    "playerId": "espn:None",
    "player": "Quenton Jackson",
@@ -448,19 +448,19 @@
    "player": "Pelle Larsson",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Larsson (ankle) was a limited participant in Saturday's practice, Eric Nehm of The Athletic reports.",
+   "note": "Larsson (ankle) is questionable for Monday's game against the Pacers.",
    "returnDate": "2026-12-07",
-   "updated": "2026-12-05T17:41Z"
+   "updated": "2026-12-06T20:52Z"
   },
   {
-   "team": "MIL",
+   "team": "MIA",
    "playerId": "espn:None",
-   "player": "Kasparas Jakucionis",
-   "position": "G",
-   "status": "Out",
-   "note": "Jakucionis (ankle) is listed as probable for Sunday's game against Utah.",
-   "returnDate": "2026-12-06",
-   "updated": "2026-12-05T23:55Z"
+   "player": "Giannis Antetokounmpo",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Antetokounmpo (toe) is listed as questionable for Monday's game against the Pacers.",
+   "returnDate": "2026-12-07",
+   "updated": "2026-12-06T20:51Z"
   },
   {
    "team": "MIL",
@@ -471,6 +471,16 @@
    "note": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
    "returnDate": "2027-01-12",
    "updated": "2026-11-30T19:18Z"
+  },
+  {
+   "team": "MIN",
+   "playerId": "espn:None",
+   "player": "Jaden McDaniels",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "McDaniels (illness) has been downgraded to questionable for Sunday's game against the Clippers.",
+   "returnDate": "2026-12-06",
+   "updated": "2026-12-06T17:27Z"
   },
   {
    "team": "MIN",
@@ -515,22 +525,12 @@
   {
    "team": "NO",
    "playerId": "espn:None",
-   "player": "Jalen Green",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Head coach Jamahl Mosley said Saturday that the plan is for Green (illness) to make his Pelicans debut in Monday's game against Golden State, Jim Eichenhofer of the Pelicans' official site reports.",
-   "returnDate": "2026-12-07",
-   "updated": "2026-12-05T19:31Z"
-  },
-  {
-   "team": "NO",
-   "playerId": "espn:None",
-   "player": "Herbert Jones",
+   "player": "Karlo Matkovic",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Jones (knee) is out for Wednesday's game against the Lakers.",
+   "note": "Matkovic notched five points (2-3 FG, 1-2 3Pt), four rebounds, one assist and one steal in 13 minutes during Monday's 123-119 overtime loss to the Suns.",
    "returnDate": "2026-12-07",
-   "updated": "2026-12-03T05:52Z"
+   "updated": "2026-12-06T21:24Z"
   },
   {
    "team": "NO",
@@ -679,7 +679,7 @@
    "position": "F",
    "status": "Out",
    "note": "Wade (hamstring) has been ruled out for Friday's game against Atlanta.",
-   "returnDate": "2026-12-12",
+   "returnDate": "2026-12-10",
    "updated": "2026-12-03T22:07Z"
   },
   {
@@ -689,7 +689,7 @@
    "position": "G",
    "status": "Out",
    "note": "Brown (hamstring) is out for Friday's game against Atlanta.",
-   "returnDate": "2026-12-12",
+   "returnDate": "2026-12-10",
    "updated": "2026-12-03T22:04Z"
   },
   {
@@ -708,9 +708,9 @@
    "player": "Dejounte Murray",
    "position": "G",
    "status": "Out",
-   "note": "Murray is questionable for Sunday's game against the Rockets due to return to competition reconditioning.",
-   "returnDate": "2026-12-06",
-   "updated": "2026-12-05T23:29Z"
+   "note": "Murray (reconditioning) won't play in Sunday's game against the Rockets, Duane Rankin of The Arizona Republic reports.",
+   "returnDate": "2026-12-10",
+   "updated": "2026-12-06T19:12Z"
   },
   {
    "team": "PHX",
@@ -798,9 +798,9 @@
    "player": "Tobias Harris",
    "position": "F",
    "status": "Out",
-   "note": "Harris was assigned to the G League's Austin Spurs and recalled Thursday.",
+   "note": "Harris (calf) was a full participant in Sunday's practice, Tom Orsborn of the San Antonio Express-News reports.",
    "returnDate": "2026-12-08",
-   "updated": "2026-12-04T15:06Z"
+   "updated": "2026-12-06T18:52Z"
   },
   {
    "team": "SA",
@@ -815,12 +815,22 @@
   {
    "team": "TOR",
    "playerId": "espn:None",
+   "player": "Trayce Jackson-Davis",
+   "position": "F",
+   "status": "Out",
+   "note": "Jackson-Davis (ankle) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
+   "returnDate": "2026-12-10",
+   "updated": "2026-12-06T21:14Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
    "player": "RJ Barrett",
    "position": "F",
    "status": "Out",
-   "note": "Head coach Darko Rajakovic said Saturday that Barrett (hamstring) is progressing well in his recovery but still has a few more steps to complete before being cleared to play, Michael Grange of Sportsnet.ca reports.",
-   "returnDate": "2026-12-13",
-   "updated": "2026-12-05T17:57Z"
+   "note": "Barrett (hamstring) is listed as questionable for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
+   "returnDate": "2026-12-07",
+   "updated": "2026-12-06T21:14Z"
   },
   {
    "team": "TOR",
@@ -831,16 +841,6 @@
    "note": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
    "returnDate": "2026-12-13",
    "updated": "2026-12-04T20:43Z"
-  },
-  {
-   "team": "TOR",
-   "playerId": "espn:None",
-   "player": "Trayce Jackson-Davis",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Jackson-Davis (ankle) won't return to Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
-   "returnDate": "2026-12-07",
-   "updated": "2026-12-03T05:54Z"
   },
   {
    "team": "UTAH",
@@ -887,10 +887,10 @@
    "playerId": "espn:None",
    "player": "Deandre Ayton",
    "position": "C",
-   "status": "Day-To-Day",
-   "note": "Ayton (illness) is listed as questionable for Sunday's game against the Knicks.",
-   "returnDate": "2026-12-06",
-   "updated": "2026-12-05T21:48Z"
+   "status": "Out",
+   "note": "Ayton (illness) has been ruled out for Sunday's game against the Knicks.",
+   "returnDate": "2026-12-10",
+   "updated": "2026-12-06T17:18Z"
   },
   {
    "team": "WSH",
