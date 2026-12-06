@@ -1,0 +1,95 @@
+{
+ "season": 2027,
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-06T07:33:42Z",
+ "games": [
+  {
+   "id": "2026-12-07_MIA_IND",
+   "tipoff": "2026-12-08T00:00Z",
+   "seasonType": "regular",
+   "away": "MIA",
+   "home": "IND",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261130_220416",
+    "frozenAt": "2026-12-06T07:33:42Z",
+    "homeWinProb": 0.401,
+    "projectedScore": {
+     "away": 119.8,
+     "home": 117.5
+    },
+    "spread": null,
+    "total": null
+   },
+   "book": null,
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-12-07_CHA_TOR",
+   "tipoff": "2026-12-08T00:30Z",
+   "seasonType": "regular",
+   "away": "CHA",
+   "home": "TOR",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261130_220416",
+    "frozenAt": "2026-12-06T07:33:42Z",
+    "homeWinProb": 0.6951,
+    "projectedScore": {
+     "away": 105.3,
+     "home": 112.1
+    },
+    "spread": null,
+    "total": null
+   },
+   "book": null,
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-12-07_BKN_CHI",
+   "tipoff": "2026-12-08T01:00Z",
+   "seasonType": "regular",
+   "away": "BKN",
+   "home": "CHI",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261130_220416",
+    "frozenAt": "2026-12-06T07:33:42Z",
+    "homeWinProb": 0.6712,
+    "projectedScore": {
+     "away": 112.1,
+     "home": 119.4
+    },
+    "spread": null,
+    "total": null
+   },
+   "book": null,
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-12-07_GS_NO",
+   "tipoff": "2026-12-08T01:00Z",
+   "seasonType": "regular",
+   "away": "GS",
+   "home": "NO",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261130_220416",
+    "frozenAt": "2026-12-06T07:33:42Z",
+    "homeWinProb": 0.3973,
+    "projectedScore": {
+     "away": 117.2,
+     "home": 114.8
+    },
+    "spread": null,
+    "total": null
+   },
+   "book": null,
+   "result": null,
+   "injuries": []
+  }
+ ]
+}
