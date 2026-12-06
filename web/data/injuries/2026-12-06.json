@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "capturedAt": "2026-12-06T10:23:30Z",
+ "capturedAt": "2026-12-06T15:54:24Z",
  "players": [
   {
    "team": "ATL",
@@ -215,6 +215,16 @@
   {
    "team": "DET",
    "playerId": "espn:None",
+   "player": "Javonte Green",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes.",
+   "returnDate": "2026-12-10",
+   "updated": "2026-12-06T14:59Z"
+  },
+  {
+   "team": "DET",
+   "playerId": "espn:None",
    "player": "Paul Reed",
    "position": "F",
    "status": "Day-To-Day",
@@ -225,21 +235,11 @@
   {
    "team": "DET",
    "playerId": "espn:None",
-   "player": "Javonte Green",
-   "position": "G",
-   "status": "Out",
-   "note": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes.",
-   "returnDate": "2026-12-13",
-   "updated": "2026-12-06T02:03Z"
-  },
-  {
-   "team": "DET",
-   "playerId": "espn:None",
    "player": "Cade Cunningham",
    "position": "G",
    "status": "Out",
    "note": "Cunningham (knee) won't play Saturday against the Celtics.",
-   "returnDate": "2026-12-13",
+   "returnDate": "2026-12-10",
    "updated": "2026-12-04T22:19Z"
   },
   {
@@ -249,7 +249,7 @@
    "position": "C",
    "status": "Out",
    "note": "Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports.",
-   "returnDate": "2026-12-13",
+   "returnDate": "2026-12-10",
    "updated": "2026-12-02T20:03Z"
   },
   {
@@ -399,7 +399,7 @@
    "position": "G",
    "status": "Out",
    "note": "Pippen (back) is out for Wednesday's game against the Clippers.",
-   "returnDate": "2026-12-12",
+   "returnDate": "2026-12-08",
    "updated": "2026-11-24T23:04Z"
   },
   {
@@ -419,7 +419,7 @@
    "position": "F",
    "status": "Out",
    "note": "Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.",
-   "returnDate": "2026-12-12",
+   "returnDate": "2026-12-08",
    "updated": "2026-11-23T04:04Z"
   },
   {
@@ -727,10 +727,10 @@
    "playerId": "espn:None",
    "player": "Jrue Holiday",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Holiday (shoulder) has been ruled out for Saturday's game against the Grizzlies.",
-   "returnDate": "2026-12-08",
-   "updated": "2026-12-05T21:00Z"
+   "returnDate": "2026-12-10",
+   "updated": "2026-12-06T15:16Z"
   },
   {
    "team": "POR",
@@ -739,7 +739,7 @@
    "position": "C",
    "status": "Out",
    "note": "Hansen (ankle) is out for Saturday's game against the Grizzlies.",
-   "returnDate": "2026-12-12",
+   "returnDate": "2026-12-10",
    "updated": "2026-12-05T01:11Z"
   },
   {
@@ -749,7 +749,7 @@
    "position": "G",
    "status": "Out",
    "note": "Lillard (calf) has been ruled out for Saturday's game against Memphis.",
-   "returnDate": "2026-12-12",
+   "returnDate": "2026-12-10",
    "updated": "2026-12-05T01:06Z"
   },
   {
