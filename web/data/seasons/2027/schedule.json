@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-06T00:59:15Z",
+ "updatedAt": "2026-12-06T03:12:34Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -4260,8 +4260,11 @@
    "away": "BOS",
    "home": "DET",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 117,
+    "home": 103
+   }
   },
   {
    "id": "2026-12-05_MEM_POR",
