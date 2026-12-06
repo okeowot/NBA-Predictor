@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "capturedAt": "2026-12-05T22:41:56Z",
+ "capturedAt": "2026-12-06T00:58:47Z",
  "players": [
   {
    "team": "ATL",
@@ -283,6 +283,26 @@
    "updated": "2026-10-16T16:11Z"
   },
   {
+   "team": "HOU",
+   "playerId": "espn:None",
+   "player": "Tari Eason",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Eason (illness) is questionable for Sunday's game against the Suns.",
+   "returnDate": "2026-12-06",
+   "updated": "2026-12-05T23:21Z"
+  },
+  {
+   "team": "HOU",
+   "playerId": "espn:None",
+   "player": "Isaiah Crawford",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Crawford (knee) is listed as questionable Sunday's game against Phoenix.",
+   "returnDate": "2026-12-06",
+   "updated": "2026-12-05T23:18Z"
+  },
+  {
    "team": "IND",
    "playerId": "espn:None",
    "player": "Quenton Jackson",
@@ -383,16 +403,6 @@
    "updated": "2026-08-26T20:04Z"
   },
   {
-   "team": "LAL",
-   "playerId": "espn:None",
-   "player": "Matisse Thybulle",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Thybulle won't return to Wednesday's game against the Pelicans, Mike Trudell of Spectrum SportsNet reports. He finished with two points (1-3 FG, 0-2 3Pt), one rebounds, two steals and one block over 11 minutes.",
-   "returnDate": "2026-12-06",
-   "updated": "2026-12-03T05:42Z"
-  },
-  {
    "team": "MEM",
    "playerId": "espn:None",
    "player": "Scotty Pippen Jr.",
@@ -458,19 +468,9 @@
    "player": "Kasparas Jakucionis",
    "position": "G",
    "status": "Out",
-   "note": "Milwaukee recalled Jakucionis from the G League's Wisconsin Herd on Wednesday.",
+   "note": "Jakucionis (ankle) is listed as probable for Sunday's game against Utah.",
    "returnDate": "2026-12-06",
-   "updated": "2026-12-03T15:34Z"
-  },
-  {
-   "team": "MIL",
-   "playerId": "espn:None",
-   "player": "Cormac Ryan",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Ryan contributed 14 points (4-9 FG, 3-7 3Pt, 3-5 FT), six rebounds and one steal in 26 minutes during Wednesday's 125-104 preseason defeat against the Bulls.",
-   "returnDate": "2026-12-05",
-   "updated": "2026-12-02T16:01Z"
+   "updated": "2026-12-05T23:55Z"
   },
   {
    "team": "MIL",
@@ -591,16 +591,6 @@
    "note": null,
    "returnDate": "2026-12-06",
    "updated": "2026-12-05T16:09Z"
-  },
-  {
-   "team": "OKC",
-   "playerId": "espn:None",
-   "player": "Ajay Mitchell",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Mitchell (undisclosed) did not return to Wednesday's 119-111 loss to the Nets. He finished with 13 points (5-11 FG, 1-4 3Pt, 2-2 FT), two rebounds and four assists over 31 minutes.",
-   "returnDate": "2026-12-06",
-   "updated": "2026-12-03T04:05Z"
   },
   {
    "team": "OKC",
@@ -728,9 +718,9 @@
    "player": "Dejounte Murray",
    "position": "G",
    "status": "Out",
-   "note": "The Pelicans traded Murray (ankle), a second-round pick and a second-round pick swap to Phoenix in exchange for Jalen Green (illness), Shams Charania of ESPN reports.",
+   "note": "Murray is questionable for Sunday's game against the Rockets due to return to competition reconditioning.",
    "returnDate": "2026-12-06",
-   "updated": "2026-12-03T05:32Z"
+   "updated": "2026-12-05T23:29Z"
   },
   {
    "team": "PHX",
@@ -865,22 +855,22 @@
   {
    "team": "UTAH",
    "playerId": "espn:None",
+   "player": "Svi Mykhailiuk",
+   "position": "G",
+   "status": "Out",
+   "note": "Mykhailiuk (calf) has been ruled out for Sunday's game against the Bucks.",
+   "returnDate": "2026-12-10",
+   "updated": "2026-12-06T00:07Z"
+  },
+  {
+   "team": "UTAH",
+   "playerId": "espn:None",
    "player": "Josh Green",
    "position": "G",
    "status": "Out",
    "note": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
    "returnDate": "2026-12-16",
    "updated": "2026-12-05T21:34Z"
-  },
-  {
-   "team": "UTAH",
-   "playerId": "espn:None",
-   "player": "Svi Mykhailiuk",
-   "position": "G",
-   "status": "Out",
-   "note": "Mykhailiuk (calf) has been ruled out for Thursday's game against Portland.",
-   "returnDate": "2026-12-06",
-   "updated": "2026-12-03T01:05Z"
   },
   {
    "team": "UTAH",

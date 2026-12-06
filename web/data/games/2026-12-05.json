@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-12-05",
- "generatedAt": "2026-12-05T22:41:56Z",
+ "generatedAt": "2026-12-06T00:58:47Z",
  "games": [
   {
    "id": "2026-12-05_BOS_DET",
@@ -9,7 +9,7 @@
    "seasonType": "regular",
    "away": "BOS",
    "home": "DET",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261130_220416",
     "frozenAt": "2026-12-05T22:41:56Z",
@@ -48,7 +48,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261130_220416",
-    "frozenAt": "2026-12-05T22:41:56Z",
+    "frozenAt": "2026-12-06T00:58:47Z",
     "homeWinProb": 0.7168,
     "projectedScore": {
      "away": 109.6,
@@ -61,16 +61,16 @@
     },
     "total": {
      "pick": "over",
-     "line": 223.5,
-     "prob": 0.568
+     "line": 222.5,
+     "prob": 0.589
     }
    },
    "book": {
     "homeWinProb": 0.6038,
     "spreadHome": -3.5,
-    "total": 223.5,
-    "provider": "DraftKings",
-    "asOf": "2026-12-05T22:41:56Z"
+    "total": 222.5,
+    "provider": "Draft Kings",
+    "asOf": "2026-12-06T00:58:47Z"
    },
    "result": null,
    "injuries": []
