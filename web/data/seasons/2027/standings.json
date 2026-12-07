@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-07T01:15:05Z",
+ "updatedAt": "2026-12-07T03:25:11Z",
  "teams": [
   {
    "team": "SA",
@@ -21,10 +21,18 @@
   {
    "team": "LAL",
    "conference": "West",
-   "w": 17,
+   "w": 18,
    "l": 5,
-   "pf": 2582,
-   "pa": 2456
+   "pf": 2699,
+   "pa": 2569
+  },
+  {
+   "team": "MIN",
+   "conference": "West",
+   "w": 18,
+   "l": 6,
+   "pf": 2775,
+   "pa": 2552
   },
   {
    "team": "PHI",
@@ -33,14 +41,6 @@
    "l": 6,
    "pf": 2710,
    "pa": 2671
-  },
-  {
-   "team": "MIN",
-   "conference": "West",
-   "w": 17,
-   "l": 6,
-   "pf": 2670,
-   "pa": 2448
   },
   {
    "team": "MEM",
@@ -99,14 +99,6 @@
    "pa": 2304
   },
   {
-   "team": "NY",
-   "conference": "East",
-   "w": 12,
-   "l": 10,
-   "pf": 2406,
-   "pa": 2334
-  },
-  {
    "team": "DAL",
    "conference": "West",
    "w": 12,
@@ -123,28 +115,28 @@
    "pa": 2348
   },
   {
+   "team": "ORL",
+   "conference": "East",
+   "w": 11,
+   "l": 10,
+   "pf": 2272,
+   "pa": 2303
+  },
+  {
+   "team": "NY",
+   "conference": "East",
+   "w": 12,
+   "l": 11,
+   "pf": 2518,
+   "pa": 2449
+  },
+  {
    "team": "OKC",
    "conference": "West",
    "w": 11,
-   "l": 11,
-   "pf": 2478,
-   "pa": 2436
-  },
-  {
-   "team": "ORL",
-   "conference": "East",
-   "w": 10,
-   "l": 10,
-   "pf": 2154,
-   "pa": 2198
-  },
-  {
-   "team": "CLE",
-   "conference": "East",
-   "w": 10,
    "l": 12,
-   "pf": 2572,
-   "pa": 2575
+   "pf": 2591,
+   "pa": 2553
   },
   {
    "team": "PHX",
@@ -153,6 +145,14 @@
    "l": 12,
    "pf": 2469,
    "pa": 2507
+  },
+  {
+   "team": "CLE",
+   "conference": "East",
+   "w": 10,
+   "l": 13,
+   "pf": 2677,
+   "pa": 2693
   },
   {
    "team": "TOR",
@@ -181,10 +181,10 @@
   {
    "team": "WSH",
    "conference": "East",
-   "w": 7,
+   "w": 8,
    "l": 15,
-   "pf": 2417,
-   "pa": 2564
+   "pf": 2532,
+   "pa": 2676
   },
   {
    "team": "NO",
@@ -222,9 +222,9 @@
    "team": "LAC",
    "conference": "West",
    "w": 5,
-   "l": 16,
-   "pf": 2301,
-   "pa": 2423
+   "l": 17,
+   "pf": 2405,
+   "pa": 2528
   },
   {
    "team": "MIL",
