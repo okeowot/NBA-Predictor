@@ -1,0 +1,79 @@
+{
+ "season": 2027,
+ "date": "2026-12-08",
+ "generatedAt": "2026-12-07T08:12:23Z",
+ "games": [
+  {
+   "id": "2026-12-08_BOS_ATL",
+   "tipoff": "2026-12-09T00:00Z",
+   "seasonType": "regular",
+   "away": "BOS",
+   "home": "ATL",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261130_220416",
+    "frozenAt": "2026-12-07T08:12:23Z",
+    "homeWinProb": 0.4446,
+    "projectedScore": {
+     "away": 109.6,
+     "home": 108.6
+    },
+    "spread": {
+     "pick": "ATL",
+     "line": 3.5,
+     "prob": 0.5754
+    },
+    "total": {
+     "pick": "over",
+     "line": 215.5,
+     "prob": 0.5588
+    }
+   },
+   "book": {
+    "homeWinProb": 0.4014,
+    "spreadHome": 3.5,
+    "total": 215.5,
+    "provider": "DraftKings",
+    "asOf": "2026-12-07T08:12:23Z"
+   },
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-12-08_SA_MEM",
+   "tipoff": "2026-12-09T02:30Z",
+   "seasonType": "regular",
+   "away": "SA",
+   "home": "MEM",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261130_220416",
+    "frozenAt": "2026-12-07T08:12:23Z",
+    "homeWinProb": 0.2853,
+    "projectedScore": {
+     "away": 116.1,
+     "home": 110.3
+    },
+    "spread": {
+     "pick": "MEM",
+     "line": 7.5,
+     "prob": 0.5517
+    },
+    "total": {
+     "pick": "over",
+     "line": 221.5,
+     "prob": 0.6036
+    }
+   },
+   "book": {
+    "homeWinProb": 0.2737,
+    "spreadHome": 7.5,
+    "total": 221.5,
+    "provider": "DraftKings",
+    "asOf": "2026-12-07T08:12:23Z"
+   },
+   "result": null,
+   "injuries": []
+  }
+ ]
+}
