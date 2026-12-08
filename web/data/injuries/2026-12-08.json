@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "capturedAt": "2026-12-08T13:13:47Z",
+ "capturedAt": "2026-12-08T18:57:23Z",
  "players": [
   {
    "team": "ATL",
@@ -277,10 +277,10 @@
    "playerId": "espn:None",
    "player": "Gary Payton II",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Payton (knee) has been ruled out for Monday's game against the Pelicans.",
    "returnDate": "2026-12-10",
-   "updated": "2026-12-07T14:59Z"
+   "updated": "2026-12-08T15:41Z"
   },
   {
    "team": "GS",
@@ -375,6 +375,16 @@
   {
    "team": "MEM",
    "playerId": "espn:None",
+   "player": "Ty Jerome",
+   "position": "G",
+   "status": "Out",
+   "note": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
+   "returnDate": "2026-12-11",
+   "updated": "2026-12-08T17:55Z"
+  },
+  {
+   "team": "MEM",
+   "playerId": "espn:None",
    "player": "Cedric Coward",
    "position": "F",
    "status": "Day-To-Day",
@@ -401,16 +411,6 @@
    "note": "Pippen (back) is questionable for Tuesday's game against the Spurs.",
    "returnDate": "2026-12-08",
    "updated": "2026-12-07T23:08Z"
-  },
-  {
-   "team": "MEM",
-   "playerId": "espn:None",
-   "player": "Ty Jerome",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Jerome (hamstring) is questionable for Tuesday's game against the Spurs.",
-   "returnDate": "2026-12-08",
-   "updated": "2026-12-07T23:07Z"
   },
   {
    "team": "MEM",
@@ -527,20 +527,20 @@
    "playerId": "espn:None",
    "player": "Karlo Matkovic",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Matkovic (Achilles) has been ruled out for Monday's game against Golden State.",
    "returnDate": "2026-12-10",
-   "updated": "2026-12-07T17:38Z"
+   "updated": "2026-12-08T15:13Z"
   },
   {
    "team": "NO",
    "playerId": "espn:None",
    "player": "Bennedict Mathurin",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Mathurin (foot) has been ruled out for Monday's game against the Warriors.",
    "returnDate": "2026-12-10",
-   "updated": "2026-12-07T17:38Z"
+   "updated": "2026-12-08T15:13Z"
   },
   {
    "team": "NO",
@@ -678,9 +678,9 @@
    "player": "Dean Wade",
    "position": "F",
    "status": "Out",
-   "note": "Wade (illness) did not participate in Monday's practice, per Kyle Neubeck of AllPHLY.com",
+   "note": "Wade (hamstring/illness) didn't practice Tuesday, Ky Carlin of USA Today reports.",
    "returnDate": "2026-12-10",
-   "updated": "2026-12-07T17:57Z"
+   "updated": "2026-12-08T17:50Z"
   },
   {
    "team": "PHI",
@@ -688,9 +688,9 @@
    "player": "Jaylen Brown",
    "position": "G",
    "status": "Out",
-   "note": "Brown (hamstring) didn't participate in Monday's practice, Kyle Neubeck of AllPHLY.com reports.",
+   "note": "Brown (hamstring) was a partial participant in Tuesday's practice, Ky Carlin of USA Today reports.",
    "returnDate": "2026-12-10",
-   "updated": "2026-12-07T17:56Z"
+   "updated": "2026-12-08T17:45Z"
   },
   {
    "team": "PHI",
@@ -791,6 +791,16 @@
    "note": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
    "returnDate": "2027-10-01",
    "updated": "2026-10-21T04:22Z"
+  },
+  {
+   "team": "SA",
+   "playerId": "espn:None",
+   "player": "Luke Kornet",
+   "position": "C",
+   "status": "Out",
+   "note": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
+   "returnDate": "2026-12-13",
+   "updated": "2026-12-08T18:19Z"
   },
   {
    "team": "SA",

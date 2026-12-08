@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-12-08",
- "generatedAt": "2026-12-08T13:13:47Z",
+ "generatedAt": "2026-12-08T18:57:23Z",
  "games": [
   {
    "id": "2026-12-08_BOS_ATL",
@@ -12,7 +12,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261207_223408",
-    "frozenAt": "2026-12-08T13:13:47Z",
+    "frozenAt": "2026-12-08T18:57:23Z",
     "homeWinProb": 0.4422,
     "projectedScore": {
      "away": 109.7,
@@ -25,16 +25,16 @@
     },
     "total": {
      "pick": "over",
-     "line": 216.5,
-     "prob": 0.5362
+     "line": 217.5,
+     "prob": 0.5148
     }
    },
    "book": {
-    "homeWinProb": 0.3544,
+    "homeWinProb": 0.3626,
     "spreadHome": 5.5,
-    "total": 216.5,
+    "total": 217.5,
     "provider": "DraftKings",
-    "asOf": "2026-12-08T13:13:47Z"
+    "asOf": "2026-12-08T18:57:23Z"
    },
    "result": null,
    "injuries": []
@@ -48,7 +48,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261207_223408",
-    "frozenAt": "2026-12-08T13:13:47Z",
+    "frozenAt": "2026-12-08T18:57:23Z",
     "homeWinProb": 0.2843,
     "projectedScore": {
      "away": 116.1,
@@ -56,21 +56,21 @@
     },
     "spread": {
      "pick": "MEM",
-     "line": 8.5,
-     "prob": 0.5803
+     "line": 9.5,
+     "prob": 0.6099
     },
     "total": {
      "pick": "over",
-     "line": 219.5,
-     "prob": 0.6447
+     "line": 217.5,
+     "prob": 0.6839
     }
    },
    "book": {
-    "homeWinProb": 0.2509,
-    "spreadHome": 8.5,
-    "total": 219.5,
+    "homeWinProb": 0.2332,
+    "spreadHome": 9.5,
+    "total": 217.5,
     "provider": "DraftKings",
-    "asOf": "2026-12-08T13:13:47Z"
+    "asOf": "2026-12-08T18:57:23Z"
    },
    "result": null,
    "injuries": []
