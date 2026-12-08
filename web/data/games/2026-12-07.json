@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-12-07",
- "generatedAt": "2026-12-07T20:05:27Z",
+ "generatedAt": "2026-12-08T03:05:42Z",
  "games": [
   {
    "id": "2026-12-07_MIA_IND",
@@ -9,7 +9,7 @@
    "seasonType": "regular",
    "away": "MIA",
    "home": "IND",
-   "status": "scheduled",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261130_220416",
     "frozenAt": "2026-12-07T20:05:27Z",
@@ -36,7 +36,17 @@
     "provider": "Draft Kings",
     "asOf": "2026-12-07T20:05:27Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 110,
+     "home": 138
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "miss",
+     "total": "hit"
+    }
+   },
    "injuries": []
   },
   {
@@ -45,7 +55,7 @@
    "seasonType": "regular",
    "away": "CHA",
    "home": "TOR",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261130_220416",
     "frozenAt": "2026-12-07T20:05:27Z",
@@ -81,7 +91,7 @@
    "seasonType": "regular",
    "away": "BKN",
    "home": "CHI",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261130_220416",
     "frozenAt": "2026-12-07T20:05:27Z",
@@ -117,7 +127,7 @@
    "seasonType": "regular",
    "away": "GS",
    "home": "NO",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261130_220416",
     "frozenAt": "2026-12-07T20:05:27Z",

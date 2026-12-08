@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-07T20:05:50Z",
+ "updatedAt": "2026-12-08T03:06:25Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -4377,8 +4377,11 @@
    "away": "MIA",
    "home": "IND",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 110,
+    "home": 138
+   }
   },
   {
    "id": "2026-12-07_CHA_TOR",

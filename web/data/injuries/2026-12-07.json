@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "capturedAt": "2026-12-07T20:05:27Z",
+ "capturedAt": "2026-12-08T03:05:42Z",
  "players": [
   {
    "team": "ATL",
@@ -75,22 +75,22 @@
   {
    "team": "CHA",
    "playerId": "espn:None",
-   "player": "Coby White",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "White (back) is listed as questionable for Monday's game in Toronto.",
-   "returnDate": "2026-12-07",
-   "updated": "2026-12-06T22:22Z"
-  },
-  {
-   "team": "CHA",
-   "playerId": "espn:None",
    "player": "Kon Knueppel",
    "position": "G",
    "status": "Out",
    "note": "Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.",
    "returnDate": "2026-12-12",
    "updated": "2026-11-08T22:31Z"
+  },
+  {
+   "team": "CHI",
+   "playerId": "espn:None",
+   "player": "Josh Giddey",
+   "position": "G",
+   "status": "Out",
+   "note": "Giddey (hamstring) won't play in Monday's game against the Nets, Will Gottlieb reports.",
+   "returnDate": "2026-12-10",
+   "updated": "2026-12-07T23:30Z"
   },
   {
    "team": "CHI",
@@ -285,16 +285,6 @@
   {
    "team": "GS",
    "playerId": "espn:None",
-   "player": "Stephen Curry",
-   "position": "G",
-   "status": "Out",
-   "note": "Head coach Steve Kerr said Saturday that Curry (abdomen) will be listed as questionable for Monday's game against the Pelicans, Luca Evans of the San Francisco Chronicle reports.",
-   "returnDate": "2026-12-07",
-   "updated": "2026-12-05T21:07Z"
-  },
-  {
-   "team": "GS",
-   "playerId": "espn:None",
    "player": "Kristaps Porzingis",
    "position": "C",
    "status": "Out",
@@ -385,12 +375,42 @@
   {
    "team": "MEM",
    "playerId": "espn:None",
+   "player": "Cedric Coward",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Coward (calf) is listed as questionable for Tuesday's game against the Spurs.",
+   "returnDate": "2026-12-08",
+   "updated": "2026-12-07T23:14Z"
+  },
+  {
+   "team": "MEM",
+   "playerId": "espn:None",
+   "player": "Jerami Grant",
+   "position": "F",
+   "status": "Out",
+   "note": "Grant (calf) is listed as questionable for Tuesday's game against the Spurs.",
+   "returnDate": "2026-12-08",
+   "updated": "2026-12-07T23:09Z"
+  },
+  {
+   "team": "MEM",
+   "playerId": "espn:None",
    "player": "Scotty Pippen Jr.",
    "position": "G",
    "status": "Out",
-   "note": "Pippen (back) is out for Wednesday's game against the Clippers.",
-   "returnDate": "2026-12-12",
-   "updated": "2026-11-24T23:04Z"
+   "note": "Pippen (back) is questionable for Tuesday's game against the Spurs.",
+   "returnDate": "2026-12-08",
+   "updated": "2026-12-07T23:08Z"
+  },
+  {
+   "team": "MEM",
+   "playerId": "espn:None",
+   "player": "Ty Jerome",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Jerome (hamstring) is questionable for Tuesday's game against the Spurs.",
+   "returnDate": "2026-12-08",
+   "updated": "2026-12-07T23:07Z"
   },
   {
    "team": "MEM",
@@ -401,16 +421,6 @@
    "note": "Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports.",
    "returnDate": "2026-12-21",
    "updated": "2026-11-23T23:07Z"
-  },
-  {
-   "team": "MEM",
-   "playerId": "espn:None",
-   "player": "Jerami Grant",
-   "position": "F",
-   "status": "Out",
-   "note": "Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.",
-   "returnDate": "2026-12-12",
-   "updated": "2026-11-23T04:04Z"
   },
   {
    "team": "MEM",
@@ -435,22 +445,22 @@
   {
    "team": "MIA",
    "playerId": "espn:None",
-   "player": "Pelle Larsson",
-   "position": "G",
+   "player": "Giannis Antetokounmpo",
+   "position": "F",
    "status": "Day-To-Day",
-   "note": "Larsson (ankle) has been upgraded to probable for Monday's game against the Pacers.",
-   "returnDate": "2026-12-07",
-   "updated": "2026-12-07T16:23Z"
+   "note": "Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers.",
+   "returnDate": "2026-12-10",
+   "updated": "2026-12-08T02:33Z"
   },
   {
    "team": "MIA",
    "playerId": "espn:None",
-   "player": "Giannis Antetokounmpo",
-   "position": "F",
+   "player": "Klay Thompson",
+   "position": "G",
    "status": "Day-To-Day",
-   "note": "Antetokounmpo (toe) is listed as questionable for Monday's game against the Pacers.",
-   "returnDate": "2026-12-07",
-   "updated": "2026-12-06T20:51Z"
+   "note": "Thompson will not return to Monday's game against the Pacers after rolling his left ankle.",
+   "returnDate": "2026-12-10",
+   "updated": "2026-12-08T02:21Z"
   },
   {
    "team": "MIL",
@@ -465,22 +475,22 @@
   {
    "team": "MIN",
    "playerId": "espn:None",
-   "player": "Jaylen Clark",
+   "player": "Donte DiVincenzo",
    "position": "G",
    "status": "Out",
-   "note": "Clark (hamstring) was assigned to the G League's Iowa Wolves on Monday.",
-   "returnDate": "2026-12-10",
-   "updated": "2026-12-07T17:24Z"
+   "note": "DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
+   "returnDate": "2027-01-03",
+   "updated": "2026-12-07T20:00Z"
   },
   {
    "team": "MIN",
    "playerId": "espn:None",
-   "player": "Donte DiVincenzo",
+   "player": "Jaylen Clark",
    "position": "G",
    "status": "Out",
-   "note": "DiVincenzo (Achilles) was assigned to the G League's Iowa Wolves on Monday.",
-   "returnDate": "2027-01-03",
-   "updated": "2026-12-07T17:22Z"
+   "note": "Clark (hamstring) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
+   "returnDate": "2026-12-10",
+   "updated": "2026-12-07T19:55Z"
   },
   {
    "team": "MIN",
@@ -788,9 +798,9 @@
    "player": "Tobias Harris",
    "position": "F",
    "status": "Out",
-   "note": "Harris (calf) was a full participant in Sunday's practice, Tom Orsborn of the San Antonio Express-News reports.",
-   "returnDate": "2026-12-08",
-   "updated": "2026-12-06T18:52Z"
+   "note": "Harris (calf) is out for Tuesday's game against Memphis, Paul Garcia of ProjectSpurs.com reports.",
+   "returnDate": "2026-12-13",
+   "updated": "2026-12-07T22:59Z"
   },
   {
    "team": "SA",
@@ -805,22 +815,22 @@
   {
    "team": "TOR",
    "playerId": "espn:None",
+   "player": "RJ Barrett",
+   "position": "F",
+   "status": "Out",
+   "note": "Barrett (hamstring) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
+   "returnDate": "2026-12-10",
+   "updated": "2026-12-07T22:57Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
    "player": "Trayce Jackson-Davis",
    "position": "F",
    "status": "Out",
    "note": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
    "returnDate": "2026-12-22",
    "updated": "2026-12-07T15:38Z"
-  },
-  {
-   "team": "TOR",
-   "playerId": "espn:None",
-   "player": "RJ Barrett",
-   "position": "F",
-   "status": "Out",
-   "note": "Barrett (hamstring) is listed as questionable for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
-   "returnDate": "2026-12-07",
-   "updated": "2026-12-06T21:14Z"
   },
   {
    "team": "TOR",
