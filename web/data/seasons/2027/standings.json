@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-08T03:06:25Z",
+ "updatedAt": "2026-12-08T04:59:54Z",
  "teams": [
   {
    "team": "SA",
@@ -109,10 +109,10 @@
   {
    "team": "GS",
    "conference": "West",
-   "w": 11,
+   "w": 12,
    "l": 10,
-   "pf": 2329,
-   "pa": 2348
+   "pf": 2449,
+   "pa": 2467
   },
   {
    "team": "ORL",
@@ -155,6 +155,14 @@
    "pa": 2693
   },
   {
+   "team": "TOR",
+   "conference": "East",
+   "w": 9,
+   "l": 13,
+   "pf": 2478,
+   "pa": 2453
+  },
+  {
    "team": "IND",
    "conference": "East",
    "w": 9,
@@ -163,20 +171,12 @@
    "pa": 2638
   },
   {
-   "team": "TOR",
-   "conference": "East",
-   "w": 8,
-   "l": 13,
-   "pf": 2361,
-   "pa": 2342
-  },
-  {
    "team": "CHI",
    "conference": "East",
    "w": 8,
-   "l": 13,
-   "pf": 2430,
-   "pa": 2546
+   "l": 14,
+   "pf": 2521,
+   "pa": 2664
   },
   {
    "team": "WSH",
@@ -187,20 +187,20 @@
    "pa": 2676
   },
   {
+   "team": "BKN",
+   "conference": "East",
+   "w": 7,
+   "l": 15,
+   "pf": 2439,
+   "pa": 2572
+  },
+  {
    "team": "NO",
    "conference": "West",
    "w": 7,
-   "l": 16,
-   "pf": 2626,
-   "pa": 2778
-  },
-  {
-   "team": "BKN",
-   "conference": "East",
-   "w": 6,
-   "l": 15,
-   "pf": 2321,
-   "pa": 2481
+   "l": 17,
+   "pf": 2745,
+   "pa": 2898
   },
   {
    "team": "UTAH",
@@ -214,9 +214,9 @@
    "team": "CHA",
    "conference": "East",
    "w": 5,
-   "l": 15,
-   "pf": 2045,
-   "pa": 2207
+   "l": 16,
+   "pf": 2156,
+   "pa": 2324
   },
   {
    "team": "LAC",
