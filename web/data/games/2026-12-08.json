@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-12-08",
- "generatedAt": "2026-12-09T01:50:31Z",
+ "generatedAt": "2026-12-09T04:07:18Z",
  "games": [
   {
    "id": "2026-12-08_BOS_ATL",
@@ -9,7 +9,7 @@
    "seasonType": "regular",
    "away": "BOS",
    "home": "ATL",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261207_223408",
     "frozenAt": "2026-12-08T18:57:23Z",
@@ -36,7 +36,17 @@
     "provider": "DraftKings",
     "asOf": "2026-12-08T18:57:23Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 111,
+     "home": 97
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "miss",
+     "total": "miss"
+    }
+   },
    "injuries": []
   },
   {
@@ -45,7 +55,7 @@
    "seasonType": "regular",
    "away": "SA",
    "home": "MEM",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261207_223408",
     "frozenAt": "2026-12-09T01:50:31Z",
