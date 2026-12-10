@@ -1,0 +1,43 @@
+{
+ "season": 2027,
+ "date": "2026-12-11",
+ "generatedAt": "2026-12-10T06:14:56Z",
+ "games": [
+  {
+   "id": "2026-12-11_SA_BOS",
+   "tipoff": "2026-12-12T01:00Z",
+   "seasonType": "regular",
+   "away": "SA",
+   "home": "BOS",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261207_223408",
+    "frozenAt": "2026-12-10T06:14:56Z",
+    "homeWinProb": 0.418,
+    "projectedScore": {
+     "away": 110.2,
+     "home": 109.0
+    },
+    "spread": {
+     "pick": "BOS",
+     "line": 2.5,
+     "prob": 0.5386
+    },
+    "total": {
+     "pick": "over",
+     "line": 211.5,
+     "prob": 0.6593
+    }
+   },
+   "book": {
+    "homeWinProb": 0.4279,
+    "spreadHome": 2.5,
+    "total": 211.5,
+    "provider": "DraftKings",
+    "asOf": "2026-12-10T06:14:56Z"
+   },
+   "result": null,
+   "injuries": []
+  }
+ ]
+}
