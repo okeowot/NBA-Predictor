@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-12-11",
- "generatedAt": "2026-12-11T08:03:08Z",
+ "generatedAt": "2026-12-11T09:44:43Z",
  "games": [
   {
    "id": "2026-12-11_SA_BOS",
@@ -12,7 +12,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261207_223408",
-    "frozenAt": "2026-12-11T08:03:08Z",
+    "frozenAt": "2026-12-11T09:44:43Z",
     "homeWinProb": 0.418,
     "projectedScore": {
      "away": 110.2,
@@ -20,21 +20,21 @@
     },
     "spread": {
      "pick": "BOS",
-     "line": 1.5,
-     "prob": 0.5082
+     "line": 2.5,
+     "prob": 0.5386
     },
     "total": {
      "pick": "over",
-     "line": 211.5,
-     "prob": 0.6593
+     "line": 213.5,
+     "prob": 0.619
     }
    },
    "book": {
-    "homeWinProb": 0.4573,
-    "spreadHome": 1.5,
-    "total": 211.5,
-    "provider": "Draft Kings",
-    "asOf": "2026-12-11T08:03:08Z"
+    "homeWinProb": 0.4486,
+    "spreadHome": 2.5,
+    "total": 213.5,
+    "provider": "DraftKings",
+    "asOf": "2026-12-11T09:44:43Z"
    },
    "result": null,
    "injuries": []
