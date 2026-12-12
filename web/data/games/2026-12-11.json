@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-12-11",
- "generatedAt": "2026-12-11T23:50:55Z",
+ "generatedAt": "2026-12-12T06:39:45Z",
  "games": [
   {
    "id": "2026-12-11_SA_BOS",
@@ -9,7 +9,7 @@
    "seasonType": "regular",
    "away": "SA",
    "home": "BOS",
-   "status": "scheduled",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261207_223408",
     "frozenAt": "2026-12-11T23:50:55Z",
@@ -36,7 +36,17 @@
     "provider": "DraftKings",
     "asOf": "2026-12-11T23:50:55Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 84,
+     "home": 94
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "hit",
+     "total": "miss"
+    }
+   },
    "injuries": []
   }
  ]
