@@ -1,7 +1,7 @@
 {
  "gameId": "2026-12-12_ORL_PHI",
  "modelVersion": "20261207_224144",
- "frozenAt": "2026-12-12T12:18:19Z",
+ "frozenAt": "2026-12-12T14:48:56Z",
  "props": [
   {
    "player": "Anthony Black",
@@ -115,7 +115,7 @@
    "team": "ORL",
    "position": "G",
    "stat": "pra",
-   "projection": 24.0,
+   "projection": 24.1,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -138,7 +138,7 @@
    "team": "ORL",
    "position": "F",
    "stat": "pts",
-   "projection": 24.5,
+   "projection": 24.6,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -279,8 +279,7 @@
    "projection": 1.7,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 1.5
+   "grade": null
   },
   {
    "player": "Wendell Carter Jr.",
@@ -292,7 +291,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 22.5
+   "line": 21.5
   },
   {
    "player": "Jaylen Brown",
