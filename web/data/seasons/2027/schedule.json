@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-12T22:38:17Z",
+ "updatedAt": "2026-12-13T05:19:32Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -4637,8 +4637,11 @@
    "away": "MIL",
    "home": "MEM",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 103,
+    "home": 136
+   }
   },
   {
    "id": "2026-12-12_CHA_WSH",
@@ -4647,8 +4650,11 @@
    "away": "CHA",
    "home": "WSH",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 96,
+    "home": 90
+   }
   },
   {
    "id": "2026-12-12_ORL_PHI",
@@ -4657,8 +4663,11 @@
    "away": "ORL",
    "home": "PHI",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 118,
+    "home": 100
+   }
   },
   {
    "id": "2026-12-12_GS_CLE",
@@ -4667,8 +4676,11 @@
    "away": "GS",
    "home": "CLE",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 116,
+    "home": 106
+   }
   },
   {
    "id": "2026-12-12_NY_MIA",
@@ -4677,8 +4689,11 @@
    "away": "NY",
    "home": "MIA",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 98,
+    "home": 104
+   }
   },
   {
    "id": "2026-12-12_MIN_PHX",
@@ -4687,8 +4702,11 @@
    "away": "MIN",
    "home": "PHX",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 131,
+    "home": 119
+   }
   },
   {
    "id": "2026-12-12_DEN_UTAH",
@@ -4697,8 +4715,11 @@
    "away": "DEN",
    "home": "UTAH",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 137,
+    "home": 123
+   }
   },
   {
    "id": "2026-12-12_ATL_POR",
