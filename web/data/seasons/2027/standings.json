@@ -1,22 +1,22 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-13T22:06:47Z",
+ "updatedAt": "2026-12-14T04:30:10Z",
  "teams": [
+  {
+   "team": "SA",
+   "conference": "West",
+   "w": 21,
+   "l": 6,
+   "pf": 3131,
+   "pa": 2869
+  },
   {
    "team": "HOU",
    "conference": "West",
    "w": 19,
-   "l": 5,
-   "pf": 2850,
-   "pa": 2623
-  },
-  {
-   "team": "SA",
-   "conference": "West",
-   "w": 20,
    "l": 6,
-   "pf": 3020,
-   "pa": 2763
+   "pf": 2957,
+   "pa": 2738
   },
   {
    "team": "LAL",
@@ -35,20 +35,20 @@
    "pa": 2780
   },
   {
+   "team": "BOS",
+   "conference": "East",
+   "w": 18,
+   "l": 8,
+   "pf": 2880,
+   "pa": 2654
+  },
+  {
    "team": "PHI",
    "conference": "East",
    "w": 18,
    "l": 8,
    "pf": 2903,
    "pa": 2899
-  },
-  {
-   "team": "BOS",
-   "conference": "East",
-   "w": 17,
-   "l": 8,
-   "pf": 2765,
-   "pa": 2549
   },
   {
    "team": "MIA",
@@ -70,9 +70,9 @@
    "team": "DET",
    "conference": "East",
    "w": 15,
-   "l": 8,
-   "pf": 2554,
-   "pa": 2427
+   "l": 9,
+   "pf": 2662,
+   "pa": 2549
   },
   {
    "team": "ATL",
@@ -133,18 +133,18 @@
   {
    "team": "OKC",
    "conference": "West",
-   "w": 12,
+   "w": 13,
    "l": 12,
-   "pf": 2714,
-   "pa": 2657
+   "pf": 2830,
+   "pa": 2767
   },
   {
    "team": "TOR",
    "conference": "East",
    "w": 10,
-   "l": 13,
-   "pf": 2608,
-   "pa": 2572
+   "l": 14,
+   "pf": 2718,
+   "pa": 2688
   },
   {
    "team": "PHX",
@@ -155,28 +155,28 @@
    "pa": 2761
   },
   {
+   "team": "CHI",
+   "conference": "East",
+   "w": 10,
+   "l": 14,
+   "pf": 2742,
+   "pa": 2872
+  },
+  {
+   "team": "IND",
+   "conference": "East",
+   "w": 10,
+   "l": 15,
+   "pf": 2833,
+   "pa": 2852
+  },
+  {
    "team": "CLE",
    "conference": "East",
    "w": 10,
    "l": 15,
    "pf": 2872,
    "pa": 2948
-  },
-  {
-   "team": "CHI",
-   "conference": "East",
-   "w": 9,
-   "l": 14,
-   "pf": 2627,
-   "pa": 2765
-  },
-  {
-   "team": "IND",
-   "conference": "East",
-   "w": 9,
-   "l": 15,
-   "pf": 2711,
-   "pa": 2744
   },
   {
    "team": "WSH",
@@ -190,9 +190,9 @@
    "team": "BKN",
    "conference": "East",
    "w": 8,
-   "l": 15,
-   "pf": 2560,
-   "pa": 2688
+   "l": 16,
+   "pf": 2665,
+   "pa": 2803
   },
   {
    "team": "NO",
@@ -222,9 +222,9 @@
    "team": "LAC",
    "conference": "West",
    "w": 5,
-   "l": 18,
-   "pf": 2518,
-   "pa": 2655
+   "l": 19,
+   "pf": 2624,
+   "pa": 2766
   },
   {
    "team": "MIL",
