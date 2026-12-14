@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "capturedAt": "2026-12-14T14:06:15Z",
+ "capturedAt": "2026-12-14T15:38:29Z",
  "players": [
   {
    "team": "ATL",
@@ -67,30 +67,30 @@
    "playerId": "espn:None",
    "player": "Neemias Queta",
    "position": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Queta (rest) is listed as out for Sunday's game versus the Nets.",
    "returnDate": "2026-12-14",
-   "updated": "2026-12-13T18:58Z"
-  },
-  {
-   "team": "BOS",
-   "playerId": "espn:None",
-   "player": "Paul George",
-   "position": "F",
-   "status": "Out",
-   "note": "George (rest) is listed as out for Sunday's game versus the Nets.",
-   "returnDate": "2026-12-14",
-   "updated": "2026-12-13T18:54Z"
+   "updated": "2026-12-14T15:08Z"
   },
   {
    "team": "BOS",
    "playerId": "espn:None",
    "player": "Payton Pritchard",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Pritchard (personal) is listed as out for Sunday's game versus Brooklyn.",
    "returnDate": "2026-12-14",
-   "updated": "2026-12-13T15:25Z"
+   "updated": "2026-12-14T15:07Z"
+  },
+  {
+   "team": "BOS",
+   "playerId": "espn:None",
+   "player": "Paul George",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "George (rest) is listed as out for Sunday's game versus the Nets.",
+   "returnDate": "2026-12-14",
+   "updated": "2026-12-14T15:07Z"
   },
   {
    "team": "BKN",
@@ -99,8 +99,8 @@
    "position": "F",
    "status": "Out",
    "note": "Nelson (ankle) has been ruled out for Sunday's game against Boston, C.J. Holmes of the New York Daily News reports.",
-   "returnDate": "2026-12-14",
-   "updated": "2026-12-12T21:49Z"
+   "returnDate": "2026-12-16",
+   "updated": "2026-12-14T15:08Z"
   },
   {
    "team": "BKN",
@@ -137,20 +137,20 @@
    "playerId": "espn:None",
    "player": "Leonard Miller",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Miller (illness) is listed as out for Sunday's game versus Houston.",
    "returnDate": "2026-12-14",
-   "updated": "2026-12-13T18:07Z"
+   "updated": "2026-12-14T15:14Z"
   },
   {
    "team": "CHI",
    "playerId": "espn:None",
    "player": "Norman Powell",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Powell (hamstring management) is out for Sunday's game against the Rockets.",
    "returnDate": "2026-12-14",
-   "updated": "2026-12-12T20:37Z"
+   "updated": "2026-12-14T15:13Z"
   },
   {
    "team": "CHI",
@@ -257,20 +257,20 @@
    "playerId": "espn:None",
    "player": "Paul Reed",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Reed (ankle) has been ruled out for Sunday's game against the Pacers.",
    "returnDate": "2026-12-14",
-   "updated": "2026-12-12T21:43Z"
+   "updated": "2026-12-14T15:09Z"
   },
   {
    "team": "DET",
    "playerId": "espn:None",
    "player": "Javonte Green",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Green (groin) is out for Sunday's game in Indiana.",
    "returnDate": "2026-12-14",
-   "updated": "2026-12-12T21:42Z"
+   "updated": "2026-12-14T15:09Z"
   },
   {
    "team": "DET",
@@ -357,10 +357,10 @@
    "playerId": "espn:None",
    "player": "Tyrese Haliburton",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Haliburton (calf) has been ruled out for Sunday's game against the Pistons, Tony East of Forbes.com reports.",
    "returnDate": "2026-12-16",
-   "updated": "2026-12-13T20:27Z"
+   "updated": "2026-12-14T15:13Z"
   },
   {
    "team": "IND",
@@ -381,16 +381,6 @@
    "note": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
    "returnDate": "2027-01-02",
    "updated": "2026-10-28T21:41Z"
-  },
-  {
-   "team": "LAC",
-   "playerId": "espn:None",
-   "player": "Yanic Konan Niederhauser",
-   "position": "C",
-   "status": "Out",
-   "note": "Niederhauser (toe) has been ruled out for Thursday's game against the Rockets, Tomer Azarly of ClutchPoints.com reports.",
-   "returnDate": "2026-12-13",
-   "updated": "2026-12-11T01:50Z"
   },
   {
    "team": "LAC",
@@ -471,6 +461,16 @@
    "note": "Larsson (ankle) is questionable for Monday's game against the Bulls.",
    "returnDate": "2026-12-14",
    "updated": "2026-12-13T22:14Z"
+  },
+  {
+   "team": "MIL",
+   "playerId": "espn:None",
+   "player": "Kasparas Jakucionis",
+   "position": "G",
+   "status": "Out",
+   "note": "Jakucionis was assigned to the G League's Wisconsin Herd on Friday.",
+   "returnDate": "2026-12-16",
+   "updated": "2026-12-14T14:59Z"
   },
   {
    "team": "MIL",
@@ -599,7 +599,7 @@
    "position": "G",
    "status": "Out",
    "note": "McBride (groin) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
-   "returnDate": "2026-12-14",
+   "returnDate": "2026-12-16",
    "updated": "2026-12-11T21:58Z"
   },
   {
@@ -609,7 +609,7 @@
    "position": "G",
    "status": "Out",
    "note": "Clarkson (foot) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
-   "returnDate": "2026-12-14",
+   "returnDate": "2026-12-16",
    "updated": "2026-12-11T21:56Z"
   },
   {
@@ -617,10 +617,10 @@
    "playerId": "espn:None",
    "player": "Isaiah Hartenstein",
    "position": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Hartenstein (back) has been ruled out for Sunday's game against the Raptors.",
    "returnDate": "2026-12-16",
-   "updated": "2026-12-13T19:23Z"
+   "updated": "2026-12-14T15:11Z"
   },
   {
    "team": "OKC",
@@ -689,7 +689,7 @@
    "position": "F",
    "status": "Out",
    "note": "Penda (hamstring) has been ruled out for Sunday's game at Cleveland.",
-   "returnDate": "2026-12-14",
+   "returnDate": "2026-12-16",
    "updated": "2026-12-05T17:15Z"
   },
   {
@@ -699,7 +699,7 @@
    "position": "F",
    "status": "Out",
    "note": "Isaac (knee) has been ruled out for Sunday's game against the Cavaliers.",
-   "returnDate": "2026-12-14",
+   "returnDate": "2026-12-16",
    "updated": "2026-12-05T17:14Z"
   },
   {
@@ -760,7 +760,7 @@
    "status": "Out",
    "note": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",
    "returnDate": "2026-12-16",
-   "updated": "2026-12-14T13:01Z"
+   "updated": "2026-12-14T15:20Z"
   },
   {
    "team": "PHX",
@@ -827,10 +827,10 @@
    "playerId": "espn:None",
    "player": "Keegan Murray",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Murray (ankle) is listed as out for Sunday's game versus New Orleans.",
    "returnDate": "2026-12-16",
-   "updated": "2026-12-13T21:29Z"
+   "updated": "2026-12-14T15:18Z"
   },
   {
    "team": "SAC",
@@ -847,20 +847,20 @@
    "playerId": "espn:None",
    "player": "Dylan Harper",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Harper (ankle) has been ruled out for Sunday's game against the Clippers, Ohm Youngmisuk of ESPN.com reports.",
    "returnDate": "2026-12-15",
-   "updated": "2026-12-13T23:17Z"
+   "updated": "2026-12-14T15:17Z"
   },
   {
    "team": "SA",
    "playerId": "espn:None",
    "player": "De'Aaron Fox",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Fox (hamstring) is out for Sunday's game against the Clippers, Paul Garcia of ProjectSpurs.com reports.",
    "returnDate": "2026-12-15",
-   "updated": "2026-12-12T23:31Z"
+   "updated": "2026-12-14T15:17Z"
   },
   {
    "team": "SA",
@@ -887,10 +887,10 @@
    "playerId": "espn:None",
    "player": "Collin Murray-Boyles",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Murray-Boyles (leg) won't play in Sunday's game against Oklahoma City, Clemente Almanza of USA Today reports.",
    "returnDate": "2026-12-14",
-   "updated": "2026-12-13T19:13Z"
+   "updated": "2026-12-14T15:11Z"
   },
   {
    "team": "TOR",
@@ -909,7 +909,7 @@
    "position": "F",
    "status": "Out",
    "note": "Jackson (knee) has been upgraded to questionable ahead of Monday's game against the Timberwolves.",
-   "returnDate": "2026-12-23",
+   "returnDate": "2026-12-14",
    "updated": "2026-12-14T00:08Z"
   },
   {
