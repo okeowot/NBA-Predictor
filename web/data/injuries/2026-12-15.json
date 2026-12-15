@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "capturedAt": "2026-12-15T20:19:11Z",
+ "capturedAt": "2026-12-15T21:41:20Z",
  "players": [
   {
    "team": "ATL",
@@ -55,22 +55,22 @@
   {
    "team": "BOS",
    "playerId": "espn:None",
+   "player": "Payton Pritchard",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Pritchard (personal) is listed as probable for Wednesday's game against Washington, per Zack Cox of the Boston Herald.",
+   "returnDate": "2026-12-16",
+   "updated": "2026-12-15T20:10Z"
+  },
+  {
+   "team": "BOS",
+   "playerId": "espn:None",
    "player": "Derrick White",
    "position": "G",
    "status": "Day-To-Day",
    "note": "White (rest) is listed as doubtful for Wednesday's game against Washington, per Justin Turpin of WEEI.com.",
    "returnDate": "2026-12-16",
    "updated": "2026-12-15T20:03Z"
-  },
-  {
-   "team": "BOS",
-   "playerId": "espn:None",
-   "player": "Payton Pritchard",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Pritchard (personal) has been ruled out for Monday's game against the Wizards, Jack Simone of CelticsBlog reports.",
-   "returnDate": "2026-12-16",
-   "updated": "2026-12-15T03:39Z"
   },
   {
    "team": "BKN",
@@ -118,9 +118,9 @@
    "player": "Leonard Miller",
    "position": "F",
    "status": "Out",
-   "note": "Miller (illness) has been ruled out for Monday's game against the Heat.",
+   "note": "Miller (illness) is questionable for Wednesday's game against the Jazz.",
    "returnDate": "2026-12-16",
-   "updated": "2026-12-14T21:58Z"
+   "updated": "2026-12-15T20:21Z"
   },
   {
    "team": "CHI",
@@ -720,7 +720,7 @@
    "status": "Out",
    "note": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",
    "returnDate": "2026-12-16",
-   "updated": "2026-12-15T20:02Z"
+   "updated": "2026-12-15T21:18Z"
   },
   {
    "team": "PHX",
@@ -755,6 +755,16 @@
   {
    "team": "POR",
    "playerId": "espn:None",
+   "player": "Damian Lillard",
+   "position": "G",
+   "status": "Out",
+   "note": "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN.",
+   "returnDate": "2027-01-02",
+   "updated": "2026-12-15T20:08Z"
+  },
+  {
+   "team": "POR",
+   "playerId": "espn:None",
    "player": "Yang Hansen",
    "position": "C",
    "status": "Out",
@@ -771,16 +781,6 @@
    "note": "Holiday (shoulder) has been ruled out for Tuesday's game against the Nuggets.",
    "returnDate": "2026-12-17",
    "updated": "2026-12-15T01:11Z"
-  },
-  {
-   "team": "POR",
-   "playerId": "espn:None",
-   "player": "Damian Lillard",
-   "position": "G",
-   "status": "Out",
-   "note": "Lillard (calf) is listed as doubtful for Tuesday's game versus Denver.",
-   "returnDate": "2027-01-02",
-   "updated": "2026-12-15T01:06Z"
   },
   {
    "team": "POR",
@@ -885,32 +885,22 @@
   {
    "team": "TOR",
    "playerId": "espn:None",
+   "player": "Collin Murray-Boyles",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Murray-Boyles (leg) is questionable for Wednesday against the Spurs, per Vivek Jacob of the Raptors' official site.",
+   "returnDate": "2026-12-16",
+   "updated": "2026-12-15T21:20Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
    "player": "Kawhi Leonard",
    "position": "F",
    "status": "Out",
    "note": "Leonard (knee) was recalled from the G League's Raptors 905 on Monday.",
    "returnDate": "2026-12-22",
    "updated": "2026-12-15T15:07Z"
-  },
-  {
-   "team": "TOR",
-   "playerId": "espn:None",
-   "player": "Collin Murray-Boyles",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Murray-Boyles (leg) has been ruled out for Monday's game against the Hornets, Sam Perley of the Hornets' official site reports.",
-   "returnDate": "2026-12-16",
-   "updated": "2026-12-15T02:40Z"
-  },
-  {
-   "team": "TOR",
-   "playerId": "espn:None",
-   "player": "RJ Barrett",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Barrett (hamstring injury management) has been ruled out for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.",
-   "returnDate": "2026-12-16",
-   "updated": "2026-12-15T02:40Z"
   },
   {
    "team": "TOR",
