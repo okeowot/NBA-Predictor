@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-14T17:26:55Z",
+ "updatedAt": "2026-12-15T02:30:15Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -4819,8 +4819,11 @@
    "away": "PHI",
    "home": "ORL",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 101,
+    "home": 133
+   }
   },
   {
    "id": "2026-12-14_BKN_DET",
