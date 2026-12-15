@@ -1,7 +1,7 @@
 {
  "gameId": "2026-12-15_SA_CLE",
- "modelVersion": "20261207_224144",
- "frozenAt": "2026-12-15T02:29:41Z",
+ "modelVersion": "20261215_062231",
+ "frozenAt": "2026-12-15T10:55:19Z",
  "props": [
   {
    "player": "Donovan Mitchell",
@@ -9,7 +9,7 @@
    "team": "CLE",
    "position": "G",
    "stat": "min",
-   "projection": 33.5,
+   "projection": 33.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -23,7 +23,8 @@
    "projection": 24.9,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 24.5
   },
   {
    "player": "Donovan Mitchell",
@@ -34,7 +35,8 @@
    "projection": 4.2,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 4.5
   },
   {
    "player": "Donovan Mitchell",
@@ -45,7 +47,8 @@
    "projection": 4.9,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 4.5
   },
   {
    "player": "Donovan Mitchell",
@@ -53,10 +56,11 @@
    "team": "CLE",
    "position": "G",
    "stat": "pra",
-   "projection": 34.0,
+   "projection": 33.9,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 33.5
   },
   {
    "player": "Evan Mobley",
@@ -75,10 +79,11 @@
    "team": "CLE",
    "position": "C",
    "stat": "pts",
-   "projection": 15.2,
+   "projection": 15.1,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 15.5
   },
   {
    "player": "Evan Mobley",
@@ -89,7 +94,8 @@
    "projection": 7.4,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 7.5
   },
   {
    "player": "Evan Mobley",
@@ -100,7 +106,8 @@
    "projection": 3.2,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 3.5
   },
   {
    "player": "Evan Mobley",
@@ -111,7 +118,8 @@
    "projection": 25.8,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 26.5
   },
   {
    "player": "James Harden",
@@ -133,7 +141,8 @@
    "projection": 17.9,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 16.5
   },
   {
    "player": "James Harden",
@@ -144,7 +153,8 @@
    "projection": 4.2,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 4.5
   },
   {
    "player": "James Harden",
@@ -155,7 +165,8 @@
    "projection": 6.3,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 6.5
   },
   {
    "player": "James Harden",
@@ -166,7 +177,8 @@
    "projection": 28.4,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 28.5
   },
   {
    "player": "Jarrett Allen",
@@ -185,10 +197,11 @@
    "team": "CLE",
    "position": "C",
    "stat": "pts",
-   "projection": 11.3,
+   "projection": 11.2,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 10.5
   },
   {
    "player": "Jarrett Allen",
@@ -196,10 +209,11 @@
    "team": "CLE",
    "position": "C",
    "stat": "reb",
-   "projection": 7.9,
+   "projection": 7.8,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 7.5
   },
   {
    "player": "Jarrett Allen",
@@ -218,10 +232,11 @@
    "team": "CLE",
    "position": "C",
    "stat": "pra",
-   "projection": 20.8,
+   "projection": 20.7,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 19.5
   },
   {
    "player": "Peyton Watson",
@@ -243,7 +258,8 @@
    "projection": 11.0,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 10.5
   },
   {
    "player": "Peyton Watson",
@@ -251,10 +267,11 @@
    "team": "CLE",
    "position": "G",
    "stat": "reb",
-   "projection": 4.2,
+   "projection": 4.1,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 3.5
   },
   {
    "player": "Peyton Watson",
@@ -262,7 +279,7 @@
    "team": "CLE",
    "position": "G",
    "stat": "ast",
-   "projection": 2.1,
+   "projection": 2.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -276,7 +293,8 @@
    "projection": 17.3,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 16.5
   },
   {
    "player": "De'Aaron Fox",
@@ -284,7 +302,7 @@
    "team": "SA",
    "position": "G",
    "stat": "min",
-   "projection": 27.2,
+   "projection": 27.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -328,7 +346,7 @@
    "team": "SA",
    "position": "G",
    "stat": "pra",
-   "projection": 20.7,
+   "projection": 20.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -353,7 +371,8 @@
    "projection": 11.6,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 12.5
   },
   {
    "player": "Devin Vassell",
@@ -361,10 +380,11 @@
    "team": "SA",
    "position": "G",
    "stat": "reb",
-   "projection": 3.9,
+   "projection": 3.8,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 3.5
   },
   {
    "player": "Devin Vassell",
@@ -375,7 +395,8 @@
    "projection": 2.9,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 3.5
   },
   {
    "player": "Devin Vassell",
@@ -386,7 +407,8 @@
    "projection": 18.3,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 19.5
   },
   {
    "player": "Stephon Castle",
@@ -394,7 +416,7 @@
    "team": "SA",
    "position": "G",
    "stat": "min",
-   "projection": 31.4,
+   "projection": 31.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -405,10 +427,11 @@
    "team": "SA",
    "position": "G",
    "stat": "pts",
-   "projection": 17.6,
+   "projection": 17.5,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 17.5
   },
   {
    "player": "Stephon Castle",
@@ -419,7 +442,8 @@
    "projection": 5.1,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 5.5
   },
   {
    "player": "Stephon Castle",
@@ -430,7 +454,8 @@
    "projection": 6.3,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 7.5
   },
   {
    "player": "Stephon Castle",
@@ -441,7 +466,8 @@
    "projection": 28.9,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 31.5
   },
   {
    "player": "Tobias Harris",
@@ -449,7 +475,7 @@
    "team": "SA",
    "position": "F",
    "stat": "min",
-   "projection": 22.3,
+   "projection": 22.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -460,10 +486,11 @@
    "team": "SA",
    "position": "F",
    "stat": "pts",
-   "projection": 11.4,
+   "projection": 11.5,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 8.5
   },
   {
    "player": "Tobias Harris",
@@ -474,7 +501,8 @@
    "projection": 5.2,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 3.5
   },
   {
    "player": "Tobias Harris",
@@ -493,7 +521,7 @@
    "team": "SA",
    "position": "F",
    "stat": "pra",
-   "projection": 18.2,
+   "projection": 18.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -515,10 +543,11 @@
    "team": "SA",
    "position": "F",
    "stat": "pts",
-   "projection": 31.1,
+   "projection": 31.2,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 32.5
   },
   {
    "player": "Victor Wembanyama",
@@ -526,10 +555,11 @@
    "team": "SA",
    "position": "F",
    "stat": "reb",
-   "projection": 12.1,
+   "projection": 12.2,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 12.5
   },
   {
    "player": "Victor Wembanyama",
@@ -540,7 +570,8 @@
    "projection": 3.3,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 3.5
   },
   {
    "player": "Victor Wembanyama",
@@ -548,10 +579,11 @@
    "team": "SA",
    "position": "F",
    "stat": "pra",
-   "projection": 46.5,
+   "projection": 46.7,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 48.5
   }
  ]
 }
