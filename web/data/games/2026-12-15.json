@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-12-15",
- "generatedAt": "2026-12-16T02:33:12Z",
+ "generatedAt": "2026-12-16T06:42:34Z",
  "games": [
   {
    "id": "2026-12-15_SA_CLE",
@@ -9,7 +9,7 @@
    "seasonType": "regular",
    "away": "SA",
    "home": "CLE",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261215_061406",
     "frozenAt": "2026-12-15T21:41:20Z",
@@ -36,7 +36,17 @@
     "provider": "DraftKings",
     "asOf": "2026-12-15T21:41:20Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 117,
+     "home": 113
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "miss",
+     "total": "hit"
+    }
+   },
    "injuries": []
   },
   {
@@ -45,7 +55,7 @@
    "seasonType": "regular",
    "away": "DEN",
    "home": "POR",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261215_061406",
     "frozenAt": "2026-12-16T02:33:12Z",

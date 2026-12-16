@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-16T02:33:38Z",
+ "updatedAt": "2026-12-16T06:43:04Z",
  "teams": {
   "ATL": {
    "gp": 25,
@@ -430,7 +430,7 @@
     "efg": 19,
     "tov": 21,
     "orb": 15,
-    "ftr": 17,
+    "ftr": 18,
     "fg3p": 19,
     "d_efg": 19,
     "d_tov": 19,
@@ -503,39 +503,39 @@
    }
   },
   "CLE": {
-   "gp": 25,
+   "gp": 26,
    "w": 10,
-   "l": 15,
-   "pts": 114.9,
+   "l": 16,
+   "pts": 114.8,
    "oppPts": 117.9,
    "ortg": 112.3,
    "drtg": 115.5,
    "pace": 102.3,
-   "efg": 0.5425,
-   "tov": 0.1268,
-   "orb": 0.2649,
-   "ftr": 0.2679,
-   "fg3p": 0.3478,
-   "fg3r": 0.4472,
-   "d_efg": 0.5544,
-   "d_tov": 0.1205,
-   "d_orb": 0.2626,
-   "d_ftr": 0.275,
-   "d_fg3p": 0.3688,
-   "d_fg3r": 0.4387,
+   "efg": 0.5429,
+   "tov": 0.1279,
+   "orb": 0.2626,
+   "ftr": 0.2745,
+   "fg3p": 0.3501,
+   "fg3r": 0.446,
+   "d_efg": 0.5532,
+   "d_tov": 0.1186,
+   "d_orb": 0.261,
+   "d_ftr": 0.2777,
+   "d_fg3p": 0.3686,
+   "d_fg3r": 0.436,
    "net": -3.2,
    "ranks": {
     "ortg": 10,
     "drtg": 28,
     "efg": 11,
-    "tov": 10,
-    "orb": 19,
-    "ftr": 19,
+    "tov": 11,
+    "orb": 20,
+    "ftr": 17,
     "fg3p": 17,
-    "d_efg": 24,
+    "d_efg": 22,
     "d_tov": 28,
     "d_orb": 11,
-    "d_ftr": 16,
+    "d_ftr": 17,
     "d_fg3p": 25,
     "net": 21
    },
@@ -544,34 +544,34 @@
      {
       "player": "Donovan Mitchell",
       "playerId": "espn:3908809",
-      "value": 25.6,
-      "gp": 24
+      "value": 25.5,
+      "gp": 25
      },
      {
       "player": "James Harden",
       "playerId": "espn:3992",
-      "value": 18.7,
-      "gp": 23
+      "value": 18.9,
+      "gp": 24
      },
      {
       "player": "Evan Mobley",
       "playerId": "espn:4432158",
-      "value": 16.4,
-      "gp": 14
+      "value": 16.1,
+      "gp": 15
      }
     ],
     "reb": [
      {
       "player": "Jarrett Allen",
       "playerId": "espn:4066328",
-      "value": 8.3,
-      "gp": 22
+      "value": 8.4,
+      "gp": 23
      },
      {
       "player": "Evan Mobley",
       "playerId": "espn:4432158",
-      "value": 7.4,
-      "gp": 14
+      "value": 7.5,
+      "gp": 15
      },
      {
       "player": "Mario Hezonja",
@@ -584,20 +584,20 @@
      {
       "player": "James Harden",
       "playerId": "espn:3992",
-      "value": 6.3,
-      "gp": 23
+      "value": 6.5,
+      "gp": 24
      },
      {
       "player": "Donovan Mitchell",
       "playerId": "espn:3908809",
-      "value": 5.1,
-      "gp": 24
+      "value": 5.2,
+      "gp": 25
      },
      {
       "player": "Evan Mobley",
       "playerId": "espn:4432158",
-      "value": 3.4,
-      "gp": 14
+      "value": 3.5,
+      "gp": 15
      }
     ]
    }
@@ -830,9 +830,9 @@
     "efg": 13,
     "tov": 13,
     "orb": 25,
-    "ftr": 18,
+    "ftr": 19,
     "fg3p": 11,
-    "d_efg": 5,
+    "d_efg": 4,
     "d_tov": 2,
     "d_orb": 29,
     "d_ftr": 20,
@@ -1033,7 +1033,7 @@
     "ftr": 6,
     "fg3p": 8,
     "d_efg": 10,
-    "d_tov": 22,
+    "d_tov": 23,
     "d_orb": 8,
     "d_ftr": 4,
     "d_fg3p": 2,
@@ -1235,7 +1235,7 @@
     "d_efg": 26,
     "d_tov": 13,
     "d_orb": 22,
-    "d_ftr": 17,
+    "d_ftr": 16,
     "d_fg3p": 19,
     "net": 26
    },
@@ -1525,7 +1525,7 @@
    "d_fg3r": 0.4381,
    "net": 2.5,
    "ranks": {
-    "ortg": 4,
+    "ortg": 5,
     "drtg": 16,
     "efg": 4,
     "tov": 8,
@@ -1632,7 +1632,7 @@
     "orb": 17,
     "ftr": 26,
     "fg3p": 9,
-    "d_efg": 23,
+    "d_efg": 24,
     "d_tov": 30,
     "d_orb": 26,
     "d_ftr": 21,
@@ -1829,10 +1829,10 @@
     "drtg": 24,
     "efg": 29,
     "tov": 16,
-    "orb": 20,
+    "orb": 19,
     "ftr": 1,
     "fg3p": 25,
-    "d_efg": 22,
+    "d_efg": 23,
     "d_tov": 12,
     "d_orb": 21,
     "d_ftr": 28,
@@ -2036,7 +2036,7 @@
     "d_tov": 24,
     "d_orb": 16,
     "d_ftr": 5,
-    "d_fg3p": 17,
+    "d_fg3p": 16,
     "net": 11
    },
    "leaders": {
@@ -2503,40 +2503,40 @@
    }
   },
   "SA": {
-   "gp": 27,
-   "w": 21,
+   "gp": 28,
+   "w": 22,
    "l": 6,
    "pts": 116.0,
-   "oppPts": 106.3,
-   "ortg": 114.6,
-   "drtg": 105.1,
+   "oppPts": 106.5,
+   "ortg": 114.7,
+   "drtg": 105.3,
    "pace": 101.2,
-   "efg": 0.5377,
-   "tov": 0.1138,
-   "orb": 0.2625,
-   "ftr": 0.2826,
-   "fg3p": 0.3408,
-   "fg3r": 0.4186,
-   "d_efg": 0.5113,
-   "d_tov": 0.1255,
-   "d_orb": 0.2437,
-   "d_ftr": 0.2135,
-   "d_fg3p": 0.3564,
-   "d_fg3r": 0.3987,
-   "net": 9.6,
+   "efg": 0.5371,
+   "tov": 0.1123,
+   "orb": 0.2611,
+   "ftr": 0.2848,
+   "fg3p": 0.3417,
+   "fg3r": 0.4167,
+   "d_efg": 0.5128,
+   "d_tov": 0.1266,
+   "d_orb": 0.2424,
+   "d_ftr": 0.2217,
+   "d_fg3p": 0.3582,
+   "d_fg3r": 0.3993,
+   "net": 9.4,
    "ranks": {
-    "ortg": 5,
+    "ortg": 4,
     "drtg": 3,
     "efg": 16,
     "tov": 3,
     "orb": 21,
-    "ftr": 13,
-    "fg3p": 24,
-    "d_efg": 4,
-    "d_tov": 23,
+    "ftr": 12,
+    "fg3p": 23,
+    "d_efg": 5,
+    "d_tov": 21,
     "d_orb": 3,
     "d_ftr": 1,
-    "d_fg3p": 16,
+    "d_fg3p": 17,
     "net": 2
    },
    "leaders": {
@@ -2544,8 +2544,8 @@
      {
       "player": "Victor Wembanyama",
       "playerId": "espn:5104157",
-      "value": 32.1,
-      "gp": 25
+      "value": 32.3,
+      "gp": 26
      },
      {
       "player": "Dylan Harper",
@@ -2556,8 +2556,8 @@
      {
       "player": "Stephon Castle",
       "playerId": "espn:4845367",
-      "value": 17.5,
-      "gp": 26
+      "value": 17.7,
+      "gp": 27
      }
     ],
     "reb": [
@@ -2565,13 +2565,13 @@
       "player": "Victor Wembanyama",
       "playerId": "espn:5104157",
       "value": 12.4,
-      "gp": 25
+      "gp": 26
      },
      {
       "player": "Stephon Castle",
       "playerId": "espn:4845367",
-      "value": 5.5,
-      "gp": 26
+      "value": 5.6,
+      "gp": 27
      },
      {
       "player": "Keldon Johnson",
@@ -2584,8 +2584,8 @@
      {
       "player": "Stephon Castle",
       "playerId": "espn:4845367",
-      "value": 6.3,
-      "gp": 26
+      "value": 6.6,
+      "gp": 27
      },
      {
       "player": "De'Aaron Fox",
@@ -2633,7 +2633,7 @@
     "ftr": 22,
     "fg3p": 26,
     "d_efg": 30,
-    "d_tov": 21,
+    "d_tov": 22,
     "d_orb": 14,
     "d_ftr": 25,
     "d_fg3p": 22,
@@ -2731,7 +2731,7 @@
     "tov": 4,
     "orb": 5,
     "ftr": 11,
-    "fg3p": 23,
+    "fg3p": 24,
     "d_efg": 28,
     "d_tov": 3,
     "d_orb": 15,
@@ -2830,7 +2830,7 @@
     "efg": 15,
     "tov": 28,
     "orb": 23,
-    "ftr": 12,
+    "ftr": 13,
     "fg3p": 16,
     "d_efg": 9,
     "d_tov": 27,
@@ -2928,7 +2928,7 @@
     "ortg": 25,
     "drtg": 25,
     "efg": 27,
-    "tov": 11,
+    "tov": 10,
     "orb": 28,
     "ftr": 8,
     "fg3p": 21,
