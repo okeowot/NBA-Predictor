@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-12-15",
- "generatedAt": "2026-12-15T21:41:20Z",
+ "generatedAt": "2026-12-16T02:33:12Z",
  "games": [
   {
    "id": "2026-12-15_SA_CLE",
@@ -9,7 +9,7 @@
    "seasonType": "regular",
    "away": "SA",
    "home": "CLE",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261215_061406",
     "frozenAt": "2026-12-15T21:41:20Z",
@@ -48,7 +48,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261215_061406",
-    "frozenAt": "2026-12-15T21:41:20Z",
+    "frozenAt": "2026-12-16T02:33:12Z",
     "homeWinProb": 0.5935,
     "projectedScore": {
      "away": 113.1,
@@ -56,21 +56,21 @@
     },
     "spread": {
      "pick": "POR",
-     "line": 2.5,
-     "prob": 0.7043
+     "line": 3.5,
+     "prob": 0.7301
     },
     "total": {
      "pick": "under",
-     "line": 234.5,
-     "prob": 0.5783
+     "line": 235.5,
+     "prob": 0.5992
     }
    },
    "book": {
-    "homeWinProb": 0.4593,
-    "spreadHome": 2.5,
-    "total": 234.5,
+    "homeWinProb": 0.4365,
+    "spreadHome": 3.5,
+    "total": 235.5,
     "provider": "DraftKings",
-    "asOf": "2026-12-15T21:41:20Z"
+    "asOf": "2026-12-16T02:33:12Z"
    },
    "result": null,
    "injuries": []
