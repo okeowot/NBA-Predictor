@@ -1,7 +1,7 @@
 {
  "gameId": "2026-12-17_ATL_DEN",
  "modelVersion": "20261215_062231",
- "frozenAt": "2026-12-16T06:42:34Z",
+ "frozenAt": "2026-12-16T07:41:58Z",
  "props": [
   {
    "player": "CJ McCollum",
@@ -9,7 +9,7 @@
    "team": "ATL",
    "position": "G",
    "stat": "min",
-   "projection": 23.4,
+   "projection": 22.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -20,7 +20,7 @@
    "team": "ATL",
    "position": "G",
    "stat": "pts",
-   "projection": 13.4,
+   "projection": 13.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -31,7 +31,7 @@
    "team": "ATL",
    "position": "G",
    "stat": "reb",
-   "projection": 2.8,
+   "projection": 2.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -53,7 +53,7 @@
    "team": "ATL",
    "position": "G",
    "stat": "pra",
-   "projection": 19.7,
+   "projection": 19.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -64,7 +64,7 @@
    "team": "ATL",
    "position": "G",
    "stat": "min",
-   "projection": 31.7,
+   "projection": 31.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -75,7 +75,7 @@
    "team": "ATL",
    "position": "G",
    "stat": "pts",
-   "projection": 9.6,
+   "projection": 9.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -85,6 +85,61 @@
    "playerId": "espn:4869342",
    "team": "ATL",
    "position": "G",
+   "stat": "reb",
+   "projection": 7.9,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Dyson Daniels",
+   "playerId": "espn:4869342",
+   "team": "ATL",
+   "position": "G",
+   "stat": "ast",
+   "projection": 5.6,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Dyson Daniels",
+   "playerId": "espn:4869342",
+   "team": "ATL",
+   "position": "G",
+   "stat": "pra",
+   "projection": 23.0,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Jalen Johnson",
+   "playerId": "espn:4701230",
+   "team": "ATL",
+   "position": "F",
+   "stat": "min",
+   "projection": 31.3,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Jalen Johnson",
+   "playerId": "espn:4701230",
+   "team": "ATL",
+   "position": "F",
+   "stat": "pts",
+   "projection": 19.5,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Jalen Johnson",
+   "playerId": "espn:4701230",
+   "team": "ATL",
+   "position": "F",
    "stat": "reb",
    "projection": 8.0,
    "basis": "model",
@@ -92,61 +147,6 @@
    "grade": null
   },
   {
-   "player": "Dyson Daniels",
-   "playerId": "espn:4869342",
-   "team": "ATL",
-   "position": "G",
-   "stat": "ast",
-   "projection": 5.6,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Dyson Daniels",
-   "playerId": "espn:4869342",
-   "team": "ATL",
-   "position": "G",
-   "stat": "pra",
-   "projection": 23.2,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Jalen Johnson",
-   "playerId": "espn:4701230",
-   "team": "ATL",
-   "position": "F",
-   "stat": "min",
-   "projection": 31.4,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Jalen Johnson",
-   "playerId": "espn:4701230",
-   "team": "ATL",
-   "position": "F",
-   "stat": "pts",
-   "projection": 19.6,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Jalen Johnson",
-   "playerId": "espn:4701230",
-   "team": "ATL",
-   "position": "F",
-   "stat": "reb",
-   "projection": 8.1,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
    "player": "Jalen Johnson",
    "playerId": "espn:4701230",
    "team": "ATL",
@@ -163,7 +163,7 @@
    "team": "ATL",
    "position": "F",
    "stat": "pra",
-   "projection": 33.3,
+   "projection": 33.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -174,7 +174,7 @@
    "team": "ATL",
    "position": "G",
    "stat": "min",
-   "projection": 31.2,
+   "projection": 31.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -185,7 +185,7 @@
    "team": "ATL",
    "position": "G",
    "stat": "pts",
-   "projection": 19.6,
+   "projection": 19.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -218,7 +218,7 @@
    "team": "ATL",
    "position": "G",
    "stat": "pra",
-   "projection": 25.6,
+   "projection": 25.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -229,7 +229,7 @@
    "team": "ATL",
    "position": "F",
    "stat": "min",
-   "projection": 30.0,
+   "projection": 29.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -240,7 +240,7 @@
    "team": "ATL",
    "position": "F",
    "stat": "pts",
-   "projection": 14.3,
+   "projection": 14.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -273,7 +273,7 @@
    "team": "ATL",
    "position": "F",
    "stat": "pra",
-   "projection": 23.9,
+   "projection": 23.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -284,7 +284,7 @@
    "team": "DEN",
    "position": "F",
    "stat": "min",
-   "projection": 26.0,
+   "projection": 25.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -295,7 +295,7 @@
    "team": "DEN",
    "position": "F",
    "stat": "pts",
-   "projection": 9.2,
+   "projection": 9.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -306,7 +306,7 @@
    "team": "DEN",
    "position": "F",
    "stat": "reb",
-   "projection": 4.5,
+   "projection": 4.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -317,7 +317,7 @@
    "team": "DEN",
    "position": "F",
    "stat": "ast",
-   "projection": 2.3,
+   "projection": 2.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -339,7 +339,7 @@
    "team": "DEN",
    "position": "F",
    "stat": "min",
-   "projection": 27.2,
+   "projection": 27.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -350,7 +350,7 @@
    "team": "DEN",
    "position": "F",
    "stat": "pts",
-   "projection": 11.7,
+   "projection": 11.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -361,7 +361,7 @@
    "team": "DEN",
    "position": "F",
    "stat": "reb",
-   "projection": 3.4,
+   "projection": 3.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -383,7 +383,7 @@
    "team": "DEN",
    "position": "F",
    "stat": "pra",
-   "projection": 17.6,
+   "projection": 17.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -394,7 +394,7 @@
    "team": "DEN",
    "position": "G",
    "stat": "min",
-   "projection": 31.5,
+   "projection": 31.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -405,7 +405,7 @@
    "team": "DEN",
    "position": "G",
    "stat": "pts",
-   "projection": 12.1,
+   "projection": 11.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -416,7 +416,7 @@
    "team": "DEN",
    "position": "G",
    "stat": "reb",
-   "projection": 4.1,
+   "projection": 4.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -438,7 +438,7 @@
    "team": "DEN",
    "position": "G",
    "stat": "pra",
-   "projection": 18.8,
+   "projection": 18.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -448,61 +448,6 @@
    "playerId": "espn:3936299",
    "team": "DEN",
    "position": "G",
-   "stat": "min",
-   "projection": 35.7,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Jamal Murray",
-   "playerId": "espn:3936299",
-   "team": "DEN",
-   "position": "G",
-   "stat": "pts",
-   "projection": 24.2,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Jamal Murray",
-   "playerId": "espn:3936299",
-   "team": "DEN",
-   "position": "G",
-   "stat": "reb",
-   "projection": 4.4,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Jamal Murray",
-   "playerId": "espn:3936299",
-   "team": "DEN",
-   "position": "G",
-   "stat": "ast",
-   "projection": 5.2,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Jamal Murray",
-   "playerId": "espn:3936299",
-   "team": "DEN",
-   "position": "G",
-   "stat": "pra",
-   "projection": 33.8,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Nikola Jokic",
-   "playerId": "espn:3112335",
-   "team": "DEN",
-   "position": "C",
    "stat": "min",
    "projection": 35.4,
    "basis": "model",
@@ -510,12 +455,67 @@
    "grade": null
   },
   {
+   "player": "Jamal Murray",
+   "playerId": "espn:3936299",
+   "team": "DEN",
+   "position": "G",
+   "stat": "pts",
+   "projection": 23.8,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Jamal Murray",
+   "playerId": "espn:3936299",
+   "team": "DEN",
+   "position": "G",
+   "stat": "reb",
+   "projection": 4.2,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Jamal Murray",
+   "playerId": "espn:3936299",
+   "team": "DEN",
+   "position": "G",
+   "stat": "ast",
+   "projection": 5.0,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Jamal Murray",
+   "playerId": "espn:3936299",
+   "team": "DEN",
+   "position": "G",
+   "stat": "pra",
+   "projection": 33.0,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Nikola Jokic",
+   "playerId": "espn:3112335",
+   "team": "DEN",
+   "position": "C",
+   "stat": "min",
+   "projection": 35.2,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
    "player": "Nikola Jokic",
    "playerId": "espn:3112335",
    "team": "DEN",
    "position": "C",
    "stat": "pts",
-   "projection": 22.9,
+   "projection": 23.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -526,7 +526,7 @@
    "team": "DEN",
    "position": "C",
    "stat": "reb",
-   "projection": 10.8,
+   "projection": 10.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -537,7 +537,7 @@
    "team": "DEN",
    "position": "C",
    "stat": "ast",
-   "projection": 8.7,
+   "projection": 8.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -548,7 +548,7 @@
    "team": "DEN",
    "position": "C",
    "stat": "pra",
-   "projection": 42.4,
+   "projection": 42.5,
    "basis": "model",
    "actual": null,
    "grade": null
