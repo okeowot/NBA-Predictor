@@ -1,7 +1,17 @@
 {
  "date": "2026-12-16",
- "capturedAt": "2026-12-16T13:28:38Z",
+ "capturedAt": "2026-12-16T17:29:47Z",
  "players": [
+  {
+   "team": "ATL",
+   "playerId": "espn:None",
+   "player": "Mouhamed Gueye",
+   "position": "F",
+   "status": "Out",
+   "note": "Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday.",
+   "returnDate": "2027-01-07",
+   "updated": "2026-12-16T15:46Z"
+  },
   {
    "team": "ATL",
    "playerId": "espn:None",
@@ -21,16 +31,6 @@
    "note": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.",
    "returnDate": "2026-12-26",
    "updated": "2026-12-14T23:24Z"
-  },
-  {
-   "team": "ATL",
-   "playerId": "espn:None",
-   "player": "Mouhamed Gueye",
-   "position": "F",
-   "status": "Out",
-   "note": "Gueye (foot) is continuing to progress in his on-court activities and will be re-evaluated in approximately three-to-four weeks, Kevin Chouinard of the Hawks' official site reports.",
-   "returnDate": "2027-01-07",
-   "updated": "2026-12-11T20:12Z"
   },
   {
    "team": "ATL",
@@ -119,7 +119,7 @@
    "position": "F",
    "status": "Out",
    "note": "Miller (illness) is questionable for Wednesday's game against the Jazz.",
-   "returnDate": "2026-12-16",
+   "returnDate": null,
    "updated": "2026-12-15T20:21Z"
   },
   {
@@ -265,6 +265,16 @@
   {
    "team": "GS",
    "playerId": "espn:None",
+   "player": "Stephen Curry",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Curry (elbow) has been downgraded to questionable for Wednesday's game against the Pacers.",
+   "returnDate": "2026-12-16",
+   "updated": "2026-12-16T15:07Z"
+  },
+  {
+   "team": "GS",
+   "playerId": "espn:None",
    "player": "Draymond Green",
    "position": "F",
    "status": "Day-To-Day",
@@ -318,9 +328,9 @@
    "player": "Johnny Furphy",
    "position": "G",
    "status": "Out",
-   "note": "Furphy (knee) will remain on the inactive list for Wednesday's game against the Warriors.",
+   "note": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Wednesday.",
    "returnDate": "2026-12-17",
-   "updated": "2026-12-15T22:28Z"
+   "updated": "2026-12-16T16:24Z"
   },
   {
    "team": "IND",
@@ -358,9 +368,9 @@
    "player": "Yanic Konan Niederhauser",
    "position": "C",
    "status": "Out",
-   "note": "Niederhauser (toe) has been ruled out for Wednesday's game against the Hornets.",
+   "note": "The Clippers recalled Niederhauser (toe) from the G League's San Diego Clippers on Tuesday.",
    "returnDate": "2026-12-18",
-   "updated": "2026-12-15T22:05Z"
+   "updated": "2026-12-16T15:57Z"
   },
   {
    "team": "LAC",
@@ -419,7 +429,7 @@
    "position": "C",
    "status": "Day-To-Day",
    "note": "Lovering will come off the bench in Tuesday's tilt with the 76ers.",
-   "returnDate": "2026-12-15",
+   "returnDate": "2026-12-27",
    "updated": "2026-12-15T15:22Z"
   },
   {
@@ -463,14 +473,14 @@
    "updated": "2026-11-07T17:24Z"
   },
   {
-   "team": "MIA",
+   "team": "MIL",
    "playerId": "espn:None",
-   "player": "Nikola Jovic",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Jovic (elbow) is listed as questionable for Wednesday's game against the Grizzlies.",
-   "returnDate": "2026-12-16",
-   "updated": "2026-12-15T23:08Z"
+   "player": "Kasparas Jakucionis",
+   "position": "G",
+   "status": "Out",
+   "note": "Jakucionis was assigned to the G League's Wisconsin Herd on Friday.",
+   "returnDate": "2026-12-18",
+   "updated": "2026-12-16T15:17Z"
   },
   {
    "team": "MIL",
@@ -561,6 +571,16 @@
    "note": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
    "returnDate": "2026-12-21",
    "updated": "2026-10-29T18:33Z"
+  },
+  {
+   "team": "NO",
+   "playerId": "espn:None",
+   "player": "AJ Johnson",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.",
+   "returnDate": "2026-12-27",
+   "updated": "2026-12-16T17:28Z"
   },
   {
    "team": "NO",
@@ -750,7 +770,7 @@
    "status": "Out",
    "note": "Kennard (back soreness) is doubtful for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
    "returnDate": "2026-12-16",
-   "updated": "2026-12-16T13:00Z"
+   "updated": "2026-12-16T17:21Z"
   },
   {
    "team": "PHX",
@@ -855,22 +875,22 @@
   {
    "team": "SA",
    "playerId": "espn:None",
-   "player": "Dylan Harper",
-   "position": "G",
-   "status": "Out",
-   "note": "Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+   "player": "Luke Kornet",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Kornet (personal) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
    "returnDate": "2026-12-16",
-   "updated": "2026-12-15T23:38Z"
+   "updated": "2026-12-16T15:02Z"
   },
   {
    "team": "SA",
    "playerId": "espn:None",
-   "player": "Luke Kornet",
-   "position": "C",
-   "status": "Out",
-   "note": "Kornet (personal) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+   "player": "Dylan Harper",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
    "returnDate": "2026-12-16",
-   "updated": "2026-12-14T22:28Z"
+   "updated": "2026-12-16T15:02Z"
   },
   {
    "team": "SA",
@@ -951,16 +971,6 @@
    "note": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
    "returnDate": "2026-12-23",
    "updated": "2026-12-05T21:34Z"
-  },
-  {
-   "team": "WSH",
-   "playerId": "espn:None",
-   "player": "Alex Sarr",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Sarr (foot) is questionable for Wednesday's game against the Celtics.",
-   "returnDate": "2026-12-16",
-   "updated": "2026-12-15T21:48Z"
   },
   {
    "team": "WSH",
