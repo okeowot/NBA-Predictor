@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-12-17",
- "generatedAt": "2026-12-17T00:57:24Z",
+ "generatedAt": "2026-12-17T02:19:58Z",
  "games": [
   {
    "id": "2026-12-17_DAL_PHI",
@@ -12,16 +12,30 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261215_061406",
-    "frozenAt": "2026-12-17T00:57:24Z",
+    "frozenAt": "2026-12-17T02:19:58Z",
     "homeWinProb": 0.5611,
     "projectedScore": {
      "away": 113.4,
      "home": 115.6
     },
-    "spread": null,
-    "total": null
+    "spread": {
+     "pick": "DAL",
+     "line": 5.5,
+     "prob": 0.5998
+    },
+    "total": {
+     "pick": "over",
+     "line": 224.5,
+     "prob": 0.5943
+    }
    },
-   "book": null,
+   "book": {
+    "homeWinProb": 0.663,
+    "spreadHome": -5.5,
+    "total": 224.5,
+    "provider": "DraftKings",
+    "asOf": "2026-12-17T02:19:58Z"
+   },
    "result": null,
    "injuries": []
   },
@@ -34,7 +48,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261215_061406",
-    "frozenAt": "2026-12-17T00:57:24Z",
+    "frozenAt": "2026-12-17T02:19:58Z",
     "homeWinProb": 0.5052,
     "projectedScore": {
      "away": 116.0,
@@ -56,16 +70,30 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261215_061406",
-    "frozenAt": "2026-12-17T00:57:24Z",
+    "frozenAt": "2026-12-17T02:19:58Z",
     "homeWinProb": 0.6226,
     "projectedScore": {
      "away": 113.9,
      "home": 117.0
     },
-    "spread": null,
-    "total": null
+    "spread": {
+     "pick": "ATL",
+     "line": 7.5,
+     "prob": 0.6321
+    },
+    "total": {
+     "pick": "under",
+     "line": 232.5,
+     "prob": 0.5357
+    }
    },
-   "book": null,
+   "book": {
+    "homeWinProb": 0.6798,
+    "spreadHome": -7.5,
+    "total": 232.5,
+    "provider": "DraftKings",
+    "asOf": "2026-12-17T02:19:58Z"
+   },
    "result": null,
    "injuries": []
   }
