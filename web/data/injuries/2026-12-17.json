@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "capturedAt": "2026-12-17T18:32:40Z",
+ "capturedAt": "2026-12-17T20:33:02Z",
  "players": [
   {
    "team": "ATL",
@@ -89,7 +89,7 @@
    "position": "C",
    "status": "Out",
    "note": "Wagner (knee) took contact in Wednesday's practice, Erik Slater of ClutchPoints.com reports.",
-   "returnDate": "2026-12-18",
+   "returnDate": "2026-12-23",
    "updated": "2026-12-16T22:59Z"
   },
   {
@@ -118,9 +118,9 @@
    "player": "Noa Essengue",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Essengue did not return to Wednesday's 131-96 win over Utah due to lower-back pain, K.C. Johnson of Chicago Sports Network reports. He finished with three points (1-3 FG, 0-1 3Pt, 1-3 FT) and one rebound in eight minutes.",
+   "note": "Essengue (neck) is probable to play Friday against the Spurs.",
    "returnDate": "2026-12-18",
-   "updated": "2026-12-17T15:25Z"
+   "updated": "2026-12-17T18:33Z"
   },
   {
    "team": "CHI",
@@ -145,10 +145,30 @@
   {
    "team": "DAL",
    "playerId": "espn:None",
+   "player": "Sergio de Larrea",
+   "position": "F",
+   "status": "Out",
+   "note": "De Larrea (knee) is doubtful for Thursday's game against the 76ers.",
+   "returnDate": "2026-12-17",
+   "updated": "2026-12-17T19:03Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
+   "player": "Tobi Lawal",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Lawal (left ankle sprain) is listed as questionable for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com.",
+   "returnDate": "2026-12-17",
+   "updated": "2026-12-17T18:23Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
    "player": "Jett Howard",
    "position": "G",
    "status": "Out",
-   "note": "Howard (calf) is available for Saturday's game against the Spurs.",
+   "note": "Howard (right knee sprain) is out for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com.",
    "returnDate": "2026-12-19",
    "updated": "2026-12-17T18:22Z"
   },
@@ -159,18 +179,8 @@
    "position": "G",
    "status": "Out",
    "note": "Irving (knee) has been ruled out for Thursday's game against Philadelphia due to left knee injury management.",
-   "returnDate": "2026-12-17",
+   "returnDate": "2026-12-19",
    "updated": "2026-12-17T18:14Z"
-  },
-  {
-   "team": "DAL",
-   "playerId": "espn:None",
-   "player": "Tobi Lawal",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Lawal (ankle) has been ruled out for Wednesday's game against the Nets.",
-   "returnDate": "2026-12-17",
-   "updated": "2026-12-17T14:51Z"
   },
   {
    "team": "DAL",
@@ -181,16 +191,6 @@
    "note": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
    "returnDate": "2026-12-26",
    "updated": "2026-12-16T23:07Z"
-  },
-  {
-   "team": "DAL",
-   "playerId": "espn:None",
-   "player": "Sergio de Larrea",
-   "position": "F",
-   "status": "Out",
-   "note": "De Larrea (knee) has been ruled out for Wednesday's game against the Nets.",
-   "returnDate": "2026-12-17",
-   "updated": "2026-12-16T17:41Z"
   },
   {
    "team": "DAL",
@@ -217,30 +217,30 @@
    "playerId": "espn:None",
    "player": "Rui Hachimura",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "The Clippers are trading Hachimura to the Nuggets for Aaron Gordon, Zeke Nnaji, a 2031 first-round pick and one second-round pick, Shams Charania of ESPN reports.",
-   "returnDate": "2026-12-17",
-   "updated": "2026-12-17T15:17Z"
+   "status": "Out",
+   "note": "Hachimura (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
+   "returnDate": "2026-12-19",
+   "updated": "2026-12-17T19:18Z"
   },
   {
    "team": "DEN",
    "playerId": "espn:None",
    "player": "Derrick Jones Jr.",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Jones was traded to the Nuggets on Wednesday as part of a multi-player deal, Shams Charania of ESPN reports.",
-   "returnDate": "2026-12-17",
-   "updated": "2026-12-17T15:16Z"
+   "status": "Out",
+   "note": "Jones (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
+   "returnDate": "2026-12-19",
+   "updated": "2026-12-17T19:16Z"
   },
   {
    "team": "DEN",
    "playerId": "espn:None",
    "player": "Kris Dunn",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Dunn was traded to the Nuggets on Wednesday in a multi-player swap, Shams Charania of ESPN reports.",
-   "returnDate": "2026-12-17",
-   "updated": "2026-12-17T15:16Z"
+   "status": "Out",
+   "note": "Dunn (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
+   "returnDate": "2026-12-19",
+   "updated": "2026-12-17T19:13Z"
   },
   {
    "team": "DEN",
@@ -870,7 +870,7 @@
    "status": "Out",
    "note": "Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports.",
    "returnDate": "2026-12-18",
-   "updated": "2026-12-17T18:22Z"
+   "updated": "2026-12-17T20:00Z"
   },
   {
    "team": "PHX",
@@ -1015,6 +1015,26 @@
   {
    "team": "TOR",
    "playerId": "espn:None",
+   "player": "Scottie Barnes",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Barnes (knee) is feeling better Thursday, Josh Lewenberg of TSN.ca reports.",
+   "returnDate": "2026-12-18",
+   "updated": "2026-12-17T20:16Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
+   "player": "Kawhi Leonard",
+   "position": "F",
+   "status": "Out",
+   "note": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",
+   "returnDate": "2027-02-26",
+   "updated": "2026-12-17T19:26Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
    "player": "Kevin McCullar Jr.",
    "position": "G",
    "status": "Day-To-Day",
@@ -1035,32 +1055,12 @@
   {
    "team": "TOR",
    "playerId": "espn:None",
-   "player": "Scottie Barnes",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Barnes (knee) was cleared to return but did not re-enter Wednesday's 106-93 loss to San Antonio after suffering a right knee contusion.",
-   "returnDate": "2026-12-18",
-   "updated": "2026-12-17T14:47Z"
-  },
-  {
-   "team": "TOR",
-   "playerId": "espn:None",
    "player": "Collin Murray-Boyles",
    "position": "F",
    "status": "Out",
    "note": "Murray-Boyles (leg) won't play Wednesday versus the Spurs, Blake Murphy of Sportsnet.ca reports.",
    "returnDate": "2026-12-18",
    "updated": "2026-12-16T22:51Z"
-  },
-  {
-   "team": "TOR",
-   "playerId": "espn:None",
-   "player": "Kawhi Leonard",
-   "position": "F",
-   "status": "Out",
-   "note": "Leonard (knee) was recalled from the G League's Raptors 905 on Monday.",
-   "returnDate": "2026-12-22",
-   "updated": "2026-12-15T15:07Z"
   },
   {
    "team": "TOR",
