@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "capturedAt": "2026-12-17T13:39:32Z",
+ "capturedAt": "2026-12-17T18:32:40Z",
  "players": [
   {
    "team": "ATL",
@@ -55,32 +55,32 @@
   {
    "team": "BOS",
    "playerId": "espn:None",
-   "player": "Payton Pritchard",
+   "player": "Derrick White",
    "position": "G",
-   "status": "Out",
-   "note": "Pritchard is now out for Wednesday's game against the Wizards due to personal reasons, Zack Cox of the Boston Herald reports.",
+   "status": "Day-To-Day",
+   "note": "White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports.",
    "returnDate": "2026-12-18",
-   "updated": "2026-12-17T00:12Z"
+   "updated": "2026-12-17T14:47Z"
   },
   {
    "team": "BOS",
    "playerId": "espn:None",
    "player": "Paul George",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "George (knee) has been ruled out for Wednesday's game against the Wizards, Bobby Manning of CLNS Media Network reports.",
    "returnDate": "2026-12-18",
-   "updated": "2026-12-16T23:41Z"
+   "updated": "2026-12-17T14:47Z"
   },
   {
    "team": "BOS",
    "playerId": "espn:None",
-   "player": "Derrick White",
+   "player": "Payton Pritchard",
    "position": "G",
    "status": "Out",
-   "note": "White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports.",
+   "note": "Pritchard is now out for Wednesday's game against the Wizards due to personal reasons, Zack Cox of the Boston Herald reports.",
    "returnDate": "2026-12-18",
-   "updated": "2026-12-16T17:52Z"
+   "updated": "2026-12-17T00:12Z"
   },
   {
    "team": "BKN",
@@ -109,8 +109,18 @@
    "position": "G",
    "status": "Out",
    "note": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",
-   "returnDate": "2026-12-18",
+   "returnDate": "2026-12-21",
    "updated": "2026-12-10T22:44Z"
+  },
+  {
+   "team": "CHI",
+   "playerId": "espn:None",
+   "player": "Noa Essengue",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Essengue did not return to Wednesday's 131-96 win over Utah due to lower-back pain, K.C. Johnson of Chicago Sports Network reports. He finished with three points (1-3 FG, 0-1 3Pt, 1-3 FT) and one rebound in eight minutes.",
+   "returnDate": "2026-12-18",
+   "updated": "2026-12-17T15:25Z"
   },
   {
    "team": "CHI",
@@ -135,12 +145,32 @@
   {
    "team": "DAL",
    "playerId": "espn:None",
+   "player": "Jett Howard",
+   "position": "G",
+   "status": "Out",
+   "note": "Howard (calf) is available for Saturday's game against the Spurs.",
+   "returnDate": "2026-12-19",
+   "updated": "2026-12-17T18:22Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
    "player": "Kyrie Irving",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Irving accumulated five points (2-9 FG, 1-6 3Pt), two rebounds and four assists across 20 minutes during Wednesday's 124-118 win over the Nets, although he exited the game with left knee soreness and didn't return.",
+   "status": "Out",
+   "note": "Irving (knee) has been ruled out for Thursday's game against Philadelphia due to left knee injury management.",
    "returnDate": "2026-12-17",
-   "updated": "2026-12-17T11:54Z"
+   "updated": "2026-12-17T18:14Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
+   "player": "Tobi Lawal",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Lawal (ankle) has been ruled out for Wednesday's game against the Nets.",
+   "returnDate": "2026-12-17",
+   "updated": "2026-12-17T14:51Z"
   },
   {
    "team": "DAL",
@@ -151,26 +181,6 @@
    "note": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
    "returnDate": "2026-12-26",
    "updated": "2026-12-16T23:07Z"
-  },
-  {
-   "team": "DAL",
-   "playerId": "espn:None",
-   "player": "Tobi Lawal",
-   "position": "F",
-   "status": "Out",
-   "note": "Lawal (ankle) has been ruled out for Wednesday's game against the Nets.",
-   "returnDate": "2026-12-17",
-   "updated": "2026-12-16T21:52Z"
-  },
-  {
-   "team": "DAL",
-   "playerId": "espn:None",
-   "player": "Jett Howard",
-   "position": "G",
-   "status": "Out",
-   "note": "Howard (calf) is available for Saturday's game against the Spurs.",
-   "returnDate": "2026-12-17",
-   "updated": "2026-12-16T17:46Z"
   },
   {
    "team": "DAL",
@@ -205,6 +215,36 @@
   {
    "team": "DEN",
    "playerId": "espn:None",
+   "player": "Rui Hachimura",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "The Clippers are trading Hachimura to the Nuggets for Aaron Gordon, Zeke Nnaji, a 2031 first-round pick and one second-round pick, Shams Charania of ESPN reports.",
+   "returnDate": "2026-12-17",
+   "updated": "2026-12-17T15:17Z"
+  },
+  {
+   "team": "DEN",
+   "playerId": "espn:None",
+   "player": "Derrick Jones Jr.",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Jones was traded to the Nuggets on Wednesday as part of a multi-player deal, Shams Charania of ESPN reports.",
+   "returnDate": "2026-12-17",
+   "updated": "2026-12-17T15:16Z"
+  },
+  {
+   "team": "DEN",
+   "playerId": "espn:None",
+   "player": "Kris Dunn",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Dunn was traded to the Nuggets on Wednesday in a multi-player swap, Shams Charania of ESPN reports.",
+   "returnDate": "2026-12-17",
+   "updated": "2026-12-17T15:16Z"
+  },
+  {
+   "team": "DEN",
+   "playerId": "espn:None",
    "player": "Spencer Jones",
    "position": "F",
    "status": "Out",
@@ -217,10 +257,10 @@
    "playerId": "espn:None",
    "player": "Isaiah Joe",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Joe (illness) has been ruled out for Wednesday's game against the Suns.",
    "returnDate": "2026-12-18",
-   "updated": "2026-12-16T23:08Z"
+   "updated": "2026-12-17T14:49Z"
   },
   {
    "team": "DET",
@@ -267,20 +307,20 @@
    "playerId": "espn:None",
    "player": "De'Anthony Melton",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Melton (knee) has been ruled out for Wednesday's game at Indiana.",
    "returnDate": "2026-12-18",
-   "updated": "2026-12-16T23:38Z"
+   "updated": "2026-12-17T14:50Z"
   },
   {
    "team": "GS",
    "playerId": "espn:None",
    "player": "Stephen Curry",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Curry (elbow) won't play in Wednesday's game against the Pacers, Brett Siegel of ClutchPoints.com reports.",
    "returnDate": "2026-12-18",
-   "updated": "2026-12-16T21:34Z"
+   "updated": "2026-12-17T14:50Z"
   },
   {
    "team": "GS",
@@ -313,14 +353,14 @@
    "updated": "2026-11-06T21:26Z"
   },
   {
-   "team": "IND",
+   "team": "HOU",
    "playerId": "espn:None",
-   "player": "Tyrese Haliburton",
-   "position": "G",
+   "player": "Steven Adams",
+   "position": "C",
    "status": "Day-To-Day",
-   "note": "Haliburton headed straight back to Indiana's locker room due to a leg injury, Scott Agness of FieldhouseFiles.com reports.",
-   "returnDate": "2026-12-17",
-   "updated": "2026-12-17T01:43Z"
+   "note": "Adams did not return to Wednesday's 122-111 win over the Bucks due to a back injury, per Varun Shankar of the Houston Chronicle. He finished with two points (1-1 FG), five rebounds, one assist and one block in nine minutes.",
+   "returnDate": "2026-12-18",
+   "updated": "2026-12-17T15:21Z"
   },
   {
    "team": "IND",
@@ -328,9 +368,29 @@
    "player": "Johnny Furphy",
    "position": "G",
    "status": "Out",
-   "note": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Wednesday.",
+   "note": "Furphy (reconditioning) has been ruled out for Thursday's game against Portland.",
+   "returnDate": "2026-12-20",
+   "updated": "2026-12-17T18:23Z"
+  },
+  {
+   "team": "IND",
+   "playerId": "espn:None",
+   "player": "Tyrese Haliburton",
+   "position": "G",
+   "status": "Out",
+   "note": "Haliburton (left leg soreness) has been ruled out for Thursday's game against Portland, per Dustin Dopirak of The Indianapolis Star.",
+   "returnDate": "2026-12-20",
+   "updated": "2026-12-17T18:20Z"
+  },
+  {
+   "team": "IND",
+   "playerId": "espn:None",
+   "player": "T.J. McConnell",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "McConnell (left hamstring injury management) is questionable for Thursday's game against the Trail Blazers.",
    "returnDate": "2026-12-17",
-   "updated": "2026-12-16T16:24Z"
+   "updated": "2026-12-17T18:13Z"
   },
   {
    "team": "IND",
@@ -351,6 +411,26 @@
    "note": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
    "returnDate": "2027-01-02",
    "updated": "2026-10-28T21:41Z"
+  },
+  {
+   "team": "LAC",
+   "playerId": "espn:None",
+   "player": "Zeke Nnaji",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "The Nuggets are trading Nnaji to the Los Angeles Clippers for Rui Hachimura, Derrick Jones and Kris Dunn, Shams Charania of ESPN reports.",
+   "returnDate": "2026-12-18",
+   "updated": "2026-12-17T15:18Z"
+  },
+  {
+   "team": "LAC",
+   "playerId": "espn:None",
+   "player": "Aaron Gordon",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "The Nuggets are trading Gordon to the Los Angeles Clippers for Rui Hachimura, Derrick Jones and Kris Dunn, Shams Charania of ESPN reports.",
+   "returnDate": "2026-12-18",
+   "updated": "2026-12-17T15:18Z"
   },
   {
    "team": "LAC",
@@ -385,32 +465,32 @@
   {
    "team": "LAL",
    "playerId": "espn:None",
-   "player": "Cameron Carr",
+   "player": "Bronny James",
    "position": "G",
-   "status": "Out",
-   "note": "Carr (illness) won't play in Wednesday's game against the Timberwolves.",
+   "status": "Day-To-Day",
+   "note": "James (illness) is out for Wednesday's game in Minnesota.",
    "returnDate": "2026-12-18",
-   "updated": "2026-12-17T00:48Z"
+   "updated": "2026-12-17T15:00Z"
   },
   {
    "team": "LAL",
    "playerId": "espn:None",
-   "player": "Bronny James",
+   "player": "Cameron Carr",
    "position": "G",
-   "status": "Out",
-   "note": "James (illness) is out for Wednesday's game in Minnesota.",
+   "status": "Day-To-Day",
+   "note": "Carr (illness) won't play in Wednesday's game against the Timberwolves.",
    "returnDate": "2026-12-18",
-   "updated": "2026-12-15T23:09Z"
+   "updated": "2026-12-17T15:00Z"
   },
   {
    "team": "MEM",
    "playerId": "espn:None",
    "player": "Quinten Post",
    "position": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Post (ankle) has been ruled out for Wednesday's game against the Heat.",
    "returnDate": "2026-12-18",
-   "updated": "2026-12-17T00:04Z"
+   "updated": "2026-12-17T14:54Z"
   },
   {
    "team": "MEM",
@@ -475,42 +555,32 @@
   {
    "team": "MIL",
    "playerId": "espn:None",
-   "player": "Kyle Kuzma",
-   "position": "F",
-   "status": "Out",
-   "note": "Kuzma (groin) has been ruled out for Wednesday's game against the Rockets.",
-   "returnDate": "2026-12-18",
-   "updated": "2026-12-17T00:28Z"
-  },
-  {
-   "team": "MIL",
-   "playerId": "espn:None",
    "player": "Nate Ament",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Ament (back) is listed as out for Wednesday's game against the Rockets.",
    "returnDate": "2026-12-18",
-   "updated": "2026-12-16T18:26Z"
-  },
-  {
-   "team": "MIL",
-   "playerId": "espn:None",
-   "player": "Kasparas Jakucionis",
-   "position": "G",
-   "status": "Out",
-   "note": "Jakucionis was assigned to the G League's Wisconsin Herd on Friday.",
-   "returnDate": "2026-12-18",
-   "updated": "2026-12-16T15:17Z"
+   "updated": "2026-12-17T15:00Z"
   },
   {
    "team": "MIL",
    "playerId": "espn:None",
    "player": "Jaime Jaquez Jr.",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Jaquez (left ankle inflammation) is out for Wednesday's game against the Rockets.",
    "returnDate": "2026-12-18",
-   "updated": "2026-12-15T22:10Z"
+   "updated": "2026-12-17T14:59Z"
+  },
+  {
+   "team": "MIL",
+   "playerId": "espn:None",
+   "player": "Kyle Kuzma",
+   "position": "F",
+   "status": "Out",
+   "note": "Kuzma (groin) has been ruled out for Wednesday's game against the Rockets.",
+   "returnDate": "2026-12-18",
+   "updated": "2026-12-17T00:28Z"
   },
   {
    "team": "MIL",
@@ -527,10 +597,10 @@
    "playerId": "espn:None",
    "player": "Bones Hyland",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Hyland (shin) has been ruled out for Wednesday's game against the Lakers, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
    "returnDate": "2026-12-18",
-   "updated": "2026-12-17T01:49Z"
+   "updated": "2026-12-17T15:00Z"
   },
   {
    "team": "MIN",
@@ -605,22 +675,22 @@
   {
    "team": "NY",
    "playerId": "espn:None",
+   "player": "Mohamed Diawara",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Diawara (calf) has been ruled out for Wednesday's game against the Pelicans.",
+   "returnDate": "2026-12-18",
+   "updated": "2026-12-17T14:55Z"
+  },
+  {
+   "team": "NY",
+   "playerId": "espn:None",
    "player": "Jordan Clarkson",
    "position": "G",
    "status": "Out",
    "note": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",
    "returnDate": "2026-12-23",
    "updated": "2026-12-16T23:48Z"
-  },
-  {
-   "team": "NY",
-   "playerId": "espn:None",
-   "player": "Mohamed Diawara",
-   "position": "F",
-   "status": "Out",
-   "note": "Diawara (calf) has been ruled out for Wednesday's game against the Pelicans.",
-   "returnDate": "2026-12-18",
-   "updated": "2026-12-15T22:52Z"
   },
   {
    "team": "NY",
@@ -635,22 +705,22 @@
   {
    "team": "OKC",
    "playerId": "espn:None",
-   "player": "Alex Caruso",
-   "position": "G",
+   "player": "Isaiah Hartenstein",
+   "position": "C",
    "status": "Day-To-Day",
-   "note": "Caruso did not return to Wednesday's 113-102 win over the Kings after exiting in the third quarter due to a sprained left ankle, Justin Martinez of The Oklahoman reports.",
-   "returnDate": "2026-12-16",
-   "updated": "2026-12-17T05:33Z"
+   "note": "Hartenstein (back) has been ruled out for Wednesday's game against Sacramento.",
+   "returnDate": "2026-12-18",
+   "updated": "2026-12-17T14:56Z"
   },
   {
    "team": "OKC",
    "playerId": "espn:None",
-   "player": "Isaiah Hartenstein",
-   "position": "C",
-   "status": "Out",
-   "note": "Hartenstein (back) has been ruled out for Wednesday's game against Sacramento.",
+   "player": "Alex Caruso",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Caruso did not return to Wednesday's 113-102 win over the Kings after exiting in the third quarter due to a sprained left ankle, Justin Martinez of The Oklahoman reports.",
    "returnDate": "2026-12-18",
-   "updated": "2026-12-17T00:22Z"
+   "updated": "2026-12-17T05:33Z"
   },
   {
    "team": "OKC",
@@ -745,22 +815,32 @@
   {
    "team": "PHI",
    "playerId": "espn:None",
+   "player": "Labaron Philon Jr.",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Philon (illness) has been upgraded to probable for Thursday's game against the Mavericks.",
+   "returnDate": "2026-12-17",
+   "updated": "2026-12-17T17:56Z"
+  },
+  {
+   "team": "PHI",
+   "playerId": "espn:None",
+   "player": "Jabari Walker",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Walker (illness) has been downgraded to questionable for Thursday's game against Dallas.",
+   "returnDate": "2026-12-17",
+   "updated": "2026-12-17T17:50Z"
+  },
+  {
+   "team": "PHI",
+   "playerId": "espn:None",
    "player": "Jaylen Brown",
    "position": "G",
    "status": "Out",
    "note": "Brown (hamstring) is listed as questionable for Thursday's game against the Mavericks, Adam Aaronson of PhillyVoice.com reports.",
    "returnDate": "2026-12-17",
    "updated": "2026-12-16T22:16Z"
-  },
-  {
-   "team": "PHI",
-   "playerId": "espn:None",
-   "player": "Labaron Philon Jr.",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Philon (illness) is questionable for Thursday's game against the Mavericks, Adam Aaronson of PhillyVoice.com reports.",
-   "returnDate": "2026-12-17",
-   "updated": "2026-12-16T22:14Z"
   },
   {
    "team": "PHI",
@@ -790,27 +870,27 @@
    "status": "Out",
    "note": "Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports.",
    "returnDate": "2026-12-18",
-   "updated": "2026-12-17T13:01Z"
+   "updated": "2026-12-17T18:22Z"
   },
   {
    "team": "PHX",
    "playerId": "espn:None",
    "player": "Koa Peat",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Peat (left ankle boney edema) is out for Wednesday's game against Detroit, per Kellan Olson of ArizonaSports.com.",
    "returnDate": "2026-12-18",
-   "updated": "2026-12-15T22:26Z"
+   "updated": "2026-12-17T14:49Z"
   },
   {
    "team": "PHX",
    "playerId": "espn:None",
    "player": "Collin Gillespie",
    "position": "G",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Gillespie (right ankle sprain) is out for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
    "returnDate": "2026-12-18",
-   "updated": "2026-12-15T22:23Z"
+   "updated": "2026-12-17T14:49Z"
   },
   {
    "team": "PHX",
@@ -887,20 +967,20 @@
    "playerId": "espn:None",
    "player": "Luke Kornet",
    "position": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Kornet (personal) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
    "returnDate": "2026-12-18",
-   "updated": "2026-12-16T18:50Z"
+   "updated": "2026-12-17T14:53Z"
   },
   {
    "team": "SA",
    "playerId": "espn:None",
    "player": "Tobias Harris",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Harris (calf) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
    "returnDate": "2026-12-18",
-   "updated": "2026-12-16T18:48Z"
+   "updated": "2026-12-17T14:53Z"
   },
   {
    "team": "SA",
@@ -935,12 +1015,32 @@
   {
    "team": "TOR",
    "playerId": "espn:None",
+   "player": "Kevin McCullar Jr.",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "McCullar (illness) has been transferred from the G League's Raptors 905 to Toronto and is listed as available for Wednesday's game against the Wizards.",
+   "returnDate": "2026-12-20",
+   "updated": "2026-12-17T16:15Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
    "player": "Jamison Battle",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Battle (back) has been ruled out for Wednesday's game against the Spurs, Zulfi Sheikh reports.",
    "returnDate": "2026-12-18",
-   "updated": "2026-12-16T23:13Z"
+   "updated": "2026-12-17T14:53Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
+   "player": "Scottie Barnes",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Barnes (knee) was cleared to return but did not re-enter Wednesday's 106-93 loss to San Antonio after suffering a right knee contusion.",
+   "returnDate": "2026-12-18",
+   "updated": "2026-12-17T14:47Z"
   },
   {
    "team": "TOR",
