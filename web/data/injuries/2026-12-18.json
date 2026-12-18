@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "capturedAt": "2026-12-18T18:14:58Z",
+ "capturedAt": "2026-12-18T20:29:46Z",
  "players": [
   {
    "team": "ATL",
@@ -265,6 +265,16 @@
   {
    "team": "DET",
    "playerId": "espn:None",
+   "player": "Javonte Green",
+   "position": "G",
+   "status": "Out",
+   "note": "Green (adductor) has been ruled out for Friday's game against the Cavaliers.",
+   "returnDate": "2026-12-20",
+   "updated": "2026-12-18T18:12Z"
+  },
+  {
+   "team": "DET",
+   "playerId": "espn:None",
    "player": "Paul Reed",
    "position": "F",
    "status": "Out",
@@ -281,16 +291,6 @@
    "note": "Joe (illness) is listed as questionable for Friday's game against the Cavaliers.",
    "returnDate": "2026-12-18",
    "updated": "2026-12-17T22:10Z"
-  },
-  {
-   "team": "DET",
-   "playerId": "espn:None",
-   "player": "Javonte Green",
-   "position": "G",
-   "status": "Out",
-   "note": "Green (adductor) is listed as doubtful for Friday's game against Cleveland.",
-   "returnDate": "2026-12-20",
-   "updated": "2026-12-17T22:07Z"
   },
   {
    "team": "DET",
@@ -387,10 +387,10 @@
    "playerId": "espn:None",
    "player": "Tyrese Haliburton",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Haliburton (left leg soreness) has been ruled out for Thursday's game against Portland, per Dustin Dopirak of The Indianapolis Star.",
-   "returnDate": "2026-12-20",
-   "updated": "2026-12-18T04:42Z"
+   "status": "Out",
+   "note": "Haliburton will miss extended time after re-aggravating his left hamstring strain, per Shams Charania of ESPN.",
+   "returnDate": "2027-01-02",
+   "updated": "2026-12-18T20:04Z"
   },
   {
    "team": "IND",
@@ -575,6 +575,26 @@
   {
    "team": "MIL",
    "playerId": "espn:None",
+   "player": "Nate Ament",
+   "position": "F",
+   "status": "Out",
+   "note": "Ament (back) is listed as out for Friday's game against the Suns.",
+   "returnDate": "2026-12-20",
+   "updated": "2026-12-18T19:03Z"
+  },
+  {
+   "team": "MIL",
+   "playerId": "espn:None",
+   "player": "Caris LeVert",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "LeVert (left knee soreness) is questionable for Friday's game against Phoenix.",
+   "returnDate": "2026-12-18",
+   "updated": "2026-12-18T19:00Z"
+  },
+  {
+   "team": "MIL",
+   "playerId": "espn:None",
    "player": "Tyler Herro",
    "position": "G",
    "status": "Day-To-Day",
@@ -585,32 +605,12 @@
   {
    "team": "MIL",
    "playerId": "espn:None",
-   "player": "Kyle Kuzma",
-   "position": "F",
-   "status": "Out",
-   "note": "Kuzma (groin) is listed as probable for Friday's game against the Suns.",
-   "returnDate": "2026-12-18",
-   "updated": "2026-12-17T22:58Z"
-  },
-  {
-   "team": "MIL",
-   "playerId": "espn:None",
    "player": "Jaime Jaquez Jr.",
    "position": "F",
    "status": "Out",
    "note": "Jaquez (ankle) is listed as out for Friday's game versus Phoenix.",
    "returnDate": "2026-12-20",
    "updated": "2026-12-17T22:54Z"
-  },
-  {
-   "team": "MIL",
-   "playerId": "espn:None",
-   "player": "Nate Ament",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Ament (back) is listed as doubtful for Friday's game against the Suns.",
-   "returnDate": "2026-12-18",
-   "updated": "2026-12-17T22:53Z"
   },
   {
    "team": "MIL",
@@ -628,9 +628,9 @@
    "player": "Terrence Shannon Jr.",
    "position": "G",
    "status": "Out",
-   "note": "Shannon (wrist) is listed as questionable for Friday's game against the Lakers.",
+   "note": "Shannon (wrist) has been ruled out for Friday's game against the Lakers.",
    "returnDate": "2026-12-21",
-   "updated": "2026-12-17T23:14Z"
+   "updated": "2026-12-18T17:57Z"
   },
   {
    "team": "MIN",
@@ -665,6 +665,16 @@
   {
    "team": "NO",
    "playerId": "espn:None",
+   "player": "Bryce McGowens",
+   "position": "G",
+   "status": "Out",
+   "note": "McGowens (illness) is out for Friday's game against the Kings.",
+   "returnDate": "2026-12-20",
+   "updated": "2026-12-18T18:33Z"
+  },
+  {
+   "team": "NO",
+   "playerId": "espn:None",
    "player": "Bennedict Mathurin",
    "position": "G",
    "status": "Out",
@@ -681,16 +691,6 @@
    "note": "Matkovic (Achilles) has been ruled out for Friday's game against the Kings.",
    "returnDate": "2026-12-26",
    "updated": "2026-12-17T20:34Z"
-  },
-  {
-   "team": "NO",
-   "playerId": "espn:None",
-   "player": "Bryce McGowens",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "McGowens (illness) is questionable for Friday's game against the Kings.",
-   "returnDate": "2026-12-18",
-   "updated": "2026-12-17T20:32Z"
   },
   {
    "team": "NO",
@@ -870,7 +870,7 @@
    "status": "Out",
    "note": "Kennard (back) won't play in Friday's game against the Bucks.",
    "returnDate": "2026-12-18",
-   "updated": "2026-12-18T17:58Z"
+   "updated": "2026-12-18T20:06Z"
   },
   {
    "team": "PHX",
