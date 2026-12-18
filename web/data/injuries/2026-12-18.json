@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "capturedAt": "2026-12-18T13:13:04Z",
+ "capturedAt": "2026-12-18T18:14:58Z",
  "players": [
   {
    "team": "ATL",
@@ -85,12 +85,12 @@
   {
    "team": "BKN",
    "playerId": "espn:None",
-   "player": "Moritz Wagner",
-   "position": "C",
-   "status": "Out",
-   "note": "Wagner (left knee injury management) is probable for Friday's game against the Magic.",
+   "player": "Egor Demin",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Demin (illness) has been downgraded to questionable for Friday's game against the Magic, Sharif Phillips-Keaton of USA Today reports.",
    "returnDate": "2026-12-18",
-   "updated": "2026-12-17T21:04Z"
+   "updated": "2026-12-18T15:33Z"
   },
   {
    "team": "BKN",
@@ -268,9 +268,9 @@
    "player": "Paul Reed",
    "position": "F",
    "status": "Out",
-   "note": "Reed (right ankle sprain) is doubtful for Friday's matchup against the Cavaliers, per Hunter Patterson of The Athletic.",
-   "returnDate": "2026-12-18",
-   "updated": "2026-12-17T22:13Z"
+   "note": "Reed (ankle) has been ruled out for Friday's game against the Cavaliers.",
+   "returnDate": "2026-12-20",
+   "updated": "2026-12-18T18:00Z"
   },
   {
    "team": "DET",
@@ -289,7 +289,7 @@
    "position": "G",
    "status": "Out",
    "note": "Green (adductor) is listed as doubtful for Friday's game against Cleveland.",
-   "returnDate": "2026-12-18",
+   "returnDate": "2026-12-20",
    "updated": "2026-12-17T22:07Z"
   },
   {
@@ -317,10 +317,10 @@
    "playerId": "espn:None",
    "player": "Draymond Green",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Green (left abdominal injury management) is questionable for Friday's game in Toronto, Luca Evans of the San Francisco Chronicle reports.",
-   "returnDate": "2026-12-18",
-   "updated": "2026-12-17T21:51Z"
+   "status": "Out",
+   "note": "Green (abdomen) has been ruled out for Friday's game against the Raptors.",
+   "returnDate": "2026-12-20",
+   "updated": "2026-12-18T17:50Z"
   },
   {
    "team": "GS",
@@ -553,6 +553,26 @@
    "updated": "2026-11-07T17:24Z"
   },
   {
+   "team": "MIA",
+   "playerId": "espn:None",
+   "player": "Andrew Wiggins",
+   "position": "F",
+   "status": "Out",
+   "note": "Wiggins (personal) is out for Friday's game against the Clippers.",
+   "returnDate": "2026-12-20",
+   "updated": "2026-12-18T18:06Z"
+  },
+  {
+   "team": "MIA",
+   "playerId": "espn:None",
+   "player": "Davion Mitchell",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Mitchell (bilateral hamstring soreness) is doubtful for Friday's game against the Clippers.",
+   "returnDate": "2026-12-18",
+   "updated": "2026-12-18T18:04Z"
+  },
+  {
    "team": "MIL",
    "playerId": "espn:None",
    "player": "Tyler Herro",
@@ -609,28 +629,8 @@
    "position": "G",
    "status": "Out",
    "note": "Shannon (wrist) is listed as questionable for Friday's game against the Lakers.",
-   "returnDate": "2026-12-18",
+   "returnDate": "2026-12-21",
    "updated": "2026-12-17T23:14Z"
-  },
-  {
-   "team": "MIN",
-   "playerId": "espn:None",
-   "player": "Jonathan Kuminga",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Kuminga (foot) is listed as questionable for Friday's game against the Lakers.",
-   "returnDate": "2026-12-18",
-   "updated": "2026-12-17T23:11Z"
-  },
-  {
-   "team": "MIN",
-   "playerId": "espn:None",
-   "player": "Bones Hyland",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Hyland (ankle) is listed as questionable for Friday's game against the Lakers.",
-   "returnDate": "2026-12-18",
-   "updated": "2026-12-17T23:10Z"
   },
   {
    "team": "MIN",
@@ -707,10 +707,20 @@
    "playerId": "espn:None",
    "player": "Mohamed Diawara",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Diawara (calf) has been ruled out for Wednesday's game against the Pelicans.",
-   "returnDate": "2026-12-18",
-   "updated": "2026-12-17T14:55Z"
+   "status": "Out",
+   "note": "Diawara (calf) has been ruled out for Friday's game against the Wizards.",
+   "returnDate": "2026-12-21",
+   "updated": "2026-12-18T15:23Z"
+  },
+  {
+   "team": "NY",
+   "playerId": "espn:None",
+   "player": "Miles McBride",
+   "position": "G",
+   "status": "Out",
+   "note": "McBride (groin) has been ruled out for Friday's game against the Wizards.",
+   "returnDate": "2026-12-21",
+   "updated": "2026-12-18T15:22Z"
   },
   {
    "team": "NY",
@@ -721,16 +731,6 @@
    "note": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",
    "returnDate": "2026-12-23",
    "updated": "2026-12-16T23:48Z"
-  },
-  {
-   "team": "NY",
-   "playerId": "espn:None",
-   "player": "Miles McBride",
-   "position": "G",
-   "status": "Out",
-   "note": "McBride (groin) won't play Wednesday in New Orleans.",
-   "returnDate": "2026-12-18",
-   "updated": "2026-12-15T22:48Z"
   },
   {
    "team": "OKC",
@@ -781,6 +781,16 @@
    "note": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",
    "returnDate": "2027-01-02",
    "updated": "2026-10-31T01:02Z"
+  },
+  {
+   "team": "ORL",
+   "playerId": "espn:None",
+   "player": "Wendell Carter Jr.",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Carter accumulated 11 points (4-6 FG, 3-4 3Pt) and eight rebounds across 21 minutes during Wednesday's 130-112 loss to Cleveland.",
+   "returnDate": "2026-12-18",
+   "updated": "2026-12-18T17:33Z"
   },
   {
    "team": "ORL",
@@ -859,8 +869,8 @@
    "position": "G",
    "status": "Out",
    "note": "Kennard (back) won't play in Friday's game against the Bucks.",
-   "returnDate": "2026-12-20",
-   "updated": "2026-12-18T13:00Z"
+   "returnDate": "2026-12-18",
+   "updated": "2026-12-18T17:58Z"
   },
   {
    "team": "PHX",
@@ -1071,6 +1081,16 @@
    "note": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
    "returnDate": "2026-12-23",
    "updated": "2026-12-05T21:34Z"
+  },
+  {
+   "team": "WSH",
+   "playerId": "espn:None",
+   "player": "Alex Sarr",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Sarr (illness) has been downgraded to questionable for Friday's game against the Knicks.",
+   "returnDate": "2026-12-18",
+   "updated": "2026-12-18T17:55Z"
   },
   {
    "team": "WSH",
