@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "capturedAt": "2026-12-17T22:49:39Z",
+ "capturedAt": "2026-12-18T01:28:32Z",
  "players": [
   {
    "team": "ATL",
@@ -148,9 +148,9 @@
    "player": "Tobi Lawal",
    "position": "F",
    "status": "Out",
-   "note": "Lawal (left ankle sprain) is listed as questionable for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com.",
+   "note": "Lawal (ankle) has been ruled out for Thursday's game against the 76ers.",
    "returnDate": "2026-12-19",
-   "updated": "2026-12-17T22:35Z"
+   "updated": "2026-12-17T22:37Z"
   },
   {
    "team": "DAL",
@@ -368,9 +368,9 @@
    "player": "Steven Adams",
    "position": "C",
    "status": "Day-To-Day",
-   "note": "Adams did not return to Wednesday's 122-111 win over the Bucks due to a back injury, per Varun Shankar of the Houston Chronicle. He finished with two points (1-1 FG), five rebounds, one assist and one block in nine minutes.",
+   "note": "Adams (back) is questionable for Friday's game against Memphis.",
    "returnDate": "2026-12-18",
-   "updated": "2026-12-17T15:21Z"
+   "updated": "2026-12-17T23:17Z"
   },
   {
    "team": "IND",
@@ -391,16 +391,6 @@
    "note": "Haliburton (left leg soreness) has been ruled out for Thursday's game against Portland, per Dustin Dopirak of The Indianapolis Star.",
    "returnDate": "2026-12-20",
    "updated": "2026-12-17T18:20Z"
-  },
-  {
-   "team": "IND",
-   "playerId": "espn:None",
-   "player": "T.J. McConnell",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "McConnell (left hamstring injury management) is questionable for Thursday's game against the Trail Blazers.",
-   "returnDate": null,
-   "updated": "2026-12-17T18:13Z"
   },
   {
    "team": "IND",
@@ -465,22 +455,22 @@
   {
    "team": "LAL",
    "playerId": "espn:None",
-   "player": "Bronny James",
+   "player": "Luka Doncic",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "James (illness) is out for Wednesday's game in Minnesota.",
+   "note": "Doncic (right calf contusion) is questionable for Friday's game against Minnesota, per Thuc Nhi Nguyen of the Los Angeles Times.",
    "returnDate": "2026-12-18",
-   "updated": "2026-12-17T15:00Z"
+   "updated": "2026-12-17T23:10Z"
   },
   {
    "team": "LAL",
    "playerId": "espn:None",
-   "player": "Cameron Carr",
+   "player": "Bronny James",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Carr (illness) won't play in Wednesday's game against the Timberwolves.",
-   "returnDate": "2026-12-18",
-   "updated": "2026-12-17T15:00Z"
+   "status": "Out",
+   "note": "James (illness) is listed as out for Friday's game in Minnesota.",
+   "returnDate": "2026-12-19",
+   "updated": "2026-12-17T23:06Z"
   },
   {
    "team": "MEM",
@@ -488,9 +478,9 @@
    "player": "Quinten Post",
    "position": "C",
    "status": "Day-To-Day",
-   "note": "Post (ankle) has been ruled out for Wednesday's game against the Heat.",
+   "note": "Post (ankle) is doubtful for Friday's game against Houston.",
    "returnDate": "2026-12-18",
-   "updated": "2026-12-17T14:54Z"
+   "updated": "2026-12-17T23:19Z"
   },
   {
    "team": "MEM",
@@ -555,22 +545,12 @@
   {
    "team": "MIL",
    "playerId": "espn:None",
-   "player": "Nate Ament",
-   "position": "F",
+   "player": "Tyler Herro",
+   "position": "G",
    "status": "Day-To-Day",
-   "note": "Ament (back) is listed as out for Wednesday's game against the Rockets.",
+   "note": "Herro (foot) is listed as questionable for Friday's game against the Suns.",
    "returnDate": "2026-12-18",
-   "updated": "2026-12-17T15:00Z"
-  },
-  {
-   "team": "MIL",
-   "playerId": "espn:None",
-   "player": "Jaime Jaquez Jr.",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Jaquez (left ankle inflammation) is out for Wednesday's game against the Rockets.",
-   "returnDate": "2026-12-18",
-   "updated": "2026-12-17T14:59Z"
+   "updated": "2026-12-18T00:05Z"
   },
   {
    "team": "MIL",
@@ -578,9 +558,29 @@
    "player": "Kyle Kuzma",
    "position": "F",
    "status": "Out",
-   "note": "Kuzma (groin) has been ruled out for Wednesday's game against the Rockets.",
+   "note": "Kuzma (groin) is listed as probable for Friday's game against the Suns.",
    "returnDate": "2026-12-18",
-   "updated": "2026-12-17T00:28Z"
+   "updated": "2026-12-17T22:58Z"
+  },
+  {
+   "team": "MIL",
+   "playerId": "espn:None",
+   "player": "Jaime Jaquez Jr.",
+   "position": "F",
+   "status": "Out",
+   "note": "Jaquez (ankle) is listed as out for Friday's game versus Phoenix.",
+   "returnDate": "2026-12-20",
+   "updated": "2026-12-17T22:54Z"
+  },
+  {
+   "team": "MIL",
+   "playerId": "espn:None",
+   "player": "Nate Ament",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Ament (back) is listed as doubtful for Friday's game against the Suns.",
+   "returnDate": "2026-12-18",
+   "updated": "2026-12-17T22:53Z"
   },
   {
    "team": "MIL",
@@ -595,22 +595,32 @@
   {
    "team": "MIN",
    "playerId": "espn:None",
-   "player": "Bones Hyland",
+   "player": "Terrence Shannon Jr.",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Hyland (shin) has been ruled out for Wednesday's game against the Lakers, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
+   "status": "Out",
+   "note": "Shannon (wrist) is listed as questionable for Friday's game against the Lakers.",
    "returnDate": "2026-12-18",
-   "updated": "2026-12-17T15:00Z"
+   "updated": "2026-12-17T23:14Z"
   },
   {
    "team": "MIN",
    "playerId": "espn:None",
-   "player": "Terrence Shannon Jr.",
-   "position": "G",
-   "status": "Out",
-   "note": "Shannon (wrist) has been ruled out for Wednesday's game against the Lakers.",
+   "player": "Jonathan Kuminga",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Kuminga (foot) is listed as questionable for Friday's game against the Lakers.",
    "returnDate": "2026-12-18",
-   "updated": "2026-12-16T19:21Z"
+   "updated": "2026-12-17T23:11Z"
+  },
+  {
+   "team": "MIN",
+   "playerId": "espn:None",
+   "player": "Bones Hyland",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Hyland (ankle) is listed as questionable for Friday's game against the Lakers.",
+   "returnDate": "2026-12-18",
+   "updated": "2026-12-17T23:10Z"
   },
   {
    "team": "MIN",
@@ -825,26 +835,6 @@
   {
    "team": "PHI",
    "playerId": "espn:None",
-   "player": "Jaylen Brown",
-   "position": "G",
-   "status": "Out",
-   "note": "Brown (hamstring) is listed as questionable for Thursday's game against the Mavericks, Adam Aaronson of PhillyVoice.com reports.",
-   "returnDate": "2026-12-17",
-   "updated": "2026-12-16T22:16Z"
-  },
-  {
-   "team": "PHI",
-   "playerId": "espn:None",
-   "player": "Dean Wade",
-   "position": "F",
-   "status": "Out",
-   "note": "Wade (hamstring) is questionable for Thursday's game versus the Mavericks, Adam Aaronson of PhillyVoice.com reports.",
-   "returnDate": "2026-12-17",
-   "updated": "2026-12-16T22:14Z"
-  },
-  {
-   "team": "PHI",
-   "playerId": "espn:None",
    "player": "Ariel Hukporti",
    "position": "C",
    "status": "Out",
@@ -858,29 +848,29 @@
    "player": "Luke Kennard",
    "position": "G",
    "status": "Out",
-   "note": "Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports.",
-   "returnDate": "2026-12-18",
-   "updated": "2026-12-17T22:40Z"
+   "note": "Kennard (back) won't play in Friday's game against the Bucks.",
+   "returnDate": "2026-12-20",
+   "updated": "2026-12-18T01:01Z"
   },
   {
    "team": "PHX",
    "playerId": "espn:None",
    "player": "Koa Peat",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Peat (left ankle boney edema) is out for Wednesday's game against Detroit, per Kellan Olson of ArizonaSports.com.",
-   "returnDate": "2026-12-18",
-   "updated": "2026-12-17T14:49Z"
+   "status": "Out",
+   "note": "Peat (ankle) has been ruled out for Friday's game against the Bucks.",
+   "returnDate": "2026-12-20",
+   "updated": "2026-12-17T23:27Z"
   },
   {
    "team": "PHX",
    "playerId": "espn:None",
    "player": "Collin Gillespie",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Gillespie (right ankle sprain) is out for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
-   "returnDate": "2026-12-18",
-   "updated": "2026-12-17T14:49Z"
+   "status": "Out",
+   "note": "Gillespie (ankle) has been ruled out for Friday's game against the Bucks.",
+   "returnDate": "2026-12-20",
+   "updated": "2026-12-17T23:18Z"
   },
   {
    "team": "PHX",
@@ -948,9 +938,9 @@
    "player": "Keegan Murray",
    "position": "F",
    "status": "Out",
-   "note": "Murray (ankle) is available for Wednesday's game against the Thunder.",
+   "note": "Murray (ankle) is listed as out for Friday's game against New Orleans.",
    "returnDate": "2026-12-20",
-   "updated": "2026-12-17T22:38Z"
+   "updated": "2026-12-17T22:52Z"
   },
   {
    "team": "SAC",
@@ -961,26 +951,6 @@
    "note": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
    "returnDate": "2027-10-01",
    "updated": "2026-10-21T04:22Z"
-  },
-  {
-   "team": "SA",
-   "playerId": "espn:None",
-   "player": "Luke Kornet",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Kornet (personal) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
-   "returnDate": "2026-12-18",
-   "updated": "2026-12-17T14:53Z"
-  },
-  {
-   "team": "SA",
-   "playerId": "espn:None",
-   "player": "Tobias Harris",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Harris (calf) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
-   "returnDate": "2026-12-18",
-   "updated": "2026-12-17T14:53Z"
   },
   {
    "team": "SA",
