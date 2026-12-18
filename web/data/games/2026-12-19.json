@@ -1,0 +1,95 @@
+{
+ "season": 2027,
+ "date": "2026-12-19",
+ "generatedAt": "2026-12-18T05:24:05Z",
+ "games": [
+  {
+   "id": "2026-12-19_POR_CHA",
+   "tipoff": "2026-12-19T23:00Z",
+   "seasonType": "regular",
+   "away": "POR",
+   "home": "CHA",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261215_061406",
+    "frozenAt": "2026-12-18T05:24:05Z",
+    "homeWinProb": 0.3594,
+    "projectedScore": {
+     "away": 110.6,
+     "home": 107.0
+    },
+    "spread": null,
+    "total": null
+   },
+   "book": null,
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-12-19_ORL_ATL",
+   "tipoff": "2026-12-20T00:00Z",
+   "seasonType": "regular",
+   "away": "ORL",
+   "home": "ATL",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261215_061406",
+    "frozenAt": "2026-12-18T05:24:05Z",
+    "homeWinProb": 0.5784,
+    "projectedScore": {
+     "away": 107.7,
+     "home": 111.2
+    },
+    "spread": null,
+    "total": null
+   },
+   "book": null,
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-12-19_CHI_DAL",
+   "tipoff": "2026-12-20T01:00Z",
+   "seasonType": "regular",
+   "away": "CHI",
+   "home": "DAL",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261215_061406",
+    "frozenAt": "2026-12-18T05:24:05Z",
+    "homeWinProb": 0.7498,
+    "projectedScore": {
+     "away": 112.0,
+     "home": 120.6
+    },
+    "spread": null,
+    "total": null
+   },
+   "book": null,
+   "result": null,
+   "injuries": []
+  },
+  {
+   "id": "2026-12-19_LAL_DEN",
+   "tipoff": "2026-12-20T02:00Z",
+   "seasonType": "regular",
+   "away": "LAL",
+   "home": "DEN",
+   "status": "scheduled",
+   "prediction": {
+    "modelVersion": "20261215_061406",
+    "frozenAt": "2026-12-18T05:24:05Z",
+    "homeWinProb": 0.5278,
+    "projectedScore": {
+     "away": 116.1,
+     "home": 117.2
+    },
+    "spread": null,
+    "total": null
+   },
+   "book": null,
+   "result": null,
+   "injuries": []
+  }
+ ]
+}
