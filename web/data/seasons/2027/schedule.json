@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-19T07:55:40Z",
+ "updatedAt": "2026-12-19T12:40:42Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -7096,6 +7096,16 @@
    "score": null
   },
   {
+   "id": "2027-01-11_DEN_NY",
+   "date": "2027-01-11",
+   "tipoff": "2027-01-12T00:00:00Z",
+   "away": "DEN",
+   "home": "NY",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
    "id": "2027-01-11_HOU_BOS",
    "date": "2027-01-11",
    "tipoff": "2027-01-12T00:30:00Z",
@@ -7106,19 +7116,9 @@
    "score": null
   },
   {
-   "id": "2027-01-11_DEN_NY",
-   "date": "2027-01-11",
-   "tipoff": "2027-01-12T00:30:00Z",
-   "away": "DEN",
-   "home": "NY",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2027-01-11_CLE_MIN",
    "date": "2027-01-11",
-   "tipoff": "2027-01-12T01:00:00Z",
+   "tipoff": "2027-01-12T02:30:00Z",
    "away": "CLE",
    "home": "MIN",
    "seasonType": "regular",
@@ -7128,7 +7128,7 @@
   {
    "id": "2027-01-11_LAL_LAC",
    "date": "2027-01-11",
-   "tipoff": "2027-01-12T03:00:00Z",
+   "tipoff": "2027-01-12T03:30:00Z",
    "away": "LAL",
    "home": "LAC",
    "seasonType": "regular",
@@ -7156,21 +7156,21 @@
    "score": null
   },
   {
-   "id": "2027-01-12_DEN_MIL",
-   "date": "2027-01-12",
-   "tipoff": "2027-01-13T01:00:00Z",
-   "away": "DEN",
-   "home": "MIL",
-   "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
-  },
-  {
    "id": "2027-01-12_WSH_PHI",
    "date": "2027-01-12",
    "tipoff": "2027-01-13T01:00:00Z",
    "away": "WSH",
    "home": "PHI",
+   "seasonType": "regular",
+   "status": "scheduled",
+   "score": null
+  },
+  {
+   "id": "2027-01-12_DEN_MIL",
+   "date": "2027-01-12",
+   "tipoff": "2027-01-13T01:00:00Z",
+   "away": "DEN",
+   "home": "MIL",
    "seasonType": "regular",
    "status": "scheduled",
    "score": null
