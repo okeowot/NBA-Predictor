@@ -12,7 +12,7 @@
    "projection": 22.8,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "CJ McCollum",
@@ -23,7 +23,7 @@
    "projection": 13.2,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "CJ McCollum",
@@ -34,7 +34,7 @@
    "projection": 2.7,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "CJ McCollum",
@@ -45,7 +45,7 @@
    "projection": 3.5,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "CJ McCollum",
@@ -56,7 +56,7 @@
    "projection": 19.4,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Dyson Daniels",
@@ -66,8 +66,8 @@
    "stat": "min",
    "projection": 31.8,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 33.0,
+   "grade": "hit"
   },
   {
    "player": "Dyson Daniels",
@@ -77,8 +77,8 @@
    "stat": "pts",
    "projection": 9.6,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 8.0,
+   "grade": "miss",
    "line": 10.5
   },
   {
@@ -89,8 +89,8 @@
    "stat": "reb",
    "projection": 8.3,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 9.0,
+   "grade": "hit",
    "line": 8.5
   },
   {
@@ -101,8 +101,8 @@
    "stat": "ast",
    "projection": 5.9,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 7.0,
+   "grade": "hit",
    "line": 6.5
   },
   {
@@ -113,8 +113,8 @@
    "stat": "pra",
    "projection": 23.8,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 24.0,
+   "grade": "hit",
    "line": 26.5
   },
   {
@@ -126,7 +126,7 @@
    "projection": 30.5,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Jalen Johnson",
@@ -137,7 +137,7 @@
    "projection": 18.7,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Jalen Johnson",
@@ -148,7 +148,7 @@
    "projection": 8.1,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Jalen Johnson",
@@ -159,7 +159,7 @@
    "projection": 5.7,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Jalen Johnson",
@@ -170,7 +170,7 @@
    "projection": 32.5,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Nickeil Alexander-Walker",
@@ -180,8 +180,8 @@
    "stat": "min",
    "projection": 31.3,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 32.0,
+   "grade": "hit"
   },
   {
    "player": "Nickeil Alexander-Walker",
@@ -191,8 +191,8 @@
    "stat": "pts",
    "projection": 19.9,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 24.0,
+   "grade": "hit",
    "line": 23.5
   },
   {
@@ -203,8 +203,8 @@
    "stat": "reb",
    "projection": 3.2,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 7.0,
+   "grade": "hit",
    "line": 3.5
   },
   {
@@ -215,8 +215,8 @@
    "stat": "ast",
    "projection": 3.0,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 6.0,
+   "grade": "hit",
    "line": 3.5
   },
   {
@@ -227,8 +227,8 @@
    "stat": "pra",
    "projection": 26.1,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 37.0,
+   "grade": "hit",
    "line": 30.5
   },
   {
@@ -239,8 +239,8 @@
    "stat": "min",
    "projection": 30.0,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 26.0,
+   "grade": "miss"
   },
   {
    "player": "Onyeka Okongwu",
@@ -250,8 +250,8 @@
    "stat": "pts",
    "projection": 14.3,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 9.0,
+   "grade": "miss",
    "line": 15.5
   },
   {
@@ -262,8 +262,8 @@
    "stat": "reb",
    "projection": 7.2,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 8.0,
+   "grade": "hit",
    "line": 7.5
   },
   {
@@ -274,8 +274,8 @@
    "stat": "ast",
    "projection": 2.6,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 3.0,
+   "grade": "hit",
    "line": 2.5
   },
   {
@@ -286,8 +286,8 @@
    "stat": "pra",
    "projection": 24.1,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 20.0,
+   "grade": "miss",
    "line": 25.5
   },
   {
@@ -298,8 +298,8 @@
    "stat": "min",
    "projection": 29.4,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 26.0,
+   "grade": "miss"
   },
   {
    "player": "Anthony Black",
@@ -309,8 +309,8 @@
    "stat": "pts",
    "projection": 11.8,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 4.0,
+   "grade": "miss",
    "line": 14.5
   },
   {
@@ -321,8 +321,8 @@
    "stat": "reb",
    "projection": 4.5,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 5.0,
+   "grade": "hit",
    "line": 4.5
   },
   {
@@ -333,8 +333,8 @@
    "stat": "ast",
    "projection": 4.5,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 4.0,
+   "grade": "miss",
    "line": 4.5
   },
   {
@@ -345,8 +345,8 @@
    "stat": "pra",
    "projection": 20.8,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 13.0,
+   "grade": "miss",
    "line": 23.5
   },
   {
@@ -357,8 +357,8 @@
    "stat": "min",
    "projection": 33.7,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 35.0,
+   "grade": "hit"
   },
   {
    "player": "Desmond Bane",
@@ -368,8 +368,8 @@
    "stat": "pts",
    "projection": 17.2,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 22.0,
+   "grade": "hit",
    "line": 19.5
   },
   {
@@ -380,8 +380,8 @@
    "stat": "reb",
    "projection": 3.5,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 2.0,
+   "grade": "miss",
    "line": 3.5
   },
   {
@@ -392,8 +392,8 @@
    "stat": "ast",
    "projection": 3.1,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 4.0,
+   "grade": "hit",
    "line": 3.5
   },
   {
@@ -404,8 +404,8 @@
    "stat": "pra",
    "projection": 23.8,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 28.0,
+   "grade": "hit",
    "line": 27.5
   },
   {
@@ -417,7 +417,7 @@
    "projection": 32.5,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Franz Wagner",
@@ -428,7 +428,7 @@
    "projection": 23.8,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Franz Wagner",
@@ -439,7 +439,7 @@
    "projection": 6.3,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Franz Wagner",
@@ -450,7 +450,7 @@
    "projection": 6.5,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Franz Wagner",
@@ -461,7 +461,7 @@
    "projection": 36.5,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Paolo Banchero",
@@ -472,7 +472,7 @@
    "projection": 31.4,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Paolo Banchero",
@@ -483,7 +483,7 @@
    "projection": 23.1,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Paolo Banchero",
@@ -494,7 +494,7 @@
    "projection": 6.8,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Paolo Banchero",
@@ -505,7 +505,7 @@
    "projection": 5.9,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Paolo Banchero",
@@ -516,7 +516,7 @@
    "projection": 35.8,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": "void"
   },
   {
    "player": "Wendell Carter Jr.",
@@ -526,8 +526,8 @@
    "stat": "min",
    "projection": 29.3,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 35.0,
+   "grade": "hit"
   },
   {
    "player": "Wendell Carter Jr.",
@@ -537,8 +537,8 @@
    "stat": "pts",
    "projection": 10.8,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 7.0,
+   "grade": "miss",
    "line": 10.5
   },
   {
@@ -549,8 +549,8 @@
    "stat": "reb",
    "projection": 8.2,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 10.0,
+   "grade": "hit",
    "line": 7.5
   },
   {
@@ -561,8 +561,8 @@
    "stat": "ast",
    "projection": 1.3,
    "basis": "model",
-   "actual": null,
-   "grade": null
+   "actual": 2.0,
+   "grade": "hit"
   },
   {
    "player": "Wendell Carter Jr.",
@@ -572,8 +572,8 @@
    "stat": "pra",
    "projection": 20.3,
    "basis": "model",
-   "actual": null,
-   "grade": null,
+   "actual": 19.0,
+   "grade": "miss",
    "line": 19.5
   }
  ]
