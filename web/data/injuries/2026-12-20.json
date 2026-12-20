@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "capturedAt": "2026-12-20T12:45:58Z",
+ "capturedAt": "2026-12-20T17:52:40Z",
  "players": [
   {
    "team": "ATL",
@@ -97,20 +97,20 @@
    "playerId": "espn:None",
    "player": "Noa Essengue",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Essengue (pelvic contusion) won't play in Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
    "returnDate": "2026-12-21",
-   "updated": "2026-12-19T23:46Z"
+   "updated": "2026-12-20T15:27Z"
   },
   {
    "team": "CHI",
    "playerId": "espn:None",
    "player": "Jalen Smith",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Smith (calf) has been ruled out for Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
    "returnDate": "2026-12-21",
-   "updated": "2026-12-19T23:44Z"
+   "updated": "2026-12-20T15:26Z"
   },
   {
    "team": "CHI",
@@ -131,6 +131,16 @@
    "note": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
    "returnDate": "2027-01-06",
    "updated": "2026-12-14T22:05Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
+   "player": "Kyrie Irving",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Irving (knee) has been ruled out for Saturday's game against the Bulls.",
+   "returnDate": "2026-12-22",
+   "updated": "2026-12-20T15:28Z"
   },
   {
    "team": "DAL",
@@ -165,16 +175,6 @@
   {
    "team": "DAL",
    "playerId": "espn:None",
-   "player": "Kyrie Irving",
-   "position": "G",
-   "status": "Out",
-   "note": "Irving (knee) has been ruled out for Saturday's game against the Bulls.",
-   "returnDate": "2026-12-22",
-   "updated": "2026-12-18T22:56Z"
-  },
-  {
-   "team": "DAL",
-   "playerId": "espn:None",
    "player": "P.J. Washington",
    "position": "F",
    "status": "Out",
@@ -197,10 +197,10 @@
    "playerId": "espn:None",
    "player": "Trevon Brazile",
    "position": "F",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.",
    "returnDate": "2026-12-21",
-   "updated": "2026-12-19T00:20Z"
+   "updated": "2026-12-20T15:30Z"
   },
   {
    "team": "DET",
@@ -445,22 +445,32 @@
   {
    "team": "LAL",
    "playerId": "espn:None",
-   "player": "Matisse Thybulle",
-   "position": "G",
-   "status": "Out",
-   "note": "Thybulle (knee) has been ruled out for Saturday's game against the Nuggets, Ryan Ward of SI.com reports.",
+   "player": "Adou Thiero",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Thiero (face) is out for Saturday's game against the Nuggets.",
    "returnDate": "2026-12-21",
-   "updated": "2026-12-20T00:41Z"
+   "updated": "2026-12-20T15:30Z"
   },
   {
    "team": "LAL",
    "playerId": "espn:None",
-   "player": "Adou Thiero",
-   "position": "F",
-   "status": "Out",
-   "note": "Thiero (face) is out for Saturday's game against the Nuggets.",
+   "player": "Matisse Thybulle",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Thybulle (knee) has been ruled out for Saturday's game against the Nuggets, Ryan Ward of SI.com reports.",
    "returnDate": "2026-12-21",
-   "updated": "2026-12-20T00:37Z"
+   "updated": "2026-12-20T15:29Z"
+  },
+  {
+   "team": "LAL",
+   "playerId": "espn:None",
+   "player": "Luka Doncic",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",
+   "returnDate": "2026-12-21",
+   "updated": "2026-12-20T15:29Z"
   },
   {
    "team": "LAL",
@@ -473,14 +483,14 @@
    "updated": "2026-12-19T20:13Z"
   },
   {
-   "team": "LAL",
+   "team": "MEM",
    "playerId": "espn:None",
-   "player": "Luka Doncic",
-   "position": "G",
+   "player": "Cameron Boozer",
+   "position": "F",
    "status": "Out",
-   "note": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",
+   "note": "Boozer (ankle) has been ruled out for Sunday's game against the Suns.",
    "returnDate": "2026-12-21",
-   "updated": "2026-12-19T20:10Z"
+   "updated": "2026-12-20T16:03Z"
   },
   {
    "team": "MEM",
@@ -505,21 +515,11 @@
   {
    "team": "MEM",
    "playerId": "espn:None",
-   "player": "Cameron Boozer",
-   "position": "F",
-   "status": "Out",
-   "note": "Boozer (ankle) is listed as doubtful for Sunday's game against the Suns.",
-   "returnDate": "2026-12-20",
-   "updated": "2026-12-19T23:26Z"
-  },
-  {
-   "team": "MEM",
-   "playerId": "espn:None",
    "player": "Lawson Lovering",
    "position": "C",
    "status": "Day-To-Day",
    "note": "Lovering will come off the bench in Tuesday's tilt with the 76ers.",
-   "returnDate": "2026-12-19",
+   "returnDate": "2026-12-21",
    "updated": "2026-12-15T15:22Z"
   },
   {
@@ -817,10 +817,10 @@
    "playerId": "espn:None",
    "player": "Goga Bitadze",
    "position": "C",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Bitadze exited Saturday's 99-91 loss to the Hawks with a left shoulder strain and did not return, finishing with four points (2-2 FG), 12 rebounds, one assist and two turnovers in 23 minutes.",
    "returnDate": "2026-12-21",
-   "updated": "2026-12-20T02:47Z"
+   "updated": "2026-12-20T15:25Z"
   },
   {
    "team": "ORL",
@@ -875,6 +875,26 @@
   {
    "team": "PHI",
    "playerId": "espn:None",
+   "player": "Dominick Barlow",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Barlow (illness) didn't practice Sunday, Adam Aaronson of PhillyVoice.com reports.",
+   "returnDate": "2026-12-21",
+   "updated": "2026-12-20T17:16Z"
+  },
+  {
+   "team": "PHI",
+   "playerId": "espn:None",
+   "player": "Joel Embiid",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Embiid didn't practice Sunday due to a left ankle injury, Adam Aaronson of PhillyVoice.com reports.",
+   "returnDate": "2026-12-21",
+   "updated": "2026-12-20T17:13Z"
+  },
+  {
+   "team": "PHI",
+   "playerId": "espn:None",
    "player": "Jabari Walker",
    "position": "F",
    "status": "Day-To-Day",
@@ -900,7 +920,7 @@
    "status": "Out",
    "note": "Kennard (back) is questionable to play Sunday against the Grizzlies.",
    "returnDate": "2026-12-20",
-   "updated": "2026-12-20T12:00Z"
+   "updated": "2026-12-20T17:16Z"
   },
   {
    "team": "PHX",
