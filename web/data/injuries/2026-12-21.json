@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "capturedAt": "2026-12-21T21:46:22Z",
+ "capturedAt": "2026-12-21T22:59:55Z",
  "players": [
   {
    "team": "ATL",
@@ -75,22 +75,22 @@
   {
    "team": "BKN",
    "playerId": "espn:None",
+   "player": "Day'Ron Sharpe",
+   "position": "C",
+   "status": "Out",
+   "note": "Sharpe (hip) has been ruled out for Monday's game against the Trail Blazers.",
+   "returnDate": "2026-12-23",
+   "updated": "2026-12-21T21:38Z"
+  },
+  {
+   "team": "BKN",
+   "playerId": "espn:None",
    "player": "Egor Demin",
    "position": "G",
    "status": "Day-To-Day",
    "note": "Demin is listed as probable for Monday's game against Portland due to a right hip contusion.",
    "returnDate": "2026-12-21",
    "updated": "2026-12-21T18:32Z"
-  },
-  {
-   "team": "BKN",
-   "playerId": "espn:None",
-   "player": "Day'Ron Sharpe",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Sharpe is listed as doubtful for Monday's game against Portland due to right hip impingement.",
-   "returnDate": "2026-12-23",
-   "updated": "2026-12-21T18:27Z"
   },
   {
    "team": "BKN",
@@ -139,7 +139,7 @@
    "position": "F",
    "status": "Day-To-Day",
    "note": "Essengue (pelvis) is listed as questionable for Monday's game against Miami.",
-   "returnDate": "2026-12-21",
+   "returnDate": null,
    "updated": "2026-12-20T22:23Z"
   },
   {
@@ -149,7 +149,7 @@
    "position": "C",
    "status": "Day-To-Day",
    "note": "Claxton is probable for Monday's game against the Heat due to right groin soreness.",
-   "returnDate": "2026-12-21",
+   "returnDate": null,
    "updated": "2026-12-20T22:13Z"
   },
   {
@@ -563,16 +563,6 @@
    "updated": "2026-11-07T17:24Z"
   },
   {
-   "team": "MIA",
-   "playerId": "espn:None",
-   "player": "Andrew Wiggins",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Wiggins (back) is listed as questionable for Monday's game against the Bulls.",
-   "returnDate": "2026-12-21",
-   "updated": "2026-12-21T18:04Z"
-  },
-  {
    "team": "MIL",
    "playerId": "espn:None",
    "player": "Caris LeVert",
@@ -975,16 +965,6 @@
   {
    "team": "POR",
    "playerId": "espn:None",
-   "player": "Jrue Holiday",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Holiday is questionable for Monday's game against the Nets due to left shoulder soreness.",
-   "returnDate": "2026-12-21",
-   "updated": "2026-12-21T01:34Z"
-  },
-  {
-   "team": "POR",
-   "playerId": "espn:None",
    "player": "Damian Lillard",
    "position": "G",
    "status": "Out",
@@ -1145,12 +1125,22 @@
   {
    "team": "WSH",
    "playerId": "espn:None",
+   "player": "Will Riley",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Riley (toe) is listed as questionable for Tuesday's game against the Raptors.",
+   "returnDate": "2026-12-22",
+   "updated": "2026-12-21T22:06Z"
+  },
+  {
+   "team": "WSH",
+   "playerId": "espn:None",
    "player": "Tre Johnson",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Johnson (knee) has been ruled out for Sunday's game against the Nets.",
+   "note": "Johnson (knee) is listed as questionable for Tuesday's game against the Raptors.",
    "returnDate": "2026-12-22",
-   "updated": "2026-12-21T15:19Z"
+   "updated": "2026-12-21T22:04Z"
   },
   {
    "team": "WSH",
