@@ -1,7 +1,7 @@
 {
  "gameId": "2026-12-21_MEM_NO",
  "modelVersion": "20261215_062231",
- "frozenAt": "2026-12-21T01:59:44Z",
+ "frozenAt": "2026-12-21T05:41:24Z",
  "props": [
   {
    "player": "Cam Spencer",
@@ -64,7 +64,7 @@
    "team": "MEM",
    "position": "F",
    "stat": "min",
-   "projection": 25.7,
+   "projection": 25.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -130,7 +130,7 @@
    "team": "MEM",
    "position": "F",
    "stat": "pts",
-   "projection": 19.0,
+   "projection": 18.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -152,7 +152,7 @@
    "team": "MEM",
    "position": "F",
    "stat": "ast",
-   "projection": 3.4,
+   "projection": 3.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -229,7 +229,7 @@
    "team": "MEM",
    "position": "G",
    "stat": "min",
-   "projection": 24.3,
+   "projection": 24.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -273,7 +273,7 @@
    "team": "MEM",
    "position": "G",
    "stat": "pra",
-   "projection": 25.5,
+   "projection": 25.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -284,7 +284,7 @@
    "team": "NO",
    "position": "G",
    "stat": "min",
-   "projection": 27.4,
+   "projection": 27.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -295,7 +295,7 @@
    "team": "NO",
    "position": "G",
    "stat": "pts",
-   "projection": 14.7,
+   "projection": 14.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -306,7 +306,7 @@
    "team": "NO",
    "position": "G",
    "stat": "reb",
-   "projection": 3.5,
+   "projection": 3.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -328,7 +328,7 @@
    "team": "NO",
    "position": "G",
    "stat": "pra",
-   "projection": 21.5,
+   "projection": 21.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -339,7 +339,7 @@
    "team": "NO",
    "position": "G",
    "stat": "min",
-   "projection": 29.1,
+   "projection": 29.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -350,7 +350,7 @@
    "team": "NO",
    "position": "G",
    "stat": "pts",
-   "projection": 14.6,
+   "projection": 14.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -361,7 +361,7 @@
    "team": "NO",
    "position": "G",
    "stat": "reb",
-   "projection": 4.2,
+   "projection": 4.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -372,7 +372,7 @@
    "team": "NO",
    "position": "G",
    "stat": "ast",
-   "projection": 5.2,
+   "projection": 5.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -383,7 +383,7 @@
    "team": "NO",
    "position": "G",
    "stat": "pra",
-   "projection": 24.0,
+   "projection": 23.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -394,7 +394,7 @@
    "team": "NO",
    "position": "F",
    "stat": "min",
-   "projection": 32.9,
+   "projection": 32.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -405,7 +405,7 @@
    "team": "NO",
    "position": "F",
    "stat": "pts",
-   "projection": 19.1,
+   "projection": 18.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -416,7 +416,7 @@
    "team": "NO",
    "position": "F",
    "stat": "reb",
-   "projection": 6.3,
+   "projection": 6.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -438,17 +438,6 @@
    "team": "NO",
    "position": "F",
    "stat": "pra",
-   "projection": 27.4,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Saddiq Bey",
-   "playerId": "espn:4397136",
-   "team": "NO",
-   "position": "F",
-   "stat": "min",
    "projection": 27.1,
    "basis": "model",
    "actual": null,
@@ -459,8 +448,19 @@
    "playerId": "espn:4397136",
    "team": "NO",
    "position": "F",
+   "stat": "min",
+   "projection": 26.3,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Saddiq Bey",
+   "playerId": "espn:4397136",
+   "team": "NO",
+   "position": "F",
    "stat": "pts",
-   "projection": 12.7,
+   "projection": 12.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -471,7 +471,7 @@
    "team": "NO",
    "position": "F",
    "stat": "reb",
-   "projection": 4.2,
+   "projection": 4.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -482,7 +482,7 @@
    "team": "NO",
    "position": "F",
    "stat": "ast",
-   "projection": 2.3,
+   "projection": 2.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -493,7 +493,7 @@
    "team": "NO",
    "position": "F",
    "stat": "pra",
-   "projection": 19.2,
+   "projection": 18.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -504,7 +504,7 @@
    "team": "NO",
    "position": "F",
    "stat": "min",
-   "projection": 33.4,
+   "projection": 33.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -515,7 +515,7 @@
    "team": "NO",
    "position": "F",
    "stat": "pts",
-   "projection": 22.3,
+   "projection": 21.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -526,7 +526,7 @@
    "team": "NO",
    "position": "F",
    "stat": "reb",
-   "projection": 5.8,
+   "projection": 5.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -537,7 +537,7 @@
    "team": "NO",
    "position": "F",
    "stat": "ast",
-   "projection": 3.3,
+   "projection": 3.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -548,7 +548,7 @@
    "team": "NO",
    "position": "F",
    "stat": "pra",
-   "projection": 31.5,
+   "projection": 30.7,
    "basis": "model",
    "actual": null,
    "grade": null
