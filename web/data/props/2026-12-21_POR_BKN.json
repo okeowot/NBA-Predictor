@@ -1,8 +1,63 @@
 {
  "gameId": "2026-12-21_POR_BKN",
  "modelVersion": "20261215_062231",
- "frozenAt": "2026-12-20T22:25:57Z",
+ "frozenAt": "2026-12-21T01:13:30Z",
  "props": [
+  {
+   "player": "Danny Wolf",
+   "playerId": "espn:5107173",
+   "team": "BKN",
+   "position": "F",
+   "stat": "min",
+   "projection": 22.9,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Danny Wolf",
+   "playerId": "espn:5107173",
+   "team": "BKN",
+   "position": "F",
+   "stat": "pts",
+   "projection": 8.3,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Danny Wolf",
+   "playerId": "espn:5107173",
+   "team": "BKN",
+   "position": "F",
+   "stat": "reb",
+   "projection": 5.2,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Danny Wolf",
+   "playerId": "espn:5107173",
+   "team": "BKN",
+   "position": "F",
+   "stat": "ast",
+   "projection": 1.9,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Danny Wolf",
+   "playerId": "espn:5107173",
+   "team": "BKN",
+   "position": "F",
+   "stat": "pra",
+   "projection": 15.4,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
   {
    "player": "Day'Ron Sharpe",
    "playerId": "espn:4432194",
@@ -20,7 +75,7 @@
    "team": "BKN",
    "position": "C",
    "stat": "pts",
-   "projection": 8.8,
+   "projection": 8.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -31,7 +86,7 @@
    "team": "BKN",
    "position": "C",
    "stat": "reb",
-   "projection": 8.4,
+   "projection": 8.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -42,7 +97,7 @@
    "team": "BKN",
    "position": "C",
    "stat": "ast",
-   "projection": 3.7,
+   "projection": 3.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -53,7 +108,7 @@
    "team": "BKN",
    "position": "C",
    "stat": "pra",
-   "projection": 20.9,
+   "projection": 20.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -64,7 +119,7 @@
    "team": "BKN",
    "position": "F",
    "stat": "min",
-   "projection": 33.2,
+   "projection": 33.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -75,7 +130,7 @@
    "team": "BKN",
    "position": "F",
    "stat": "pts",
-   "projection": 22.5,
+   "projection": 22.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -97,7 +152,7 @@
    "team": "BKN",
    "position": "F",
    "stat": "ast",
-   "projection": 4.1,
+   "projection": 4.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -108,139 +163,84 @@
    "team": "BKN",
    "position": "F",
    "stat": "pra",
-   "projection": 32.9,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Mikel Brown Jr.",
-   "playerId": "espn:5101761",
-   "team": "BKN",
-   "position": "G",
-   "stat": "min",
-   "projection": 26.8,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Mikel Brown Jr.",
-   "playerId": "espn:5101761",
-   "team": "BKN",
-   "position": "G",
-   "stat": "pts",
-   "projection": 15.0,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Mikel Brown Jr.",
-   "playerId": "espn:5101761",
-   "team": "BKN",
-   "position": "G",
-   "stat": "reb",
-   "projection": 2.2,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Mikel Brown Jr.",
-   "playerId": "espn:5101761",
-   "team": "BKN",
-   "position": "G",
-   "stat": "ast",
-   "projection": 3.9,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Mikel Brown Jr.",
-   "playerId": "espn:5101761",
-   "team": "BKN",
-   "position": "G",
-   "stat": "pra",
-   "projection": 21.0,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Noah Clowney",
-   "playerId": "espn:4712896",
-   "team": "BKN",
-   "position": "F",
-   "stat": "min",
-   "projection": 22.7,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Noah Clowney",
-   "playerId": "espn:4712896",
-   "team": "BKN",
-   "position": "F",
-   "stat": "pts",
-   "projection": 8.6,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Noah Clowney",
-   "playerId": "espn:4712896",
-   "team": "BKN",
-   "position": "F",
-   "stat": "reb",
-   "projection": 3.9,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Noah Clowney",
-   "playerId": "espn:4712896",
-   "team": "BKN",
-   "position": "F",
-   "stat": "ast",
-   "projection": 1.2,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Noah Clowney",
-   "playerId": "espn:4712896",
-   "team": "BKN",
-   "position": "F",
-   "stat": "pra",
-   "projection": 13.7,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Trey Murphy III",
-   "playerId": "espn:4397688",
-   "team": "BKN",
-   "position": "F",
-   "stat": "min",
    "projection": 32.8,
    "basis": "model",
    "actual": null,
    "grade": null
   },
   {
+   "player": "Mikel Brown Jr.",
+   "playerId": "espn:5101761",
+   "team": "BKN",
+   "position": "G",
+   "stat": "min",
+   "projection": 27.2,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Mikel Brown Jr.",
+   "playerId": "espn:5101761",
+   "team": "BKN",
+   "position": "G",
+   "stat": "pts",
+   "projection": 15.3,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Mikel Brown Jr.",
+   "playerId": "espn:5101761",
+   "team": "BKN",
+   "position": "G",
+   "stat": "reb",
+   "projection": 2.6,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Mikel Brown Jr.",
+   "playerId": "espn:5101761",
+   "team": "BKN",
+   "position": "G",
+   "stat": "ast",
+   "projection": 3.9,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Mikel Brown Jr.",
+   "playerId": "espn:5101761",
+   "team": "BKN",
+   "position": "G",
+   "stat": "pra",
+   "projection": 21.7,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Trey Murphy III",
+   "playerId": "espn:4397688",
+   "team": "BKN",
+   "position": "F",
+   "stat": "min",
+   "projection": 32.9,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
    "player": "Trey Murphy III",
    "playerId": "espn:4397688",
    "team": "BKN",
    "position": "F",
    "stat": "pts",
-   "projection": 16.7,
+   "projection": 16.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -251,7 +251,7 @@
    "team": "BKN",
    "position": "F",
    "stat": "reb",
-   "projection": 4.8,
+   "projection": 4.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -262,7 +262,7 @@
    "team": "BKN",
    "position": "F",
    "stat": "ast",
-   "projection": 2.8,
+   "projection": 2.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -273,7 +273,7 @@
    "team": "BKN",
    "position": "F",
    "stat": "pra",
-   "projection": 24.2,
+   "projection": 24.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -284,7 +284,7 @@
    "team": "POR",
    "position": "G",
    "stat": "min",
-   "projection": 25.7,
+   "projection": 25.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -295,7 +295,7 @@
    "team": "POR",
    "position": "G",
    "stat": "pts",
-   "projection": 19.1,
+   "projection": 19.0,
    "basis": "model",
    "actual": null,
    "grade": null

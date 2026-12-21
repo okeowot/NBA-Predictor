@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "capturedAt": "2026-12-20T22:25:57Z",
+ "capturedAt": "2026-12-21T01:13:30Z",
  "players": [
   {
    "team": "ATL",
@@ -67,10 +67,10 @@
    "playerId": "espn:None",
    "player": "Neemias Queta",
    "position": "C",
-   "status": "Day-To-Day",
-   "note": "Queta (knee) is questionable for Sunday's game against the Pistons.",
-   "returnDate": "2026-12-20",
-   "updated": "2026-12-19T21:21Z"
+   "status": "Out",
+   "note": "Queta (knee) is out for Sunday's game against the Pistons, Jack Simone of BostonSportsJournal.com reports.",
+   "returnDate": "2026-12-23",
+   "updated": "2026-12-20T23:18Z"
   },
   {
    "team": "BKN",
@@ -98,19 +98,29 @@
    "player": "Noa Essengue",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Essengue (pelvic contusion) won't play in Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
+   "note": "Essengue (pelvis) is listed as questionable for Monday's game against Miami.",
    "returnDate": "2026-12-21",
-   "updated": "2026-12-20T15:27Z"
+   "updated": "2026-12-20T22:23Z"
+  },
+  {
+   "team": "CHI",
+   "playerId": "espn:None",
+   "player": "Nic Claxton",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Claxton is probable for Monday's game against the Heat due to right groin soreness.",
+   "returnDate": "2026-12-21",
+   "updated": "2026-12-20T22:13Z"
   },
   {
    "team": "CHI",
    "playerId": "espn:None",
    "player": "Jalen Smith",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Smith (calf) has been ruled out for Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
+   "status": "Out",
+   "note": "Smith (calf) has been ruled out for Monday's game at Miami.",
    "returnDate": "2026-12-23",
-   "updated": "2026-12-20T15:26Z"
+   "updated": "2026-12-20T22:12Z"
   },
   {
    "team": "CHI",
@@ -215,26 +225,6 @@
   {
    "team": "DET",
    "playerId": "espn:None",
-   "player": "Javonte Green",
-   "position": "G",
-   "status": "Out",
-   "note": "Green (adductor) is questionable for Sunday's game against the Celtics.",
-   "returnDate": "2026-12-20",
-   "updated": "2026-12-19T22:36Z"
-  },
-  {
-   "team": "DET",
-   "playerId": "espn:None",
-   "player": "Paul Reed",
-   "position": "F",
-   "status": "Out",
-   "note": "Reed (ankle) is questionable to face the Celtics on Sunday.",
-   "returnDate": "2026-12-20",
-   "updated": "2026-12-19T22:32Z"
-  },
-  {
-   "team": "DET",
-   "playerId": "espn:None",
    "player": "Cade Cunningham",
    "position": "G",
    "status": "Out",
@@ -255,12 +245,12 @@
   {
    "team": "GS",
    "playerId": "espn:None",
-   "player": "Gui Santos",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Santos (pelvis) has been upgraded to probable for Sunday's game against Milwaukee.",
-   "returnDate": "2026-12-20",
-   "updated": "2026-12-20T18:54Z"
+   "player": "De'Anthony Melton",
+   "position": "G",
+   "status": "Out",
+   "note": "Melton (knee) is listed as out for Sunday's game versus Milwaukee.",
+   "returnDate": "2026-12-22",
+   "updated": "2026-12-21T00:20Z"
   },
   {
    "team": "GS",
@@ -271,26 +261,6 @@
    "note": "Green (abdomen) has been ruled out for Sunday's game against the Bucks.",
    "returnDate": "2026-12-22",
    "updated": "2026-12-20T18:51Z"
-  },
-  {
-   "team": "GS",
-   "playerId": "espn:None",
-   "player": "De'Anthony Melton",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Melton (knee) is listed as questionable for Sunday's game against the Bucks.",
-   "returnDate": "2026-12-20",
-   "updated": "2026-12-19T23:09Z"
-  },
-  {
-   "team": "GS",
-   "playerId": "espn:None",
-   "player": "Stephen Curry",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Curry (elbow) is questionable for Sunday's game against the Bucks.",
-   "returnDate": "2026-12-20",
-   "updated": "2026-12-19T22:59Z"
   },
   {
    "team": "GS",
@@ -568,9 +538,19 @@
    "player": "Andrew Wiggins",
    "position": "F",
    "status": "Out",
-   "note": "Wiggins (personal) is available for Sunday's game against the Kings.",
+   "note": "Wiggins (back) has been ruled out for Sunday's game against the Kings.",
    "returnDate": "2026-12-21",
    "updated": "2026-12-20T22:18Z"
+  },
+  {
+   "team": "MIL",
+   "playerId": "espn:None",
+   "player": "Tyler Herro",
+   "position": "G",
+   "status": "Out",
+   "note": "Herro (back) is listed as out for Sunday's game against the Warriors.",
+   "returnDate": "2026-12-21",
+   "updated": "2026-12-21T00:06Z"
   },
   {
    "team": "MIL",
@@ -615,22 +595,42 @@
   {
    "team": "MIN",
    "playerId": "espn:None",
+   "player": "Terrence Shannon Jr.",
+   "position": "G",
+   "status": "Out",
+   "note": "Shannon (wrist) is questionable for Monday's game against Phoenix.",
+   "returnDate": "2026-12-21",
+   "updated": "2026-12-20T23:01Z"
+  },
+  {
+   "team": "MIN",
+   "playerId": "espn:None",
+   "player": "Bones Hyland",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Hyland is questionable for Monday's game against the Suns due to a right ankle sprain.",
+   "returnDate": "2026-12-21",
+   "updated": "2026-12-20T22:57Z"
+  },
+  {
+   "team": "MIN",
+   "playerId": "espn:None",
+   "player": "Anthony Edwards",
+   "position": "G",
+   "status": "Out",
+   "note": "Edwards (knee) has been ruled out for Monday's game against the Suns.",
+   "returnDate": "2026-12-28",
+   "updated": "2026-12-20T22:56Z"
+  },
+  {
+   "team": "MIN",
+   "playerId": "espn:None",
    "player": "Donte DiVincenzo",
    "position": "G",
    "status": "Out",
    "note": "Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, Jack Azoulay-Haron of ClutchPoints.com reports.",
    "returnDate": "2027-01-03",
    "updated": "2026-12-20T18:24Z"
-  },
-  {
-   "team": "MIN",
-   "playerId": "espn:None",
-   "player": "Terrence Shannon Jr.",
-   "position": "G",
-   "status": "Out",
-   "note": "Shannon (wrist) has been ruled out for Friday's game against the Lakers.",
-   "returnDate": "2026-12-21",
-   "updated": "2026-12-18T17:57Z"
   },
   {
    "team": "MIN",
@@ -643,14 +643,14 @@
    "updated": "2026-12-16T17:45Z"
   },
   {
-   "team": "MIN",
+   "team": "NO",
    "playerId": "espn:None",
-   "player": "Anthony Edwards",
-   "position": "G",
+   "player": "Trendon Watford",
+   "position": "F",
    "status": "Out",
-   "note": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
+   "note": "Watford (ankle) has been ruled out for Sunday's game against the Spurs, Jim Eichenhofer of the Pelicans' official site reports.",
    "returnDate": "2026-12-21",
-   "updated": "2026-10-29T18:33Z"
+   "updated": "2026-12-20T22:31Z"
   },
   {
    "team": "NO",
@@ -675,26 +675,6 @@
   {
    "team": "NO",
    "playerId": "espn:None",
-   "player": "Bryce McGowens",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "McGowens (illness) is probable to face the Spurs on Sunday.",
-   "returnDate": "2026-12-20",
-   "updated": "2026-12-19T22:23Z"
-  },
-  {
-   "team": "NO",
-   "playerId": "espn:None",
-   "player": "Trendon Watford",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Watford is questionable for Sunday's game against the Spurs due to a right ankle sprain.",
-   "returnDate": "2026-12-20",
-   "updated": "2026-12-19T22:23Z"
-  },
-  {
-   "team": "NO",
-   "playerId": "espn:None",
    "player": "AJ Johnson",
    "position": "G",
    "status": "Day-To-Day",
@@ -705,12 +685,32 @@
   {
    "team": "NY",
    "playerId": "espn:None",
+   "player": "Miles McBride",
+   "position": "G",
+   "status": "Out",
+   "note": "McBride (groin) is listed as out for Monday's game versus Cleveland, Stefan Bondy of The New York Post reports.",
+   "returnDate": "2026-12-23",
+   "updated": "2026-12-20T22:51Z"
+  },
+  {
+   "team": "NY",
+   "playerId": "espn:None",
    "player": "Landry Shamet",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Shamet won't play Friday against the Wizards due to a right calf injury.",
-   "returnDate": "2026-12-21",
-   "updated": "2026-12-19T04:48Z"
+   "status": "Out",
+   "note": "Shamet (calf) is out for Monday's game against the Cavaliers.",
+   "returnDate": "2026-12-23",
+   "updated": "2026-12-20T22:49Z"
+  },
+  {
+   "team": "NY",
+   "playerId": "espn:None",
+   "player": "Jalen Brunson",
+   "position": "G",
+   "status": "Out",
+   "note": "Brunson (wrist) won't play in Monday's game against Cleveland, Stefan Bondy of The New York Post reports.",
+   "returnDate": "2026-12-23",
+   "updated": "2026-12-20T22:45Z"
   },
   {
    "team": "NY",
@@ -725,16 +725,6 @@
   {
    "team": "NY",
    "playerId": "espn:None",
-   "player": "Miles McBride",
-   "position": "G",
-   "status": "Out",
-   "note": "McBride (groin) has been ruled out for Friday's game against the Wizards.",
-   "returnDate": "2026-12-21",
-   "updated": "2026-12-18T15:22Z"
-  },
-  {
-   "team": "NY",
-   "playerId": "espn:None",
    "player": "Jordan Clarkson",
    "position": "G",
    "status": "Out",
@@ -745,22 +735,22 @@
   {
    "team": "OKC",
    "playerId": "espn:None",
+   "player": "Jaylin Williams",
+   "position": "F",
+   "status": "Out",
+   "note": "Williams (back) is out for Sunday's game against the Hawks.",
+   "returnDate": "2026-12-22",
+   "updated": "2026-12-20T22:34Z"
+  },
+  {
+   "team": "OKC",
+   "playerId": "espn:None",
    "player": "Alex Caruso",
    "position": "G",
    "status": "Out",
    "note": "Caruso (ankle) is out for Sunday's game in Atlanta.",
    "returnDate": "2026-12-22",
    "updated": "2026-12-19T22:54Z"
-  },
-  {
-   "team": "OKC",
-   "playerId": "espn:None",
-   "player": "Jaylin Williams",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Williams (back) is listed as questionable for Sunday's game against the Hawks.",
-   "returnDate": "2026-12-20",
-   "updated": "2026-12-19T22:52Z"
   },
   {
    "team": "OKC",
@@ -878,9 +868,9 @@
    "player": "Rayan Rupert",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Rupert chipped in 10 points (4-9 FG, 1-5 3Pt, 1-2 FT), seven rebounds, one assist and one steal over 27 minutes during Saturday's 131-93 loss to the Rockets.",
+   "note": "Rupert (personal) is listed as doubtful for Monday's game versus Charlotte.",
    "returnDate": "2026-12-21",
-   "updated": "2026-12-20T22:15Z"
+   "updated": "2026-12-20T22:18Z"
   },
   {
    "team": "PHI",
