@@ -1,7 +1,7 @@
 {
  "gameId": "2026-12-21_IND_LAL",
- "modelVersion": "20261215_062231",
- "frozenAt": "2026-12-21T15:58:36Z",
+ "modelVersion": "20261221_185112",
+ "frozenAt": "2026-12-21T21:46:22Z",
  "props": [
   {
    "player": "Aaron Nesmith",
@@ -9,7 +9,7 @@
    "team": "IND",
    "position": "G",
    "stat": "min",
-   "projection": 28.1,
+   "projection": 28.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -68,7 +68,7 @@
    "team": "IND",
    "position": "G",
    "stat": "min",
-   "projection": 30.5,
+   "projection": 30.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -79,11 +79,11 @@
    "team": "IND",
    "position": "G",
    "stat": "pts",
-   "projection": 11.4,
+   "projection": 11.5,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 14.5
+   "line": 13.5
   },
   {
    "player": "Andrew Nembhard",
@@ -91,7 +91,7 @@
    "team": "IND",
    "position": "G",
    "stat": "reb",
-   "projection": 2.5,
+   "projection": 2.4,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -107,7 +107,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 7.5
+   "line": 8.5
   },
   {
    "player": "Andrew Nembhard",
@@ -149,7 +149,7 @@
    "team": "IND",
    "position": "G",
    "stat": "reb",
-   "projection": 3.3,
+   "projection": 3.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -182,7 +182,7 @@
    "team": "IND",
    "position": "F",
    "stat": "min",
-   "projection": 29.9,
+   "projection": 30.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -217,7 +217,7 @@
    "team": "IND",
    "position": "F",
    "stat": "ast",
-   "projection": 2.7,
+   "projection": 2.8,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -233,7 +233,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 31.5
+   "line": 30.5
   },
   {
    "player": "Tyrese Haliburton",
@@ -241,7 +241,7 @@
    "team": "IND",
    "position": "G",
    "stat": "min",
-   "projection": 27.2,
+   "projection": 27.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -285,7 +285,7 @@
    "team": "IND",
    "position": "G",
    "stat": "pra",
-   "projection": 26.5,
+   "projection": 26.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -307,7 +307,7 @@
    "team": "LAL",
    "position": "G",
    "stat": "pts",
-   "projection": 25.3,
+   "projection": 25.2,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -343,11 +343,11 @@
    "team": "LAL",
    "position": "G",
    "stat": "pra",
-   "projection": 35.2,
+   "projection": 35.1,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 32.5
+   "line": 33.5
   },
   {
    "player": "Jake LaRavia",
@@ -355,7 +355,7 @@
    "team": "LAL",
    "position": "F",
    "stat": "min",
-   "projection": 25.1,
+   "projection": 25.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -366,7 +366,7 @@
    "team": "LAL",
    "position": "F",
    "stat": "pts",
-   "projection": 6.9,
+   "projection": 6.8,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -414,7 +414,7 @@
    "team": "LAL",
    "position": "G",
    "stat": "min",
-   "projection": 35.4,
+   "projection": 35.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -437,7 +437,7 @@
    "team": "LAL",
    "position": "G",
    "stat": "reb",
-   "projection": 6.4,
+   "projection": 6.3,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -461,7 +461,7 @@
    "team": "LAL",
    "position": "G",
    "stat": "pra",
-   "projection": 47.6,
+   "projection": 47.5,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -473,7 +473,7 @@
    "team": "LAL",
    "position": "G",
    "stat": "min",
-   "projection": 28.1,
+   "projection": 28.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -484,7 +484,7 @@
    "team": "LAL",
    "position": "G",
    "stat": "pts",
-   "projection": 12.4,
+   "projection": 12.5,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -532,7 +532,7 @@
    "team": "LAL",
    "position": "C",
    "stat": "min",
-   "projection": 30.9,
+   "projection": 30.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -547,7 +547,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 10.5
+   "line": 11.5
   },
   {
    "player": "Walker Kessler",
@@ -583,7 +583,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 23.5
+   "line": 24.5
   }
  ]
 }

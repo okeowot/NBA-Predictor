@@ -1,7 +1,7 @@
 {
  "gameId": "2026-12-21_MIL_SA",
- "modelVersion": "20261215_062231",
- "frozenAt": "2026-12-21T15:58:36Z",
+ "modelVersion": "20261221_185112",
+ "frozenAt": "2026-12-21T21:46:22Z",
  "props": [
   {
    "player": "Brayden Burries",
@@ -24,7 +24,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 14.5
+   "line": 16.5
   },
   {
    "player": "Brayden Burries",
@@ -36,7 +36,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 5.5
+   "line": 6.5
   },
   {
    "player": "Brayden Burries",
@@ -44,11 +44,11 @@
    "team": "MIL",
    "position": "G",
    "stat": "ast",
-   "projection": 3.0,
+   "projection": 2.9,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 3.5
+   "line": 4.5
   },
   {
    "player": "Brayden Burries",
@@ -60,7 +60,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 24.5
+   "line": 26.5
   },
   {
    "player": "Jaime Jaquez Jr.",
@@ -79,7 +79,7 @@
    "team": "MIL",
    "position": "F",
    "stat": "pts",
-   "projection": 12.9,
+   "projection": 13.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -90,7 +90,7 @@
    "team": "MIL",
    "position": "F",
    "stat": "reb",
-   "projection": 4.1,
+   "projection": 4.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -137,8 +137,7 @@
    "projection": 11.6,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 11.5
+   "grade": null
   },
   {
    "player": "Kyle Kuzma",
@@ -146,11 +145,10 @@
    "team": "MIL",
    "position": "F",
    "stat": "reb",
-   "projection": 4.2,
+   "projection": 4.1,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 4.5
+   "grade": null
   },
   {
    "player": "Kyle Kuzma",
@@ -161,8 +159,7 @@
    "projection": 2.2,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 2.5
+   "grade": null
   },
   {
    "player": "Kyle Kuzma",
@@ -173,8 +170,7 @@
    "projection": 17.9,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 18.5
+   "grade": null
   },
   {
    "player": "Ryan Rollins",
@@ -193,11 +189,11 @@
    "team": "MIL",
    "position": "G",
    "stat": "pts",
-   "projection": 12.9,
+   "projection": 12.8,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 13.5
+   "line": 15.5
   },
   {
    "player": "Ryan Rollins",
@@ -221,7 +217,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 4.5
+   "line": 5.5
   },
   {
    "player": "Ryan Rollins",
@@ -229,11 +225,11 @@
    "team": "MIL",
    "position": "G",
    "stat": "pra",
-   "projection": 20.9,
+   "projection": 20.8,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 22.5
+   "line": 26.5
   },
   {
    "player": "Tyler Herro",
@@ -252,11 +248,10 @@
    "team": "MIL",
    "position": "G",
    "stat": "pts",
-   "projection": 18.4,
+   "projection": 18.3,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 18.5
+   "grade": null
   },
   {
    "player": "Tyler Herro",
@@ -267,8 +262,7 @@
    "projection": 3.3,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 3.5
+   "grade": null
   },
   {
    "player": "Tyler Herro",
@@ -279,8 +273,7 @@
    "projection": 4.3,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 4.5
+   "grade": null
   },
   {
    "player": "Tyler Herro",
@@ -288,11 +281,10 @@
    "team": "MIL",
    "position": "G",
    "stat": "pra",
-   "projection": 26.0,
+   "projection": 25.9,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 26.5
+   "grade": null
   },
   {
    "player": "De'Aaron Fox",
@@ -300,7 +292,7 @@
    "team": "SA",
    "position": "G",
    "stat": "min",
-   "projection": 25.6,
+   "projection": 25.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -333,7 +325,7 @@
    "team": "SA",
    "position": "G",
    "stat": "ast",
-   "projection": 5.5,
+   "projection": 5.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -344,7 +336,7 @@
    "team": "SA",
    "position": "G",
    "stat": "pra",
-   "projection": 20.5,
+   "projection": 20.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -399,7 +391,7 @@
    "team": "SA",
    "position": "G",
    "stat": "pra",
-   "projection": 19.2,
+   "projection": 19.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -421,10 +413,11 @@
    "team": "SA",
    "position": "F",
    "stat": "pts",
-   "projection": 10.1,
+   "projection": 10.2,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 14.5
   },
   {
    "player": "Julian Champagnie",
@@ -435,7 +428,8 @@
    "projection": 4.8,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 5.5
   },
   {
    "player": "Julian Champagnie",
@@ -446,7 +440,8 @@
    "projection": 1.6,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 1.5
   },
   {
    "player": "Julian Champagnie",
@@ -454,10 +449,11 @@
    "team": "SA",
    "position": "F",
    "stat": "pra",
-   "projection": 16.5,
+   "projection": 16.6,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 21.5
   },
   {
    "player": "Stephon Castle",
@@ -479,7 +475,8 @@
    "projection": 18.0,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 21.5
   },
   {
    "player": "Stephon Castle",
@@ -490,7 +487,8 @@
    "projection": 4.9,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 5.5
   },
   {
    "player": "Stephon Castle",
@@ -498,10 +496,11 @@
    "team": "SA",
    "position": "G",
    "stat": "ast",
-   "projection": 7.6,
+   "projection": 7.5,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 7.5
   },
   {
    "player": "Stephon Castle",
@@ -512,7 +511,8 @@
    "projection": 30.5,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 35.5
   },
   {
    "player": "Victor Wembanyama",
@@ -531,11 +531,10 @@
    "team": "SA",
    "position": "F",
    "stat": "pts",
-   "projection": 31.0,
+   "projection": 31.2,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 30.5
+   "grade": null
   },
   {
    "player": "Victor Wembanyama",
@@ -546,8 +545,7 @@
    "projection": 12.3,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 11.5
+   "grade": null
   },
   {
    "player": "Victor Wembanyama",
@@ -558,8 +556,7 @@
    "projection": 3.1,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 2.5
+   "grade": null
   },
   {
    "player": "Victor Wembanyama",
@@ -567,11 +564,10 @@
    "team": "SA",
    "position": "F",
    "stat": "pra",
-   "projection": 46.5,
+   "projection": 46.6,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 45.5
+   "grade": null
   }
  ]
 }

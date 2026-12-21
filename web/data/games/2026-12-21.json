@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-12-21",
- "generatedAt": "2026-12-21T15:58:36Z",
+ "generatedAt": "2026-12-21T21:46:22Z",
  "games": [
   {
    "id": "2026-12-21_NY_CLE",
@@ -11,30 +11,30 @@
    "home": "CLE",
    "status": "scheduled",
    "prediction": {
-    "modelVersion": "20261215_061406",
-    "frozenAt": "2026-12-21T15:58:36Z",
-    "homeWinProb": 0.415,
+    "modelVersion": "20261221_184245",
+    "frozenAt": "2026-12-21T21:46:22Z",
+    "homeWinProb": 0.4103,
     "projectedScore": {
-     "away": 112.9,
-     "home": 110.7
+     "away": 113.0,
+     "home": 110.8
     },
     "spread": {
      "pick": "NY",
      "line": 1.5,
-     "prob": 0.6118
+     "prob": 0.6119
     },
     "total": {
      "pick": "over",
-     "line": 219.5,
-     "prob": 0.5875
+     "line": 218.5,
+     "prob": 0.6111
     }
    },
    "book": {
-    "homeWinProb": 0.5325,
+    "homeWinProb": 0.5252,
     "spreadHome": -1.5,
-    "total": 219.5,
+    "total": 218.5,
     "provider": "Draft Kings",
-    "asOf": "2026-12-21T15:58:36Z"
+    "asOf": "2026-12-21T21:46:22Z"
    },
    "result": null,
    "injuries": []
@@ -47,30 +47,30 @@
    "home": "CHA",
    "status": "scheduled",
    "prediction": {
-    "modelVersion": "20261215_061406",
-    "frozenAt": "2026-12-21T15:58:36Z",
-    "homeWinProb": 0.4557,
+    "modelVersion": "20261221_184245",
+    "frozenAt": "2026-12-21T21:46:22Z",
+    "homeWinProb": 0.4597,
     "projectedScore": {
      "away": 108.7,
-     "home": 108.8
+     "home": 109.0
     },
     "spread": {
      "pick": "CHA",
      "line": 1.5,
-     "prob": 0.5488
+     "prob": 0.5541
     },
     "total": {
      "pick": "over",
-     "line": 214.5,
-     "prob": 0.5655
+     "line": 213.5,
+     "prob": 0.5877
     }
    },
    "book": {
     "homeWinProb": 0.4696,
     "spreadHome": 1.5,
-    "total": 214.5,
+    "total": 213.5,
     "provider": "Draft Kings",
-    "asOf": "2026-12-21T15:58:36Z"
+    "asOf": "2026-12-21T21:46:22Z"
    },
    "result": null,
    "injuries": []
@@ -83,30 +83,30 @@
    "home": "ORL",
    "status": "scheduled",
    "prediction": {
-    "modelVersion": "20261215_061406",
-    "frozenAt": "2026-12-21T15:58:36Z",
-    "homeWinProb": 0.8641,
+    "modelVersion": "20261221_184245",
+    "frozenAt": "2026-12-21T21:46:22Z",
+    "homeWinProb": 0.8648,
     "projectedScore": {
-     "away": 102.2,
-     "home": 115.5
+     "away": 102.3,
+     "home": 115.6
     },
     "spread": {
      "pick": "ORL",
      "line": -11.5,
-     "prob": 0.5544
+     "prob": 0.5527
     },
     "total": {
      "pick": "over",
-     "line": 215.5,
-     "prob": 0.5463
+     "line": 216.5,
+     "prob": 0.5297
     }
    },
    "book": {
     "homeWinProb": 0.8101,
     "spreadHome": -11.5,
-    "total": 215.5,
+    "total": 216.5,
     "provider": "Draft Kings",
-    "asOf": "2026-12-21T15:58:36Z"
+    "asOf": "2026-12-21T21:46:22Z"
    },
    "result": null,
    "injuries": []
@@ -119,30 +119,30 @@
    "home": "MIA",
    "status": "scheduled",
    "prediction": {
-    "modelVersion": "20261215_061406",
-    "frozenAt": "2026-12-21T15:58:36Z",
+    "modelVersion": "20261221_184245",
+    "frozenAt": "2026-12-21T21:46:22Z",
     "homeWinProb": 0.7607,
     "projectedScore": {
-     "away": 113.1,
-     "home": 121.8
+     "away": 113.0,
+     "home": 121.7
     },
     "spread": {
      "pick": "MIA",
      "line": -7.5,
-     "prob": 0.5372
+     "prob": 0.5359
     },
     "total": {
-     "pick": "over",
-     "line": 234.5,
-     "prob": 0.5072
+     "pick": "under",
+     "line": 235.5,
+     "prob": 0.5168
     }
    },
    "book": {
-    "homeWinProb": 0.7071,
+    "homeWinProb": 0.7088,
     "spreadHome": -7.5,
-    "total": 234.5,
+    "total": 235.5,
     "provider": "Draft Kings",
-    "asOf": "2026-12-21T15:58:36Z"
+    "asOf": "2026-12-21T21:46:22Z"
    },
    "result": null,
    "injuries": []
@@ -155,30 +155,30 @@
    "home": "BKN",
    "status": "scheduled",
    "prediction": {
-    "modelVersion": "20261215_061406",
-    "frozenAt": "2026-12-21T15:58:36Z",
-    "homeWinProb": 0.2823,
+    "modelVersion": "20261221_184245",
+    "frozenAt": "2026-12-21T21:46:22Z",
+    "homeWinProb": 0.2819,
     "projectedScore": {
-     "away": 115.4,
+     "away": 115.3,
      "home": 109.2
     },
     "spread": {
      "pick": "BKN",
-     "line": 7.5,
-     "prob": 0.5395
+     "line": 9.5,
+     "prob": 0.6007
     },
     "total": {
      "pick": "over",
-     "line": 219.5,
-     "prob": 0.606
+     "line": 221.5,
+     "prob": 0.5641
     }
    },
    "book": {
-    "homeWinProb": 0.3069,
-    "spreadHome": 7.5,
-    "total": 219.5,
+    "homeWinProb": 0.2542,
+    "spreadHome": 9.5,
+    "total": 221.5,
     "provider": "Draft Kings",
-    "asOf": "2026-12-21T15:58:36Z"
+    "asOf": "2026-12-21T21:46:22Z"
    },
    "result": null,
    "injuries": []
@@ -191,30 +191,30 @@
    "home": "NO",
    "status": "scheduled",
    "prediction": {
-    "modelVersion": "20261215_061406",
-    "frozenAt": "2026-12-21T15:58:36Z",
-    "homeWinProb": 0.3864,
+    "modelVersion": "20261221_184245",
+    "frozenAt": "2026-12-21T21:46:22Z",
+    "homeWinProb": 0.3859,
     "projectedScore": {
      "away": 115.8,
-     "home": 113.7
+     "home": 113.8
     },
     "spread": {
      "pick": "NO",
      "line": 4.5,
-     "prob": 0.5731
+     "prob": 0.575
     },
     "total": {
      "pick": "over",
-     "line": 226.5,
-     "prob": 0.5654
+     "line": 228.5,
+     "prob": 0.5244
     }
    },
    "book": {
-    "homeWinProb": 0.3794,
+    "homeWinProb": 0.3752,
     "spreadHome": 4.5,
-    "total": 226.5,
+    "total": 228.5,
     "provider": "Draft Kings",
-    "asOf": "2026-12-21T15:58:36Z"
+    "asOf": "2026-12-21T21:46:22Z"
    },
    "result": null,
    "injuries": []
@@ -227,30 +227,30 @@
    "home": "SA",
    "status": "scheduled",
    "prediction": {
-    "modelVersion": "20261215_061406",
-    "frozenAt": "2026-12-21T15:58:36Z",
-    "homeWinProb": 0.9223,
+    "modelVersion": "20261221_184245",
+    "frozenAt": "2026-12-21T21:46:22Z",
+    "homeWinProb": 0.9215,
     "projectedScore": {
-     "away": 103.7,
-     "home": 121.3
+     "away": 103.8,
+     "home": 121.4
     },
     "spread": {
      "pick": "SA",
-     "line": -15.5,
-     "prob": 0.5618
+     "line": -11.5,
+     "prob": 0.677
     },
     "total": {
      "pick": "over",
      "line": 223.5,
-     "prob": 0.5324
+     "prob": 0.5367
     }
    },
    "book": {
-    "homeWinProb": 0.8685,
-    "spreadHome": -15.5,
+    "homeWinProb": 0.8059,
+    "spreadHome": -11.5,
     "total": 223.5,
     "provider": "Draft Kings",
-    "asOf": "2026-12-21T15:58:36Z"
+    "asOf": "2026-12-21T21:46:22Z"
    },
    "result": null,
    "injuries": []
@@ -263,30 +263,30 @@
    "home": "MIN",
    "status": "scheduled",
    "prediction": {
-    "modelVersion": "20261215_061406",
-    "frozenAt": "2026-12-21T15:58:36Z",
-    "homeWinProb": 0.7096,
+    "modelVersion": "20261221_184245",
+    "frozenAt": "2026-12-21T21:46:22Z",
+    "homeWinProb": 0.7068,
     "projectedScore": {
-     "away": 109.0,
+     "away": 108.9,
      "home": 117.0
     },
     "spread": {
      "pick": "PHX",
      "line": 8.5,
-     "prob": 0.5157
+     "prob": 0.5139
     },
     "total": {
      "pick": "over",
-     "line": 221.5,
-     "prob": 0.5939
+     "line": 220.5,
+     "prob": 0.6138
     }
    },
    "book": {
-    "homeWinProb": 0.7418,
+    "homeWinProb": 0.7416,
     "spreadHome": -8.5,
-    "total": 221.5,
+    "total": 220.5,
     "provider": "Draft Kings",
-    "asOf": "2026-12-21T15:58:36Z"
+    "asOf": "2026-12-21T21:46:22Z"
    },
    "result": null,
    "injuries": []
@@ -299,30 +299,30 @@
    "home": "LAL",
    "status": "scheduled",
    "prediction": {
-    "modelVersion": "20261215_061406",
-    "frozenAt": "2026-12-21T15:58:36Z",
-    "homeWinProb": 0.805,
+    "modelVersion": "20261221_184245",
+    "frozenAt": "2026-12-21T21:46:22Z",
+    "homeWinProb": 0.8057,
     "projectedScore": {
-     "away": 110.6,
+     "away": 110.5,
      "home": 120.4
     },
     "spread": {
-     "pick": "LAL",
-     "line": -9.5,
-     "prob": 0.5086
+     "pick": "IND",
+     "line": 10.5,
+     "prob": 0.5171
     },
     "total": {
      "pick": "over",
-     "line": 229.5,
-     "prob": 0.5312
+     "line": 230.5,
+     "prob": 0.5079
     }
    },
    "book": {
-    "homeWinProb": 0.7662,
-    "spreadHome": -9.5,
-    "total": 229.5,
+    "homeWinProb": 0.7707,
+    "spreadHome": -10.5,
+    "total": 230.5,
     "provider": "Draft Kings",
-    "asOf": "2026-12-21T15:58:36Z"
+    "asOf": "2026-12-21T21:46:22Z"
    },
    "result": null,
    "injuries": []
@@ -335,30 +335,30 @@
    "home": "LAC",
    "status": "scheduled",
    "prediction": {
-    "modelVersion": "20261215_061406",
-    "frozenAt": "2026-12-21T15:58:36Z",
-    "homeWinProb": 0.3277,
+    "modelVersion": "20261221_184245",
+    "frozenAt": "2026-12-21T21:46:22Z",
+    "homeWinProb": 0.326,
     "projectedScore": {
-     "away": 117.0,
+     "away": 117.1,
      "home": 113.1
     },
     "spread": {
      "pick": "LAC",
-     "line": 9.5,
-     "prob": 0.6631
+     "line": 11.5,
+     "prob": 0.7187
     },
     "total": {
      "pick": "under",
-     "line": 230.5,
-     "prob": 0.5086
+     "line": 232.5,
+     "prob": 0.5494
     }
    },
    "book": {
-    "homeWinProb": 0.2287,
-    "spreadHome": 9.5,
-    "total": 230.5,
+    "homeWinProb": 0.2036,
+    "spreadHome": 11.5,
+    "total": 232.5,
     "provider": "Draft Kings",
-    "asOf": "2026-12-21T15:58:36Z"
+    "asOf": "2026-12-21T21:46:22Z"
    },
    "result": null,
    "injuries": []

@@ -1,7 +1,7 @@
 {
  "gameId": "2026-12-21_DEN_LAC",
- "modelVersion": "20261215_062231",
- "frozenAt": "2026-12-21T15:58:36Z",
+ "modelVersion": "20261221_185112",
+ "frozenAt": "2026-12-21T21:46:22Z",
  "props": [
   {
    "player": "Cameron Johnson",
@@ -9,7 +9,7 @@
    "team": "DEN",
    "position": "F",
    "stat": "min",
-   "projection": 27.0,
+   "projection": 26.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -60,7 +60,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 18.5
+   "line": 17.5
   },
   {
    "player": "Christian Braun",
@@ -68,7 +68,7 @@
    "team": "DEN",
    "position": "G",
    "stat": "min",
-   "projection": 31.3,
+   "projection": 31.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -79,7 +79,7 @@
    "team": "DEN",
    "position": "G",
    "stat": "pts",
-   "projection": 11.3,
+   "projection": 11.4,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -115,7 +115,7 @@
    "team": "DEN",
    "position": "G",
    "stat": "pra",
-   "projection": 18.1,
+   "projection": 18.2,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -127,7 +127,7 @@
    "team": "DEN",
    "position": "G",
    "stat": "min",
-   "projection": 35.8,
+   "projection": 35.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -138,7 +138,7 @@
    "team": "DEN",
    "position": "G",
    "stat": "pts",
-   "projection": 25.1,
+   "projection": 25.0,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -174,11 +174,11 @@
    "team": "DEN",
    "position": "G",
    "stat": "pra",
-   "projection": 35.2,
+   "projection": 35.1,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 34.5
+   "line": 35.5
   },
   {
    "player": "Nikola Jokic",
@@ -186,7 +186,7 @@
    "team": "DEN",
    "position": "C",
    "stat": "min",
-   "projection": 35.3,
+   "projection": 35.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -197,7 +197,7 @@
    "team": "DEN",
    "position": "C",
    "stat": "pts",
-   "projection": 23.7,
+   "projection": 23.9,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -209,7 +209,7 @@
    "team": "DEN",
    "position": "C",
    "stat": "reb",
-   "projection": 9.8,
+   "projection": 9.7,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -221,7 +221,7 @@
    "team": "DEN",
    "position": "C",
    "stat": "ast",
-   "projection": 8.7,
+   "projection": 8.6,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -233,7 +233,7 @@
    "team": "DEN",
    "position": "C",
    "stat": "pra",
-   "projection": 42.1,
+   "projection": 42.3,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -256,11 +256,11 @@
    "team": "DEN",
    "position": "F",
    "stat": "pts",
-   "projection": 12.7,
+   "projection": 12.8,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 13.5
+   "line": 12.5
   },
   {
    "player": "Rui Hachimura",
@@ -272,7 +272,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 5.5
+   "line": 4.5
   },
   {
    "player": "Rui Hachimura",
@@ -291,7 +291,7 @@
    "team": "DEN",
    "position": "F",
    "stat": "pra",
-   "projection": 19.7,
+   "projection": 19.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -302,7 +302,7 @@
    "team": "LAC",
    "position": "F",
    "stat": "min",
-   "projection": 25.2,
+   "projection": 24.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -361,7 +361,7 @@
    "team": "LAC",
    "position": "G",
    "stat": "min",
-   "projection": 15.6,
+   "projection": 15.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -416,7 +416,7 @@
    "team": "LAC",
    "position": "F",
    "stat": "min",
-   "projection": 29.0,
+   "projection": 29.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -431,7 +431,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 18.5
+   "line": 19.5
   },
   {
    "player": "Brandon Ingram",
@@ -455,7 +455,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 3.5
+   "line": 4.5
   },
   {
    "player": "Brandon Ingram",
@@ -467,7 +467,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 27.5
+   "line": 29.5
   },
   {
    "player": "Darius Garland",
@@ -486,11 +486,10 @@
    "team": "LAC",
    "position": "G",
    "stat": "pts",
-   "projection": 18.5,
+   "projection": 18.4,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 17.5
+   "grade": null
   },
   {
    "player": "Darius Garland",
@@ -501,8 +500,7 @@
    "projection": 2.3,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 2.5
+   "grade": null
   },
   {
    "player": "Darius Garland",
@@ -513,8 +511,7 @@
    "projection": 7.2,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 6.5
+   "grade": null
   },
   {
    "player": "Darius Garland",
@@ -522,11 +519,10 @@
    "team": "LAC",
    "position": "G",
    "stat": "pra",
-   "projection": 28.0,
+   "projection": 27.9,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 27.5
+   "grade": null
   },
   {
    "player": "Max Strus",
@@ -545,11 +541,11 @@
    "team": "LAC",
    "position": "G",
    "stat": "pts",
-   "projection": 8.1,
+   "projection": 8.2,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 9.5
+   "line": 10.5
   },
   {
    "player": "Max Strus",
@@ -585,7 +581,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 17.5
+   "line": 18.5
   }
  ]
 }

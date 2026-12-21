@@ -1,7 +1,7 @@
 {
  "gameId": "2026-12-21_MEM_NO",
- "modelVersion": "20261215_062231",
- "frozenAt": "2026-12-21T15:58:36Z",
+ "modelVersion": "20261221_185112",
+ "frozenAt": "2026-12-21T21:46:22Z",
  "props": [
   {
    "player": "Cam Spencer",
@@ -44,7 +44,7 @@
    "team": "MEM",
    "position": "G",
    "stat": "ast",
-   "projection": 6.0,
+   "projection": 6.1,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -56,7 +56,7 @@
    "team": "MEM",
    "position": "G",
    "stat": "pra",
-   "projection": 23.6,
+   "projection": 23.7,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -68,7 +68,7 @@
    "team": "MEM",
    "position": "F",
    "stat": "min",
-   "projection": 25.6,
+   "projection": 25.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -79,7 +79,7 @@
    "team": "MEM",
    "position": "F",
    "stat": "pts",
-   "projection": 15.4,
+   "projection": 15.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -90,7 +90,7 @@
    "team": "MEM",
    "position": "F",
    "stat": "reb",
-   "projection": 7.7,
+   "projection": 7.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -134,11 +134,11 @@
    "team": "MEM",
    "position": "F",
    "stat": "pts",
-   "projection": 18.9,
+   "projection": 19.0,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 20.5
+   "line": 19.5
   },
   {
    "player": "Cedric Coward",
@@ -146,7 +146,7 @@
    "team": "MEM",
    "position": "F",
    "stat": "reb",
-   "projection": 7.3,
+   "projection": 7.2,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -170,11 +170,11 @@
    "team": "MEM",
    "position": "F",
    "stat": "pra",
-   "projection": 29.7,
+   "projection": 29.6,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 32.5
+   "line": 30.5
   },
   {
    "player": "Jaylen Wells",
@@ -193,7 +193,7 @@
    "team": "MEM",
    "position": "F",
    "stat": "pts",
-   "projection": 9.1,
+   "projection": 9.0,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -228,7 +228,7 @@
    "team": "MEM",
    "position": "F",
    "stat": "pra",
-   "projection": 13.6,
+   "projection": 13.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -239,7 +239,7 @@
    "team": "MEM",
    "position": "G",
    "stat": "min",
-   "projection": 24.2,
+   "projection": 24.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -272,7 +272,7 @@
    "team": "MEM",
    "position": "G",
    "stat": "ast",
-   "projection": 4.5,
+   "projection": 4.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -283,7 +283,7 @@
    "team": "MEM",
    "position": "G",
    "stat": "pra",
-   "projection": 25.6,
+   "projection": 25.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -309,7 +309,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 15.5
+   "line": 16.5
   },
   {
    "player": "Jalen Green",
@@ -317,7 +317,7 @@
    "team": "NO",
    "position": "G",
    "stat": "reb",
-   "projection": 3.6,
+   "projection": 3.5,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -341,11 +341,11 @@
    "team": "NO",
    "position": "G",
    "stat": "pra",
-   "projection": 21.4,
+   "projection": 21.5,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 22.5
+   "line": 24.5
   },
   {
    "player": "Jeremiah Fears",
@@ -353,7 +353,7 @@
    "team": "NO",
    "position": "G",
    "stat": "min",
-   "projection": 29.5,
+   "projection": 29.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -364,11 +364,11 @@
    "team": "NO",
    "position": "G",
    "stat": "pts",
-   "projection": 14.3,
+   "projection": 14.2,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 13.5
+   "line": 14.5
   },
   {
    "player": "Jeremiah Fears",
@@ -400,11 +400,11 @@
    "team": "NO",
    "position": "G",
    "stat": "pra",
-   "projection": 23.3,
+   "projection": 23.1,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 22.5
+   "line": 24.5
   },
   {
    "player": "Michael Porter Jr.",
@@ -412,7 +412,7 @@
    "team": "NO",
    "position": "F",
    "stat": "min",
-   "projection": 32.5,
+   "projection": 32.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -435,11 +435,11 @@
    "team": "NO",
    "position": "F",
    "stat": "reb",
-   "projection": 6.5,
+   "projection": 6.4,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 6.5
+   "line": 5.5
   },
   {
    "player": "Michael Porter Jr.",
@@ -459,11 +459,11 @@
    "team": "NO",
    "position": "F",
    "stat": "pra",
-   "projection": 27.1,
+   "projection": 27.0,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 26.5
+   "line": 25.5
   },
   {
    "player": "Saddiq Bey",
@@ -526,7 +526,7 @@
    "team": "NO",
    "position": "F",
    "stat": "min",
-   "projection": 33.6,
+   "projection": 33.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -537,7 +537,7 @@
    "team": "NO",
    "position": "F",
    "stat": "pts",
-   "projection": 21.8,
+   "projection": 21.9,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -573,7 +573,7 @@
    "team": "NO",
    "position": "F",
    "stat": "pra",
-   "projection": 30.7,
+   "projection": 30.8,
    "basis": "model",
    "actual": null,
    "grade": null,
