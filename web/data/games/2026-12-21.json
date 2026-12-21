@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-12-21",
- "generatedAt": "2026-12-21T01:13:30Z",
+ "generatedAt": "2026-12-21T01:59:44Z",
  "games": [
   {
    "id": "2026-12-21_NY_CLE",
@@ -12,16 +12,30 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261215_061406",
-    "frozenAt": "2026-12-21T01:13:30Z",
-    "homeWinProb": 0.4507,
+    "frozenAt": "2026-12-21T01:59:44Z",
+    "homeWinProb": 0.415,
     "projectedScore": {
-     "away": 112.2,
-     "home": 111.2
+     "away": 112.9,
+     "home": 110.7
     },
-    "spread": null,
-    "total": null
+    "spread": {
+     "pick": "NY",
+     "line": 2.5,
+     "prob": 0.6407
+    },
+    "total": {
+     "pick": "over",
+     "line": 219.5,
+     "prob": 0.5875
+    }
    },
-   "book": null,
+   "book": {
+    "homeWinProb": 0.5642,
+    "spreadHome": -2.5,
+    "total": 219.5,
+    "provider": "DraftKings",
+    "asOf": "2026-12-21T01:59:44Z"
+   },
    "result": null,
    "injuries": []
   },
@@ -34,7 +48,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261215_061406",
-    "frozenAt": "2026-12-21T01:13:30Z",
+    "frozenAt": "2026-12-21T01:59:44Z",
     "homeWinProb": 0.4557,
     "projectedScore": {
      "away": 108.7,
@@ -55,8 +69,8 @@
     "homeWinProb": 0.4956,
     "spreadHome": 1.5,
     "total": 210.5,
-    "provider": "Draft Kings",
-    "asOf": "2026-12-21T01:13:30Z"
+    "provider": "DraftKings",
+    "asOf": "2026-12-21T01:59:44Z"
    },
    "result": null,
    "injuries": []
@@ -70,11 +84,11 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261215_061406",
-    "frozenAt": "2026-12-21T01:13:30Z",
-    "homeWinProb": 0.8366,
+    "frozenAt": "2026-12-21T01:59:44Z",
+    "homeWinProb": 0.8641,
     "projectedScore": {
-     "away": 103.0,
-     "home": 114.4
+     "away": 102.2,
+     "home": 115.5
     },
     "spread": null,
     "total": null
@@ -92,11 +106,11 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261215_061406",
-    "frozenAt": "2026-12-21T01:13:30Z",
-    "homeWinProb": 0.7817,
+    "frozenAt": "2026-12-21T01:59:44Z",
+    "homeWinProb": 0.7607,
     "projectedScore": {
-     "away": 112.6,
-     "home": 122.3
+     "away": 113.1,
+     "home": 121.8
     },
     "spread": null,
     "total": null
@@ -114,7 +128,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261215_061406",
-    "frozenAt": "2026-12-21T01:13:30Z",
+    "frozenAt": "2026-12-21T01:59:44Z",
     "homeWinProb": 0.2823,
     "projectedScore": {
      "away": 115.4,
@@ -136,7 +150,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261215_061406",
-    "frozenAt": "2026-12-21T01:13:30Z",
+    "frozenAt": "2026-12-21T01:59:44Z",
     "homeWinProb": 0.4286,
     "projectedScore": {
      "away": 115.8,
@@ -158,7 +172,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261215_061406",
-    "frozenAt": "2026-12-21T01:13:30Z",
+    "frozenAt": "2026-12-21T01:59:44Z",
     "homeWinProb": 0.9161,
     "projectedScore": {
      "away": 104.5,
@@ -180,7 +194,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261215_061406",
-    "frozenAt": "2026-12-21T01:13:30Z",
+    "frozenAt": "2026-12-21T01:59:44Z",
     "homeWinProb": 0.7096,
     "projectedScore": {
      "away": 109.0,
@@ -202,7 +216,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261215_061406",
-    "frozenAt": "2026-12-21T01:13:30Z",
+    "frozenAt": "2026-12-21T01:59:44Z",
     "homeWinProb": 0.8102,
     "projectedScore": {
      "away": 110.1,
@@ -224,7 +238,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261215_061406",
-    "frozenAt": "2026-12-21T01:13:30Z",
+    "frozenAt": "2026-12-21T01:59:44Z",
     "homeWinProb": 0.3373,
     "projectedScore": {
      "away": 116.0,

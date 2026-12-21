@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-21T01:14:04Z",
+ "updatedAt": "2026-12-21T02:00:13Z",
  "teams": [
   {
    "team": "LAL",
@@ -43,20 +43,20 @@
    "pa": 3147
   },
   {
+   "team": "MIA",
+   "conference": "East",
+   "w": 19,
+   "l": 9,
+   "pf": 3317,
+   "pa": 3238
+  },
+  {
    "team": "PHI",
    "conference": "East",
    "w": 19,
    "l": 9,
    "pf": 3115,
    "pa": 3140
-  },
-  {
-   "team": "MIA",
-   "conference": "East",
-   "w": 18,
-   "l": 9,
-   "pf": 3198,
-   "pa": 3131
   },
   {
    "team": "MEM",
@@ -163,20 +163,20 @@
    "pa": 3328
   },
   {
+   "team": "CLE",
+   "conference": "East",
+   "w": 12,
+   "l": 17,
+   "pf": 3343,
+   "pa": 3410
+  },
+  {
    "team": "IND",
    "conference": "East",
    "w": 11,
    "l": 16,
    "pf": 3062,
    "pa": 3066
-  },
-  {
-   "team": "CLE",
-   "conference": "East",
-   "w": 11,
-   "l": 17,
-   "pf": 3224,
-   "pa": 3295
   },
   {
    "team": "BKN",
@@ -214,9 +214,9 @@
    "team": "UTAH",
    "conference": "West",
    "w": 7,
-   "l": 22,
-   "pf": 3210,
-   "pa": 3404
+   "l": 23,
+   "pf": 3325,
+   "pa": 3523
   },
   {
    "team": "LAC",
@@ -238,9 +238,9 @@
    "team": "SAC",
    "conference": "West",
    "w": 4,
-   "l": 22,
-   "pf": 2776,
-   "pa": 3071
+   "l": 23,
+   "pf": 2883,
+   "pa": 3190
   }
  ]
 }
