@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-22T03:53:23Z",
+ "updatedAt": "2026-12-22T06:45:07Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -5638,8 +5638,11 @@
    "away": "IND",
    "home": "LAL",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 108,
+    "home": 109
+   }
   },
   {
    "id": "2026-12-21_DEN_LAC",
@@ -5648,8 +5651,11 @@
    "away": "DEN",
    "home": "LAC",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 126,
+    "home": 88
+   }
   },
   {
    "id": "2026-12-22_TOR_WSH",
