@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-22T03:18:42Z",
+ "updatedAt": "2026-12-22T03:53:23Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -5599,8 +5599,11 @@
    "away": "MIL",
    "home": "SA",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 103,
+    "home": 118
+   }
   },
   {
    "id": "2026-12-21_MEM_NO",
@@ -5609,8 +5612,11 @@
    "away": "MEM",
    "home": "NO",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 102,
+    "home": 90
+   }
   },
   {
    "id": "2026-12-21_PHX_MIN",
@@ -5619,8 +5625,11 @@
    "away": "PHX",
    "home": "MIN",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 119,
+    "home": 113
+   }
   },
   {
    "id": "2026-12-21_IND_LAL",
