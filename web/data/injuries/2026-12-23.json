@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "capturedAt": "2026-12-23T21:18:13Z",
+ "capturedAt": "2026-12-23T23:44:24Z",
  "players": [
   {
    "team": "ATL",
@@ -73,16 +73,6 @@
    "updated": "2026-12-23T16:32Z"
   },
   {
-   "team": "BOS",
-   "playerId": "espn:None",
-   "player": "Neemias Queta",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Queta (right knee contusion) is listed as probable for Wednesday's game against Portland, per Taylor Snow of the Celtics' official site.",
-   "returnDate": "2026-12-23",
-   "updated": "2026-12-22T21:02Z"
-  },
-  {
    "team": "BKN",
    "playerId": "espn:None",
    "player": "Nolan Traore",
@@ -117,10 +107,20 @@
    "playerId": "espn:None",
    "player": "Patrick Williams",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Williams (hamstring) has been downgraded to questionable for Wednesday's game at Miami.",
-   "returnDate": "2026-12-23",
-   "updated": "2026-12-23T16:27Z"
+   "status": "Out",
+   "note": "Williams (hamstring) has been ruled out for Wednesday's game at Miami.",
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-23T23:20Z"
+  },
+  {
+   "team": "CHI",
+   "playerId": "espn:None",
+   "player": "Noa Essengue",
+   "position": "F",
+   "status": "Out",
+   "note": "Essengue (hip) has been ruled out for Wednesday's game at Miami.",
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-23T23:19Z"
   },
   {
    "team": "CHI",
@@ -131,16 +131,6 @@
    "note": "Wilson (hand) has been ruled out for Wednesday's game against Miami.",
    "returnDate": "2026-12-26",
    "updated": "2026-12-23T16:27Z"
-  },
-  {
-   "team": "CHI",
-   "playerId": "espn:None",
-   "player": "Noa Essengue",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Essengue (hip) has been downgraded to doubtful for Wednesday's game against the Heat.",
-   "returnDate": "2026-12-23",
-   "updated": "2026-12-23T16:24Z"
   },
   {
    "team": "CHI",
@@ -165,16 +155,6 @@
   {
    "team": "CLE",
    "playerId": "espn:None",
-   "player": "Peyton Watson",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Watson (back) is listed as questionable for Wednesday's game against the Wizards.",
-   "returnDate": "2026-12-23",
-   "updated": "2026-12-22T22:07Z"
-  },
-  {
-   "team": "CLE",
-   "playerId": "espn:None",
    "player": "Nae'Qwan Tomlin",
    "position": "F",
    "status": "Out",
@@ -185,12 +165,12 @@
   {
    "team": "DAL",
    "playerId": "espn:None",
-   "player": "Naji Marshall",
+   "player": "Tobi Lawal",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Marshall (right shoulder stinger) is questionable for Wednesday's game against the Kings.",
-   "returnDate": "2026-12-23",
-   "updated": "2026-12-23T20:56Z"
+   "status": "Out",
+   "note": "Lawal (ankle) is off the injury report for Saturday's game against the Bulls.",
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-23T23:36Z"
   },
   {
    "team": "DAL",
@@ -198,9 +178,9 @@
    "player": "Tarik Biberovic",
    "position": "F",
    "status": "Out",
-   "note": "Biberovic (heel) is listed as out for Tuesday's game against the Warriors.",
+   "note": "Biberovic (heel) is listed as questionable for Wednesday's game against the Kings.",
    "returnDate": "2026-12-23",
-   "updated": "2026-12-22T20:43Z"
+   "updated": "2026-12-23T21:08Z"
   },
   {
    "team": "DAL",
@@ -208,9 +188,19 @@
    "player": "Jett Howard",
    "position": "G",
    "status": "Out",
-   "note": "Howard (knee) will remain on the inactive list for Tuesday's game against the Warriors.",
-   "returnDate": "2026-12-26",
-   "updated": "2026-12-22T00:36Z"
+   "note": "Howard (knee) has been ruled out for Wednesday's game against the Kings.",
+   "returnDate": "2026-12-29",
+   "updated": "2026-12-23T21:07Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
+   "player": "Naji Marshall",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Marshall (right shoulder stinger) is questionable for Wednesday's game against the Kings.",
+   "returnDate": "2026-12-23",
+   "updated": "2026-12-23T20:56Z"
   },
   {
    "team": "DAL",
@@ -229,7 +219,7 @@
    "position": "C",
    "status": "Out",
    "note": "Lively (foot) has been cleared for full-contact practices and scrimmages.",
-   "returnDate": "2026-12-26",
+   "returnDate": "2026-12-29",
    "updated": "2026-12-21T15:08Z"
   },
   {
@@ -239,7 +229,7 @@
    "position": "F",
    "status": "Out",
    "note": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
-   "returnDate": "2026-12-26",
+   "returnDate": "2026-12-29",
    "updated": "2026-12-16T23:07Z"
   },
   {
@@ -288,9 +278,9 @@
    "player": "Charles Bassey",
    "position": "C",
    "status": "Day-To-Day",
-   "note": "Bassey contributed 13 points (5-9 FG, 3-4 FT), 13 rebounds, two assists and one block across 30 minutes during Tuesday's 128-118 loss to the Mavericks.",
+   "note": "Bassey (illness) is probable for Wednesday's game against the Clippers.",
    "returnDate": "2026-12-23",
-   "updated": "2026-12-23T20:58Z"
+   "updated": "2026-12-23T21:03Z"
   },
   {
    "team": "GS",
@@ -351,26 +341,6 @@
    "note": "Porzingis announced on his social media that he's stepping away from basketball.",
    "returnDate": "2027-01-02",
    "updated": "2026-11-06T21:26Z"
-  },
-  {
-   "team": "HOU",
-   "playerId": "espn:None",
-   "player": "Marcus Smart",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Smart (back) is questionable for Wednesday's game against the 76ers.",
-   "returnDate": "2026-12-23",
-   "updated": "2026-12-22T20:51Z"
-  },
-  {
-   "team": "HOU",
-   "playerId": "espn:None",
-   "player": "Tari Eason",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Eason (right big toe inflammation) is questionable for Wednesday's game against the 76ers.",
-   "returnDate": "2026-12-23",
-   "updated": "2026-12-22T20:41Z"
   },
   {
    "team": "HOU",
@@ -745,16 +715,6 @@
   {
    "team": "NY",
    "playerId": "espn:None",
-   "player": "Jalen Brunson",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Brunson (wrist) is Ian Begley of SportsNet New York for Wednesday's game against the Jazz.",
-   "returnDate": "2026-12-23",
-   "updated": "2026-12-22T22:11Z"
-  },
-  {
-   "team": "NY",
-   "playerId": "espn:None",
    "player": "Mohamed Diawara",
    "position": "F",
    "status": "Out",
@@ -915,16 +875,6 @@
   {
    "team": "PHI",
    "playerId": "espn:None",
-   "player": "Rayan Rupert",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Rupert (personal) has been upgraded to probable for Wednesday's game against Houston.",
-   "returnDate": "2026-12-23",
-   "updated": "2026-12-23T17:06Z"
-  },
-  {
-   "team": "PHI",
-   "playerId": "espn:None",
    "player": "LeBron James",
    "position": "F",
    "status": "Out",
@@ -1015,16 +965,6 @@
   {
    "team": "POR",
    "playerId": "espn:None",
-   "player": "Robert Williams III",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Williams (knee) is questionable for Wednesday's game in Boston.",
-   "returnDate": "2026-12-23",
-   "updated": "2026-12-22T22:10Z"
-  },
-  {
-   "team": "POR",
-   "playerId": "espn:None",
    "player": "Damian Lillard",
    "position": "G",
    "status": "Out",
@@ -1057,20 +997,10 @@
    "playerId": "espn:None",
    "player": "Leaky Black",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Black (ankle) is listed as doubtful for Wednesday's game against Dallas.",
-   "returnDate": "2026-12-23",
-   "updated": "2026-12-23T01:25Z"
-  },
-  {
-   "team": "SAC",
-   "playerId": "espn:None",
-   "player": "Domantas Sabonis",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Sabonis (thigh) is listed as questionable for Wednesday's game against Dallas.",
-   "returnDate": "2026-12-23",
-   "updated": "2026-12-23T01:21Z"
+   "status": "Out",
+   "note": "Black (ankle) is listed as out for Wednesday's game against Dallas.",
+   "returnDate": "2026-12-27",
+   "updated": "2026-12-23T21:22Z"
   },
   {
    "team": "SAC",
@@ -1081,16 +1011,6 @@
    "note": "Murray (ankle) has been ruled out for Wednesday's game against the Mavericks.",
    "returnDate": "2026-12-27",
    "updated": "2026-12-23T01:21Z"
-  },
-  {
-   "team": "SAC",
-   "playerId": "espn:None",
-   "player": "Daeqwon Plowden",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Plowden is questionable to play Wednesday against the Mavs due to left shoulder soreness.",
-   "returnDate": "2026-12-23",
-   "updated": "2026-12-23T01:20Z"
   },
   {
    "team": "SAC",
@@ -1145,22 +1065,22 @@
   {
    "team": "TOR",
    "playerId": "espn:None",
+   "player": "Jakob Poeltl",
+   "position": "C",
+   "status": "Out",
+   "note": "Poeltl (oblique) is questionable for Wednesday's game versus the Grizzlies, per Vivek Jacob of the Raptors' official site.",
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-23T23:39Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
    "player": "Jamison Battle",
    "position": "F",
    "status": "Day-To-Day",
    "note": "Battle (ankle) is questionable to play Wednesday against the Grizzlies, Vivek Jacob of the Raptors' official site reports.",
    "returnDate": "2026-12-23",
    "updated": "2026-12-23T18:57Z"
-  },
-  {
-   "team": "TOR",
-   "playerId": "espn:None",
-   "player": "Jakob Poeltl",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Poeltl (oblique) is questionable for Wednesday's game versus the Grizzlies, per Vivek Jacob of the Raptors' official site.",
-   "returnDate": "2026-12-23",
-   "updated": "2026-12-23T18:54Z"
   },
   {
    "team": "TOR",
@@ -1217,10 +1137,10 @@
    "playerId": "espn:None",
    "player": "Anthony Davis",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Davis (back) is listed as questionable for Wednesday's game against Cleveland.",
-   "returnDate": "2026-12-23",
-   "updated": "2026-12-23T17:34Z"
+   "status": "Out",
+   "note": "Davis (back) has been ruled out for Wednesday's game against Cleveland.",
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-23T23:01Z"
   },
   {
    "team": "WSH",
