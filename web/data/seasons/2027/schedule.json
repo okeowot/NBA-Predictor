@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-23T06:01:27Z",
+ "updatedAt": "2026-12-23T07:14:28Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -5690,8 +5690,11 @@
    "away": "DAL",
    "home": "GS",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 128,
+    "home": 118
+   }
   },
   {
    "id": "2026-12-23_CLE_WSH",

@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-12-22",
- "generatedAt": "2026-12-23T06:01:01Z",
+ "generatedAt": "2026-12-23T07:13:53Z",
  "games": [
   {
    "id": "2026-12-22_TOR_WSH",
@@ -101,7 +101,7 @@
    "seasonType": "regular",
    "away": "DAL",
    "home": "GS",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261221_184245",
     "frozenAt": "2026-12-23T03:17:42Z",
@@ -128,7 +128,17 @@
     "provider": "Draft Kings",
     "asOf": "2026-12-23T03:17:42Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 128,
+     "home": 118
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "miss",
+     "total": "hit"
+    }
+   },
    "injuries": []
   }
  ]
