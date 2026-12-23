@@ -1,7 +1,7 @@
 {
  "gameId": "2026-12-23_CLE_WSH",
  "modelVersion": "20261221_185112",
- "frozenAt": "2026-12-23T08:47:56Z",
+ "frozenAt": "2026-12-23T14:13:13Z",
  "props": [
   {
    "player": "Donovan Mitchell",
@@ -59,7 +59,8 @@
    "projection": 34.0,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 35.5
   },
   {
    "player": "Evan Mobley",
@@ -117,7 +118,8 @@
    "projection": 26.8,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 28.5
   },
   {
    "player": "James Harden",
@@ -175,7 +177,8 @@
    "projection": 29.6,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 30.5
   },
   {
    "player": "Jarrett Allen",
@@ -221,8 +224,7 @@
    "projection": 1.9,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 1.5
+   "grade": null
   },
   {
    "player": "Jarrett Allen",
@@ -233,7 +235,8 @@
    "projection": 21.6,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 23.5
   },
   {
    "player": "Peyton Watson",
@@ -256,7 +259,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 11.5
+   "line": 10.5
   },
   {
    "player": "Peyton Watson",
@@ -325,7 +328,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 6.5
+   "line": 7.5
   },
   {
    "player": "AJ Dybantsa",
@@ -348,7 +351,8 @@
    "projection": 27.8,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 28.5
   },
   {
    "player": "Alex Sarr",
@@ -394,8 +398,7 @@
    "projection": 1.6,
    "basis": "model",
    "actual": null,
-   "grade": null,
-   "line": 1.5
+   "grade": null
   },
   {
    "player": "Alex Sarr",
@@ -406,7 +409,8 @@
    "projection": 17.8,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 18.5
   },
   {
    "player": "Anthony Davis",
@@ -441,7 +445,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 10.5
+   "line": 11.5
   },
   {
    "player": "Anthony Davis",
@@ -464,7 +468,8 @@
    "projection": 37.0,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 36.5
   },
   {
    "player": "Kyshawn George",
@@ -519,10 +524,11 @@
    "team": "WSH",
    "position": "F",
    "stat": "pra",
-   "projection": 25.4,
+   "projection": 25.3,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 24.5
   },
   {
    "player": "Trae Young",
@@ -580,7 +586,8 @@
    "projection": 28.3,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 28.5
   }
  ]
 }
