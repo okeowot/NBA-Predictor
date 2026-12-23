@@ -1,7 +1,7 @@
 {
  "gameId": "2026-12-23_DAL_SAC",
  "modelVersion": "20261221_185112",
- "frozenAt": "2026-12-23T03:17:42Z",
+ "frozenAt": "2026-12-23T06:01:01Z",
  "props": [
   {
    "player": "Cooper Flagg",
@@ -9,7 +9,7 @@
    "team": "DAL",
    "position": "F",
    "stat": "min",
-   "projection": 34.4,
+   "projection": 34.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -20,7 +20,7 @@
    "team": "DAL",
    "position": "F",
    "stat": "pts",
-   "projection": 27.3,
+   "projection": 27.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -31,7 +31,7 @@
    "team": "DAL",
    "position": "F",
    "stat": "reb",
-   "projection": 7.1,
+   "projection": 7.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -53,7 +53,7 @@
    "team": "DAL",
    "position": "F",
    "stat": "pra",
-   "projection": 42.4,
+   "projection": 42.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -64,7 +64,7 @@
    "team": "DAL",
    "position": "F",
    "stat": "min",
-   "projection": 23.6,
+   "projection": 24.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -75,7 +75,7 @@
    "team": "DAL",
    "position": "F",
    "stat": "pts",
-   "projection": 10.2,
+   "projection": 10.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -86,7 +86,7 @@
    "team": "DAL",
    "position": "F",
    "stat": "reb",
-   "projection": 6.3,
+   "projection": 6.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -97,7 +97,7 @@
    "team": "DAL",
    "position": "F",
    "stat": "ast",
-   "projection": 1.7,
+   "projection": 1.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -108,28 +108,6 @@
    "team": "DAL",
    "position": "F",
    "stat": "pra",
-   "projection": 18.2,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Kyrie Irving",
-   "playerId": "espn:6442",
-   "team": "DAL",
-   "position": "G",
-   "stat": "min",
-   "projection": 28.9,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Kyrie Irving",
-   "playerId": "espn:6442",
-   "team": "DAL",
-   "position": "G",
-   "stat": "pts",
    "projection": 18.5,
    "basis": "model",
    "actual": null,
@@ -140,8 +118,30 @@
    "playerId": "espn:6442",
    "team": "DAL",
    "position": "G",
+   "stat": "min",
+   "projection": 29.4,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Kyrie Irving",
+   "playerId": "espn:6442",
+   "team": "DAL",
+   "position": "G",
+   "stat": "pts",
+   "projection": 18.7,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Kyrie Irving",
+   "playerId": "espn:6442",
+   "team": "DAL",
+   "position": "G",
    "stat": "reb",
-   "projection": 3.5,
+   "projection": 3.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -152,7 +152,7 @@
    "team": "DAL",
    "position": "G",
    "stat": "ast",
-   "projection": 4.6,
+   "projection": 4.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -163,7 +163,7 @@
    "team": "DAL",
    "position": "G",
    "stat": "pra",
-   "projection": 26.5,
+   "projection": 27.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -174,7 +174,7 @@
    "team": "DAL",
    "position": "F",
    "stat": "min",
-   "projection": 27.3,
+   "projection": 27.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -185,7 +185,7 @@
    "team": "DAL",
    "position": "F",
    "stat": "pts",
-   "projection": 12.5,
+   "projection": 12.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -196,7 +196,7 @@
    "team": "DAL",
    "position": "F",
    "stat": "reb",
-   "projection": 6.0,
+   "projection": 6.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -218,7 +218,7 @@
    "team": "DAL",
    "position": "F",
    "stat": "pra",
-   "projection": 19.5,
+   "projection": 19.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -229,7 +229,7 @@
    "team": "DAL",
    "position": "F",
    "stat": "min",
-   "projection": 21.2,
+   "projection": 22.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -240,7 +240,7 @@
    "team": "DAL",
    "position": "F",
    "stat": "pts",
-   "projection": 8.6,
+   "projection": 8.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -251,7 +251,7 @@
    "team": "DAL",
    "position": "F",
    "stat": "reb",
-   "projection": 3.7,
+   "projection": 3.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -273,7 +273,7 @@
    "team": "DAL",
    "position": "F",
    "stat": "pra",
-   "projection": 13.3,
+   "projection": 13.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -284,7 +284,7 @@
    "team": "SAC",
    "position": "G",
    "stat": "min",
-   "projection": 34.6,
+   "projection": 34.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -328,7 +328,7 @@
    "team": "SAC",
    "position": "G",
    "stat": "pra",
-   "projection": 34.5,
+   "projection": 34.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -383,7 +383,7 @@
    "team": "SAC",
    "position": "F",
    "stat": "pra",
-   "projection": 21.2,
+   "projection": 21.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -405,7 +405,7 @@
    "team": "SAC",
    "position": "F",
    "stat": "pts",
-   "projection": 13.6,
+   "projection": 13.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -427,7 +427,7 @@
    "team": "SAC",
    "position": "F",
    "stat": "ast",
-   "projection": 4.0,
+   "projection": 3.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -438,7 +438,7 @@
    "team": "SAC",
    "position": "F",
    "stat": "pra",
-   "projection": 29.3,
+   "projection": 29.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -449,7 +449,7 @@
    "team": "SAC",
    "position": "F",
    "stat": "min",
-   "projection": 28.1,
+   "projection": 28.3,
    "basis": "model",
    "actual": null,
    "grade": null
