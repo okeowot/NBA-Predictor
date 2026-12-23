@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "capturedAt": "2026-12-23T19:39:44Z",
+ "capturedAt": "2026-12-23T21:18:13Z",
  "players": [
   {
    "team": "ATL",
@@ -29,7 +29,7 @@
    "position": "G",
    "status": "Out",
    "note": "The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities and will be re-evaluated in approximately 10-to-14 days.",
-   "returnDate": "2026-12-26",
+   "returnDate": "2026-12-29",
    "updated": "2026-12-15T18:49Z"
   },
   {
@@ -39,7 +39,7 @@
    "position": "F",
    "status": "Out",
    "note": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.",
-   "returnDate": "2026-12-26",
+   "returnDate": "2026-12-29",
    "updated": "2026-12-14T23:24Z"
   },
   {
@@ -185,6 +185,16 @@
   {
    "team": "DAL",
    "playerId": "espn:None",
+   "player": "Naji Marshall",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Marshall (right shoulder stinger) is questionable for Wednesday's game against the Kings.",
+   "returnDate": "2026-12-23",
+   "updated": "2026-12-23T20:56Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
    "player": "Tarik Biberovic",
    "position": "F",
    "status": "Out",
@@ -199,7 +209,7 @@
    "position": "G",
    "status": "Out",
    "note": "Howard (knee) will remain on the inactive list for Tuesday's game against the Warriors.",
-   "returnDate": "2026-12-23",
+   "returnDate": "2026-12-26",
    "updated": "2026-12-22T00:36Z"
   },
   {
@@ -275,22 +285,12 @@
   {
    "team": "GS",
    "playerId": "espn:None",
-   "player": "Al Horford",
+   "player": "Charles Bassey",
    "position": "C",
    "status": "Day-To-Day",
-   "note": "Horford (back) is out for Tuesday's game against the Mavericks.",
+   "note": "Bassey contributed 13 points (5-9 FG, 3-4 FT), 13 rebounds, two assists and one block across 30 minutes during Tuesday's 128-118 loss to the Mavericks.",
    "returnDate": "2026-12-23",
-   "updated": "2026-12-23T15:01Z"
-  },
-  {
-   "team": "GS",
-   "playerId": "espn:None",
-   "player": "Stephen Curry",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
-   "returnDate": "2026-12-23",
-   "updated": "2026-12-23T15:01Z"
+   "updated": "2026-12-23T20:58Z"
   },
   {
    "team": "GS",
@@ -298,9 +298,9 @@
    "player": "De'Anthony Melton",
    "position": "G",
    "status": "Out",
-   "note": "Melton (knee) has been ruled out for Tuesday's game against the Mavericks.",
-   "returnDate": "2026-12-23",
-   "updated": "2026-12-23T02:39Z"
+   "note": "Melton (left knee injury management) is out for Wednesday's game against the Clippers.",
+   "returnDate": "2026-12-25",
+   "updated": "2026-12-23T20:54Z"
   },
   {
    "team": "GS",
@@ -308,9 +308,19 @@
    "player": "Draymond Green",
    "position": "F",
    "status": "Out",
-   "note": "Green (left abdominal injury management) is out for Tuesday's game against the Mavericks.",
+   "note": "Green (left abdominal injury management) is questionable for Wednesday's game against the Clippers",
    "returnDate": "2026-12-23",
-   "updated": "2026-12-22T20:23Z"
+   "updated": "2026-12-23T20:52Z"
+  },
+  {
+   "team": "GS",
+   "playerId": "espn:None",
+   "player": "Stephen Curry",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Curry (right elbow injury management) is questionable for Wednesday's game against the Clippers.",
+   "returnDate": "2026-12-23",
+   "updated": "2026-12-23T20:50Z"
   },
   {
    "team": "GS",
@@ -679,7 +689,7 @@
    "position": "F",
    "status": "Out",
    "note": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.",
-   "returnDate": "2026-12-25",
+   "returnDate": "2026-12-27",
    "updated": "2026-12-16T17:45Z"
   },
   {
@@ -709,7 +719,7 @@
    "position": "G",
    "status": "Out",
    "note": "Mathurin (foot) won't play in Sunday's game versus San Antonio.",
-   "returnDate": "2026-12-26",
+   "returnDate": "2026-12-28",
    "updated": "2026-12-19T22:31Z"
   },
   {
@@ -749,7 +759,7 @@
    "position": "F",
    "status": "Out",
    "note": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports.",
-   "returnDate": "2026-12-25",
+   "returnDate": "2026-12-27",
    "updated": "2026-12-18T22:56Z"
   },
   {
@@ -767,10 +777,10 @@
    "playerId": "espn:None",
    "player": "Jaylin Williams",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Williams (back) is out for Tuesday's game against the Pistons.",
-   "returnDate": "2026-12-23",
-   "updated": "2026-12-23T15:01Z"
+   "status": "Out",
+   "note": "Williams (illness) is out for Wednesday's game against the Pelicans, per Rylan Stiles of SI.com.",
+   "returnDate": "2026-12-25",
+   "updated": "2026-12-23T19:35Z"
   },
   {
    "team": "OKC",
@@ -778,9 +788,9 @@
    "player": "Alex Caruso",
    "position": "G",
    "status": "Out",
-   "note": "Caruso (ankle) has been ruled out for Tuesday's game against Detroit.",
+   "note": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today.",
    "returnDate": "2026-12-25",
-   "updated": "2026-12-21T23:08Z"
+   "updated": "2026-12-23T19:33Z"
   },
   {
    "team": "OKC",
@@ -1189,7 +1199,7 @@
    "position": "G",
    "status": "Out",
    "note": "Green (ankle) was spotted participating in shooting drills during Tuesday's practice, per Shreyas Laddha of The Salt Lake Tribune.",
-   "returnDate": "2026-12-26",
+   "returnDate": "2026-12-30",
    "updated": "2026-12-22T18:34Z"
   },
   {
@@ -1199,7 +1209,7 @@
    "position": "G",
    "status": "Out",
    "note": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
-   "returnDate": "2026-12-26",
+   "returnDate": "2026-12-30",
    "updated": "2026-12-15T17:32Z"
   },
   {
