@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-23T02:15:22Z",
+ "updatedAt": "2026-12-23T03:18:23Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -5664,8 +5664,11 @@
    "away": "TOR",
    "home": "WSH",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 102,
+    "home": 109
+   }
   },
   {
    "id": "2026-12-22_DET_OKC",
