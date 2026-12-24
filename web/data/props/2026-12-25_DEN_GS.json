@@ -1,7 +1,7 @@
 {
  "gameId": "2026-12-25_DEN_GS",
  "modelVersion": "20261221_185112",
- "frozenAt": "2026-12-24T06:05:10Z",
+ "frozenAt": "2026-12-24T07:26:04Z",
  "props": [
   {
    "player": "Cameron Johnson",
@@ -23,7 +23,8 @@
    "projection": 11.0,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 11.5
   },
   {
    "player": "Cameron Johnson",
@@ -78,7 +79,8 @@
    "projection": 10.4,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 10.5
   },
   {
    "player": "Christian Braun",
@@ -119,7 +121,7 @@
    "team": "DEN",
    "position": "G",
    "stat": "min",
-   "projection": 35.0,
+   "projection": 34.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -133,7 +135,8 @@
    "projection": 24.7,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 23.5
   },
   {
    "player": "Jamal Murray",
@@ -188,7 +191,8 @@
    "projection": 21.9,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 24.5
   },
   {
    "player": "Nikola Jokic",
@@ -218,7 +222,7 @@
    "team": "DEN",
    "position": "C",
    "stat": "pra",
-   "projection": 40.2,
+   "projection": 40.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -229,7 +233,7 @@
    "team": "DEN",
    "position": "F",
    "stat": "min",
-   "projection": 28.6,
+   "projection": 28.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -243,7 +247,8 @@
    "projection": 12.9,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 13.5
   },
   {
    "player": "Rui Hachimura",
@@ -273,7 +278,7 @@
    "team": "DEN",
    "position": "F",
    "stat": "pra",
-   "projection": 19.6,
+   "projection": 19.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -284,7 +289,7 @@
    "team": "GS",
    "position": "G",
    "stat": "min",
-   "projection": 32.6,
+   "projection": 32.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -295,10 +300,11 @@
    "team": "GS",
    "position": "G",
    "stat": "pts",
-   "projection": 16.2,
+   "projection": 16.5,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 15.5
   },
   {
    "player": "Brandin Podziemski",
@@ -309,7 +315,8 @@
    "projection": 4.6,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 5.5
   },
   {
    "player": "Brandin Podziemski",
@@ -317,10 +324,11 @@
    "team": "GS",
    "position": "G",
    "stat": "ast",
-   "projection": 4.3,
+   "projection": 4.0,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 3.5
   },
   {
    "player": "Brandin Podziemski",
@@ -339,7 +347,7 @@
    "team": "GS",
    "position": "F",
    "stat": "min",
-   "projection": 21.4,
+   "projection": 21.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -350,7 +358,7 @@
    "team": "GS",
    "position": "F",
    "stat": "pts",
-   "projection": 14.6,
+   "projection": 14.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -372,7 +380,7 @@
    "team": "GS",
    "position": "F",
    "stat": "ast",
-   "projection": 3.5,
+   "projection": 3.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -383,7 +391,7 @@
    "team": "GS",
    "position": "F",
    "stat": "pra",
-   "projection": 22.0,
+   "projection": 21.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -394,7 +402,7 @@
    "team": "GS",
    "position": "G",
    "stat": "min",
-   "projection": 19.9,
+   "projection": 19.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -405,7 +413,7 @@
    "team": "GS",
    "position": "G",
    "stat": "pts",
-   "projection": 9.7,
+   "projection": 9.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -438,7 +446,7 @@
    "team": "GS",
    "position": "G",
    "stat": "pra",
-   "projection": 13.3,
+   "projection": 13.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -449,7 +457,7 @@
    "team": "GS",
    "position": "G",
    "stat": "min",
-   "projection": 28.6,
+   "projection": 28.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -460,10 +468,11 @@
    "team": "GS",
    "position": "G",
    "stat": "pts",
-   "projection": 24.7,
+   "projection": 25.4,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 27.5
   },
   {
    "player": "Stephen Curry",
@@ -471,10 +480,11 @@
    "team": "GS",
    "position": "G",
    "stat": "reb",
-   "projection": 3.2,
+   "projection": 3.8,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 3.5
   },
   {
    "player": "Stephen Curry",
@@ -493,7 +503,7 @@
    "team": "GS",
    "position": "G",
    "stat": "pra",
-   "projection": 32.2,
+   "projection": 33.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -504,7 +514,7 @@
    "team": "GS",
    "position": "F",
    "stat": "min",
-   "projection": 30.7,
+   "projection": 30.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -515,10 +525,11 @@
    "team": "GS",
    "position": "F",
    "stat": "pts",
-   "projection": 17.4,
+   "projection": 16.8,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 19.5
   },
   {
    "player": "Yaxel Lendeborg",
@@ -526,10 +537,11 @@
    "team": "GS",
    "position": "F",
    "stat": "reb",
-   "projection": 6.5,
+   "projection": 6.6,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 7.5
   },
   {
    "player": "Yaxel Lendeborg",
@@ -537,10 +549,11 @@
    "team": "GS",
    "position": "F",
    "stat": "ast",
-   "projection": 4.2,
+   "projection": 4.5,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 3.5
   },
   {
    "player": "Yaxel Lendeborg",
@@ -548,7 +561,7 @@
    "team": "GS",
    "position": "F",
    "stat": "pra",
-   "projection": 28.1,
+   "projection": 27.9,
    "basis": "model",
    "actual": null,
    "grade": null
