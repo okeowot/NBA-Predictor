@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-24T03:13:00Z",
+ "updatedAt": "2026-12-24T06:05:37Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -5781,8 +5781,11 @@
    "away": "POR",
    "home": "BOS",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 104,
+    "home": 107
+   }
   },
   {
    "id": "2026-12-23_UTAH_NY",
@@ -5804,8 +5807,11 @@
    "away": "TOR",
    "home": "MEM",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 104,
+    "home": 141
+   }
   },
   {
    "id": "2026-12-23_MIN_MIL",
@@ -5814,8 +5820,11 @@
    "away": "MIN",
    "home": "MIL",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 104,
+    "home": 96
+   }
   },
   {
    "id": "2026-12-23_OKC_NO",
@@ -5824,8 +5833,11 @@
    "away": "OKC",
    "home": "NO",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 108,
+    "home": 98
+   }
   },
   {
    "id": "2026-12-23_IND_PHX",
@@ -5834,8 +5846,11 @@
    "away": "IND",
    "home": "PHX",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 111,
+    "home": 82
+   }
   },
   {
    "id": "2026-12-23_DEN_LAL",
@@ -5844,8 +5859,11 @@
    "away": "DEN",
    "home": "LAL",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 132,
+    "home": 110
+   }
   },
   {
    "id": "2026-12-23_DAL_SAC",
@@ -5854,8 +5872,11 @@
    "away": "DAL",
    "home": "SAC",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 117,
+    "home": 111
+   }
   },
   {
    "id": "2026-12-23_GS_LAC",

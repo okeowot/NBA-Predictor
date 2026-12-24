@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-24T03:13:00Z",
+ "updatedAt": "2026-12-24T06:05:38Z",
  "teams": {
   "ATL": {
    "gp": 29,
@@ -25,18 +25,18 @@
    "d_fg3r": 0.4258,
    "net": 2.9,
    "ranks": {
-    "ortg": 21,
-    "drtg": 4,
+    "ortg": 20,
+    "drtg": 5,
     "efg": 23,
-    "tov": 9,
+    "tov": 8,
     "orb": 12,
     "ftr": 30,
-    "fg3p": 27,
+    "fg3p": 28,
     "d_efg": 10,
     "d_tov": 4,
     "d_orb": 11,
-    "d_ftr": 12,
-    "d_fg3p": 4,
+    "d_ftr": 13,
+    "d_fg3p": 5,
     "net": 8
    },
    "leaders": {
@@ -131,12 +131,12 @@
     "tov": 30,
     "orb": 14,
     "ftr": 5,
-    "fg3p": 4,
+    "fg3p": 5,
     "d_efg": 20,
     "d_tov": 12,
-    "d_orb": 16,
-    "d_ftr": 29,
-    "d_fg3p": 19,
+    "d_orb": 17,
+    "d_ftr": 28,
+    "d_fg3p": 20,
     "net": 24
    },
    "leaders": {
@@ -203,41 +203,41 @@
    }
   },
   "BOS": {
-   "gp": 30,
-   "w": 22,
+   "gp": 31,
+   "w": 23,
    "l": 8,
-   "pts": 113.2,
+   "pts": 113.0,
    "oppPts": 103.8,
-   "ortg": 113.8,
-   "drtg": 104.5,
-   "pace": 99.3,
-   "efg": 0.5468,
-   "tov": 0.1297,
-   "orb": 0.2947,
-   "ftr": 0.2466,
-   "fg3p": 0.3757,
-   "fg3r": 0.4945,
-   "d_efg": 0.5099,
-   "d_tov": 0.1469,
-   "d_orb": 0.2688,
-   "d_ftr": 0.2688,
-   "d_fg3p": 0.3328,
-   "d_fg3r": 0.4806,
-   "net": 9.4,
+   "ortg": 113.3,
+   "drtg": 104.1,
+   "pace": 99.7,
+   "efg": 0.5422,
+   "tov": 0.13,
+   "orb": 0.2983,
+   "ftr": 0.2456,
+   "fg3p": 0.3719,
+   "fg3r": 0.4936,
+   "d_efg": 0.509,
+   "d_tov": 0.1468,
+   "d_orb": 0.2655,
+   "d_ftr": 0.2664,
+   "d_fg3p": 0.3315,
+   "d_fg3r": 0.4842,
+   "net": 9.2,
    "ranks": {
-    "ortg": 4,
-    "drtg": 2,
-    "efg": 8,
-    "tov": 14,
-    "orb": 7,
+    "ortg": 9,
+    "drtg": 1,
+    "efg": 15,
+    "tov": 16,
+    "orb": 5,
     "ftr": 25,
-    "fg3p": 2,
-    "d_efg": 2,
+    "fg3p": 4,
+    "d_efg": 3,
     "d_tov": 5,
-    "d_orb": 14,
-    "d_ftr": 13,
+    "d_orb": 12,
+    "d_ftr": 12,
     "d_fg3p": 2,
-    "net": 1
+    "net": 3
    },
    "leaders": {
     "pts": [
@@ -245,59 +245,59 @@
       "player": "Jayson Tatum",
       "playerId": "espn:4065648",
       "value": 27.2,
-      "gp": 27
+      "gp": 28
      },
      {
       "player": "Paul George",
       "playerId": "espn:4251",
-      "value": 19.0,
-      "gp": 24
+      "value": 19.1,
+      "gp": 25
      },
      {
       "player": "Derrick White",
       "playerId": "espn:3078576",
       "value": 13.8,
-      "gp": 28
+      "gp": 29
      }
     ],
     "reb": [
      {
       "player": "Jayson Tatum",
       "playerId": "espn:4065648",
-      "value": 7.6,
-      "gp": 27
+      "value": 7.5,
+      "gp": 28
      },
      {
       "player": "Neemias Queta",
       "playerId": "espn:4397424",
-      "value": 7.2,
-      "gp": 27
+      "value": 7.5,
+      "gp": 28
      },
      {
       "player": "Mitchell Robinson",
       "playerId": "espn:4351852",
-      "value": 6.3,
-      "gp": 23
+      "value": 6.5,
+      "gp": 24
      }
     ],
     "ast": [
      {
       "player": "Jayson Tatum",
       "playerId": "espn:4065648",
-      "value": 6.9,
-      "gp": 27
+      "value": 6.8,
+      "gp": 28
      },
      {
       "player": "Derrick White",
       "playerId": "espn:3078576",
       "value": 5.1,
-      "gp": 28
+      "gp": 29
      },
      {
       "player": "Payton Pritchard",
       "playerId": "espn:4066354",
-      "value": 4.2,
-      "gp": 27
+      "value": 4.1,
+      "gp": 28
      }
     ]
    }
@@ -326,14 +326,14 @@
    "net": -3.7,
    "ranks": {
     "ortg": 24,
-    "drtg": 16,
-    "efg": 28,
+    "drtg": 15,
+    "efg": 29,
     "tov": 29,
     "orb": 1,
     "ftr": 27,
-    "fg3p": 21,
-    "d_efg": 25,
-    "d_tov": 23,
+    "fg3p": 22,
+    "d_efg": 24,
+    "d_tov": 22,
     "d_orb": 2,
     "d_ftr": 16,
     "d_fg3p": 30,
@@ -430,13 +430,13 @@
     "efg": 12,
     "tov": 19,
     "orb": 19,
-    "ftr": 18,
-    "fg3p": 14,
+    "ftr": 17,
+    "fg3p": 15,
     "d_efg": 17,
-    "d_tov": 21,
+    "d_tov": 20,
     "d_orb": 26,
-    "d_ftr": 20,
-    "d_fg3p": 10,
+    "d_ftr": 21,
+    "d_fg3p": 11,
     "net": 22
    },
    "leaders": {
@@ -527,17 +527,17 @@
    "ranks": {
     "ortg": 7,
     "drtg": 28,
-    "efg": 5,
-    "tov": 11,
+    "efg": 6,
+    "tov": 10,
     "orb": 21,
-    "ftr": 13,
+    "ftr": 14,
     "fg3p": 10,
     "d_efg": 26,
     "d_tov": 27,
     "d_orb": 10,
     "d_ftr": 15,
-    "d_fg3p": 28,
-    "net": 20
+    "d_fg3p": 26,
+    "net": 19
    },
    "leaders": {
     "pts": [
@@ -603,40 +603,40 @@
    }
   },
   "DAL": {
-   "gp": 28,
-   "w": 17,
+   "gp": 29,
+   "w": 18,
    "l": 11,
-   "pts": 114.2,
+   "pts": 114.3,
    "oppPts": 111.9,
-   "ortg": 113.3,
+   "ortg": 113.5,
    "drtg": 111.0,
-   "pace": 100.9,
-   "efg": 0.5441,
-   "tov": 0.1335,
-   "orb": 0.2992,
-   "ftr": 0.275,
-   "fg3p": 0.3392,
-   "fg3r": 0.4132,
-   "d_efg": 0.5405,
-   "d_tov": 0.1415,
-   "d_orb": 0.289,
-   "d_ftr": 0.2544,
-   "d_fg3p": 0.3482,
-   "d_fg3r": 0.4447,
-   "net": 2.3,
+   "pace": 100.8,
+   "efg": 0.5455,
+   "tov": 0.1351,
+   "orb": 0.3035,
+   "ftr": 0.2828,
+   "fg3p": 0.3386,
+   "fg3r": 0.4116,
+   "d_efg": 0.5416,
+   "d_tov": 0.142,
+   "d_orb": 0.286,
+   "d_ftr": 0.2521,
+   "d_fg3p": 0.3491,
+   "d_fg3r": 0.4425,
+   "net": 2.5,
    "ranks": {
     "ortg": 8,
-    "drtg": 12,
-    "efg": 14,
+    "drtg": 14,
+    "efg": 9,
     "tov": 17,
-    "orb": 4,
+    "orb": 3,
     "ftr": 15,
-    "fg3p": 24,
+    "fg3p": 25,
     "d_efg": 15,
     "d_tov": 6,
-    "d_orb": 25,
-    "d_ftr": 7,
-    "d_fg3p": 7,
+    "d_orb": 24,
+    "d_ftr": 6,
+    "d_fg3p": 9,
     "net": 10
    },
    "leaders": {
@@ -644,8 +644,8 @@
      {
       "player": "Cooper Flagg",
       "playerId": "espn:5041939",
-      "value": 26.7,
-      "gp": 27
+      "value": 27.1,
+      "gp": 28
      },
      {
       "player": "Kyrie Irving",
@@ -665,7 +665,7 @@
       "player": "Cooper Flagg",
       "playerId": "espn:5041939",
       "value": 6.9,
-      "gp": 27
+      "gp": 28
      },
      {
       "player": "P.J. Washington",
@@ -677,15 +677,15 @@
       "player": "Daniel Gafford",
       "playerId": "espn:4278049",
       "value": 6.4,
-      "gp": 28
+      "gp": 29
      }
     ],
     "ast": [
      {
       "player": "Cooper Flagg",
       "playerId": "espn:5041939",
-      "value": 7.7,
-      "gp": 27
+      "value": 7.9,
+      "gp": 28
      },
      {
       "player": "Kyrie Irving",
@@ -694,49 +694,49 @@
       "gp": 20
      },
      {
-      "player": "Caleb Martin",
-      "playerId": "espn:3138160",
+      "player": "Walter Clayton Jr.",
+      "playerId": "espn:4896372",
       "value": 2.9,
-      "gp": 21
+      "gp": 28
      }
     ]
    }
   },
   "DEN": {
-   "gp": 27,
-   "w": 15,
+   "gp": 28,
+   "w": 16,
    "l": 12,
-   "pts": 115.5,
-   "oppPts": 115.0,
-   "ortg": 113.1,
-   "drtg": 112.8,
-   "pace": 102.0,
-   "efg": 0.5489,
-   "tov": 0.1238,
-   "orb": 0.2277,
-   "ftr": 0.3002,
-   "fg3p": 0.3465,
-   "fg3r": 0.3707,
-   "d_efg": 0.5457,
-   "d_tov": 0.1323,
-   "d_orb": 0.2844,
-   "d_ftr": 0.2462,
-   "d_fg3p": 0.3555,
-   "d_fg3r": 0.4351,
-   "net": 0.3,
+   "pts": 116.1,
+   "oppPts": 114.9,
+   "ortg": 113.6,
+   "drtg": 112.5,
+   "pace": 102.1,
+   "efg": 0.552,
+   "tov": 0.1229,
+   "orb": 0.2267,
+   "ftr": 0.2964,
+   "fg3p": 0.3508,
+   "fg3r": 0.3755,
+   "d_efg": 0.5441,
+   "d_tov": 0.1325,
+   "d_orb": 0.2826,
+   "d_ftr": 0.2478,
+   "d_fg3p": 0.3584,
+   "d_fg3r": 0.4352,
+   "net": 1.0,
    "ranks": {
-    "ortg": 10,
-    "drtg": 19,
-    "efg": 6,
-    "tov": 6,
+    "ortg": 6,
+    "drtg": 18,
+    "efg": 7,
+    "tov": 5,
     "orb": 29,
-    "ftr": 6,
-    "fg3p": 22,
-    "d_efg": 19,
+    "ftr": 7,
+    "fg3p": 20,
+    "d_efg": 18,
     "d_tov": 14,
-    "d_orb": 22,
-    "d_ftr": 4,
-    "d_fg3p": 16,
+    "d_orb": 21,
+    "d_ftr": 5,
+    "d_fg3p": 19,
     "net": 15
    },
    "leaders": {
@@ -744,28 +744,28 @@
      {
       "player": "Jamal Murray",
       "playerId": "espn:3936299",
-      "value": 25.6,
-      "gp": 26
+      "value": 26.1,
+      "gp": 27
      },
      {
       "player": "Nikola Jokic",
       "playerId": "espn:3112335",
-      "value": 23.6,
-      "gp": 27
+      "value": 23.3,
+      "gp": 28
      },
      {
       "player": "Christian Braun",
       "playerId": "espn:4431767",
-      "value": 12.4,
-      "gp": 26
+      "value": 12.3,
+      "gp": 27
      }
     ],
     "reb": [
      {
       "player": "Nikola Jokic",
       "playerId": "espn:3112335",
-      "value": 10.1,
-      "gp": 27
+      "value": 10.0,
+      "gp": 28
      },
      {
       "player": "Aaron Gordon",
@@ -785,19 +785,19 @@
       "player": "Nikola Jokic",
       "playerId": "espn:3112335",
       "value": 8.9,
-      "gp": 27
+      "gp": 28
      },
      {
       "player": "Jamal Murray",
       "playerId": "espn:3936299",
-      "value": 5.5,
-      "gp": 26
+      "value": 5.6,
+      "gp": 27
      },
      {
-      "player": "Ryan Nembhard",
-      "playerId": "espn:4433629",
+      "player": "Christian Braun",
+      "playerId": "espn:4431767",
       "value": 2.6,
-      "gp": 13
+      "gp": 27
      }
     ]
    }
@@ -825,7 +825,7 @@
    "d_fg3r": 0.4014,
    "net": 2.9,
    "ranks": {
-    "ortg": 14,
+    "ortg": 13,
     "drtg": 8,
     "efg": 11,
     "tov": 12,
@@ -925,19 +925,19 @@
    "d_fg3r": 0.4409,
    "net": -0.3,
    "ranks": {
-    "ortg": 13,
-    "drtg": 18,
+    "ortg": 12,
+    "drtg": 17,
     "efg": 10,
     "tov": 27,
-    "orb": 5,
+    "orb": 6,
     "ftr": 16,
-    "fg3p": 12,
+    "fg3p": 11,
     "d_efg": 22,
-    "d_tov": 8,
+    "d_tov": 9,
     "d_orb": 19,
     "d_ftr": 10,
-    "d_fg3p": 18,
-    "net": 18
+    "d_fg3p": 17,
+    "net": 17
    },
    "leaders": {
     "pts": [
@@ -1030,14 +1030,14 @@
     "efg": 1,
     "tov": 15,
     "orb": 2,
-    "ftr": 7,
+    "ftr": 6,
     "fg3p": 3,
     "d_efg": 7,
-    "d_tov": 20,
+    "d_tov": 19,
     "d_orb": 9,
-    "d_ftr": 5,
+    "d_ftr": 4,
     "d_fg3p": 1,
-    "net": 2
+    "net": 1
    },
    "leaders": {
     "pts": [
@@ -1103,49 +1103,49 @@
    }
   },
   "IND": {
-   "gp": 29,
-   "w": 12,
+   "gp": 30,
+   "w": 13,
    "l": 17,
-   "pts": 113.9,
-   "oppPts": 113.8,
-   "ortg": 111.7,
-   "drtg": 111.6,
-   "pace": 101.9,
-   "efg": 0.5468,
-   "tov": 0.1227,
-   "orb": 0.2292,
-   "ftr": 0.2721,
-   "fg3p": 0.3513,
-   "fg3r": 0.4027,
-   "d_efg": 0.542,
-   "d_tov": 0.1306,
-   "d_orb": 0.2578,
-   "d_ftr": 0.2586,
-   "d_fg3p": 0.3596,
-   "d_fg3r": 0.4383,
-   "net": 0.1,
+   "pts": 113.8,
+   "oppPts": 112.7,
+   "ortg": 111.8,
+   "drtg": 110.7,
+   "pace": 101.7,
+   "efg": 0.5477,
+   "tov": 0.124,
+   "orb": 0.2324,
+   "ftr": 0.2715,
+   "fg3p": 0.3543,
+   "fg3r": 0.3993,
+   "d_efg": 0.5378,
+   "d_tov": 0.1317,
+   "d_orb": 0.2553,
+   "d_ftr": 0.2585,
+   "d_fg3p": 0.3566,
+   "d_fg3r": 0.4348,
+   "net": 1.1,
    "ranks": {
-    "ortg": 16,
-    "drtg": 14,
-    "efg": 7,
-    "tov": 5,
-    "orb": 28,
-    "ftr": 17,
-    "fg3p": 19,
-    "d_efg": 16,
+    "ortg": 14,
+    "drtg": 12,
+    "efg": 8,
+    "tov": 6,
+    "orb": 26,
+    "ftr": 18,
+    "fg3p": 17,
+    "d_efg": 13,
     "d_tov": 16,
-    "d_orb": 8,
+    "d_orb": 6,
     "d_ftr": 8,
-    "d_fg3p": 20,
-    "net": 16
+    "d_fg3p": 16,
+    "net": 14
    },
    "leaders": {
     "pts": [
      {
       "player": "Pascal Siakam",
       "playerId": "espn:3149673",
-      "value": 22.0,
-      "gp": 28
+      "value": 21.9,
+      "gp": 29
      },
      {
       "player": "Tyrese Haliburton",
@@ -1154,10 +1154,10 @@
       "gp": 8
      },
      {
-      "player": "Andrew Nembhard",
-      "playerId": "espn:4395712",
-      "value": 13.4,
-      "gp": 25
+      "player": "Aaron Nesmith",
+      "playerId": "espn:4396909",
+      "value": 13.5,
+      "gp": 27
      }
     ],
     "reb": [
@@ -1165,19 +1165,19 @@
       "player": "Ivica Zubac",
       "playerId": "espn:4017837",
       "value": 10.2,
-      "gp": 24
+      "gp": 25
      },
      {
       "player": "Pascal Siakam",
       "playerId": "espn:3149673",
-      "value": 5.3,
-      "gp": 28
+      "value": 5.4,
+      "gp": 29
      },
      {
-      "player": "Jarace Walker",
-      "playerId": "espn:5106060",
+      "player": "Obi Toppin",
+      "playerId": "espn:4278355",
       "value": 4.1,
-      "gp": 22
+      "gp": 27
      }
     ],
     "ast": [
@@ -1191,13 +1191,13 @@
       "player": "Andrew Nembhard",
       "playerId": "espn:4395712",
       "value": 7.6,
-      "gp": 25
+      "gp": 26
      },
      {
       "player": "T.J. McConnell",
       "playerId": "espn:2530530",
-      "value": 4.4,
-      "gp": 15
+      "value": 4.6,
+      "gp": 16
      }
     ]
    }
@@ -1229,12 +1229,12 @@
     "drtg": 26,
     "efg": 22,
     "tov": 26,
-    "orb": 26,
+    "orb": 27,
     "ftr": 20,
     "fg3p": 6,
-    "d_efg": 29,
+    "d_efg": 28,
     "d_tov": 13,
-    "d_orb": 20,
+    "d_orb": 22,
     "d_ftr": 17,
     "d_fg3p": 24,
     "net": 28
@@ -1303,40 +1303,40 @@
    }
   },
   "LAL": {
-   "gp": 29,
+   "gp": 30,
    "w": 23,
-   "l": 6,
-   "pts": 117.4,
-   "oppPts": 111.7,
-   "ortg": 115.3,
-   "drtg": 109.8,
-   "pace": 101.7,
-   "efg": 0.564,
-   "tov": 0.1427,
-   "orb": 0.2865,
-   "ftr": 0.3363,
-   "fg3p": 0.3584,
-   "fg3r": 0.454,
-   "d_efg": 0.5401,
-   "d_tov": 0.1523,
-   "d_orb": 0.3006,
-   "d_ftr": 0.2863,
-   "d_fg3p": 0.3543,
-   "d_fg3r": 0.4397,
-   "net": 5.6,
+   "l": 7,
+   "pts": 117.1,
+   "oppPts": 112.4,
+   "ortg": 115.0,
+   "drtg": 110.3,
+   "pace": 101.8,
+   "efg": 0.5619,
+   "tov": 0.1425,
+   "orb": 0.2848,
+   "ftr": 0.3348,
+   "fg3p": 0.361,
+   "fg3r": 0.4535,
+   "d_efg": 0.5432,
+   "d_tov": 0.1505,
+   "d_orb": 0.2973,
+   "d_ftr": 0.2832,
+   "d_fg3p": 0.3581,
+   "d_fg3r": 0.4419,
+   "net": 4.7,
    "ranks": {
     "ortg": 2,
     "drtg": 10,
     "efg": 2,
-    "tov": 24,
+    "tov": 23,
     "orb": 10,
     "ftr": 2,
-    "fg3p": 15,
-    "d_efg": 14,
+    "fg3p": 13,
+    "d_efg": 16,
     "d_tov": 3,
     "d_orb": 28,
-    "d_ftr": 21,
-    "d_fg3p": 15,
+    "d_ftr": 20,
+    "d_fg3p": 18,
     "net": 6
    },
    "leaders": {
@@ -1344,40 +1344,40 @@
      {
       "player": "Luka Doncic",
       "playerId": "espn:3945274",
-      "value": 36.5,
-      "gp": 24
+      "value": 36.0,
+      "gp": 25
      },
      {
       "player": "Austin Reaves",
       "playerId": "espn:4066457",
-      "value": 25.4,
-      "gp": 23
+      "value": 25.1,
+      "gp": 24
      },
      {
       "player": "Walker Kessler",
       "playerId": "espn:4433136",
-      "value": 12.7,
-      "gp": 28
+      "value": 12.4,
+      "gp": 29
      }
     ],
     "reb": [
      {
       "player": "Walker Kessler",
       "playerId": "espn:4433136",
-      "value": 11.4,
-      "gp": 28
+      "value": 11.2,
+      "gp": 29
      },
      {
       "player": "Luka Doncic",
       "playerId": "espn:3945274",
-      "value": 6.7,
-      "gp": 24
+      "value": 6.5,
+      "gp": 25
      },
      {
       "player": "Jake LaRavia",
       "playerId": "espn:4592691",
-      "value": 4.4,
-      "gp": 28
+      "value": 4.3,
+      "gp": 29
      }
     ],
     "ast": [
@@ -1385,53 +1385,53 @@
       "player": "Luka Doncic",
       "playerId": "espn:3945274",
       "value": 7.8,
-      "gp": 24
+      "gp": 25
      },
      {
       "player": "Austin Reaves",
       "playerId": "espn:4066457",
       "value": 5.2,
-      "gp": 23
+      "gp": 24
      },
      {
       "player": "Quentin Grimes",
       "playerId": "espn:4397014",
       "value": 3.0,
-      "gp": 27
+      "gp": 28
      }
     ]
    }
   },
   "MEM": {
-   "gp": 31,
-   "w": 20,
+   "gp": 32,
+   "w": 21,
    "l": 11,
-   "pts": 114.7,
-   "oppPts": 108.9,
-   "ortg": 113.8,
+   "pts": 115.5,
+   "oppPts": 108.8,
+   "ortg": 114.7,
    "drtg": 108.2,
-   "pace": 100.7,
-   "efg": 0.5466,
-   "tov": 0.1424,
-   "orb": 0.3041,
-   "ftr": 0.255,
-   "fg3p": 0.3699,
-   "fg3r": 0.4406,
-   "d_efg": 0.5205,
-   "d_tov": 0.1298,
-   "d_orb": 0.2665,
-   "d_ftr": 0.2713,
-   "d_fg3p": 0.3332,
-   "d_fg3r": 0.4213,
-   "net": 5.6,
+   "pace": 100.6,
+   "efg": 0.5543,
+   "tov": 0.1434,
+   "orb": 0.3018,
+   "ftr": 0.2598,
+   "fg3p": 0.3756,
+   "fg3r": 0.4439,
+   "d_efg": 0.5206,
+   "d_tov": 0.1311,
+   "d_orb": 0.2676,
+   "d_ftr": 0.273,
+   "d_fg3p": 0.3347,
+   "d_fg3r": 0.4246,
+   "net": 6.6,
    "ranks": {
-    "ortg": 5,
+    "ortg": 3,
     "drtg": 6,
-    "efg": 9,
-    "tov": 23,
-    "orb": 3,
-    "ftr": 23,
-    "fg3p": 5,
+    "efg": 5,
+    "tov": 24,
+    "orb": 4,
+    "ftr": 22,
+    "fg3p": 2,
     "d_efg": 5,
     "d_tov": 17,
     "d_orb": 13,
@@ -1450,48 +1450,48 @@
      {
       "player": "Cedric Coward",
       "playerId": "espn:4903027",
-      "value": 17.7,
-      "gp": 30
+      "value": 17.9,
+      "gp": 31
      },
      {
       "player": "Cameron Boozer",
       "playerId": "espn:5041935",
-      "value": 16.2,
-      "gp": 17
+      "value": 15.8,
+      "gp": 18
      }
     ],
     "reb": [
      {
       "player": "Cameron Boozer",
       "playerId": "espn:5041935",
-      "value": 9.0,
-      "gp": 17
+      "value": 8.8,
+      "gp": 18
      },
      {
       "player": "Cedric Coward",
       "playerId": "espn:4903027",
-      "value": 8.0,
-      "gp": 30
+      "value": 7.8,
+      "gp": 31
      },
      {
       "player": "Zach Edey",
       "playerId": "espn:4600663",
-      "value": 7.1,
-      "gp": 25
+      "value": 7.0,
+      "gp": 26
      }
     ],
     "ast": [
      {
       "player": "Cam Spencer",
       "playerId": "espn:4433083",
-      "value": 5.9,
-      "gp": 31
+      "value": 6.1,
+      "gp": 32
      },
      {
       "player": "Cameron Boozer",
       "playerId": "espn:5041935",
-      "value": 5.1,
-      "gp": 17
+      "value": 5.2,
+      "gp": 18
      },
      {
       "player": "Ty Jerome",
@@ -1525,18 +1525,18 @@
    "d_fg3r": 0.4307,
    "net": 1.7,
    "ranks": {
-    "ortg": 3,
-    "drtg": 17,
+    "ortg": 4,
+    "drtg": 16,
     "efg": 4,
-    "tov": 10,
+    "tov": 9,
     "orb": 23,
     "ftr": 3,
-    "fg3p": 17,
+    "fg3p": 16,
     "d_efg": 23,
     "d_tov": 10,
     "d_orb": 15,
-    "d_ftr": 6,
-    "d_fg3p": 29,
+    "d_ftr": 7,
+    "d_fg3p": 28,
     "net": 13
    },
    "leaders": {
@@ -1603,40 +1603,40 @@
    }
   },
   "MIL": {
-   "gp": 31,
+   "gp": 32,
    "w": 5,
-   "l": 26,
-   "pts": 109.6,
-   "oppPts": 120.4,
-   "ortg": 107.4,
-   "drtg": 118.1,
-   "pace": 102.0,
-   "efg": 0.5275,
-   "tov": 0.1393,
-   "orb": 0.2693,
-   "ftr": 0.2375,
-   "fg3p": 0.3581,
-   "fg3r": 0.4752,
-   "d_efg": 0.5562,
-   "d_tov": 0.1165,
-   "d_orb": 0.2953,
-   "d_ftr": 0.2887,
-   "d_fg3p": 0.3645,
-   "d_fg3r": 0.4538,
+   "l": 27,
+   "pts": 109.2,
+   "oppPts": 119.9,
+   "ortg": 107.1,
+   "drtg": 117.7,
+   "pace": 101.9,
+   "efg": 0.5248,
+   "tov": 0.1389,
+   "orb": 0.2707,
+   "ftr": 0.2357,
+   "fg3p": 0.354,
+   "fg3r": 0.4736,
+   "d_efg": 0.5553,
+   "d_tov": 0.1169,
+   "d_orb": 0.2962,
+   "d_ftr": 0.2896,
+   "d_fg3p": 0.3608,
+   "d_fg3r": 0.4528,
    "net": -10.6,
    "ranks": {
     "ortg": 28,
     "drtg": 30,
-    "efg": 24,
+    "efg": 25,
     "tov": 20,
-    "orb": 17,
+    "orb": 16,
     "ftr": 28,
-    "fg3p": 16,
+    "fg3p": 18,
     "d_efg": 27,
     "d_tov": 30,
     "d_orb": 27,
     "d_ftr": 23,
-    "d_fg3p": 23,
+    "d_fg3p": 21,
     "net": 29
    },
    "leaders": {
@@ -1656,16 +1656,16 @@
      {
       "player": "Kyle Kuzma",
       "playerId": "espn:3134907",
-      "value": 12.7,
-      "gp": 25
+      "value": 13.1,
+      "gp": 26
      }
     ],
     "reb": [
      {
       "player": "Kel'el Ware",
       "playerId": "espn:5105623",
-      "value": 7.8,
-      "gp": 31
+      "value": 8.1,
+      "gp": 32
      },
      {
       "player": "Myles Turner",
@@ -1677,7 +1677,7 @@
       "player": "Brayden Burries",
       "playerId": "espn:5082206",
       "value": 5.6,
-      "gp": 31
+      "gp": 32
      }
     ],
     "ast": [
@@ -1691,52 +1691,52 @@
       "player": "Ryan Rollins",
       "playerId": "espn:4591725",
       "value": 4.3,
-      "gp": 29
+      "gp": 30
      },
      {
       "player": "Ousmane Dieng",
       "playerId": "espn:4997526",
       "value": 3.1,
-      "gp": 21
+      "gp": 22
      }
     ]
    }
   },
   "MIN": {
-   "gp": 30,
-   "w": 20,
+   "gp": 31,
+   "w": 21,
    "l": 10,
-   "pts": 115.9,
-   "oppPts": 108.9,
-   "ortg": 113.1,
-   "drtg": 106.2,
-   "pace": 102.5,
-   "efg": 0.5607,
-   "tov": 0.1365,
-   "orb": 0.2895,
-   "ftr": 0.2836,
-   "fg3p": 0.3899,
-   "fg3r": 0.4052,
-   "d_efg": 0.514,
-   "d_tov": 0.1399,
-   "d_orb": 0.2536,
-   "d_ftr": 0.2656,
-   "d_fg3p": 0.3501,
-   "d_fg3r": 0.3909,
+   "pts": 115.5,
+   "oppPts": 108.5,
+   "ortg": 112.8,
+   "drtg": 105.9,
+   "pace": 102.4,
+   "efg": 0.5597,
+   "tov": 0.1363,
+   "orb": 0.2906,
+   "ftr": 0.2847,
+   "fg3p": 0.3852,
+   "fg3r": 0.4057,
+   "d_efg": 0.5117,
+   "d_tov": 0.1395,
+   "d_orb": 0.2556,
+   "d_ftr": 0.2629,
+   "d_fg3p": 0.3461,
+   "d_fg3r": 0.392,
    "net": 6.9,
    "ranks": {
-    "ortg": 9,
+    "ortg": 11,
     "drtg": 3,
     "efg": 3,
     "tov": 18,
     "orb": 9,
-    "ftr": 14,
+    "ftr": 13,
     "fg3p": 1,
     "d_efg": 4,
     "d_tov": 7,
-    "d_orb": 6,
+    "d_orb": 7,
     "d_ftr": 11,
-    "d_fg3p": 11,
+    "d_fg3p": 7,
     "net": 4
    },
    "leaders": {
@@ -1744,34 +1744,34 @@
      {
       "player": "LaMelo Ball",
       "playerId": "espn:4432816",
-      "value": 19.4,
-      "gp": 23
+      "value": 19.1,
+      "gp": 24
      },
      {
       "player": "Ayo Dosunmu",
       "playerId": "espn:4397002",
-      "value": 18.1,
-      "gp": 30
+      "value": 18.0,
+      "gp": 31
      },
      {
       "player": "Jaden McDaniels",
       "playerId": "espn:4431671",
-      "value": 17.3,
-      "gp": 29
+      "value": 17.0,
+      "gp": 30
      }
     ],
     "reb": [
      {
       "player": "Rudy Gobert",
       "playerId": "espn:3032976",
-      "value": 10.2,
-      "gp": 28
+      "value": 10.4,
+      "gp": 29
      },
      {
       "player": "Jaden McDaniels",
       "playerId": "espn:4431671",
-      "value": 6.6,
-      "gp": 29
+      "value": 6.5,
+      "gp": 30
      },
      {
       "player": "Joan Beringer",
@@ -1784,59 +1784,59 @@
      {
       "player": "LaMelo Ball",
       "playerId": "espn:4432816",
-      "value": 6.4,
-      "gp": 23
+      "value": 6.5,
+      "gp": 24
      },
      {
       "player": "Jaden McDaniels",
       "playerId": "espn:4431671",
       "value": 3.8,
-      "gp": 29
+      "gp": 30
      },
      {
       "player": "Ayo Dosunmu",
       "playerId": "espn:4397002",
-      "value": 3.5,
-      "gp": 30
+      "value": 3.6,
+      "gp": 31
      }
     ]
    }
   },
   "NO": {
-   "gp": 31,
+   "gp": 32,
    "w": 8,
-   "l": 23,
-   "pts": 112.8,
-   "oppPts": 119.0,
-   "ortg": 108.1,
+   "l": 24,
+   "pts": 112.3,
+   "oppPts": 118.6,
+   "ortg": 108.0,
    "drtg": 114.3,
-   "pace": 104.2,
-   "efg": 0.5055,
-   "tov": 0.1309,
-   "orb": 0.2604,
-   "ftr": 0.3452,
-   "fg3p": 0.3365,
-   "fg3r": 0.3487,
-   "d_efg": 0.5513,
-   "d_tov": 0.1378,
-   "d_orb": 0.2845,
-   "d_ftr": 0.3225,
-   "d_fg3p": 0.3487,
-   "d_fg3r": 0.4472,
-   "net": -6.1,
+   "pace": 103.9,
+   "efg": 0.505,
+   "tov": 0.1297,
+   "orb": 0.2598,
+   "ftr": 0.34,
+   "fg3p": 0.3354,
+   "fg3r": 0.3484,
+   "d_efg": 0.5527,
+   "d_tov": 0.1377,
+   "d_orb": 0.283,
+   "d_ftr": 0.3169,
+   "d_fg3p": 0.3495,
+   "d_fg3r": 0.4451,
+   "net": -6.3,
    "ranks": {
-    "ortg": 26,
+    "ortg": 27,
     "drtg": 27,
     "efg": 30,
-    "tov": 16,
+    "tov": 14,
     "orb": 20,
     "ftr": 1,
     "fg3p": 29,
-    "d_efg": 24,
+    "d_efg": 25,
     "d_tov": 11,
     "d_orb": 23,
     "d_ftr": 26,
-    "d_fg3p": 9,
+    "d_fg3p": 10,
     "net": 27
    },
    "leaders": {
@@ -1856,22 +1856,22 @@
      {
       "player": "Jalen Green",
       "playerId": "espn:4437244",
-      "value": 16.0,
-      "gp": 8
+      "value": 16.3,
+      "gp": 9
      }
     ],
     "reb": [
      {
       "player": "Yves Missi",
       "playerId": "espn:5061589",
-      "value": 7.7,
-      "gp": 19
+      "value": 7.6,
+      "gp": 20
      },
      {
       "player": "Derik Queen",
       "playerId": "espn:4869780",
       "value": 7.0,
-      "gp": 31
+      "gp": 32
      },
      {
       "player": "Zion Williamson",
@@ -1885,7 +1885,7 @@
       "player": "Jeremiah Fears",
       "playerId": "espn:5144091",
       "value": 5.3,
-      "gp": 31
+      "gp": 32
      },
      {
       "player": "Dejounte Murray",
@@ -1896,8 +1896,8 @@
      {
       "player": "Jalen Green",
       "playerId": "espn:4437244",
-      "value": 3.9,
-      "gp": 8
+      "value": 3.6,
+      "gp": 9
      }
     ]
    }
@@ -1927,17 +1927,17 @@
    "ranks": {
     "ortg": 19,
     "drtg": 7,
-    "efg": 18,
+    "efg": 19,
     "tov": 7,
     "orb": 18,
     "ftr": 29,
-    "fg3p": 13,
+    "fg3p": 12,
     "d_efg": 6,
     "d_tov": 26,
     "d_orb": 4,
     "d_ftr": 18,
     "d_fg3p": 6,
-    "net": 11
+    "net": 12
    },
    "leaders": {
     "pts": [
@@ -2003,49 +2003,49 @@
    }
   },
   "OKC": {
-   "gp": 29,
-   "w": 15,
+   "gp": 30,
+   "w": 16,
    "l": 14,
-   "pts": 113.4,
-   "oppPts": 111.3,
+   "pts": 113.2,
+   "oppPts": 110.8,
    "ortg": 113.1,
-   "drtg": 111.1,
-   "pace": 100.4,
-   "efg": 0.5318,
-   "tov": 0.1113,
-   "orb": 0.2795,
-   "ftr": 0.2452,
-   "fg3p": 0.3638,
-   "fg3r": 0.3529,
-   "d_efg": 0.531,
-   "d_tov": 0.1286,
-   "d_orb": 0.2827,
-   "d_ftr": 0.234,
-   "d_fg3p": 0.3631,
-   "d_fg3r": 0.4798,
-   "net": 1.9,
+   "drtg": 110.9,
+   "pace": 100.2,
+   "efg": 0.5339,
+   "tov": 0.1121,
+   "orb": 0.2781,
+   "ftr": 0.2418,
+   "fg3p": 0.3642,
+   "fg3r": 0.3539,
+   "d_efg": 0.5296,
+   "d_tov": 0.1274,
+   "d_orb": 0.2813,
+   "d_ftr": 0.2322,
+   "d_fg3p": 0.361,
+   "d_fg3r": 0.475,
+   "net": 2.2,
    "ranks": {
-    "ortg": 11,
+    "ortg": 10,
     "drtg": 13,
-    "efg": 20,
+    "efg": 18,
     "tov": 2,
     "orb": 13,
     "ftr": 26,
     "fg3p": 9,
     "d_efg": 9,
-    "d_tov": 18,
-    "d_orb": 21,
+    "d_tov": 23,
+    "d_orb": 20,
     "d_ftr": 2,
-    "d_fg3p": 21,
-    "net": 12
+    "d_fg3p": 22,
+    "net": 11
    },
    "leaders": {
     "pts": [
      {
       "player": "Shai Gilgeous-Alexander",
       "playerId": "espn:4278073",
-      "value": 30.9,
-      "gp": 28
+      "value": 30.5,
+      "gp": 29
      },
      {
       "player": "Ajay Mitchell",
@@ -2056,8 +2056,8 @@
      {
       "player": "Jared McCain",
       "playerId": "espn:4683778",
-      "value": 15.3,
-      "gp": 29
+      "value": 15.5,
+      "gp": 30
      }
     ],
     "reb": [
@@ -2065,19 +2065,19 @@
       "player": "Isaiah Hartenstein",
       "playerId": "espn:4222252",
       "value": 11.1,
-      "gp": 27
+      "gp": 28
      },
      {
       "player": "Aday Mara",
       "playerId": "espn:5174983",
       "value": 7.7,
-      "gp": 24
+      "gp": 25
      },
      {
       "player": "Shai Gilgeous-Alexander",
       "playerId": "espn:4278073",
       "value": 4.1,
-      "gp": 28
+      "gp": 29
      }
     ],
     "ast": [
@@ -2085,7 +2085,7 @@
       "player": "Shai Gilgeous-Alexander",
       "playerId": "espn:4278073",
       "value": 5.1,
-      "gp": 28
+      "gp": 29
      },
      {
       "player": "Ajay Mitchell",
@@ -2096,8 +2096,8 @@
      {
       "player": "Isaiah Hartenstein",
       "playerId": "espn:4222252",
-      "value": 3.5,
-      "gp": 27
+      "value": 3.6,
+      "gp": 28
      }
     ]
    }
@@ -2133,11 +2133,11 @@
     "ftr": 19,
     "fg3p": 8,
     "d_efg": 11,
-    "d_tov": 22,
+    "d_tov": 21,
     "d_orb": 1,
     "d_ftr": 22,
     "d_fg3p": 25,
-    "net": 14
+    "net": 16
    },
    "leaders": {
     "pts": [
@@ -2225,8 +2225,8 @@
    "d_fg3r": 0.4177,
    "net": -2.3,
    "ranks": {
-    "ortg": 22,
-    "drtg": 20,
+    "ortg": 21,
+    "drtg": 19,
     "efg": 26,
     "tov": 1,
     "orb": 30,
@@ -2303,41 +2303,41 @@
    }
   },
   "PHX": {
-   "gp": 29,
+   "gp": 30,
    "w": 15,
-   "l": 14,
-   "pts": 113.1,
-   "oppPts": 113.7,
-   "ortg": 112.5,
-   "drtg": 113.2,
-   "pace": 100.5,
-   "efg": 0.5438,
-   "tov": 0.1261,
-   "orb": 0.275,
+   "l": 15,
+   "pts": 112.0,
+   "oppPts": 113.6,
+   "ortg": 111.5,
+   "drtg": 113.3,
+   "pace": 100.3,
+   "efg": 0.5395,
+   "tov": 0.1274,
+   "orb": 0.2719,
    "ftr": 0.2567,
-   "fg3p": 0.3628,
-   "fg3r": 0.3923,
-   "d_efg": 0.5444,
-   "d_tov": 0.1381,
-   "d_orb": 0.3111,
-   "d_ftr": 0.2823,
-   "d_fg3p": 0.3733,
-   "d_fg3r": 0.4115,
-   "net": -0.8,
+   "fg3p": 0.3597,
+   "fg3r": 0.3903,
+   "d_efg": 0.5453,
+   "d_tov": 0.1389,
+   "d_orb": 0.3116,
+   "d_ftr": 0.2814,
+   "d_fg3p": 0.3755,
+   "d_fg3r": 0.4078,
+   "net": -1.7,
    "ranks": {
-    "ortg": 12,
+    "ortg": 16,
     "drtg": 21,
-    "efg": 15,
-    "tov": 8,
+    "efg": 16,
+    "tov": 11,
     "orb": 15,
-    "ftr": 22,
-    "fg3p": 11,
-    "d_efg": 18,
-    "d_tov": 9,
+    "ftr": 23,
+    "fg3p": 14,
+    "d_efg": 19,
+    "d_tov": 8,
     "d_orb": 30,
     "d_ftr": 19,
     "d_fg3p": 27,
-    "net": 19
+    "net": 20
    },
    "leaders": {
     "pts": [
@@ -2345,7 +2345,7 @@
       "player": "Devin Booker",
       "playerId": "espn:3136193",
       "value": 26.5,
-      "gp": 29
+      "gp": 30
      },
      {
       "player": "Dillon Brooks",
@@ -2356,36 +2356,36 @@
      {
       "player": "Miles Bridges",
       "playerId": "espn:4066383",
-      "value": 15.3,
-      "gp": 29
+      "value": 15.1,
+      "gp": 30
      }
     ],
     "reb": [
      {
       "player": "Miles Bridges",
       "playerId": "espn:4066383",
-      "value": 6.6,
-      "gp": 29
+      "value": 6.5,
+      "gp": 30
      },
      {
       "player": "Khaman Maluach",
       "playerId": "espn:5203685",
-      "value": 6.6,
-      "gp": 29
+      "value": 6.5,
+      "gp": 30
      },
      {
       "player": "Oso Ighodaro",
       "playerId": "espn:4601023",
       "value": 5.0,
-      "gp": 27
+      "gp": 28
      }
     ],
     "ast": [
      {
       "player": "Devin Booker",
       "playerId": "espn:3136193",
-      "value": 5.1,
-      "gp": 29
+      "value": 5.0,
+      "gp": 30
      },
      {
       "player": "Collin Gillespie",
@@ -2397,46 +2397,46 @@
       "player": "Dejounte Murray",
       "playerId": "espn:3907497",
       "value": 3.0,
-      "gp": 7
+      "gp": 8
      }
     ]
    }
   },
   "POR": {
-   "gp": 29,
+   "gp": 30,
    "w": 17,
-   "l": 12,
-   "pts": 113.2,
-   "oppPts": 110.5,
-   "ortg": 110.8,
-   "drtg": 108.0,
-   "pace": 102.2,
-   "efg": 0.5328,
-   "tov": 0.1404,
-   "orb": 0.2971,
-   "ftr": 0.3053,
-   "fg3p": 0.3446,
-   "fg3r": 0.4999,
-   "d_efg": 0.5101,
-   "d_tov": 0.1254,
-   "d_orb": 0.2513,
-   "d_ftr": 0.3174,
-   "d_fg3p": 0.3432,
-   "d_fg3r": 0.4068,
-   "net": 2.7,
+   "l": 13,
+   "pts": 112.9,
+   "oppPts": 110.4,
+   "ortg": 110.2,
+   "drtg": 107.7,
+   "pace": 102.5,
+   "efg": 0.5312,
+   "tov": 0.1406,
+   "orb": 0.2928,
+   "ftr": 0.3015,
+   "fg3p": 0.3428,
+   "fg3r": 0.503,
+   "d_efg": 0.5066,
+   "d_tov": 0.1259,
+   "d_orb": 0.2565,
+   "d_ftr": 0.314,
+   "d_fg3p": 0.3405,
+   "d_fg3r": 0.4088,
+   "net": 2.6,
    "ranks": {
-    "ortg": 20,
-    "drtg": 5,
-    "efg": 19,
+    "ortg": 22,
+    "drtg": 4,
+    "efg": 21,
     "tov": 21,
-    "orb": 6,
+    "orb": 8,
     "ftr": 4,
     "fg3p": 23,
-    "d_efg": 3,
+    "d_efg": 1,
     "d_tov": 24,
-    "d_orb": 5,
+    "d_orb": 8,
     "d_ftr": 25,
-    "d_fg3p": 5,
+    "d_fg3p": 4,
     "net": 9
    },
    "leaders": {
@@ -2444,8 +2444,8 @@
      {
       "player": "Deni Avdija",
       "playerId": "espn:4683021",
-      "value": 23.3,
-      "gp": 27
+      "value": 23.4,
+      "gp": 28
      },
      {
       "player": "Damian Lillard",
@@ -2464,28 +2464,28 @@
      {
       "player": "Donovan Clingan",
       "playerId": "espn:5105565",
-      "value": 10.9,
-      "gp": 29
+      "value": 10.7,
+      "gp": 30
      },
      {
       "player": "Deni Avdija",
       "playerId": "espn:4683021",
-      "value": 7.4,
-      "gp": 27
+      "value": 7.5,
+      "gp": 28
      },
      {
       "player": "Robert Williams III",
       "playerId": "espn:4066211",
-      "value": 6.4,
-      "gp": 23
+      "value": 6.5,
+      "gp": 24
      }
     ],
     "ast": [
      {
       "player": "Deni Avdija",
       "playerId": "espn:4683021",
-      "value": 6.3,
-      "gp": 27
+      "value": 6.4,
+      "gp": 28
      },
      {
       "player": "Ja Morant",
@@ -2497,7 +2497,7 @@
       "player": "Jrue Holiday",
       "playerId": "espn:3995",
       "value": 4.7,
-      "gp": 24
+      "gp": 25
      }
     ]
    }
@@ -2525,19 +2525,19 @@
    "d_fg3r": 0.3994,
    "net": 9.2,
    "ranks": {
-    "ortg": 6,
-    "drtg": 1,
-    "efg": 21,
+    "ortg": 5,
+    "drtg": 2,
+    "efg": 20,
     "tov": 3,
-    "orb": 16,
+    "orb": 17,
     "ftr": 12,
-    "fg3p": 26,
-    "d_efg": 1,
-    "d_tov": 19,
+    "fg3p": 27,
+    "d_efg": 2,
+    "d_tov": 18,
     "d_orb": 3,
     "d_ftr": 1,
     "d_fg3p": 14,
-    "net": 3
+    "net": 2
    },
    "leaders": {
     "pts": [
@@ -2603,40 +2603,40 @@
    }
   },
   "SAC": {
-   "gp": 28,
+   "gp": 29,
    "w": 4,
-   "l": 24,
-   "pts": 106.6,
-   "oppPts": 118.8,
-   "ortg": 104.7,
+   "l": 25,
+   "pts": 106.8,
+   "oppPts": 118.7,
+   "ortg": 104.9,
    "drtg": 116.5,
-   "pace": 102.0,
-   "efg": 0.5143,
-   "tov": 0.1448,
-   "orb": 0.257,
-   "ftr": 0.2532,
-   "fg3p": 0.3383,
-   "fg3r": 0.3932,
-   "d_efg": 0.5588,
-   "d_tov": 0.1225,
-   "d_orb": 0.2643,
-   "d_ftr": 0.3244,
-   "d_fg3p": 0.357,
-   "d_fg3r": 0.43,
-   "net": -11.8,
+   "pace": 101.9,
+   "efg": 0.5163,
+   "tov": 0.1452,
+   "orb": 0.2551,
+   "ftr": 0.2511,
+   "fg3p": 0.3395,
+   "fg3r": 0.3928,
+   "d_efg": 0.5597,
+   "d_tov": 0.1244,
+   "d_orb": 0.2698,
+   "d_ftr": 0.3305,
+   "d_fg3p": 0.3558,
+   "d_fg3r": 0.4279,
+   "net": -11.6,
    "ranks": {
     "ortg": 30,
     "drtg": 29,
-    "efg": 29,
+    "efg": 28,
     "tov": 25,
     "orb": 22,
     "ftr": 24,
-    "fg3p": 25,
-    "d_efg": 30,
+    "fg3p": 24,
+    "d_efg": 29,
     "d_tov": 25,
-    "d_orb": 12,
-    "d_ftr": 27,
-    "d_fg3p": 17,
+    "d_orb": 14,
+    "d_ftr": 29,
+    "d_fg3p": 15,
     "net": 30
    },
    "leaders": {
@@ -2644,100 +2644,100 @@
      {
       "player": "Darius Acuff Jr.",
       "playerId": "espn:5142620",
-      "value": 24.5,
-      "gp": 28
+      "value": 24.6,
+      "gp": 29
      },
      {
       "player": "Zach LaVine",
       "playerId": "espn:3064440",
-      "value": 19.5,
-      "gp": 21
+      "value": 19.7,
+      "gp": 22
      },
      {
       "player": "De'Andre Hunter",
       "playerId": "espn:4065732",
-      "value": 15.0,
-      "gp": 26
+      "value": 14.7,
+      "gp": 27
      }
     ],
     "reb": [
      {
       "player": "Domantas Sabonis",
       "playerId": "espn:3155942",
-      "value": 12.9,
-      "gp": 27
+      "value": 12.7,
+      "gp": 28
      },
      {
       "player": "Precious Achiuwa",
       "playerId": "espn:4431679",
       "value": 5.7,
-      "gp": 25
+      "gp": 26
      },
      {
       "player": "De'Andre Hunter",
       "playerId": "espn:4065732",
-      "value": 4.7,
-      "gp": 26
+      "value": 4.6,
+      "gp": 27
      }
     ],
     "ast": [
      {
       "player": "Darius Acuff Jr.",
       "playerId": "espn:5142620",
-      "value": 7.1,
-      "gp": 28
+      "value": 7.3,
+      "gp": 29
      },
      {
       "player": "Domantas Sabonis",
       "playerId": "espn:3155942",
-      "value": 4.5,
-      "gp": 27
+      "value": 4.4,
+      "gp": 28
      },
      {
       "player": "Malik Monk",
       "playerId": "espn:4066262",
       "value": 3.0,
-      "gp": 24
+      "gp": 25
      }
     ]
    }
   },
   "TOR": {
-   "gp": 29,
+   "gp": 30,
    "w": 12,
-   "l": 17,
-   "pts": 111.6,
-   "oppPts": 111.4,
-   "ortg": 111.8,
-   "drtg": 112.0,
+   "l": 18,
+   "pts": 111.3,
+   "oppPts": 112.4,
+   "ortg": 111.6,
+   "drtg": 113.0,
    "pace": 99.8,
-   "efg": 0.5195,
-   "tov": 0.1172,
-   "orb": 0.2941,
-   "ftr": 0.2922,
-   "fg3p": 0.3366,
-   "fg3r": 0.3723,
-   "d_efg": 0.5572,
-   "d_tov": 0.1552,
-   "d_orb": 0.2737,
-   "d_ftr": 0.3374,
-   "d_fg3p": 0.3732,
-   "d_fg3r": 0.4098,
-   "net": -0.2,
+   "efg": 0.5196,
+   "tov": 0.1191,
+   "orb": 0.2944,
+   "ftr": 0.2932,
+   "fg3p": 0.338,
+   "fg3r": 0.3774,
+   "d_efg": 0.5651,
+   "d_tov": 0.1558,
+   "d_orb": 0.2722,
+   "d_ftr": 0.3399,
+   "d_fg3p": 0.3791,
+   "d_fg3r": 0.4144,
+   "net": -1.4,
    "ranks": {
     "ortg": 15,
-    "drtg": 15,
+    "drtg": 20,
     "efg": 27,
     "tov": 4,
-    "orb": 8,
-    "ftr": 10,
-    "fg3p": 28,
-    "d_efg": 28,
+    "orb": 7,
+    "ftr": 9,
+    "fg3p": 26,
+    "d_efg": 30,
     "d_tov": 1,
-    "d_orb": 17,
+    "d_orb": 16,
     "d_ftr": 30,
-    "d_fg3p": 26,
-    "net": 17
+    "d_fg3p": 29,
+    "net": 18
    },
    "leaders": {
     "pts": [
@@ -2751,13 +2751,13 @@
       "player": "RJ Barrett",
       "playerId": "espn:4395625",
       "value": 19.3,
-      "gp": 20
+      "gp": 21
      },
      {
       "player": "Immanuel Quickley",
       "playerId": "espn:4395724",
-      "value": 18.0,
-      "gp": 26
+      "value": 17.8,
+      "gp": 27
      }
     ],
     "reb": [
@@ -2776,22 +2776,22 @@
      {
       "player": "RJ Barrett",
       "playerId": "espn:4395625",
-      "value": 6.0,
-      "gp": 20
+      "value": 5.9,
+      "gp": 21
      }
     ],
     "ast": [
      {
       "player": "Immanuel Quickley",
       "playerId": "espn:4395724",
-      "value": 7.2,
-      "gp": 26
+      "value": 7.0,
+      "gp": 27
      },
      {
       "player": "Jamal Shead",
       "playerId": "espn:4432241",
       "value": 5.9,
-      "gp": 29
+      "gp": 30
      },
      {
       "player": "Scottie Barnes",
@@ -2827,15 +2827,15 @@
    "ranks": {
     "ortg": 25,
     "drtg": 23,
-    "efg": 16,
+    "efg": 14,
     "tov": 28,
     "orb": 25,
     "ftr": 8,
-    "fg3p": 18,
+    "fg3p": 19,
     "d_efg": 12,
     "d_tov": 28,
-    "d_orb": 7,
-    "d_ftr": 28,
+    "d_orb": 5,
+    "d_ftr": 27,
     "d_fg3p": 12,
     "net": 25
    },
@@ -2925,18 +2925,18 @@
    "d_fg3r": 0.4223,
    "net": -6.1,
    "ranks": {
-    "ortg": 27,
+    "ortg": 26,
     "drtg": 25,
-    "efg": 25,
+    "efg": 24,
     "tov": 13,
-    "orb": 27,
-    "ftr": 9,
-    "fg3p": 20,
-    "d_efg": 13,
+    "orb": 28,
+    "ftr": 10,
+    "fg3p": 21,
+    "d_efg": 14,
     "d_tov": 29,
-    "d_orb": 24,
+    "d_orb": 25,
     "d_ftr": 3,
-    "d_fg3p": 22,
+    "d_fg3p": 23,
     "net": 26
    },
    "leaders": {
