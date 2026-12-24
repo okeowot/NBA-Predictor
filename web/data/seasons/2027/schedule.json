@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-23T23:45:10Z",
+ "updatedAt": "2026-12-24T02:33:09Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -5703,8 +5703,11 @@
    "away": "CLE",
    "home": "WSH",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 125,
+    "home": 112
+   }
   },
   {
    "id": "2026-12-23_CHA_ORL",
@@ -5723,8 +5726,11 @@
    "away": "DET",
    "home": "ATL",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 102,
+    "home": 129
+   }
   },
   {
    "id": "2026-12-23_HOU_PHI",

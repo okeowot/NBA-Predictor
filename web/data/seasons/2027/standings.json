@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-23T23:45:09Z",
+ "updatedAt": "2026-12-24T02:33:08Z",
  "teams": [
   {
    "team": "LAL",
@@ -67,6 +67,14 @@
    "pa": 3376
   },
   {
+   "team": "ATL",
+   "conference": "East",
+   "w": 18,
+   "l": 11,
+   "pf": 3313,
+   "pa": 3232
+  },
+  {
    "team": "DAL",
    "conference": "West",
    "w": 17,
@@ -75,28 +83,20 @@
    "pa": 3133
   },
   {
-   "team": "ATL",
-   "conference": "East",
-   "w": 17,
-   "l": 11,
-   "pf": 3184,
-   "pa": 3130
-  },
-  {
-   "team": "DET",
-   "conference": "East",
-   "w": 17,
-   "l": 12,
-   "pf": 3236,
-   "pa": 3121
-  },
-  {
    "team": "POR",
    "conference": "West",
    "w": 17,
    "l": 12,
    "pf": 3282,
    "pa": 3204
+  },
+  {
+   "team": "DET",
+   "conference": "East",
+   "w": 17,
+   "l": 13,
+   "pf": 3338,
+   "pa": 3250
   },
   {
    "team": "DEN",
@@ -149,10 +149,10 @@
   {
    "team": "CLE",
    "conference": "East",
-   "w": 13,
+   "w": 14,
    "l": 17,
-   "pf": 3450,
-   "pa": 3510
+   "pf": 3575,
+   "pa": 3622
   },
   {
    "team": "TOR",
@@ -187,20 +187,20 @@
    "pa": 3331
   },
   {
-   "team": "WSH",
-   "conference": "East",
-   "w": 11,
-   "l": 19,
-   "pf": 3264,
-   "pa": 3442
-  },
-  {
    "team": "CHA",
    "conference": "East",
    "w": 10,
    "l": 18,
    "pf": 2910,
    "pa": 3037
+  },
+  {
+   "team": "WSH",
+   "conference": "East",
+   "w": 11,
+   "l": 20,
+   "pf": 3376,
+   "pa": 3567
   },
   {
    "team": "NO",
