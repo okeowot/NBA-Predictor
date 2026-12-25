@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "capturedAt": "2026-12-25T21:17:41Z",
+ "capturedAt": "2026-12-25T23:26:43Z",
  "players": [
   {
    "team": "ATL",
@@ -85,22 +85,22 @@
   {
    "team": "CHA",
    "playerId": "espn:None",
-   "player": "Moussa Diabate",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Diabate (concussion) is out for Wednesday's game against the Magic.",
-   "returnDate": "2026-12-26",
-   "updated": "2026-12-25T15:45Z"
+   "player": "Coby White",
+   "position": "G",
+   "status": "Out",
+   "note": "White (groin) has been ruled out for Saturday's game against the Hawks.",
+   "returnDate": "2026-12-27",
+   "updated": "2026-12-25T22:36Z"
   },
   {
    "team": "CHA",
    "playerId": "espn:None",
-   "player": "Coby White",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "White won't return to Wednesday's game against the Magic due to a left groin injury.",
-   "returnDate": "2026-12-26",
-   "updated": "2026-12-24T01:36Z"
+   "player": "Moussa Diabate",
+   "position": "F",
+   "status": "Out",
+   "note": "Diabate (concussion) has been ruled out for Saturday's game against the Hawks.",
+   "returnDate": "2026-12-27",
+   "updated": "2026-12-25T22:28Z"
   },
   {
    "team": "CHA",
@@ -108,9 +108,9 @@
    "player": "Grayson Allen",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Allen won't return to Wednesday's game against the Magic due to a right knee injury. He'll finish with zero points (0-4 FG, 0-1 3Pt), one rebound, one assist and one steal in eight minutes.",
+   "note": "Allen (knee) is listed as questionable for Saturday's game against the Hawks.",
    "returnDate": "2026-12-26",
-   "updated": "2026-12-24T01:33Z"
+   "updated": "2026-12-25T22:25Z"
   },
   {
    "team": "CHA",
@@ -125,12 +125,22 @@
   {
    "team": "CHI",
    "playerId": "espn:None",
+   "player": "Jalen Smith",
+   "position": "F",
+   "status": "Out",
+   "note": "Smith (calf) has been ruled out for Saturday's game against the Pistons.",
+   "returnDate": "2026-12-29",
+   "updated": "2026-12-25T23:13Z"
+  },
+  {
+   "team": "CHI",
+   "playerId": "espn:None",
    "player": "Noa Essengue",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Essengue (hip) has been ruled out for Wednesday's game at Miami.",
+   "note": "Essengue (hip) is questionable for Saturday's game against the Pistons.",
    "returnDate": "2026-12-26",
-   "updated": "2026-12-25T16:06Z"
+   "updated": "2026-12-25T23:06Z"
   },
   {
    "team": "CHI",
@@ -151,16 +161,6 @@
    "note": "Wilson (hand) has been ruled out for Wednesday's game against Miami.",
    "returnDate": "2026-12-26",
    "updated": "2026-12-23T16:27Z"
-  },
-  {
-   "team": "CHI",
-   "playerId": "espn:None",
-   "player": "Jalen Smith",
-   "position": "F",
-   "status": "Out",
-   "note": "Smith (left calf strain) is out for Wednesday's game against the Heat.",
-   "returnDate": "2026-12-26",
-   "updated": "2026-12-22T19:51Z"
   },
   {
    "team": "CLE",
@@ -298,9 +298,9 @@
    "player": "Jalen Duren",
    "position": "C",
    "status": "Out",
-   "note": "Duren (right hamstring injury management) is out for Wednesday's game against the Hawks.",
-   "returnDate": "2026-12-26",
-   "updated": "2026-12-23T18:36Z"
+   "note": "Duren (hamstring) has been ruled out for Saturday's game against the Bulls",
+   "returnDate": "2026-12-27",
+   "updated": "2026-12-25T22:58Z"
   },
   {
    "team": "DET",
@@ -665,22 +665,12 @@
   {
    "team": "NO",
    "playerId": "espn:None",
-   "player": "Zion Williamson",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans.",
-   "returnDate": "2026-12-26",
-   "updated": "2026-12-25T15:53Z"
-  },
-  {
-   "team": "NO",
-   "playerId": "espn:None",
    "player": "Karlo Matkovic",
    "position": "F",
    "status": "Out",
-   "note": "Matkovic (Achilles) has been ruled out for Wednesday's game against the Thunder.",
+   "note": "Matkovic (Achilles) is listed as questionable for Saturday's game against Brooklyn.",
    "returnDate": "2026-12-26",
-   "updated": "2026-12-23T17:46Z"
+   "updated": "2026-12-25T22:48Z"
   },
   {
    "team": "NO",
@@ -688,9 +678,19 @@
    "player": "Bennedict Mathurin",
    "position": "G",
    "status": "Out",
-   "note": "Mathurin (foot) won't play in Sunday's game versus San Antonio.",
-   "returnDate": "2026-12-28",
-   "updated": "2026-12-19T22:31Z"
+   "note": "Mathurin (foot) is questionable for Saturday's game against the Nets.",
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-25T22:45Z"
+  },
+  {
+   "team": "NO",
+   "playerId": "espn:None",
+   "player": "Zion Williamson",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans.",
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-25T15:53Z"
   },
   {
    "team": "NY",
@@ -788,9 +788,9 @@
    "player": "Jase Richardson",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Richardson (concussion) has been ruled out for Wednesday's game against Charlotte.",
+   "note": "Richardson (concussion) is questionable for Saturday's game against the Raptors.",
    "returnDate": "2026-12-26",
-   "updated": "2026-12-25T15:57Z"
+   "updated": "2026-12-25T22:06Z"
   },
   {
    "team": "ORL",
@@ -865,16 +865,6 @@
   {
    "team": "PHI",
    "playerId": "espn:None",
-   "player": "LeBron James",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "James (back) is probable for Friday's game against the Lakers.",
-   "returnDate": "2026-12-25",
-   "updated": "2026-12-25T01:07Z"
-  },
-  {
-   "team": "PHI",
-   "playerId": "espn:None",
    "player": "Ariel Hukporti",
    "position": "C",
    "status": "Out",
@@ -921,16 +911,6 @@
    "note": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
    "returnDate": "2027-02-03",
    "updated": "2026-09-11T16:03Z"
-  },
-  {
-   "team": "POR",
-   "playerId": "espn:None",
-   "player": "Ja Morant",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Morant (nose) is out for Wednesday's game against the Celtics.",
-   "returnDate": "2026-12-26",
-   "updated": "2026-12-25T15:43Z"
   },
   {
    "team": "POR",
@@ -1038,9 +1018,9 @@
    "player": "Jamison Battle",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' official site reports.",
+   "note": "Battle (ankle) is considered questionable for Saturday's game against the Magic.",
    "returnDate": "2026-12-26",
-   "updated": "2026-12-25T15:56Z"
+   "updated": "2026-12-25T22:11Z"
   },
   {
    "team": "TOR",
@@ -1048,9 +1028,9 @@
    "player": "Jakob Poeltl",
    "position": "C",
    "status": "Out",
-   "note": "Poeltl (oblique) has been ruled out for Wednesday's game at Memphis, Vivek Jacob of the Raptors' official site reports.",
+   "note": "Poeltl (oblique) is questionable for Saturday's game against Orlando.",
    "returnDate": "2026-12-26",
-   "updated": "2026-12-23T23:39Z"
+   "updated": "2026-12-25T21:55Z"
   },
   {
    "team": "TOR",
@@ -1108,9 +1088,19 @@
    "player": "Anthony Davis",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Davis (back) has been ruled out for Wednesday's game against Cleveland.",
+   "note": "Davis (back) is listed as questionable for Saturday's game against the Trail Blazers.",
    "returnDate": "2026-12-26",
-   "updated": "2026-12-25T15:44Z"
+   "updated": "2026-12-25T21:54Z"
+  },
+  {
+   "team": "WSH",
+   "playerId": "espn:None",
+   "player": "Kyshawn George",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "George (groin) is questionable for Saturday's game against Portland.",
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-25T21:52Z"
   },
   {
    "team": "WSH",
@@ -1119,7 +1109,7 @@
    "position": "F",
    "status": "Out",
    "note": "Vukcevic (hip) has been ruled out for Thursday's game at Miami.",
-   "returnDate": "2026-12-26",
+   "returnDate": "2026-12-27",
    "updated": "2026-12-02T20:48Z"
   },
   {
