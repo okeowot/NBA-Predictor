@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "capturedAt": "2026-12-24T23:28:22Z",
+ "capturedAt": "2026-12-25T02:30:22Z",
  "players": [
   {
    "team": "ATL",
@@ -255,12 +255,32 @@
   {
    "team": "DEN",
    "playerId": "espn:None",
+   "player": "Spencer Jones",
+   "position": "F",
+   "status": "Out",
+   "note": "Jones (thumb) has been ruled out for Friday's game against Golden State.",
+   "returnDate": "2026-12-27",
+   "updated": "2026-12-25T01:03Z"
+  },
+  {
+   "team": "DEN",
+   "playerId": "espn:None",
    "player": "Trevon Brazile",
    "position": "F",
    "status": "Out",
-   "note": "Brazile (thumb) will remain on the inactive list for Wednesday's game against the Lakers.",
-   "returnDate": "2026-12-25",
-   "updated": "2026-12-23T01:03Z"
+   "note": "Brazile (thumb) has been ruled out for Friday's game against Golden State.",
+   "returnDate": "2026-12-27",
+   "updated": "2026-12-25T00:53Z"
+  },
+  {
+   "team": "DEN",
+   "playerId": "espn:None",
+   "player": "DeMar DeRozan",
+   "position": "G",
+   "status": "Out",
+   "note": "DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports.",
+   "returnDate": "2027-01-02",
+   "updated": "2026-12-24T23:30Z"
   },
   {
    "team": "DET",
@@ -298,9 +318,29 @@
    "player": "De'Anthony Melton",
    "position": "G",
    "status": "Out",
-   "note": "Melton (left knee injury management) is out for Wednesday's game against the Clippers.",
+   "note": "Melton (knee) has been ruled out for Friday's game against Denver.",
+   "returnDate": "2026-12-27",
+   "updated": "2026-12-25T00:52Z"
+  },
+  {
+   "team": "GS",
+   "playerId": "espn:None",
+   "player": "Draymond Green",
+   "position": "F",
+   "status": "Out",
+   "note": "Green (abdomen) is probable for Friday's game against the Nuggets.",
    "returnDate": "2026-12-25",
-   "updated": "2026-12-23T20:54Z"
+   "updated": "2026-12-25T00:48Z"
+  },
+  {
+   "team": "GS",
+   "playerId": "espn:None",
+   "player": "Stephen Curry",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Curry (elbow) is questionable for Friday's game against Denver.",
+   "returnDate": "2026-12-25",
+   "updated": "2026-12-25T00:43Z"
   },
   {
    "team": "GS",
@@ -437,10 +477,10 @@
    "playerId": "espn:None",
    "player": "Luka Doncic",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Dave McMenamin of ESPN.com reports that no medical imaging is expected to be necessary for Doncic after he left Wednesday's game with a right quad contusion, per a source familiar with the injury.",
-   "returnDate": "2026-12-25",
-   "updated": "2026-12-24T05:47Z"
+   "status": "Out",
+   "note": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers.",
+   "returnDate": "2026-12-27",
+   "updated": "2026-12-25T01:17Z"
   },
   {
    "team": "MEM",
@@ -555,6 +595,16 @@
   {
    "team": "MIN",
    "playerId": "espn:None",
+   "player": "Donte DiVincenzo",
+   "position": "G",
+   "status": "Out",
+   "note": "DiVincenzo (Achilles) is listed as questionable for Friday's game against Oklahoma City.",
+   "returnDate": "2026-12-25",
+   "updated": "2026-12-24T23:22Z"
+  },
+  {
+   "team": "MIN",
+   "playerId": "espn:None",
    "player": "Terrence Shannon Jr.",
    "position": "G",
    "status": "Out",
@@ -591,16 +641,6 @@
    "note": "Kuminga (right foot / heel injury management) is questionable for Friday's game against the Thunder.",
    "returnDate": "2026-12-25",
    "updated": "2026-12-24T23:06Z"
-  },
-  {
-   "team": "MIN",
-   "playerId": "espn:None",
-   "player": "Donte DiVincenzo",
-   "position": "G",
-   "status": "Out",
-   "note": "DiVincenzo (Achilles) will make his season debut Friday against Oklahoma City, Shams Charania and Dave McMenamin of ESPN report.",
-   "returnDate": "2026-12-25",
-   "updated": "2026-12-24T23:04Z"
   },
   {
    "team": "MIN",
@@ -815,12 +855,22 @@
   {
    "team": "PHI",
    "playerId": "espn:None",
+   "player": "Adem Bona",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Bona (hamstring) is probable for Friday's game against the Lakers.",
+   "returnDate": "2026-12-25",
+   "updated": "2026-12-25T01:23Z"
+  },
+  {
+   "team": "PHI",
+   "playerId": "espn:None",
    "player": "LeBron James",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "James (back) won't play in Wednesday's game against the Rockets.",
+   "note": "James (back) is probable for Friday's game against the Lakers.",
    "returnDate": "2026-12-25",
-   "updated": "2026-12-24T18:41Z"
+   "updated": "2026-12-25T01:07Z"
   },
   {
    "team": "PHI",
