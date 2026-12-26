@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-25T23:27:16Z",
+ "updatedAt": "2026-12-26T02:18:05Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -5924,8 +5924,11 @@
    "away": "PHI",
    "home": "LAL",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 126,
+    "home": 104
+   }
   },
   {
    "id": "2026-12-25_OKC_MIN",

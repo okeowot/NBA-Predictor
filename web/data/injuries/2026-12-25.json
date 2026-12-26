@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "capturedAt": "2026-12-25T23:26:43Z",
+ "capturedAt": "2026-12-26T02:17:31Z",
  "players": [
   {
    "team": "ATL",
@@ -125,6 +125,26 @@
   {
    "team": "CHI",
    "playerId": "espn:None",
+   "player": "Caleb Wilson",
+   "position": "F",
+   "status": "Out",
+   "note": "Wilson (hand) is listed as questionable for Saturday's game against Detroit.",
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-25T23:49Z"
+  },
+  {
+   "team": "CHI",
+   "playerId": "espn:None",
+   "player": "Patrick Williams",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Williams (hamstring) is listed as questionable for Saturday's game against Detroit.",
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-25T23:18Z"
+  },
+  {
+   "team": "CHI",
+   "playerId": "espn:None",
    "player": "Jalen Smith",
    "position": "F",
    "status": "Out",
@@ -141,26 +161,6 @@
    "note": "Essengue (hip) is questionable for Saturday's game against the Pistons.",
    "returnDate": "2026-12-26",
    "updated": "2026-12-25T23:06Z"
-  },
-  {
-   "team": "CHI",
-   "playerId": "espn:None",
-   "player": "Patrick Williams",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Williams (hamstring) has been ruled out for Wednesday's game at Miami.",
-   "returnDate": "2026-12-26",
-   "updated": "2026-12-25T16:05Z"
-  },
-  {
-   "team": "CHI",
-   "playerId": "espn:None",
-   "player": "Caleb Wilson",
-   "position": "F",
-   "status": "Out",
-   "note": "Wilson (hand) has been ruled out for Wednesday's game against Miami.",
-   "returnDate": "2026-12-26",
-   "updated": "2026-12-23T16:27Z"
   },
   {
    "team": "CLE",
@@ -188,19 +188,9 @@
    "player": "Tobi Lawal",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings.",
+   "note": "Lawal (ankle) is questionable for Saturday's game against the Suns.",
    "returnDate": "2026-12-26",
-   "updated": "2026-12-25T16:03Z"
-  },
-  {
-   "team": "DAL",
-   "playerId": "espn:None",
-   "player": "Naji Marshall",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings.",
-   "returnDate": "2026-12-26",
-   "updated": "2026-12-25T16:02Z"
+   "updated": "2026-12-25T23:42Z"
   },
   {
    "team": "DAL",
@@ -208,9 +198,29 @@
    "player": "Tarik Biberovic",
    "position": "F",
    "status": "Out",
-   "note": "Biberovic (heel) has been ruled out for Wednesday's game against the Kings.",
+   "note": "Biberovic (heel) is questionable for Saturday's game against Phoenix.",
    "returnDate": "2026-12-26",
-   "updated": "2026-12-24T02:50Z"
+   "updated": "2026-12-25T23:35Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
+   "player": "Naji Marshall",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Marshall (shoulder) is questionable for Saturday's game against the Suns.",
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-25T23:31Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
+   "player": "Kyrie Irving",
+   "position": "G",
+   "status": "Out",
+   "note": "Irving (knee) has been ruled out for Saturday's game against the Suns.",
+   "returnDate": "2026-12-29",
+   "updated": "2026-12-25T23:27Z"
   },
   {
    "team": "DAL",
@@ -221,16 +231,6 @@
    "note": "Howard (knee) has been ruled out for Wednesday's game against the Kings.",
    "returnDate": "2026-12-29",
    "updated": "2026-12-23T21:07Z"
-  },
-  {
-   "team": "DAL",
-   "playerId": "espn:None",
-   "player": "Kyrie Irving",
-   "position": "G",
-   "status": "Out",
-   "note": "Head coach Dusty May said Monday that Irving (knee) won't play in either leg of Dallas' upcoming back-to-back set Tuesday and Wednesday, Christian Clark of The Athletic reports.",
-   "returnDate": "2026-12-26",
-   "updated": "2026-12-21T17:13Z"
   },
   {
    "team": "DAL",
@@ -435,32 +435,22 @@
   {
    "team": "LAC",
    "playerId": "espn:None",
-   "player": "Isaiah Jackson",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
-   "returnDate": "2026-12-26",
-   "updated": "2026-12-25T16:10Z"
-  },
-  {
-   "team": "LAC",
-   "playerId": "espn:None",
-   "player": "Keaton Wagler",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports.",
-   "returnDate": "2026-12-26",
-   "updated": "2026-12-25T16:09Z"
-  },
-  {
-   "team": "LAC",
-   "playerId": "espn:None",
    "player": "Darius Garland",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports.",
-   "returnDate": "2026-12-26",
-   "updated": "2026-12-24T15:59Z"
+   "status": "Out",
+   "note": "Garland (ankle) is listed as out for Saturday's game versus Memphis.",
+   "returnDate": "2026-12-27",
+   "updated": "2026-12-26T01:43Z"
+  },
+  {
+   "team": "LAC",
+   "playerId": "espn:None",
+   "player": "Isaiah Jackson",
+   "position": "F",
+   "status": "Out",
+   "note": "Jackson (illness) has been ruled out for Saturday's game against the Grizzlies.",
+   "returnDate": "2026-12-27",
+   "updated": "2026-12-26T01:37Z"
   },
   {
    "team": "LAC",
@@ -498,9 +488,9 @@
    "player": "Quinten Post",
    "position": "C",
    "status": "Out",
-   "note": "Post (ankle) has been ruled out for Wednesday's game against the Raptors.",
-   "returnDate": "2026-12-26",
-   "updated": "2026-12-22T23:08Z"
+   "note": "Post (ankle) is listed as out for Saturday's game versus the Clippers.",
+   "returnDate": "2026-12-27",
+   "updated": "2026-12-26T01:09Z"
   },
   {
    "team": "MEM",
@@ -615,16 +605,6 @@
   {
    "team": "MIN",
    "playerId": "espn:None",
-   "player": "Donte DiVincenzo",
-   "position": "G",
-   "status": "Out",
-   "note": "DiVincenzo (Achilles) is listed as questionable for Friday's game against Oklahoma City.",
-   "returnDate": "2026-12-25",
-   "updated": "2026-12-24T23:22Z"
-  },
-  {
-   "team": "MIN",
-   "playerId": "espn:None",
    "player": "Terrence Shannon Jr.",
    "position": "G",
    "status": "Out",
@@ -681,16 +661,6 @@
    "note": "Mathurin (foot) is questionable for Saturday's game against the Nets.",
    "returnDate": "2026-12-26",
    "updated": "2026-12-25T22:45Z"
-  },
-  {
-   "team": "NO",
-   "playerId": "espn:None",
-   "player": "Zion Williamson",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans.",
-   "returnDate": "2026-12-26",
-   "updated": "2026-12-25T15:53Z"
   },
   {
    "team": "NY",
@@ -875,6 +845,16 @@
   {
    "team": "PHX",
    "playerId": "espn:None",
+   "player": "Collin Gillespie",
+   "position": "G",
+   "status": "Out",
+   "note": "Gillespie (ankle) is questionable for Saturday's game against the Mavericks.",
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-25T23:48Z"
+  },
+  {
+   "team": "PHX",
+   "playerId": "espn:None",
    "player": "Dillon Brooks",
    "position": "F",
    "status": "Out",
@@ -891,16 +871,6 @@
    "note": "Peat (ankle) remains week-to-week in his recover from a left ankle boney edema, Hayden Cilley of ClutchPoints.com reports.",
    "returnDate": "2026-12-30",
    "updated": "2026-12-24T00:29Z"
-  },
-  {
-   "team": "PHX",
-   "playerId": "espn:None",
-   "player": "Collin Gillespie",
-   "position": "G",
-   "status": "Out",
-   "note": "Gillespie (ankle) won't suit up for Wednesday's game versus the Pacers, Dustin Dopirak of The Indianapolis Star reports.",
-   "returnDate": "2026-12-26",
-   "updated": "2026-12-24T00:23Z"
   },
   {
    "team": "PHX",
@@ -1061,6 +1031,26 @@
    "note": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",
    "returnDate": "2027-02-26",
    "updated": "2026-12-17T19:26Z"
+  },
+  {
+   "team": "UTAH",
+   "playerId": "espn:None",
+   "player": "Lauri Markkanen",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Markkanen (calf) is listed as questionable for Saturday's game versus Indiana.",
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-26T00:21Z"
+  },
+  {
+   "team": "UTAH",
+   "playerId": "espn:None",
+   "player": "Jusuf Nurkic",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Nurkic is questionable for Saturday's game against the Pacers due to a right foot injury.",
+   "returnDate": "2026-12-26",
+   "updated": "2026-12-26T00:15Z"
   },
   {
    "team": "UTAH",

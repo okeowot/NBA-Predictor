@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-12-25",
- "generatedAt": "2026-12-25T23:26:43Z",
+ "generatedAt": "2026-12-26T02:17:31Z",
  "games": [
   {
    "id": "2026-12-25_SA_NY",
@@ -101,7 +101,7 @@
    "seasonType": "regular",
    "away": "PHI",
    "home": "LAL",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261221_184245",
     "frozenAt": "2026-12-25T21:17:41Z",
@@ -128,7 +128,17 @@
     "provider": "DraftKings",
     "asOf": "2026-12-25T21:17:41Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 126,
+     "home": 104
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "miss",
+     "total": "hit"
+    }
+   },
    "injuries": []
   },
   {
@@ -137,7 +147,7 @@
    "seasonType": "regular",
    "away": "OKC",
    "home": "MIN",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261221_184245",
     "frozenAt": "2026-12-25T23:26:43Z",
@@ -176,7 +186,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261221_184245",
-    "frozenAt": "2026-12-25T23:26:43Z",
+    "frozenAt": "2026-12-26T02:17:31Z",
     "homeWinProb": 0.4759,
     "projectedScore": {
      "away": 115.8,
@@ -184,21 +194,21 @@
     },
     "spread": {
      "pick": "GS",
-     "line": 4.5,
-     "prob": 0.6371
+     "line": 3.5,
+     "prob": 0.6081
     },
     "total": {
      "pick": "under",
-     "line": 235.5,
-     "prob": 0.5812
+     "line": 236.5,
+     "prob": 0.6021
     }
    },
    "book": {
-    "homeWinProb": 0.3766,
-    "spreadHome": 4.5,
-    "total": 235.5,
+    "homeWinProb": 0.416,
+    "spreadHome": 3.5,
+    "total": 236.5,
     "provider": "DraftKings",
-    "asOf": "2026-12-25T23:26:43Z"
+    "asOf": "2026-12-26T02:17:31Z"
    },
    "result": null,
    "injuries": []
