@@ -1,7 +1,7 @@
 {
  "gameId": "2026-12-27_MIN_GS",
  "modelVersion": "20261221_185112",
- "frozenAt": "2026-12-26T05:53:52Z",
+ "frozenAt": "2026-12-26T07:16:24Z",
  "props": [
   {
    "player": "Brandin Podziemski",
@@ -9,7 +9,7 @@
    "team": "GS",
    "position": "G",
    "stat": "min",
-   "projection": 33.0,
+   "projection": 32.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -20,7 +20,7 @@
    "team": "GS",
    "position": "G",
    "stat": "pts",
-   "projection": 16.6,
+   "projection": 16.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -53,7 +53,7 @@
    "team": "GS",
    "position": "G",
    "stat": "pra",
-   "projection": 25.2,
+   "projection": 24.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -64,62 +64,62 @@
    "team": "GS",
    "position": "F",
    "stat": "min",
+   "projection": 21.2,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Jimmy Butler III",
+   "playerId": "espn:6430",
+   "team": "GS",
+   "position": "F",
+   "stat": "pts",
+   "projection": 14.4,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Jimmy Butler III",
+   "playerId": "espn:6430",
+   "team": "GS",
+   "position": "F",
+   "stat": "reb",
+   "projection": 4.0,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Jimmy Butler III",
+   "playerId": "espn:6430",
+   "team": "GS",
+   "position": "F",
+   "stat": "ast",
+   "projection": 3.4,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Jimmy Butler III",
+   "playerId": "espn:6430",
+   "team": "GS",
+   "position": "F",
+   "stat": "pra",
    "projection": 21.8,
    "basis": "model",
    "actual": null,
    "grade": null
   },
   {
-   "player": "Jimmy Butler III",
-   "playerId": "espn:6430",
-   "team": "GS",
-   "position": "F",
-   "stat": "pts",
-   "projection": 14.7,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Jimmy Butler III",
-   "playerId": "espn:6430",
-   "team": "GS",
-   "position": "F",
-   "stat": "reb",
-   "projection": 4.1,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Jimmy Butler III",
-   "playerId": "espn:6430",
-   "team": "GS",
-   "position": "F",
-   "stat": "ast",
-   "projection": 3.5,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Jimmy Butler III",
-   "playerId": "espn:6430",
-   "team": "GS",
-   "position": "F",
-   "stat": "pra",
-   "projection": 22.2,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
    "player": "Moses Moody",
    "playerId": "espn:4432171",
    "team": "GS",
    "position": "G",
    "stat": "min",
-   "projection": 20.4,
+   "projection": 19.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -130,7 +130,7 @@
    "team": "GS",
    "position": "G",
    "stat": "pts",
-   "projection": 9.8,
+   "projection": 9.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -141,7 +141,7 @@
    "team": "GS",
    "position": "G",
    "stat": "reb",
-   "projection": 2.3,
+   "projection": 2.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -152,7 +152,7 @@
    "team": "GS",
    "position": "G",
    "stat": "ast",
-   "projection": 1.5,
+   "projection": 1.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -163,7 +163,7 @@
    "team": "GS",
    "position": "G",
    "stat": "pra",
-   "projection": 13.6,
+   "projection": 13.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -174,7 +174,7 @@
    "team": "GS",
    "position": "G",
    "stat": "min",
-   "projection": 29.0,
+   "projection": 28.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -185,7 +185,7 @@
    "team": "GS",
    "position": "G",
    "stat": "pts",
-   "projection": 25.5,
+   "projection": 25.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -196,7 +196,7 @@
    "team": "GS",
    "position": "G",
    "stat": "reb",
-   "projection": 3.9,
+   "projection": 3.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -207,7 +207,7 @@
    "team": "GS",
    "position": "G",
    "stat": "ast",
-   "projection": 4.2,
+   "projection": 4.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -218,7 +218,7 @@
    "team": "GS",
    "position": "G",
    "stat": "pra",
-   "projection": 33.6,
+   "projection": 32.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -229,7 +229,7 @@
    "team": "GS",
    "position": "F",
    "stat": "min",
-   "projection": 30.8,
+   "projection": 31.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -240,7 +240,7 @@
    "team": "GS",
    "position": "F",
    "stat": "pts",
-   "projection": 16.9,
+   "projection": 16.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -262,7 +262,7 @@
    "team": "GS",
    "position": "F",
    "stat": "ast",
-   "projection": 4.4,
+   "projection": 4.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -284,7 +284,7 @@
    "team": "MIN",
    "position": "G",
    "stat": "min",
-   "projection": 29.8,
+   "projection": 29.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -328,7 +328,7 @@
    "team": "MIN",
    "position": "G",
    "stat": "pra",
-   "projection": 32.6,
+   "projection": 32.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -339,7 +339,7 @@
    "team": "MIN",
    "position": "G",
    "stat": "min",
-   "projection": 33.1,
+   "projection": 33.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -449,7 +449,7 @@
    "team": "MIN",
    "position": "F",
    "stat": "min",
-   "projection": 30.6,
+   "projection": 30.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -493,7 +493,7 @@
    "team": "MIN",
    "position": "F",
    "stat": "pra",
-   "projection": 22.2,
+   "projection": 22.1,
    "basis": "model",
    "actual": null,
    "grade": null

@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-12-25",
- "generatedAt": "2026-12-26T05:53:52Z",
+ "generatedAt": "2026-12-26T07:16:24Z",
  "games": [
   {
    "id": "2026-12-25_SA_NY",
@@ -193,7 +193,7 @@
    "seasonType": "regular",
    "away": "DEN",
    "home": "GS",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261221_184245",
     "frozenAt": "2026-12-26T02:56:27Z",
@@ -220,7 +220,17 @@
     "provider": "DraftKings",
     "asOf": "2026-12-26T02:56:27Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 116,
+     "home": 108
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "miss",
+     "total": "hit"
+    }
+   },
    "injuries": []
   }
  ]
