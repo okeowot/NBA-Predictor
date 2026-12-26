@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-26T02:56:55Z",
+ "updatedAt": "2026-12-26T05:54:26Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -5937,8 +5937,11 @@
    "away": "OKC",
    "home": "MIN",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 114,
+    "home": 107
+   }
   },
   {
    "id": "2026-12-25_DEN_GS",
