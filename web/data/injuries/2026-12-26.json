@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "capturedAt": "2026-12-26T20:06:05Z",
+ "capturedAt": "2026-12-26T22:49:05Z",
  "players": [
   {
    "team": "ATL",
@@ -295,22 +295,22 @@
   {
    "team": "DET",
    "playerId": "espn:None",
+   "player": "Cade Cunningham",
+   "position": "G",
+   "status": "Out",
+   "note": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks.",
+   "returnDate": "2027-01-10",
+   "updated": "2026-12-26T22:11Z"
+  },
+  {
+   "team": "DET",
+   "playerId": "espn:None",
    "player": "Jalen Duren",
    "position": "C",
    "status": "Out",
    "note": "Duren (hamstring) has been ruled out for Saturday's game against the Bulls",
    "returnDate": "2026-12-27",
    "updated": "2026-12-25T22:58Z"
-  },
-  {
-   "team": "DET",
-   "playerId": "espn:None",
-   "player": "Cade Cunningham",
-   "position": "G",
-   "status": "Out",
-   "note": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",
-   "returnDate": "2026-12-27",
-   "updated": "2026-12-10T20:24Z"
   },
   {
    "team": "DET",
@@ -515,22 +515,12 @@
   {
    "team": "MIL",
    "playerId": "espn:None",
-   "player": "Nate Ament",
+   "player": "Kyle Kuzma",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports.",
-   "returnDate": "2026-12-27",
-   "updated": "2026-12-26T16:33Z"
-  },
-  {
-   "team": "MIL",
-   "playerId": "espn:None",
-   "player": "Tyler Herro",
-   "position": "G",
    "status": "Out",
-   "note": "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves.",
-   "returnDate": "2026-12-27",
-   "updated": "2026-12-23T19:07Z"
+   "note": "Kuzma (abdomen) has been ruled out for Sunday's game against the Magic.",
+   "returnDate": "2026-12-29",
+   "updated": "2026-12-26T22:28Z"
   },
   {
    "team": "MIL",
@@ -538,9 +528,29 @@
    "player": "Caris LeVert",
    "position": "G",
    "status": "Out",
-   "note": "LeVert (knee) has been ruled out for Wednesday's game against Minnesota.",
+   "note": "LeVert (knee) is probable for Sunday's game against Orlando.",
    "returnDate": "2026-12-27",
-   "updated": "2026-12-22T22:51Z"
+   "updated": "2026-12-26T22:27Z"
+  },
+  {
+   "team": "MIL",
+   "playerId": "espn:None",
+   "player": "Ousmane Dieng",
+   "position": "F",
+   "status": "Out",
+   "note": "Dieng (finger) won't play in Sunday's game against the Magic.",
+   "returnDate": "2026-12-29",
+   "updated": "2026-12-26T22:26Z"
+  },
+  {
+   "team": "MIL",
+   "playerId": "espn:None",
+   "player": "Kel'el Ware",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Ware (hamstring) is listed as questionable for Sunday's game against the Magic.",
+   "returnDate": "2026-12-27",
+   "updated": "2026-12-26T22:25Z"
   },
   {
    "team": "MIL",
@@ -548,9 +558,9 @@
    "player": "Jaime Jaquez Jr.",
    "position": "F",
    "status": "Out",
-   "note": "Jaquez (ankle) is out for Wednesday's game against Minnesota.",
-   "returnDate": "2026-12-27",
-   "updated": "2026-12-22T22:51Z"
+   "note": "Jaquez (ankle) has been ruled out for Sunday's game against the Magic.",
+   "returnDate": "2026-12-29",
+   "updated": "2026-12-26T22:22Z"
   },
   {
    "team": "MIL",
@@ -625,12 +635,12 @@
   {
    "team": "NY",
    "playerId": "espn:None",
-   "player": "Miles McBride",
-   "position": "G",
+   "player": "Mohamed Diawara",
+   "position": "F",
    "status": "Out",
-   "note": "McBride (groin) won't play in Friday's game against the Spurs.",
-   "returnDate": "2026-12-27",
-   "updated": "2026-12-24T21:52Z"
+   "note": "Diawara (calf) has been ruled out for Sunday's game against the Nets.",
+   "returnDate": "2026-12-30",
+   "updated": "2026-12-26T21:39Z"
   },
   {
    "team": "NY",
@@ -638,19 +648,19 @@
    "player": "Landry Shamet",
    "position": "G",
    "status": "Out",
-   "note": "Shamet (calf) won't play Friday against the Spurs.",
+   "note": "Shamet (calf) is listed as questionable for Sunday's game against the Nets.",
    "returnDate": "2026-12-27",
-   "updated": "2026-12-24T21:50Z"
+   "updated": "2026-12-26T21:36Z"
   },
   {
    "team": "NY",
    "playerId": "espn:None",
-   "player": "Mohamed Diawara",
-   "position": "F",
+   "player": "Miles McBride",
+   "position": "G",
    "status": "Out",
-   "note": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports.",
-   "returnDate": "2026-12-27",
-   "updated": "2026-12-18T22:56Z"
+   "note": "McBride (groin) has been ruled out for Sunday's game against Brooklyn.",
+   "returnDate": "2026-12-30",
+   "updated": "2026-12-26T21:36Z"
   },
   {
    "team": "OKC",
@@ -877,10 +887,10 @@
    "playerId": "espn:None",
    "player": "Leaky Black",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Black (ankle) is listed as out for Wednesday's game against Dallas.",
-   "returnDate": "2026-12-27",
-   "updated": "2026-12-26T16:36Z"
+   "status": "Out",
+   "note": "Black (ankle) won't play in Sunday's game against the Jazz.",
+   "returnDate": "2026-12-29",
+   "updated": "2026-12-26T22:02Z"
   },
   {
    "team": "SAC",
@@ -901,6 +911,16 @@
    "note": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
    "returnDate": "2027-10-01",
    "updated": "2026-10-21T04:22Z"
+  },
+  {
+   "team": "SA",
+   "playerId": "espn:None",
+   "player": "Victor Wembanyama",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Wembanyama tallied 41 points (10-24 FG, 2-6 3Pt, 19-22 FT), 13 rebounds, two steals and two blocks across 35 minutes in Friday's 93-91 win over New York.",
+   "returnDate": "2026-12-27",
+   "updated": "2026-12-26T22:38Z"
   },
   {
    "team": "SA",
@@ -995,22 +1015,12 @@
   {
    "team": "UTAH",
    "playerId": "espn:None",
-   "player": "Lauri Markkanen",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Markkanen (calf) is listed as questionable for Saturday's game versus Indiana.",
-   "returnDate": "2026-12-26",
-   "updated": "2026-12-26T00:21Z"
-  },
-  {
-   "team": "UTAH",
-   "playerId": "espn:None",
    "player": "Jusuf Nurkic",
    "position": "C",
-   "status": "Day-To-Day",
-   "note": "Nurkic is questionable for Saturday's game against the Pacers due to a right foot injury.",
-   "returnDate": "2026-12-26",
-   "updated": "2026-12-26T00:15Z"
+   "status": "Out",
+   "note": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers.",
+   "returnDate": "2026-12-27",
+   "updated": "2026-12-26T21:14Z"
   },
   {
    "team": "UTAH",
@@ -1018,9 +1028,9 @@
    "player": "Josh Green",
    "position": "G",
    "status": "Out",
-   "note": "Green (ankle) was spotted participating in shooting drills during Tuesday's practice, per Shreyas Laddha of The Salt Lake Tribune.",
+   "note": "Green (ankle) was cleared to return to practice Saturday.",
    "returnDate": "2026-12-30",
-   "updated": "2026-12-22T18:34Z"
+   "updated": "2026-12-26T20:08Z"
   },
   {
    "team": "UTAH",
@@ -1028,9 +1038,9 @@
    "player": "Darryn Peterson",
    "position": "G",
    "status": "Out",
-   "note": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
-   "returnDate": "2026-12-30",
-   "updated": "2026-12-15T17:32Z"
+   "note": "Peterson (adductor) will be re-evaluated in one week.",
+   "returnDate": "2027-01-04",
+   "updated": "2026-12-26T20:06Z"
   },
   {
    "team": "WSH",
