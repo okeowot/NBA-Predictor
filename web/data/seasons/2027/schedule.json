@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-27T02:31:19Z",
+ "updatedAt": "2026-12-27T05:46:17Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -6028,8 +6028,11 @@
    "away": "DET",
    "home": "CHI",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 115,
+    "home": 106
+   }
   },
   {
    "id": "2026-12-26_PHX_DAL",
@@ -6038,8 +6041,11 @@
    "away": "PHX",
    "home": "DAL",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 109,
+    "home": 117
+   }
   },
   {
    "id": "2026-12-26_MEM_LAC",
