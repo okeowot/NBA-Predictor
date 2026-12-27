@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "capturedAt": "2026-12-27T13:50:47Z",
+ "capturedAt": "2026-12-27T18:32:16Z",
  "players": [
   {
    "team": "ATL",
@@ -85,32 +85,32 @@
   {
    "team": "CHA",
    "playerId": "espn:None",
-   "player": "Moussa Diabate",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Diabate (concussion) has been ruled out for Saturday's game against the Hawks.",
-   "returnDate": "2026-12-27",
-   "updated": "2026-12-26T23:10Z"
+   "player": "Naz Reid",
+   "position": "C",
+   "status": "Out",
+   "note": "Reid (knee) has been ruled out for Sunday's game against the Heat.",
+   "returnDate": "2026-12-29",
+   "updated": "2026-12-27T18:11Z"
   },
   {
    "team": "CHA",
    "playerId": "espn:None",
-   "player": "Grayson Allen",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Allen (knee) has been ruled out for Saturday's game at Atlanta.",
-   "returnDate": "2026-12-27",
-   "updated": "2026-12-26T23:09Z"
+   "player": "Moussa Diabate",
+   "position": "F",
+   "status": "Out",
+   "note": "Diabate (concussion-like symptoms) has been ruled out for Sunday's game against Miami.",
+   "returnDate": "2026-12-29",
+   "updated": "2026-12-27T18:08Z"
   },
   {
    "team": "CHA",
    "playerId": "espn:None",
    "player": "Coby White",
    "position": "G",
-   "status": "Day-To-Day",
+   "status": "Out",
    "note": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",
    "returnDate": "2026-12-29",
-   "updated": "2026-12-26T23:08Z"
+   "updated": "2026-12-27T15:15Z"
   },
   {
    "team": "CHA",
@@ -215,6 +215,16 @@
   {
    "team": "DEN",
    "playerId": "espn:None",
+   "player": "Spencer Jones",
+   "position": "F",
+   "status": "Out",
+   "note": "Jones (thumb) has been ruled out for Sunday's game against Indiana.",
+   "returnDate": "2026-12-28",
+   "updated": "2026-12-27T15:05Z"
+  },
+  {
+   "team": "DEN",
+   "playerId": "espn:None",
    "player": "Trevon Brazile",
    "position": "F",
    "status": "Out",
@@ -231,16 +241,6 @@
    "note": "Hachimura (illness) is listed as doubtful for Sunday's game against the Pacers.",
    "returnDate": "2026-12-27",
    "updated": "2026-12-27T00:10Z"
-  },
-  {
-   "team": "DEN",
-   "playerId": "espn:None",
-   "player": "Spencer Jones",
-   "position": "F",
-   "status": "Out",
-   "note": "Jones (thumb) has been ruled out for Friday's game against Golden State.",
-   "returnDate": "2026-12-27",
-   "updated": "2026-12-25T01:03Z"
   },
   {
    "team": "DEN",
@@ -515,32 +515,12 @@
   {
    "team": "MIL",
    "playerId": "espn:None",
-   "player": "Caris LeVert",
-   "position": "G",
-   "status": "Out",
-   "note": "LeVert (knee) is probable for Sunday's game against Orlando.",
-   "returnDate": "2026-12-27",
-   "updated": "2026-12-26T22:27Z"
-  },
-  {
-   "team": "MIL",
-   "playerId": "espn:None",
    "player": "Ousmane Dieng",
    "position": "F",
    "status": "Out",
    "note": "Dieng (finger) won't play in Sunday's game against the Magic.",
    "returnDate": "2026-12-29",
    "updated": "2026-12-26T22:26Z"
-  },
-  {
-   "team": "MIL",
-   "playerId": "espn:None",
-   "player": "Kel'el Ware",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Ware (hamstring) is listed as questionable for Sunday's game against the Magic.",
-   "returnDate": "2026-12-27",
-   "updated": "2026-12-26T22:25Z"
   },
   {
    "team": "MIL",
@@ -757,10 +737,10 @@
    "playerId": "espn:None",
    "player": "Jase Richardson",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Richardson (concussion) has been ruled out for Saturday's game against Toronto.",
-   "returnDate": "2026-12-27",
-   "updated": "2026-12-27T05:39Z"
+   "status": "Out",
+   "note": "Richardson (concussion) has been ruled out for Sunday's game against the Bucks.",
+   "returnDate": "2026-12-29",
+   "updated": "2026-12-27T16:57Z"
   },
   {
    "team": "ORL",
@@ -768,9 +748,9 @@
    "player": "Kevin Porter Jr.",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Porter (hip) won't return to Saturday's game against Toronto.",
+   "note": "Porter (hip) is listed as questionable for Sunday's game against the Bucks.",
    "returnDate": "2026-12-27",
-   "updated": "2026-12-27T05:39Z"
+   "updated": "2026-12-27T16:53Z"
   },
   {
    "team": "ORL",
@@ -949,7 +929,7 @@
    "position": "F",
    "status": "Day-To-Day",
    "note": "Wembanyama (ankle) is listed as doubtful for Sunday's game against the Hawks, NBA reporter Matthew Tynan reports.",
-   "returnDate": "2026-12-27",
+   "returnDate": "2026-12-29",
    "updated": "2026-12-26T22:44Z"
   },
   {
@@ -1038,9 +1018,9 @@
    "player": "Jusuf Nurkic",
    "position": "C",
    "status": "Out",
-   "note": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers.",
-   "returnDate": "2026-12-27",
-   "updated": "2026-12-26T21:14Z"
+   "note": "Nurkic (foot) has been ruled out for Sunday's game against the Kings.",
+   "returnDate": "2026-12-30",
+   "updated": "2026-12-27T18:06Z"
   },
   {
    "team": "UTAH",
@@ -1065,32 +1045,32 @@
   {
    "team": "WSH",
    "playerId": "espn:None",
-   "player": "Kyshawn George",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "George (groin) has been ruled out for Saturday's game against Portland.",
-   "returnDate": "2026-12-27",
-   "updated": "2026-12-26T23:08Z"
-  },
-  {
-   "team": "WSH",
-   "playerId": "espn:None",
-   "player": "Anthony Davis",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Davis (back) has been ruled out for Saturday's game against the Trail Blazers.",
-   "returnDate": "2026-12-27",
-   "updated": "2026-12-26T23:08Z"
-  },
-  {
-   "team": "WSH",
-   "playerId": "espn:None",
    "player": "Tristan Vukcevic",
    "position": "F",
    "status": "Out",
-   "note": "Vukcevic (hip) has been ruled out for Thursday's game at Miami.",
+   "note": "Vukcevic (hip) has been ruled out for Sunday's game at Cleveland.",
+   "returnDate": "2027-01-05",
+   "updated": "2026-12-27T17:43Z"
+  },
+  {
+   "team": "WSH",
+   "playerId": "espn:None",
+   "player": "Will Riley",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Riley (migraine) is listed as questionable for Sunday's game at Cleveland.",
    "returnDate": "2026-12-27",
-   "updated": "2026-12-02T20:48Z"
+   "updated": "2026-12-27T17:41Z"
+  },
+  {
+   "team": "WSH",
+   "playerId": "espn:None",
+   "player": "Kyshawn George",
+   "position": "F",
+   "status": "Out",
+   "note": "George (groin) has been ruled out for Sunday's game at Cleveland.",
+   "returnDate": "2026-12-30",
+   "updated": "2026-12-27T17:40Z"
   },
   {
    "team": "WSH",
