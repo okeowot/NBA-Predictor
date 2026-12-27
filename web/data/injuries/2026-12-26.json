@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "capturedAt": "2026-12-27T01:27:31Z",
+ "capturedAt": "2026-12-27T02:30:57Z",
  "players": [
   {
    "team": "ATL",
@@ -255,6 +255,16 @@
   {
    "team": "DET",
    "playerId": "espn:None",
+   "player": "John Collins",
+   "position": "F",
+   "status": "Out",
+   "note": "Collins (ankle) won't return to Saturday's game versus the Bulls, Hunter Patterson of The Athletic reports.",
+   "returnDate": "2026-12-27",
+   "updated": "2026-12-27T01:49Z"
+  },
+  {
+   "team": "DET",
+   "playerId": "espn:None",
    "player": "Cade Cunningham",
    "position": "G",
    "status": "Out",
@@ -418,9 +428,9 @@
    "player": "Cameron Carr",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Carr (illness) is not listed on the injury report for Friday's game against the Timberwolves, Khobi Price of The California Post reports.",
+   "note": "Carr (hip) is listed as questionable for Sunday's game against the Grizzlies.",
    "returnDate": "2026-12-27",
-   "updated": "2026-12-27T01:12Z"
+   "updated": "2026-12-27T01:13Z"
   },
   {
    "team": "LAL",
@@ -555,12 +565,32 @@
   {
    "team": "MIN",
    "playerId": "espn:None",
-   "player": "Jaylen Clark",
+   "player": "Terrence Shannon Jr.",
    "position": "G",
    "status": "Out",
-   "note": "Clark (hamstring) won't return to Friday's game versus the Thunder. He finished with three points (1-6 FG, 1-5 3Pt), two rebounds, two assists and one steal over 16 minutes.",
+   "note": "Shannon (wrist) is listed as out for Sunday's game against the Warriors.",
    "returnDate": "2026-12-28",
-   "updated": "2026-12-27T01:19Z"
+   "updated": "2026-12-27T01:54Z"
+  },
+  {
+   "team": "MIN",
+   "playerId": "espn:None",
+   "player": "Bones Hyland",
+   "position": "G",
+   "status": "Out",
+   "note": "Hyland (ankle) is listed as out for Sunday's game versus Golden State.",
+   "returnDate": "2026-12-28",
+   "updated": "2026-12-27T01:44Z"
+  },
+  {
+   "team": "MIN",
+   "playerId": "espn:None",
+   "player": "Donte DiVincenzo",
+   "position": "G",
+   "status": "Out",
+   "note": "DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors.",
+   "returnDate": "2026-12-28",
+   "updated": "2026-12-27T01:34Z"
   },
   {
    "team": "MIN",
@@ -568,29 +598,19 @@
    "player": "Jonathan Kuminga",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder.",
+   "note": "Kuminga (foot) is questionable for Sunday's game against Golden State.",
    "returnDate": "2026-12-27",
-   "updated": "2026-12-26T03:56Z"
+   "updated": "2026-12-27T01:23Z"
   },
   {
    "team": "MIN",
    "playerId": "espn:None",
-   "player": "Terrence Shannon Jr.",
+   "player": "Jaylen Clark",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City.",
-   "returnDate": "2026-12-27",
-   "updated": "2026-12-26T03:55Z"
-  },
-  {
-   "team": "MIN",
-   "playerId": "espn:None",
-   "player": "Bones Hyland",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Hyland (right ankle sprain) is out for Friday's game against the Thunder.",
-   "returnDate": "2026-12-27",
-   "updated": "2026-12-26T03:55Z"
+   "status": "Out",
+   "note": "Clark (hamstring) has been ruled out for Sunday's game against the Warriors.",
+   "returnDate": "2026-12-28",
+   "updated": "2026-12-27T01:23Z"
   },
   {
    "team": "MIN",
@@ -598,9 +618,9 @@
    "player": "Joan Beringer",
    "position": "F",
    "status": "Out",
-   "note": "Beringer (knee) has been ruled out for Friday's game against Oklahoma City.",
+   "note": "Beringer (knee) has been ruled out for Sunday's game against the Warriors.",
    "returnDate": "2026-12-28",
-   "updated": "2026-12-24T23:06Z"
+   "updated": "2026-12-27T01:18Z"
   },
   {
    "team": "MIN",
@@ -737,10 +757,10 @@
    "playerId": "espn:None",
    "player": "Kevin Porter Jr.",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Porter (hip) is questionable to return to Saturday's game versus Toronto.",
-   "returnDate": "2026-12-26",
-   "updated": "2026-12-27T01:09Z"
+   "status": "Out",
+   "note": "Porter (hip) won't return to Saturday's game against Toronto.",
+   "returnDate": "2026-12-27",
+   "updated": "2026-12-27T01:39Z"
   },
   {
    "team": "ORL",
