@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-12-26",
- "generatedAt": "2026-12-26T22:49:05Z",
+ "generatedAt": "2026-12-27T01:27:31Z",
  "games": [
   {
    "id": "2026-12-26_POR_WSH",
@@ -55,7 +55,7 @@
    "seasonType": "regular",
    "away": "CHA",
    "home": "ATL",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261221_184245",
     "frozenAt": "2026-12-26T20:06:05Z",
@@ -82,7 +82,17 @@
     "provider": "Draft Kings",
     "asOf": "2026-12-26T20:06:05Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 111,
+     "home": 107
+    },
+    "grades": {
+     "winner": "miss",
+     "spread": "miss",
+     "total": "hit"
+    }
+   },
    "injuries": []
   },
   {
@@ -91,7 +101,7 @@
    "seasonType": "regular",
    "away": "IND",
    "home": "UTAH",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261221_184245",
     "frozenAt": "2026-12-26T20:06:05Z",
@@ -118,7 +128,17 @@
     "provider": "Draft Kings",
     "asOf": "2026-12-26T20:06:05Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 118,
+     "home": 114
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "hit",
+     "total": "miss"
+    }
+   },
    "injuries": []
   },
   {
@@ -127,7 +147,7 @@
    "seasonType": "regular",
    "away": "NO",
    "home": "BKN",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261221_184245",
     "frozenAt": "2026-12-26T22:49:05Z",
@@ -163,7 +183,7 @@
    "seasonType": "regular",
    "away": "TOR",
    "home": "ORL",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261221_184245",
     "frozenAt": "2026-12-26T22:49:05Z",
@@ -199,7 +219,7 @@
    "seasonType": "regular",
    "away": "DET",
    "home": "CHI",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261221_184245",
     "frozenAt": "2026-12-26T22:49:05Z",
@@ -235,7 +255,7 @@
    "seasonType": "regular",
    "away": "PHX",
    "home": "DAL",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261221_184245",
     "frozenAt": "2026-12-26T22:49:05Z",
@@ -274,7 +294,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261221_184245",
-    "frozenAt": "2026-12-26T22:49:05Z",
+    "frozenAt": "2026-12-27T01:27:31Z",
     "homeWinProb": 0.2895,
     "projectedScore": {
      "away": 115.3,
@@ -292,11 +312,11 @@
     }
    },
    "book": {
-    "homeWinProb": 0.2431,
+    "homeWinProb": 0.2338,
     "spreadHome": 9.5,
     "total": 222.5,
-    "provider": "DraftKings",
-    "asOf": "2026-12-26T22:49:05Z"
+    "provider": "Draft Kings",
+    "asOf": "2026-12-27T01:27:31Z"
    },
    "result": null,
    "injuries": []

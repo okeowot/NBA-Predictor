@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-26T22:49:39Z",
+ "updatedAt": "2026-12-27T01:28:01Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -5976,8 +5976,11 @@
    "away": "CHA",
    "home": "ATL",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 111,
+    "home": 107
+   }
   },
   {
    "id": "2026-12-26_IND_UTAH",
@@ -5986,8 +5989,11 @@
    "away": "IND",
    "home": "UTAH",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 118,
+    "home": 114
+   }
   },
   {
    "id": "2026-12-26_NO_BKN",
