@@ -1,7 +1,7 @@
 {
  "gameId": "2026-12-28_CLE_BOS",
- "modelVersion": "20261221_185112",
- "frozenAt": "2026-12-28T17:08:07Z",
+ "modelVersion": "20261228_195916",
+ "frozenAt": "2026-12-28T23:27:47Z",
  "props": [
   {
    "player": "Derrick White",
@@ -24,7 +24,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 14.5
+   "line": 13.5
   },
   {
    "player": "Derrick White",
@@ -68,7 +68,7 @@
    "team": "BOS",
    "position": "F",
    "stat": "min",
-   "projection": 34.3,
+   "projection": 34.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -79,7 +79,7 @@
    "team": "BOS",
    "position": "F",
    "stat": "pts",
-   "projection": 27.2,
+   "projection": 27.3,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -91,7 +91,7 @@
    "team": "BOS",
    "position": "F",
    "stat": "reb",
-   "projection": 7.5,
+   "projection": 7.4,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -115,11 +115,11 @@
    "team": "BOS",
    "position": "F",
    "stat": "pra",
-   "projection": 41.5,
+   "projection": 41.6,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 40.5
+   "line": 41.5
   },
   {
    "player": "Neemias Queta",
@@ -162,7 +162,7 @@
    "team": "BOS",
    "position": "C",
    "stat": "ast",
-   "projection": 2.4,
+   "projection": 2.5,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -174,7 +174,7 @@
    "team": "BOS",
    "position": "C",
    "stat": "pra",
-   "projection": 21.2,
+   "projection": 21.3,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -186,7 +186,7 @@
    "team": "BOS",
    "position": "F",
    "stat": "min",
-   "projection": 29.5,
+   "projection": 29.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -197,11 +197,11 @@
    "team": "BOS",
    "position": "F",
    "stat": "pts",
-   "projection": 17.0,
+   "projection": 17.1,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 18.5
+   "line": 17.5
   },
   {
    "player": "Paul George",
@@ -268,7 +268,7 @@
    "team": "BOS",
    "position": "G",
    "stat": "reb",
-   "projection": 2.4,
+   "projection": 2.3,
    "basis": "model",
    "actual": null,
    "grade": null,
@@ -331,7 +331,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 4.5
+   "line": 3.5
   },
   {
    "player": "Donovan Mitchell",
@@ -355,7 +355,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 32.5
+   "line": 31.5
   },
   {
    "player": "Evan Mobley",
@@ -363,7 +363,7 @@
    "team": "CLE",
    "position": "C",
    "stat": "min",
-   "projection": 31.6,
+   "projection": 31.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -378,7 +378,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 15.5
+   "line": 14.5
   },
   {
    "player": "Evan Mobley",
@@ -390,7 +390,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 8.5
+   "line": 7.5
   },
   {
    "player": "Evan Mobley",
@@ -414,7 +414,7 @@
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 27.5
+   "line": 25.5
   },
   {
    "player": "James Harden",
@@ -422,7 +422,7 @@
    "team": "CLE",
    "position": "G",
    "stat": "min",
-   "projection": 33.2,
+   "projection": 33.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -433,11 +433,11 @@
    "team": "CLE",
    "position": "G",
    "stat": "pts",
-   "projection": 18.1,
+   "projection": 18.0,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 17.5
+   "line": 16.5
   },
   {
    "player": "James Harden",
@@ -469,11 +469,11 @@
    "team": "CLE",
    "position": "G",
    "stat": "pra",
-   "projection": 28.5,
+   "projection": 28.4,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 28.5
+   "line": 27.5
   },
   {
    "player": "Jarrett Allen",
@@ -504,11 +504,11 @@
    "team": "CLE",
    "position": "C",
    "stat": "reb",
-   "projection": 7.9,
+   "projection": 8.0,
    "basis": "model",
    "actual": null,
    "grade": null,
-   "line": 8.5
+   "line": 7.5
   },
   {
    "player": "Jarrett Allen",
@@ -519,7 +519,8 @@
    "projection": 1.6,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 1.5
   },
   {
    "player": "Jarrett Allen",
@@ -527,10 +528,11 @@
    "team": "CLE",
    "position": "C",
    "stat": "pra",
-   "projection": 20.8,
+   "projection": 20.9,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 20.5
   },
   {
    "player": "Peyton Watson",
@@ -576,7 +578,8 @@
    "projection": 1.5,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 1.5
   },
   {
    "player": "Peyton Watson",
@@ -587,7 +590,8 @@
    "projection": 15.0,
    "basis": "model",
    "actual": null,
-   "grade": null
+   "grade": null,
+   "line": 14.5
   }
  ]
 }
