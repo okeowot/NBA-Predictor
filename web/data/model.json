@@ -1,80 +1,80 @@
 {
- "champion": "20261221_184245",
- "trainedOnGames": 31341,
+ "champion": "20261228_195052",
+ "trainedOnGames": 31394,
  "featureCount": 128,
  "backtest": {
   "seasons": "2015-2026",
   "scope": "regular season",
   "games": 14440,
-  "logLoss": 0.603524510191248,
-  "brier": 0.2084203602166694,
+  "logLoss": 0.6035245094480856,
+  "brier": 0.2084203599029431,
   "winnerAccuracy": 0.6716066481994459,
   "bookGames": 7309,
   "bookWinnerAccuracy": 0.680394034751676,
   "bookLogLoss": 0.596568345624609,
-  "modelLogLossOnBookGames": 0.6076315834144149,
+  "modelLogLossOnBookGames": 0.6076315823601053,
   "modelAccuracyOnBookGames": 0.6695854426050075,
   "atsWinRate": 0.5010421008753647,
-  "ouWinRate": 0.49688667496886674,
+  "ouWinRate": 0.49702504497025046,
   "breakEven": 0.524,
   "marginRmse": 13.075336779751346,
-  "totalRmse": 18.628767256494264,
+  "totalRmse": 18.628610354989004,
   "bookSpreadRmse": 13.4450012988515,
   "bookTotalRmse": 18.0262716640283,
   "modelSpreadRmseOnBookGames": 13.682316174484583,
-  "modelTotalRmseOnBookGames": 18.693195651104322,
+  "modelTotalRmseOnBookGames": 18.692886736339506,
   "calibration": [
    {
     "bin": "0.0-0.2",
-    "predicted": 0.16563206628056876,
+    "predicted": 0.16563206599292896,
     "actual": 0.13793103448275862,
     "n": 464
    },
    {
     "bin": "0.2-0.3",
-    "predicted": 0.2550016770156699,
+    "predicted": 0.2550016759806821,
     "actual": 0.2687296416938111,
     "n": 1228
    },
    {
     "bin": "0.3-0.4",
-    "predicted": 0.3518477781950597,
+    "predicted": 0.3518477757675888,
     "actual": 0.3620159803318992,
     "n": 1627
    },
    {
     "bin": "0.4-0.5",
-    "predicted": 0.45052721077450153,
+    "predicted": 0.45052721047581384,
     "actual": 0.4565425023877746,
     "n": 2094
    },
    {
     "bin": "0.5-0.6",
-    "predicted": 0.5508687873761603,
+    "predicted": 0.5508687878896351,
     "actual": 0.5479148181011535,
     "n": 2254
    },
    {
     "bin": "0.6-0.7",
-    "predicted": 0.6494727815881451,
+    "predicted": 0.6494727815659276,
     "actual": 0.6516103692065985,
     "n": 2546
    },
    {
     "bin": "0.7-0.8",
-    "predicted": 0.7495178359856309,
+    "predicted": 0.7495178366023775,
     "actual": 0.7382032667876588,
     "n": 2204
    },
    {
     "bin": "0.8-0.9",
-    "predicted": 0.8457931117342823,
+    "predicted": 0.8457931105364987,
     "actual": 0.8199052132701422,
     "n": 1688
    },
    {
     "bin": "0.9-1.0",
-    "predicted": 0.9184894376227323,
+    "predicted": 0.9184894373942611,
     "actual": 0.9522388059701492,
     "n": 335
    }
@@ -83,43 +83,43 @@
    {
     "season": 2015,
     "games": 1230,
-    "logLoss": 0.5835496067298903,
+    "logLoss": 0.5835496067310109,
     "winnerAccuracy": 0.6951219512195121
    },
    {
     "season": 2016,
     "games": 1230,
-    "logLoss": 0.5777377475558592,
+    "logLoss": 0.5777377475553362,
     "winnerAccuracy": 0.6886178861788618
    },
    {
     "season": 2017,
     "games": 1229,
-    "logLoss": 0.6208401169061841,
+    "logLoss": 0.6208401169062359,
     "winnerAccuracy": 0.6541903986981286
    },
    {
     "season": 2018,
     "games": 1229,
-    "logLoss": 0.603762391610742,
+    "logLoss": 0.6037623916107842,
     "winnerAccuracy": 0.6647681041497152
    },
    {
     "season": 2019,
     "games": 1230,
-    "logLoss": 0.6005023217438573,
+    "logLoss": 0.6005023192885043,
     "winnerAccuracy": 0.6691056910569105
    },
    {
     "season": 2020,
     "games": 1059,
-    "logLoss": 0.6180634082960498,
+    "logLoss": 0.6180634082905158,
     "winnerAccuracy": 0.6647780925401322
    },
    {
     "season": 2021,
     "games": 1080,
-    "logLoss": 0.6258679900644967,
+    "logLoss": 0.6258679900645642,
     "winnerAccuracy": 0.6537037037037037,
     "bookWinnerAccuracy": 0.6570093457943925,
     "atsWinRate": 0.48530805687203793
@@ -127,7 +127,7 @@
    {
     "season": 2022,
     "games": 1230,
-    "logLoss": 0.6172274009701986,
+    "logLoss": 0.6172274009703067,
     "winnerAccuracy": 0.6585365853658537,
     "bookWinnerAccuracy": 0.6794141578519122,
     "atsWinRate": 0.5008278145695364
@@ -135,7 +135,7 @@
    {
     "season": 2023,
     "games": 1230,
-    "logLoss": 0.6323342805003601,
+    "logLoss": 0.6323342804992773,
     "winnerAccuracy": 0.6552845528455284,
     "bookWinnerAccuracy": 0.660699755899105,
     "atsWinRate": 0.5020781379883624
@@ -143,7 +143,7 @@
    {
     "season": 2024,
     "games": 1231,
-    "logLoss": 0.5947602548893467,
+    "logLoss": 0.5947602486210352,
     "winnerAccuracy": 0.6734362307067425,
     "bookWinnerAccuracy": 0.6929325751421609,
     "atsWinRate": 0.5012366034624897
@@ -151,7 +151,7 @@
    {
     "season": 2025,
     "games": 1231,
-    "logLoss": 0.5933318074398384,
+    "logLoss": 0.5933318074380726,
     "winnerAccuracy": 0.6815597075548334,
     "bookWinnerAccuracy": 0.6953696181965882,
     "atsWinRate": 0.4909240924092409
@@ -159,7 +159,7 @@
    {
     "season": 2026,
     "games": 1231,
-    "logLoss": 0.5791124021825461,
+    "logLoss": 0.5791124021934478,
     "winnerAccuracy": 0.6969943135662063,
     "bookWinnerAccuracy": 0.6953696181965882,
     "atsWinRate": 0.5250205086136177
@@ -167,12 +167,12 @@
   ],
   "postseason": {
    "games": 1031,
-   "logLoss": 0.633765134760735,
+   "logLoss": 0.633765134938065,
    "winnerAccuracy": 0.6440349175557711
   }
  },
  "drift": {
-  "psiMax": 2.100539732425372,
+  "psiMax": 2.3296993499268552,
   "flagged": [
    "away_ew_ast_r",
    "away_ew_d_fg3r",
@@ -180,10 +180,11 @@
    "away_ew_d_orb",
    "away_ew_d_tov",
    "away_ew_efg",
-   "away_ew_fg3p",
    "away_ew_fg3r",
    "away_ew_ftr",
    "away_ew_orb",
+   "away_ew_ortg",
+   "away_ew_pace",
    "away_ew_tov",
    "away_prev_net",
    "ew_efg_diff",
@@ -193,15 +194,12 @@
    "home_ew_d_ftr",
    "home_ew_d_orb",
    "home_ew_d_tov",
-   "home_ew_drtg",
    "home_ew_efg",
    "home_ew_fg3p",
    "home_ew_fg3r",
    "home_ew_ftr",
    "home_ew_orb",
-   "home_ew_ortg",
-   "home_ew_tov",
-   "home_prev_net"
+   "home_ew_ortg"
   ]
  }
 }
