@@ -1,7 +1,7 @@
 {
  "gameId": "2026-12-28_CLE_BOS",
  "modelVersion": "20261221_185112",
- "frozenAt": "2026-12-27T22:53:42Z",
+ "frozenAt": "2026-12-28T02:05:29Z",
  "props": [
   {
    "player": "Derrick White",
@@ -9,7 +9,7 @@
    "team": "BOS",
    "position": "G",
    "stat": "min",
-   "projection": 29.9,
+   "projection": 30.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -64,7 +64,7 @@
    "team": "BOS",
    "position": "F",
    "stat": "min",
-   "projection": 34.1,
+   "projection": 34.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -185,7 +185,7 @@
    "team": "BOS",
    "position": "F",
    "stat": "pts",
-   "projection": 17.1,
+   "projection": 17.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -284,7 +284,7 @@
    "team": "CLE",
    "position": "G",
    "stat": "min",
-   "projection": 33.3,
+   "projection": 34.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -295,7 +295,7 @@
    "team": "CLE",
    "position": "G",
    "stat": "pts",
-   "projection": 22.5,
+   "projection": 23.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -303,116 +303,6 @@
   {
    "player": "Donovan Mitchell",
    "playerId": "espn:3908809",
-   "team": "CLE",
-   "position": "G",
-   "stat": "reb",
-   "projection": 3.5,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Donovan Mitchell",
-   "playerId": "espn:3908809",
-   "team": "CLE",
-   "position": "G",
-   "stat": "ast",
-   "projection": 4.8,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Donovan Mitchell",
-   "playerId": "espn:3908809",
-   "team": "CLE",
-   "position": "G",
-   "stat": "pra",
-   "projection": 30.8,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Evan Mobley",
-   "playerId": "espn:4432158",
-   "team": "CLE",
-   "position": "C",
-   "stat": "min",
-   "projection": 31.1,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Evan Mobley",
-   "playerId": "espn:4432158",
-   "team": "CLE",
-   "position": "C",
-   "stat": "pts",
-   "projection": 14.2,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Evan Mobley",
-   "playerId": "espn:4432158",
-   "team": "CLE",
-   "position": "C",
-   "stat": "reb",
-   "projection": 7.8,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Evan Mobley",
-   "playerId": "espn:4432158",
-   "team": "CLE",
-   "position": "C",
-   "stat": "ast",
-   "projection": 2.8,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Evan Mobley",
-   "playerId": "espn:4432158",
-   "team": "CLE",
-   "position": "C",
-   "stat": "pra",
-   "projection": 24.7,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "James Harden",
-   "playerId": "espn:3992",
-   "team": "CLE",
-   "position": "G",
-   "stat": "min",
-   "projection": 32.8,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "James Harden",
-   "playerId": "espn:3992",
-   "team": "CLE",
-   "position": "G",
-   "stat": "pts",
-   "projection": 17.3,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "James Harden",
-   "playerId": "espn:3992",
    "team": "CLE",
    "position": "G",
    "stat": "reb",
@@ -422,12 +312,122 @@
    "grade": null
   },
   {
+   "player": "Donovan Mitchell",
+   "playerId": "espn:3908809",
+   "team": "CLE",
+   "position": "G",
+   "stat": "ast",
+   "projection": 4.9,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Donovan Mitchell",
+   "playerId": "espn:3908809",
+   "team": "CLE",
+   "position": "G",
+   "stat": "pra",
+   "projection": 31.9,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Evan Mobley",
+   "playerId": "espn:4432158",
+   "team": "CLE",
+   "position": "C",
+   "stat": "min",
+   "projection": 31.6,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Evan Mobley",
+   "playerId": "espn:4432158",
+   "team": "CLE",
+   "position": "C",
+   "stat": "pts",
+   "projection": 14.5,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Evan Mobley",
+   "playerId": "espn:4432158",
+   "team": "CLE",
+   "position": "C",
+   "stat": "reb",
+   "projection": 7.6,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Evan Mobley",
+   "playerId": "espn:4432158",
+   "team": "CLE",
+   "position": "C",
+   "stat": "ast",
+   "projection": 2.9,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Evan Mobley",
+   "playerId": "espn:4432158",
+   "team": "CLE",
+   "position": "C",
+   "stat": "pra",
+   "projection": 25.0,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "James Harden",
+   "playerId": "espn:3992",
+   "team": "CLE",
+   "position": "G",
+   "stat": "min",
+   "projection": 33.2,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "James Harden",
+   "playerId": "espn:3992",
+   "team": "CLE",
+   "position": "G",
+   "stat": "pts",
+   "projection": 18.1,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "James Harden",
+   "playerId": "espn:3992",
+   "team": "CLE",
+   "position": "G",
+   "stat": "reb",
+   "projection": 3.9,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
    "player": "James Harden",
    "playerId": "espn:3992",
    "team": "CLE",
    "position": "G",
    "stat": "ast",
-   "projection": 6.4,
+   "projection": 6.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -438,7 +438,7 @@
    "team": "CLE",
    "position": "G",
    "stat": "pra",
-   "projection": 27.4,
+   "projection": 28.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -449,7 +449,7 @@
    "team": "CLE",
    "position": "C",
    "stat": "min",
-   "projection": 26.7,
+   "projection": 27.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -460,7 +460,7 @@
    "team": "CLE",
    "position": "C",
    "stat": "pts",
-   "projection": 10.8,
+   "projection": 11.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -471,7 +471,7 @@
    "team": "CLE",
    "position": "C",
    "stat": "reb",
-   "projection": 7.8,
+   "projection": 7.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -482,7 +482,7 @@
    "team": "CLE",
    "position": "C",
    "stat": "ast",
-   "projection": 1.5,
+   "projection": 1.6,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -493,7 +493,7 @@
    "team": "CLE",
    "position": "C",
    "stat": "pra",
-   "projection": 20.1,
+   "projection": 20.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -504,7 +504,7 @@
    "team": "CLE",
    "position": "G",
    "stat": "min",
-   "projection": 24.4,
+   "projection": 25.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -515,7 +515,7 @@
    "team": "CLE",
    "position": "G",
    "stat": "pts",
-   "projection": 10.3,
+   "projection": 9.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -526,7 +526,7 @@
    "team": "CLE",
    "position": "G",
    "stat": "reb",
-   "projection": 3.6,
+   "projection": 3.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -548,7 +548,7 @@
    "team": "CLE",
    "position": "G",
    "stat": "pra",
-   "projection": 15.4,
+   "projection": 15.0,
    "basis": "model",
    "actual": null,
    "grade": null
