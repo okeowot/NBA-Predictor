@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-12-28",
- "generatedAt": "2026-12-28T02:48:46Z",
+ "generatedAt": "2026-12-28T06:34:26Z",
  "games": [
   {
    "id": "2026-12-28_NO_TOR",
@@ -12,7 +12,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261221_184245",
-    "frozenAt": "2026-12-28T02:48:46Z",
+    "frozenAt": "2026-12-28T06:34:26Z",
     "homeWinProb": 0.7635,
     "projectedScore": {
      "away": 108.3,
@@ -30,11 +30,11 @@
     }
    },
    "book": {
-    "homeWinProb": 0.6745,
+    "homeWinProb": 0.6378,
     "spreadHome": -5.5,
     "total": 223.5,
     "provider": "DraftKings",
-    "asOf": "2026-12-28T02:48:46Z"
+    "asOf": "2026-12-28T06:34:26Z"
    },
    "result": null,
    "injuries": []
@@ -48,16 +48,30 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261221_184245",
-    "frozenAt": "2026-12-28T02:48:46Z",
+    "frozenAt": "2026-12-28T06:34:26Z",
     "homeWinProb": 0.8096,
     "projectedScore": {
      "away": 105.5,
      "home": 116.6
     },
-    "spread": null,
-    "total": null
+    "spread": {
+     "pick": "BOS",
+     "line": -10.5,
+     "prob": 0.5196
+    },
+    "total": {
+     "pick": "under",
+     "line": 222.5,
+     "prob": 0.5096
+    }
    },
-   "book": null,
+   "book": {
+    "homeWinProb": 0.7745,
+    "spreadHome": -10.5,
+    "total": 222.5,
+    "provider": "DraftKings",
+    "asOf": "2026-12-28T06:34:26Z"
+   },
    "result": null,
    "injuries": []
   },
@@ -70,16 +84,30 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261221_184245",
-    "frozenAt": "2026-12-28T02:48:46Z",
-    "homeWinProb": 0.5643,
+    "frozenAt": "2026-12-28T06:34:26Z",
+    "homeWinProb": 0.6162,
     "projectedScore": {
-     "away": 112.3,
-     "home": 115.3
+     "away": 111.5,
+     "home": 115.9
     },
-    "spread": null,
-    "total": null
+    "spread": {
+     "pick": "GS",
+     "line": 9.5,
+     "prob": 0.6509
+    },
+    "total": {
+     "pick": "over",
+     "line": 218.5,
+     "prob": 0.6825
+    }
    },
-   "book": null,
+   "book": {
+    "homeWinProb": 0.7679,
+    "spreadHome": -9.5,
+    "total": 218.5,
+    "provider": "DraftKings",
+    "asOf": "2026-12-28T06:34:26Z"
+   },
    "result": null,
    "injuries": []
   },
@@ -92,16 +120,30 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261221_184245",
-    "frozenAt": "2026-12-28T02:48:46Z",
-    "homeWinProb": 0.6526,
+    "frozenAt": "2026-12-28T06:34:26Z",
+    "homeWinProb": 0.6888,
     "projectedScore": {
-     "away": 113.2,
-     "home": 117.5
+     "away": 112.0,
+     "home": 117.9
     },
-    "spread": null,
-    "total": null
+    "spread": {
+     "pick": "DEN",
+     "line": -4.5,
+     "prob": 0.5422
+    },
+    "total": {
+     "pick": "over",
+     "line": 229.5,
+     "prob": 0.5074
+    }
    },
-   "book": null,
+   "book": {
+    "homeWinProb": 0.6431,
+    "spreadHome": -4.5,
+    "total": 229.5,
+    "provider": "DraftKings",
+    "asOf": "2026-12-28T06:34:26Z"
+   },
    "result": null,
    "injuries": []
   }
