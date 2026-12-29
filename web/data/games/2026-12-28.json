@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-12-28",
- "generatedAt": "2026-12-29T00:37:00Z",
+ "generatedAt": "2026-12-29T02:25:35Z",
  "games": [
   {
    "id": "2026-12-28_NO_TOR",
@@ -9,7 +9,7 @@
    "seasonType": "regular",
    "away": "NO",
    "home": "TOR",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261228_195052",
     "frozenAt": "2026-12-28T23:27:47Z",
@@ -45,7 +45,7 @@
    "seasonType": "regular",
    "away": "CLE",
    "home": "BOS",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261228_195052",
     "frozenAt": "2026-12-29T00:37:00Z",
@@ -81,7 +81,7 @@
    "seasonType": "regular",
    "away": "GS",
    "home": "PHX",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261228_195052",
     "frozenAt": "2026-12-29T00:37:00Z",
@@ -120,7 +120,7 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261228_195052",
-    "frozenAt": "2026-12-29T00:37:00Z",
+    "frozenAt": "2026-12-29T02:25:35Z",
     "homeWinProb": 0.6869,
     "projectedScore": {
      "away": 111.9,
@@ -138,11 +138,11 @@
     }
    },
    "book": {
-    "homeWinProb": 0.6775,
+    "homeWinProb": 0.6861,
     "spreadHome": -6.5,
     "total": 230.5,
-    "provider": "DraftKings",
-    "asOf": "2026-12-29T00:37:00Z"
+    "provider": "Draft Kings",
+    "asOf": "2026-12-29T02:25:35Z"
    },
    "result": null,
    "injuries": []

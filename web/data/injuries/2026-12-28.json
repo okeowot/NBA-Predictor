@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "capturedAt": "2026-12-29T00:37:00Z",
+ "capturedAt": "2026-12-29T02:25:35Z",
  "players": [
   {
    "team": "ATL",
@@ -215,6 +215,16 @@
   {
    "team": "DEN",
    "playerId": "espn:None",
+   "player": "Rui Hachimura",
+   "position": "F",
+   "status": "Out",
+   "note": "Hachimura (illness) is out for Monday's matchup with Minnesota.",
+   "returnDate": "2026-12-31",
+   "updated": "2026-12-29T02:05Z"
+  },
+  {
+   "team": "DEN",
+   "playerId": "espn:None",
    "player": "Trevon Brazile",
    "position": "F",
    "status": "Out",
@@ -231,16 +241,6 @@
    "note": "Jones (thumb) has been ruled out for Monday's game against the Timberwolves.",
    "returnDate": "2027-01-05",
    "updated": "2026-12-28T20:11Z"
-  },
-  {
-   "team": "DEN",
-   "playerId": "espn:None",
-   "player": "Rui Hachimura",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Hachimura (illness) is doubtful for Monday's game against Minnesota, per Vinny Benedetto of The Denver Gazette.",
-   "returnDate": "2026-12-28",
-   "updated": "2026-12-28T20:06Z"
   },
   {
    "team": "DET",
@@ -295,6 +295,16 @@
   {
    "team": "GS",
    "playerId": "espn:None",
+   "player": "Stephen Curry",
+   "position": "G",
+   "status": "Out",
+   "note": "The Warriors announced Monday that Curry has been diagnosed with a right knee bone bruise and is considered day-to-day.",
+   "returnDate": "2026-12-30",
+   "updated": "2026-12-29T00:40Z"
+  },
+  {
+   "team": "GS",
+   "playerId": "espn:None",
    "player": "Draymond Green",
    "position": "F",
    "status": "Out",
@@ -321,16 +331,6 @@
    "note": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports.",
    "returnDate": "2026-12-30",
    "updated": "2026-12-28T04:38Z"
-  },
-  {
-   "team": "GS",
-   "playerId": "espn:None",
-   "player": "Stephen Curry",
-   "position": "G",
-   "status": "Out",
-   "note": "Curry hyperextended his right knee during Sunday's game against the Timberwolves and is out for Monday's game against the Suns, Anthony Slater of ESPN.com reports.",
-   "returnDate": "2026-12-30",
-   "updated": "2026-12-28T04:31Z"
   },
   {
    "team": "GS",
@@ -465,22 +465,22 @@
   {
    "team": "LAL",
    "playerId": "espn:None",
-   "player": "Cameron Carr",
+   "player": "Luka Doncic",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Carr (hip) is out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",
+   "note": "Doncic (quadriceps) is listed as questionable for Tuesday's game against the Rockets.",
    "returnDate": "2026-12-29",
-   "updated": "2026-12-28T15:55Z"
+   "updated": "2026-12-29T01:19Z"
   },
   {
    "team": "LAL",
    "playerId": "espn:None",
-   "player": "Luka Doncic",
+   "player": "Cameron Carr",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",
-   "returnDate": "2026-12-29",
-   "updated": "2026-12-28T15:27Z"
+   "status": "Out",
+   "note": "Carr (hip) is out for Tuesday's game against the Rockets.",
+   "returnDate": "2026-12-31",
+   "updated": "2026-12-29T01:14Z"
   },
   {
    "team": "MEM",
@@ -805,12 +805,22 @@
   {
    "team": "PHI",
    "playerId": "espn:None",
+   "player": "Joel Embiid",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Embiid (ankle) is listed as questionable for Tuesday's game against the Kings.",
+   "returnDate": "2026-12-29",
+   "updated": "2026-12-29T01:14Z"
+  },
+  {
+   "team": "PHI",
+   "playerId": "espn:None",
    "player": "LeBron James",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "James (back) has been ruled out for Sunday's game against the Clippers.",
+   "note": "James (back) is listed as questionable for Tuesday's game against the Kings.",
    "returnDate": "2026-12-29",
-   "updated": "2026-12-28T15:28Z"
+   "updated": "2026-12-29T01:08Z"
   },
   {
    "team": "PHI",
@@ -855,22 +865,12 @@
   {
    "team": "POR",
    "playerId": "espn:None",
-   "player": "Robert Williams III",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Williams (rest) has been ruled out for Sunday's game against Detroit.",
-   "returnDate": "2026-12-29",
-   "updated": "2026-12-28T15:25Z"
-  },
-  {
-   "team": "POR",
-   "playerId": "espn:None",
    "player": "Donovan Clingan",
    "position": "C",
    "status": "Day-To-Day",
-   "note": "Clingan will not return to Sunday's game against the Pistons due to a right ankle injury.",
+   "note": "Clingan (ankle) is listed as questionable for Tuesday's game against the Nets.",
    "returnDate": "2026-12-29",
-   "updated": "2026-12-28T02:15Z"
+   "updated": "2026-12-29T01:29Z"
   },
   {
    "team": "POR",
@@ -878,9 +878,9 @@
    "player": "Damian Lillard",
    "position": "G",
    "status": "Out",
-   "note": "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN.",
-   "returnDate": "2027-01-02",
-   "updated": "2026-12-15T20:08Z"
+   "note": "Lillard (calf) is questionable to play in Tuesday's game against the Nets.",
+   "returnDate": "2026-12-29",
+   "updated": "2026-12-29T01:24Z"
   },
   {
    "team": "POR",
@@ -907,10 +907,10 @@
    "playerId": "espn:None",
    "player": "Leaky Black",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Black (ankle) won't play in Sunday's game against the Jazz.",
-   "returnDate": "2026-12-29",
-   "updated": "2026-12-28T15:25Z"
+   "status": "Out",
+   "note": "Black (ankle) won't play in Tuesday's game against the 76ers.",
+   "returnDate": "2026-12-31",
+   "updated": "2026-12-29T00:58Z"
   },
   {
    "team": "SAC",
