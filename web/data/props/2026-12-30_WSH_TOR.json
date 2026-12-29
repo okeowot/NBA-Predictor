@@ -1,7 +1,7 @@
 {
  "gameId": "2026-12-30_WSH_TOR",
  "modelVersion": "20261228_195916",
- "frozenAt": "2026-12-29T15:20:59Z",
+ "frozenAt": "2026-12-29T20:54:14Z",
  "props": [
   {
    "player": "Immanuel Quickley",
@@ -389,61 +389,6 @@
    "grade": null
   },
   {
-   "player": "Anthony Davis",
-   "playerId": "espn:6583",
-   "team": "WSH",
-   "position": "F",
-   "stat": "min",
-   "projection": 33.8,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Anthony Davis",
-   "playerId": "espn:6583",
-   "team": "WSH",
-   "position": "F",
-   "stat": "pts",
-   "projection": 22.2,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Anthony Davis",
-   "playerId": "espn:6583",
-   "team": "WSH",
-   "position": "F",
-   "stat": "reb",
-   "projection": 11.4,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Anthony Davis",
-   "playerId": "espn:6583",
-   "team": "WSH",
-   "position": "F",
-   "stat": "ast",
-   "projection": 2.4,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Anthony Davis",
-   "playerId": "espn:6583",
-   "team": "WSH",
-   "position": "F",
-   "stat": "pra",
-   "projection": 36.0,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
    "player": "Kyshawn George",
    "playerId": "espn:5174563",
    "team": "WSH",
@@ -494,6 +439,61 @@
    "position": "F",
    "stat": "pra",
    "projection": 24.2,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Moses Moody",
+   "playerId": "espn:4432171",
+   "team": "WSH",
+   "position": "G",
+   "stat": "min",
+   "projection": 19.7,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Moses Moody",
+   "playerId": "espn:4432171",
+   "team": "WSH",
+   "position": "G",
+   "stat": "pts",
+   "projection": 9.5,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Moses Moody",
+   "playerId": "espn:4432171",
+   "team": "WSH",
+   "position": "G",
+   "stat": "reb",
+   "projection": 2.2,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Moses Moody",
+   "playerId": "espn:4432171",
+   "team": "WSH",
+   "position": "G",
+   "stat": "ast",
+   "projection": 1.4,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Moses Moody",
+   "playerId": "espn:4432171",
+   "team": "WSH",
+   "position": "G",
+   "stat": "pra",
+   "projection": 13.1,
    "basis": "model",
    "actual": null,
    "grade": null

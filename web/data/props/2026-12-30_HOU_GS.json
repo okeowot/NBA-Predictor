@@ -1,8 +1,63 @@
 {
  "gameId": "2026-12-30_HOU_GS",
  "modelVersion": "20261228_195916",
- "frozenAt": "2026-12-29T15:20:59Z",
+ "frozenAt": "2026-12-29T20:54:14Z",
  "props": [
+  {
+   "player": "Anthony Davis",
+   "playerId": "espn:6583",
+   "team": "GS",
+   "position": "F",
+   "stat": "min",
+   "projection": 33.6,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Anthony Davis",
+   "playerId": "espn:6583",
+   "team": "GS",
+   "position": "F",
+   "stat": "pts",
+   "projection": 22.4,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Anthony Davis",
+   "playerId": "espn:6583",
+   "team": "GS",
+   "position": "F",
+   "stat": "reb",
+   "projection": 11.5,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Anthony Davis",
+   "playerId": "espn:6583",
+   "team": "GS",
+   "position": "F",
+   "stat": "ast",
+   "projection": 2.4,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Anthony Davis",
+   "playerId": "espn:6583",
+   "team": "GS",
+   "position": "F",
+   "stat": "pra",
+   "projection": 36.3,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
   {
    "player": "Brandin Podziemski",
    "playerId": "espn:4709138",
@@ -109,61 +164,6 @@
    "position": "F",
    "stat": "pra",
    "projection": 21.7,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Moses Moody",
-   "playerId": "espn:4432171",
-   "team": "GS",
-   "position": "G",
-   "stat": "min",
-   "projection": 19.4,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Moses Moody",
-   "playerId": "espn:4432171",
-   "team": "GS",
-   "position": "G",
-   "stat": "pts",
-   "projection": 9.4,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Moses Moody",
-   "playerId": "espn:4432171",
-   "team": "GS",
-   "position": "G",
-   "stat": "reb",
-   "projection": 2.1,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Moses Moody",
-   "playerId": "espn:4432171",
-   "team": "GS",
-   "position": "G",
-   "stat": "ast",
-   "projection": 1.4,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Moses Moody",
-   "playerId": "espn:4432171",
-   "team": "GS",
-   "position": "G",
-   "stat": "pra",
-   "projection": 13.0,
    "basis": "model",
    "actual": null,
    "grade": null
