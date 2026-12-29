@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-12-28",
- "generatedAt": "2026-12-29T04:12:38Z",
+ "generatedAt": "2026-12-29T04:38:12Z",
  "games": [
   {
    "id": "2026-12-28_NO_TOR",
@@ -101,7 +101,7 @@
    "seasonType": "regular",
    "away": "GS",
    "home": "PHX",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261228_195052",
     "frozenAt": "2026-12-29T00:37:00Z",
@@ -128,7 +128,17 @@
     "provider": "DraftKings",
     "asOf": "2026-12-29T00:37:00Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 107,
+     "home": 110
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "hit",
+     "total": "miss"
+    }
+   },
    "injuries": []
   },
   {
