@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-29T04:38:45Z",
+ "updatedAt": "2026-12-29T07:08:30Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -6262,8 +6262,11 @@
    "away": "MIN",
    "home": "DEN",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 113,
+    "home": 101
+   }
   },
   {
    "id": "2026-12-29_LAC_IND",
