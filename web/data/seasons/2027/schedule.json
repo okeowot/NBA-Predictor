@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-29T02:25:57Z",
+ "updatedAt": "2026-12-29T04:13:10Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -6223,8 +6223,11 @@
    "away": "NO",
    "home": "TOR",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 95,
+    "home": 108
+   }
   },
   {
    "id": "2026-12-28_CLE_BOS",
@@ -6233,8 +6236,11 @@
    "away": "CLE",
    "home": "BOS",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 120,
+    "home": 134
+   }
   },
   {
    "id": "2026-12-28_GS_PHX",
