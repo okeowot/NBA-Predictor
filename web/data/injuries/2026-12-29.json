@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "capturedAt": "2026-12-29T20:54:14Z",
+ "capturedAt": "2026-12-29T22:12:23Z",
  "players": [
   {
    "team": "ATL",
@@ -9,7 +9,7 @@
    "position": "G",
    "status": "Out",
    "note": "McCollum (calf) has been upgraded to probable for Tuesday's game against the Bulls, Kevin Chouinard of the Hawks' official site reports.",
-   "returnDate": "2026-12-29",
+   "returnDate": null,
    "updated": "2026-12-29T17:06Z"
   },
   {
@@ -71,6 +71,16 @@
    "note": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
    "returnDate": "2027-07-01",
    "updated": "2026-09-21T19:50Z"
+  },
+  {
+   "team": "BOS",
+   "playerId": "espn:None",
+   "player": "Devin Carter",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Carter (right wrist sprain) is questionable for Wednesday's game against Chicago, per Taylor Snow of the Celtics' official site.",
+   "returnDate": "2026-12-30",
+   "updated": "2026-12-29T21:46Z"
   },
   {
    "team": "BKN",
@@ -265,6 +275,26 @@
   {
    "team": "DET",
    "playerId": "espn:None",
+   "player": "Tolu Smith",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Smith (knee) is questionable for Wednesday's game against the Pelicans.",
+   "returnDate": "2026-12-30",
+   "updated": "2026-12-29T20:50Z"
+  },
+  {
+   "team": "DET",
+   "playerId": "espn:None",
+   "player": "Jalen Duren",
+   "position": "C",
+   "status": "Out",
+   "note": "Duren (hamstring) is questionable for Wednesday's game against the Pelicans.",
+   "returnDate": "2026-12-30",
+   "updated": "2026-12-29T20:49Z"
+  },
+  {
+   "team": "DET",
+   "playerId": "espn:None",
    "player": "John Collins",
    "position": "F",
    "status": "Out",
@@ -275,32 +305,12 @@
   {
    "team": "DET",
    "playerId": "espn:None",
-   "player": "Tolu Smith",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Smith (knee) has been ruled out for Sunday's game against Portland.",
-   "returnDate": "2026-12-30",
-   "updated": "2026-12-28T15:26Z"
-  },
-  {
-   "team": "DET",
-   "playerId": "espn:None",
    "player": "Taurean Prince",
    "position": "F",
    "status": "Out",
    "note": "Prince (knee) has been ruled out for Sunday's game against the Trail Blazers.",
    "returnDate": "2027-01-05",
    "updated": "2026-12-27T18:43Z"
-  },
-  {
-   "team": "DET",
-   "playerId": "espn:None",
-   "player": "Jalen Duren",
-   "position": "C",
-   "status": "Out",
-   "note": "Duren (hamstring) has been ruled out for Sunday's game against Portland.",
-   "returnDate": "2026-12-30",
-   "updated": "2026-12-27T18:33Z"
   },
   {
    "team": "DET",
@@ -673,6 +683,16 @@
    "updated": "2026-12-24T19:06Z"
   },
   {
+   "team": "NO",
+   "playerId": "espn:None",
+   "player": "Saddiq Bey",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Bey (illness) is questionable for Wednesday's game against the Pistons.",
+   "returnDate": "2026-12-30",
+   "updated": "2026-12-29T21:34Z"
+  },
+  {
    "team": "NY",
    "playerId": "espn:None",
    "player": "Tyler Nickel",
@@ -827,10 +847,10 @@
    "playerId": "espn:None",
    "player": "Jaylen Brown",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Brown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management.",
+   "status": "Out",
+   "note": "Brown (left hamstring) is out for Tuesday's game against Sacramento, per Kris Rhim of ESPN.com.",
    "returnDate": "2026-12-30",
-   "updated": "2026-12-29T18:06Z"
+   "updated": "2026-12-29T21:04Z"
   },
   {
    "team": "PHI",
@@ -891,16 +911,6 @@
    "note": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
    "returnDate": "2027-02-03",
    "updated": "2026-09-11T16:03Z"
-  },
-  {
-   "team": "POR",
-   "playerId": "espn:None",
-   "player": "Damian Lillard",
-   "position": "G",
-   "status": "Out",
-   "note": "Lillard (calf), who remains listed as questionable, has been cleared to return to game action by the NBA's Fitness-to-Play Panel and is aiming to return Tuesday against the Nets, Chris Haynes of NBA TV reports.",
-   "returnDate": "2026-12-29",
-   "updated": "2026-12-29T17:46Z"
   },
   {
    "team": "POR",
@@ -1021,6 +1031,26 @@
    "note": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
    "returnDate": "2027-01-01",
    "updated": "2026-12-10T16:22Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
+   "player": "Nate Bittle",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Bittle (shin) is available for Monday's game against the Pelicans.",
+   "returnDate": "2026-12-30",
+   "updated": "2026-12-29T21:59Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
+   "player": "Immanuel Quickley",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Quickley (finger sprain) is questionable for Wednesday's game against the Wizards, per Blake Murphy of Sportsnet.ca.",
+   "returnDate": "2026-12-30",
+   "updated": "2026-12-29T21:31Z"
   },
   {
    "team": "TOR",
