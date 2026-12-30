@@ -1,7 +1,7 @@
 {
  "gameId": "2026-12-30_BOS_CHI",
  "modelVersion": "20261228_195916",
- "frozenAt": "2026-12-29T22:12:23Z",
+ "frozenAt": "2026-12-30T00:40:37Z",
  "props": [
   {
    "player": "Derrick White",
@@ -9,7 +9,7 @@
    "team": "BOS",
    "position": "G",
    "stat": "min",
-   "projection": 30.1,
+   "projection": 30.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -42,7 +42,7 @@
    "team": "BOS",
    "position": "G",
    "stat": "ast",
-   "projection": 4.9,
+   "projection": 4.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -64,7 +64,7 @@
    "team": "BOS",
    "position": "F",
    "stat": "min",
-   "projection": 34.1,
+   "projection": 34.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -174,7 +174,7 @@
    "team": "BOS",
    "position": "F",
    "stat": "min",
-   "projection": 30.1,
+   "projection": 30.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -218,7 +218,7 @@
    "team": "BOS",
    "position": "F",
    "stat": "pra",
-   "projection": 25.2,
+   "projection": 25.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -240,7 +240,7 @@
    "team": "BOS",
    "position": "G",
    "stat": "pts",
-   "projection": 14.4,
+   "projection": 14.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -262,7 +262,7 @@
    "team": "BOS",
    "position": "G",
    "stat": "ast",
-   "projection": 4.1,
+   "projection": 4.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -284,128 +284,128 @@
    "team": "CHI",
    "position": "F",
    "stat": "min",
+   "projection": 27.8,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Caleb Wilson",
+   "playerId": "espn:5095151",
+   "team": "CHI",
+   "position": "F",
+   "stat": "pts",
+   "projection": 16.0,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Caleb Wilson",
+   "playerId": "espn:5095151",
+   "team": "CHI",
+   "position": "F",
+   "stat": "reb",
+   "projection": 5.4,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Caleb Wilson",
+   "playerId": "espn:5095151",
+   "team": "CHI",
+   "position": "F",
+   "stat": "ast",
+   "projection": 1.8,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Caleb Wilson",
+   "playerId": "espn:5095151",
+   "team": "CHI",
+   "position": "F",
+   "stat": "pra",
+   "projection": 23.2,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Isaac Okoro",
+   "playerId": "espn:4432822",
+   "team": "CHI",
+   "position": "F",
+   "stat": "min",
+   "projection": 24.3,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Isaac Okoro",
+   "playerId": "espn:4432822",
+   "team": "CHI",
+   "position": "F",
+   "stat": "pts",
+   "projection": 6.7,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Isaac Okoro",
+   "playerId": "espn:4432822",
+   "team": "CHI",
+   "position": "F",
+   "stat": "reb",
+   "projection": 2.5,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Isaac Okoro",
+   "playerId": "espn:4432822",
+   "team": "CHI",
+   "position": "F",
+   "stat": "ast",
+   "projection": 1.5,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Isaac Okoro",
+   "playerId": "espn:4432822",
+   "team": "CHI",
+   "position": "F",
+   "stat": "pra",
+   "projection": 10.7,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Josh Giddey",
+   "playerId": "espn:4871145",
+   "team": "CHI",
+   "position": "G",
+   "stat": "min",
    "projection": 27.3,
    "basis": "model",
    "actual": null,
    "grade": null
   },
   {
-   "player": "Caleb Wilson",
-   "playerId": "espn:5095151",
-   "team": "CHI",
-   "position": "F",
-   "stat": "pts",
-   "projection": 15.9,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Caleb Wilson",
-   "playerId": "espn:5095151",
-   "team": "CHI",
-   "position": "F",
-   "stat": "reb",
-   "projection": 5.3,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Caleb Wilson",
-   "playerId": "espn:5095151",
-   "team": "CHI",
-   "position": "F",
-   "stat": "ast",
-   "projection": 1.7,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Caleb Wilson",
-   "playerId": "espn:5095151",
-   "team": "CHI",
-   "position": "F",
-   "stat": "pra",
-   "projection": 22.9,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Isaac Okoro",
-   "playerId": "espn:4432822",
-   "team": "CHI",
-   "position": "F",
-   "stat": "min",
-   "projection": 24.0,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Isaac Okoro",
-   "playerId": "espn:4432822",
-   "team": "CHI",
-   "position": "F",
-   "stat": "pts",
-   "projection": 6.4,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Isaac Okoro",
-   "playerId": "espn:4432822",
-   "team": "CHI",
-   "position": "F",
-   "stat": "reb",
-   "projection": 2.4,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Isaac Okoro",
-   "playerId": "espn:4432822",
-   "team": "CHI",
-   "position": "F",
-   "stat": "ast",
-   "projection": 1.4,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Isaac Okoro",
-   "playerId": "espn:4432822",
-   "team": "CHI",
-   "position": "F",
-   "stat": "pra",
-   "projection": 10.3,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Josh Giddey",
-   "playerId": "espn:4871145",
-   "team": "CHI",
-   "position": "G",
-   "stat": "min",
-   "projection": 26.8,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
    "player": "Josh Giddey",
    "playerId": "espn:4871145",
    "team": "CHI",
    "position": "G",
    "stat": "pts",
-   "projection": 9.7,
+   "projection": 9.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -416,7 +416,7 @@
    "team": "CHI",
    "position": "G",
    "stat": "reb",
-   "projection": 6.2,
+   "projection": 6.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -427,7 +427,7 @@
    "team": "CHI",
    "position": "G",
    "stat": "ast",
-   "projection": 8.2,
+   "projection": 8.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -438,7 +438,7 @@
    "team": "CHI",
    "position": "G",
    "stat": "pra",
-   "projection": 24.1,
+   "projection": 24.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -449,7 +449,7 @@
    "team": "CHI",
    "position": "F",
    "stat": "min",
-   "projection": 26.4,
+   "projection": 26.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -460,7 +460,7 @@
    "team": "CHI",
    "position": "F",
    "stat": "pts",
-   "projection": 13.9,
+   "projection": 14.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -471,7 +471,7 @@
    "team": "CHI",
    "position": "F",
    "stat": "reb",
-   "projection": 4.7,
+   "projection": 4.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -493,7 +493,7 @@
    "team": "CHI",
    "position": "F",
    "stat": "pra",
-   "projection": 20.8,
+   "projection": 21.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -504,7 +504,7 @@
    "team": "CHI",
    "position": "G",
    "stat": "min",
-   "projection": 27.7,
+   "projection": 28.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -515,7 +515,7 @@
    "team": "CHI",
    "position": "G",
    "stat": "pts",
-   "projection": 18.8,
+   "projection": 18.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -526,7 +526,7 @@
    "team": "CHI",
    "position": "G",
    "stat": "reb",
-   "projection": 2.0,
+   "projection": 2.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -548,7 +548,7 @@
    "team": "CHI",
    "position": "G",
    "stat": "pra",
-   "projection": 22.8,
+   "projection": 23.1,
    "basis": "model",
    "actual": null,
    "grade": null
