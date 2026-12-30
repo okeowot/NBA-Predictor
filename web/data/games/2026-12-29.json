@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-12-29",
- "generatedAt": "2026-12-30T02:40:30Z",
+ "generatedAt": "2026-12-30T03:29:15Z",
  "games": [
   {
    "id": "2026-12-29_CHI_ATL",
@@ -183,7 +183,7 @@
    "seasonType": "regular",
    "away": "MIL",
    "home": "OKC",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261228_195052",
     "frozenAt": "2026-12-30T00:40:37Z",
@@ -210,7 +210,17 @@
     "provider": "Draft Kings",
     "asOf": "2026-12-30T00:40:37Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 104,
+     "home": 116
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "miss",
+     "total": "hit"
+    }
+   },
    "injuries": []
   },
   {
@@ -219,7 +229,7 @@
    "seasonType": "regular",
    "away": "SA",
    "home": "MEM",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261228_195052",
     "frozenAt": "2026-12-30T00:40:37Z",
@@ -246,7 +256,17 @@
     "provider": "Draft Kings",
     "asOf": "2026-12-30T00:40:37Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 123,
+     "home": 104
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "miss",
+     "total": "hit"
+    }
+   },
    "injuries": []
   },
   {
@@ -255,7 +275,7 @@
    "seasonType": "regular",
    "away": "BKN",
    "home": "POR",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261228_195052",
     "frozenAt": "2026-12-30T02:40:30Z",
@@ -291,7 +311,7 @@
    "seasonType": "regular",
    "away": "PHI",
    "home": "SAC",
-   "status": "scheduled",
+   "status": "live",
    "prediction": {
     "modelVersion": "20261228_195052",
     "frozenAt": "2026-12-30T02:40:30Z",
@@ -330,29 +350,29 @@
    "status": "scheduled",
    "prediction": {
     "modelVersion": "20261228_195052",
-    "frozenAt": "2026-12-30T02:40:30Z",
+    "frozenAt": "2026-12-30T03:29:15Z",
     "homeWinProb": 0.5049,
     "projectedScore": {
      "away": 113.0,
      "home": 113.5
     },
     "spread": {
-     "pick": "HOU",
+     "pick": "LAL",
      "line": 1.5,
-     "prob": 0.5325
+     "prob": 0.5586
     },
     "total": {
      "pick": "over",
-     "line": 226.5,
-     "prob": 0.5001
+     "line": 225.5,
+     "prob": 0.5215
     }
    },
    "book": {
-    "homeWinProb": 0.4989,
-    "spreadHome": -1.5,
-    "total": 226.5,
+    "homeWinProb": 0.4802,
+    "spreadHome": 1.5,
+    "total": 225.5,
     "provider": "Draft Kings",
-    "asOf": "2026-12-30T02:40:30Z"
+    "asOf": "2026-12-30T03:29:15Z"
    },
    "result": null,
    "injuries": []

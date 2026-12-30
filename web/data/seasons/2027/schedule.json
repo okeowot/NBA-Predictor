@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-30T02:40:57Z",
+ "updatedAt": "2026-12-30T03:29:40Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -6324,8 +6324,11 @@
    "away": "SA",
    "home": "MEM",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 123,
+    "home": 104
+   }
   },
   {
    "id": "2026-12-29_MIL_OKC",
@@ -6334,8 +6337,11 @@
    "away": "MIL",
    "home": "OKC",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 104,
+    "home": 116
+   }
   },
   {
    "id": "2026-12-29_BKN_POR",
