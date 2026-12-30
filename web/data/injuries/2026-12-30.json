@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "capturedAt": "2026-12-30T20:21:11Z",
+ "capturedAt": "2026-12-30T22:01:30Z",
  "players": [
   {
    "team": "ATL",
@@ -205,22 +205,22 @@
   {
    "team": "DEN",
    "playerId": "espn:None",
+   "player": "Rui Hachimura",
+   "position": "F",
+   "status": "Out",
+   "note": "Hachimura (illness) is out for Thursday's game against Minnesota, per Harrison Wind of TheDNVR.com.",
+   "returnDate": "2027-01-02",
+   "updated": "2026-12-30T20:30Z"
+  },
+  {
+   "team": "DEN",
+   "playerId": "espn:None",
    "player": "Derrick Jones Jr.",
    "position": "F",
    "status": "Out",
    "note": "Jones (right adductor strain) is out for Thursday's game against Minnesota, per Brendan Vogt of TheDNVR.com.",
    "returnDate": "2027-01-02",
    "updated": "2026-12-30T19:45Z"
-  },
-  {
-   "team": "DEN",
-   "playerId": "espn:None",
-   "player": "Rui Hachimura",
-   "position": "F",
-   "status": "Out",
-   "note": "Hachimura (illness) is out for Monday's matchup with Minnesota.",
-   "returnDate": "2026-12-31",
-   "updated": "2026-12-29T02:05Z"
   },
   {
    "team": "DEN",
@@ -305,6 +305,16 @@
   {
    "team": "GS",
    "playerId": "espn:None",
+   "player": "Gary Payton II",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Payton (knee) is questionable for Wednesday's game against Houston.",
+   "returnDate": "2026-12-30",
+   "updated": "2026-12-30T20:34Z"
+  },
+  {
+   "team": "GS",
+   "playerId": "espn:None",
    "player": "Will Richard",
    "position": "G",
    "status": "Day-To-Day",
@@ -355,22 +365,52 @@
   {
    "team": "HOU",
    "playerId": "espn:None",
+   "player": "Tari Eason",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Eason (thigh) is questionable to play Wednesday against the Warriors.",
+   "returnDate": "2026-12-30",
+   "updated": "2026-12-30T21:26Z"
+  },
+  {
+   "team": "HOU",
+   "playerId": "espn:None",
+   "player": "Fred VanVleet",
+   "position": "G",
+   "status": "Out",
+   "note": "VanVleet (right knee injury management) is out for Wednesday's game against the Warriors.",
+   "returnDate": "2027-01-01",
+   "updated": "2026-12-30T21:23Z"
+  },
+  {
+   "team": "HOU",
+   "playerId": "espn:None",
+   "player": "Alperen Sengun",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Sengun (right hand sprain) is questionable for Wednesday's game against the Warriors.",
+   "returnDate": "2026-12-30",
+   "updated": "2026-12-30T21:21Z"
+  },
+  {
+   "team": "HOU",
+   "playerId": "espn:None",
+   "player": "Kevin Durant",
+   "position": "F",
+   "status": "Out",
+   "note": "Durant (rest) is out for Wednesday's game against the Warriors.",
+   "returnDate": "2027-01-01",
+   "updated": "2026-12-30T21:19Z"
+  },
+  {
+   "team": "HOU",
+   "playerId": "espn:None",
    "player": "Julian Phillips",
    "position": "F",
    "status": "Day-To-Day",
    "note": "Phillips was recalled from the G League's Rio Grande Valley Vipers on Wednesday, Varun Shankar of the Houston Chronicle reports.",
    "returnDate": "2027-01-02",
    "updated": "2026-12-30T16:59Z"
-  },
-  {
-   "team": "HOU",
-   "playerId": "espn:None",
-   "player": "Tari Eason",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Eason (thigh) has been ruled out for Tuesday's game against the Lakers, Benjamin Royer of The Orange County Register reports.",
-   "returnDate": "2026-12-30",
-   "updated": "2026-12-30T06:24Z"
   },
   {
    "team": "IND",
@@ -515,20 +555,20 @@
   {
    "team": "MIL",
    "playerId": "espn:None",
-   "player": "Ryan Rollins",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder.",
-   "returnDate": "2026-12-31",
-   "updated": "2026-12-30T03:46Z"
+   "player": "Kyle Kuzma",
+   "position": "F",
+   "status": "Out",
+   "note": "Kuzma (right external oblique muscle strain) is out for Thursday's game against the Hawks.",
+   "returnDate": "2027-01-01",
+   "updated": "2026-12-30T21:51Z"
   },
   {
    "team": "MIL",
    "playerId": "espn:None",
-   "player": "Kyle Kuzma",
-   "position": "F",
+   "player": "Ryan Rollins",
+   "position": "G",
    "status": "Day-To-Day",
-   "note": "Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder.",
+   "note": "Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder.",
    "returnDate": "2026-12-31",
    "updated": "2026-12-30T03:46Z"
   },
