@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-31T02:36:16Z",
+ "updatedAt": "2026-12-31T03:41:01Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -6392,8 +6392,11 @@
    "away": "NO",
    "home": "DET",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 97,
+    "home": 115
+   }
   },
   {
    "id": "2026-12-30_WSH_TOR",
@@ -6402,8 +6405,11 @@
    "away": "WSH",
    "home": "TOR",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 100,
+    "home": 113
+   }
   },
   {
    "id": "2026-12-30_BOS_CHI",
@@ -6412,8 +6418,11 @@
    "away": "BOS",
    "home": "CHI",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 115,
+    "home": 100
+   }
   },
   {
    "id": "2026-12-30_NY_UTAH",
