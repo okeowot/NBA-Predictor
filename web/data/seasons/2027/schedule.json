@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-31T14:50:48Z",
+ "updatedAt": "2026-12-31T20:38:41Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -6470,8 +6470,11 @@
    "away": "SA",
    "home": "CHA",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 115,
+    "home": 93
+   }
   },
   {
    "id": "2026-12-31_ORL_IND",

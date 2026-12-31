@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-31T14:50:48Z",
+ "updatedAt": "2026-12-31T20:38:41Z",
  "teams": {
   "ATL": {
    "gp": 32,
@@ -225,7 +225,7 @@
    "d_fg3r": 0.4892,
    "net": 10.5,
    "ranks": {
-    "ortg": 3,
+    "ortg": 4,
     "drtg": 1,
     "efg": 10,
     "tov": 14,
@@ -303,37 +303,37 @@
    }
   },
   "CHA": {
-   "gp": 32,
+   "gp": 33,
    "w": 14,
-   "l": 18,
-   "pts": 105.7,
-   "oppPts": 108.1,
-   "ortg": 109.5,
-   "drtg": 111.8,
-   "pace": 96.7,
-   "efg": 0.5235,
+   "l": 19,
+   "pts": 105.3,
+   "oppPts": 108.3,
+   "ortg": 109.2,
+   "drtg": 112.1,
+   "pace": 96.6,
+   "efg": 0.5228,
    "tov": 0.1499,
-   "orb": 0.3194,
-   "ftr": 0.2422,
-   "fg3p": 0.3563,
-   "fg3r": 0.4946,
-   "d_efg": 0.547,
-   "d_tov": 0.1232,
+   "orb": 0.3155,
+   "ftr": 0.2419,
+   "fg3p": 0.3562,
+   "fg3r": 0.4928,
+   "d_efg": 0.548,
+   "d_tov": 0.1225,
    "d_orb": 0.2425,
-   "d_ftr": 0.2738,
-   "d_fg3p": 0.3712,
-   "d_fg3r": 0.4282,
-   "net": -2.3,
+   "d_ftr": 0.2749,
+   "d_fg3p": 0.3711,
+   "d_fg3r": 0.4294,
+   "net": -2.9,
    "ranks": {
     "ortg": 24,
-    "drtg": 16,
+    "drtg": 19,
     "efg": 26,
     "tov": 29,
     "orb": 1,
     "ftr": 27,
     "fg3p": 15,
     "d_efg": 21,
-    "d_tov": 24,
+    "d_tov": 25,
     "d_orb": 2,
     "d_ftr": 16,
     "d_fg3p": 26,
@@ -344,8 +344,8 @@
      {
       "player": "Brandon Miller",
       "playerId": "espn:4433287",
-      "value": 19.9,
-      "gp": 30
+      "value": 19.7,
+      "gp": 31
      },
      {
       "player": "Coby White",
@@ -356,37 +356,31 @@
      {
       "player": "Naz Reid",
       "playerId": "espn:4396971",
-      "value": 17.8,
-      "gp": 31
+      "value": 17.7,
+      "gp": 32
      }
     ],
     "reb": [
      {
       "player": "Moussa Diabate",
       "playerId": "espn:4433249",
-      "value": 10.0,
-      "gp": 26
+      "value": 9.8,
+      "gp": 27
      },
      {
       "player": "Naz Reid",
       "playerId": "espn:4396971",
       "value": 8.7,
-      "gp": 31
+      "gp": 32
      },
      {
       "player": "Ryan Kalkbrenner",
       "playerId": "espn:4576060",
-      "value": 5.3,
-      "gp": 31
+      "value": 5.2,
+      "gp": 32
      }
     ],
     "ast": [
-     {
-      "player": "Dennis Schroder",
-      "playerId": "espn:3032979",
-      "value": 4.2,
-      "gp": 21
-     },
      {
       "player": "Coby White",
       "playerId": "espn:4395651",
@@ -394,10 +388,16 @@
       "gp": 21
      },
      {
+      "player": "Dennis Schroder",
+      "playerId": "espn:3032979",
+      "value": 4.2,
+      "gp": 22
+     },
+     {
       "player": "Brandon Miller",
       "playerId": "espn:4433287",
       "value": 3.2,
-      "gp": 30
+      "gp": 31
      }
     ]
    }
@@ -726,7 +726,7 @@
    "net": 1.6,
    "ranks": {
     "ortg": 9,
-    "drtg": 18,
+    "drtg": 17,
     "efg": 8,
     "tov": 5,
     "orb": 27,
@@ -926,7 +926,7 @@
    "net": -0.7,
    "ranks": {
     "ortg": 16,
-    "drtg": 17,
+    "drtg": 16,
     "efg": 18,
     "tov": 27,
     "orb": 5,
@@ -1425,7 +1425,7 @@
    "d_fg3r": 0.4241,
    "net": 5.7,
    "ranks": {
-    "ortg": 4,
+    "ortg": 5,
     "drtg": 8,
     "efg": 9,
     "tov": 19,
@@ -1927,16 +1927,16 @@
    "ranks": {
     "ortg": 18,
     "drtg": 6,
-    "efg": 19,
+    "efg": 20,
     "tov": 8,
     "orb": 19,
     "ftr": 29,
     "fg3p": 17,
     "d_efg": 5,
-    "d_tov": 25,
-    "d_orb": 3,
+    "d_tov": 24,
+    "d_orb": 4,
     "d_ftr": 18,
-    "d_fg3p": 6,
+    "d_fg3p": 5,
     "net": 11
    },
    "leaders": {
@@ -2226,12 +2226,12 @@
    "net": -0.4,
    "ranks": {
     "ortg": 15,
-    "drtg": 19,
+    "drtg": 18,
     "efg": 22,
     "tov": 1,
     "orb": 30,
     "ftr": 13,
-    "fg3p": 24,
+    "fg3p": 25,
     "d_efg": 17,
     "d_tov": 13,
     "d_orb": 19,
@@ -2503,40 +2503,40 @@
    }
   },
   "SA": {
-   "gp": 36,
-   "w": 29,
+   "gp": 37,
+   "w": 30,
    "l": 7,
    "pts": 114.7,
-   "oppPts": 104.6,
-   "ortg": 114.2,
-   "drtg": 104.1,
-   "pace": 100.5,
-   "efg": 0.5323,
-   "tov": 0.1132,
-   "orb": 0.2686,
-   "ftr": 0.2886,
-   "fg3p": 0.3399,
-   "fg3r": 0.4237,
+   "oppPts": 104.3,
+   "ortg": 114.4,
+   "drtg": 104.0,
+   "pace": 100.3,
+   "efg": 0.5336,
+   "tov": 0.1128,
+   "orb": 0.2679,
+   "ftr": 0.2891,
+   "fg3p": 0.3407,
+   "fg3r": 0.425,
    "d_efg": 0.5011,
-   "d_tov": 0.1249,
-   "d_orb": 0.247,
+   "d_tov": 0.1256,
+   "d_orb": 0.2455,
    "d_ftr": 0.2337,
-   "d_fg3p": 0.3446,
-   "d_fg3r": 0.3979,
-   "net": 10.1,
+   "d_fg3p": 0.3448,
+   "d_fg3r": 0.399,
+   "net": 10.4,
    "ranks": {
-    "ortg": 5,
+    "ortg": 3,
     "drtg": 2,
-    "efg": 20,
+    "efg": 19,
     "tov": 3,
     "orb": 18,
     "ftr": 12,
-    "fg3p": 25,
+    "fg3p": 24,
     "d_efg": 1,
     "d_tov": 23,
-    "d_orb": 4,
+    "d_orb": 3,
     "d_ftr": 1,
-    "d_fg3p": 5,
+    "d_fg3p": 6,
     "net": 2
    },
    "leaders": {
@@ -2544,20 +2544,20 @@
      {
       "player": "Victor Wembanyama",
       "playerId": "espn:5104157",
-      "value": 31.7,
-      "gp": 32
+      "value": 31.6,
+      "gp": 33
      },
      {
       "player": "Dylan Harper",
       "playerId": "espn:5037871",
-      "value": 18.8,
-      "gp": 29
+      "value": 18.4,
+      "gp": 30
      },
      {
       "player": "Stephon Castle",
       "playerId": "espn:4845367",
-      "value": 17.6,
-      "gp": 35
+      "value": 17.9,
+      "gp": 36
      }
     ],
     "reb": [
@@ -2565,27 +2565,27 @@
       "player": "Victor Wembanyama",
       "playerId": "espn:5104157",
       "value": 12.6,
-      "gp": 32
+      "gp": 33
+     },
+     {
+      "player": "Tobias Harris",
+      "playerId": "espn:6440",
+      "value": 6.6,
+      "gp": 9
      },
      {
       "player": "Keldon Johnson",
       "playerId": "espn:4395723",
       "value": 5.2,
       "gp": 25
-     },
-     {
-      "player": "Stephon Castle",
-      "playerId": "espn:4845367",
-      "value": 5.1,
-      "gp": 35
      }
     ],
     "ast": [
      {
       "player": "Stephon Castle",
       "playerId": "espn:4845367",
-      "value": 6.8,
-      "gp": 35
+      "value": 7.0,
+      "gp": 36
      },
      {
       "player": "De'Aaron Fox",
@@ -2596,8 +2596,8 @@
      {
       "player": "Dylan Harper",
       "playerId": "espn:5037871",
-      "value": 4.9,
-      "gp": 29
+      "value": 5.0,
+      "gp": 30
      }
     ]
    }
