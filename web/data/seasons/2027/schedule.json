@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2027-01-01T00:39:41Z",
+ "updatedAt": "2027-01-01T02:42:34Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -6535,8 +6535,11 @@
    "away": "BKN",
    "home": "SAC",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 129,
+    "home": 105
+   }
   },
   {
    "id": "2026-12-31_MIA_OKC",
