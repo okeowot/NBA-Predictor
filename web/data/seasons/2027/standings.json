@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-31T21:52:10Z",
+ "updatedAt": "2027-01-01T00:39:41Z",
  "teams": [
   {
    "team": "SA",
@@ -35,14 +35,6 @@
    "pa": 3627
   },
   {
-   "team": "MIN",
-   "conference": "West",
-   "w": 22,
-   "l": 12,
-   "pf": 3906,
-   "pa": 3682
-  },
-  {
    "team": "PHI",
    "conference": "East",
    "w": 22,
@@ -57,6 +49,14 @@
    "l": 11,
    "pf": 3548,
    "pa": 3452
+  },
+  {
+   "team": "MIN",
+   "conference": "West",
+   "w": 22,
+   "l": 13,
+   "pf": 4020,
+   "pa": 3805
   },
   {
    "team": "MEM",
@@ -75,6 +75,14 @@
    "pa": 3550
   },
   {
+   "team": "ATL",
+   "conference": "East",
+   "w": 20,
+   "l": 13,
+   "pf": 3756,
+   "pa": 3697
+  },
+  {
    "team": "MIA",
    "conference": "East",
    "w": 20,
@@ -83,20 +91,12 @@
    "pa": 3878
   },
   {
-   "team": "ATL",
-   "conference": "East",
-   "w": 19,
-   "l": 13,
-   "pf": 3628,
-   "pa": 3586
-  },
-  {
    "team": "DEN",
    "conference": "West",
-   "w": 18,
+   "w": 19,
    "l": 13,
-   "pf": 3593,
-   "pa": 3539
+   "pf": 3716,
+   "pa": 3653
   },
   {
    "team": "OKC",
@@ -117,10 +117,10 @@
   {
    "team": "ORL",
    "conference": "East",
-   "w": 17,
+   "w": 18,
    "l": 15,
-   "pf": 3464,
-   "pa": 3446
+   "pf": 3599,
+   "pa": 3556
   },
   {
    "team": "NY",
@@ -147,20 +147,20 @@
    "pa": 3847
   },
   {
+   "team": "CLE",
+   "conference": "East",
+   "w": 16,
+   "l": 18,
+   "pf": 3953,
+   "pa": 3983
+  },
+  {
    "team": "IND",
    "conference": "East",
    "w": 15,
-   "l": 18,
-   "pf": 3753,
-   "pa": 3738
-  },
-  {
-   "team": "CLE",
-   "conference": "East",
-   "w": 15,
-   "l": 18,
-   "pf": 3818,
-   "pa": 3860
+   "l": 19,
+   "pf": 3863,
+   "pa": 3873
   },
   {
    "team": "TOR",
@@ -222,17 +222,17 @@
    "team": "LAC",
    "conference": "West",
    "w": 6,
-   "l": 26,
-   "pf": 3477,
-   "pa": 3720
+   "l": 27,
+   "pf": 3600,
+   "pa": 3855
   },
   {
    "team": "MIL",
    "conference": "East",
    "w": 5,
-   "l": 29,
-   "pf": 3690,
-   "pa": 4065
+   "l": 30,
+   "pf": 3801,
+   "pa": 4193
   },
   {
    "team": "SAC",

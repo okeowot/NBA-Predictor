@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2026-12-31T21:52:10Z",
+ "updatedAt": "2027-01-01T00:39:41Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -6483,8 +6483,11 @@
    "away": "ORL",
    "home": "IND",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 135,
+    "home": 110
+   }
   },
   {
    "id": "2026-12-31_MIL_ATL",
@@ -6493,8 +6496,11 @@
    "away": "MIL",
    "home": "ATL",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 111,
+    "home": 128
+   }
   },
   {
    "id": "2026-12-31_LAC_CLE",
@@ -6503,8 +6509,11 @@
    "away": "LAC",
    "home": "CLE",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 123,
+    "home": 135
+   }
   },
   {
    "id": "2026-12-31_DEN_MIN",
@@ -6513,8 +6522,11 @@
    "away": "DEN",
    "home": "MIN",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 123,
+    "home": 114
+   }
   },
   {
    "id": "2026-12-31_BKN_SAC",
