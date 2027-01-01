@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "capturedAt": "2027-01-01T20:57:38Z",
+ "capturedAt": "2027-01-01T22:13:43Z",
  "players": [
   {
    "team": "ATL",
@@ -135,6 +135,16 @@
   {
    "team": "CHI",
    "playerId": "espn:None",
+   "player": "Josh Giddey",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Giddey (right low back spasms) is questionable for Saturday's game against the Lakers.",
+   "returnDate": "2027-01-02",
+   "updated": "2027-01-01T21:22Z"
+  },
+  {
+   "team": "CHI",
+   "playerId": "espn:None",
    "player": "Tobe Awaka",
    "position": "F",
    "status": "Day-To-Day",
@@ -155,22 +165,32 @@
   {
    "team": "CLE",
    "playerId": "espn:None",
+   "player": "Jaylon Tyson",
+   "position": "G",
+   "status": "Out",
+   "note": "Tyson (right ankle injury management) is questionable for Saturday's game against the Hornets.",
+   "returnDate": "2027-01-02",
+   "updated": "2027-01-01T21:53Z"
+  },
+  {
+   "team": "CLE",
+   "playerId": "espn:None",
+   "player": "Jarrett Allen",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": "Allen (right knee injury management) is questionable for Saturday's game against the Hornets.",
+   "returnDate": "2027-01-02",
+   "updated": "2027-01-01T21:49Z"
+  },
+  {
+   "team": "CLE",
+   "playerId": "espn:None",
    "player": "Ernest Udeh Jr.",
    "position": "C",
    "status": "Day-To-Day",
    "note": null,
    "returnDate": "2027-01-02",
    "updated": "2027-01-01T15:43Z"
-  },
-  {
-   "team": "CLE",
-   "playerId": "espn:None",
-   "player": "Jaylon Tyson",
-   "position": "G",
-   "status": "Out",
-   "note": "Tyson (ankle) will remain on the inactive list for Thursday's game against the Clippers.",
-   "returnDate": "2027-01-07",
-   "updated": "2026-12-30T23:18Z"
   },
   {
    "team": "CLE",
@@ -515,6 +535,16 @@
   {
    "team": "MEM",
    "playerId": "espn:None",
+   "player": "Karim Lopez",
+   "position": "F",
+   "status": "Out",
+   "note": "Lopez underwent successful surgery to repair a high-grade musculotendinous right hamstring injury and will miss the rest of the regular season, Michael Scotto of HoopsHype.com reports.",
+   "returnDate": "2027-07-01",
+   "updated": "2027-01-01T21:25Z"
+  },
+  {
+   "team": "MEM",
+   "playerId": "espn:None",
    "player": "Kris Murray",
    "position": "F",
    "status": "Day-To-Day",
@@ -531,16 +561,6 @@
    "note": "Post (ankle) has been ruled out for Tuesday's game against the Spurs.",
    "returnDate": "2027-01-05",
    "updated": "2026-12-28T23:28Z"
-  },
-  {
-   "team": "MEM",
-   "playerId": "espn:None",
-   "player": "Karim Lopez",
-   "position": "F",
-   "status": "Out",
-   "note": "Lopez (hamstring) has been ruled out for Monday's game at New Orleans.",
-   "returnDate": "2027-01-05",
-   "updated": "2026-12-21T19:11Z"
   },
   {
    "team": "MEM",
@@ -649,7 +669,7 @@
    "position": "G",
    "status": "Out",
    "note": "Hyland (ankle) has been ruled out for Thursday's game against the Nuggets.",
-   "returnDate": "2027-01-02",
+   "returnDate": "2027-01-05",
    "updated": "2026-12-30T22:19Z"
   },
   {
@@ -1215,6 +1235,16 @@
   {
    "team": "WSH",
    "playerId": "espn:None",
+   "player": "Will Riley",
+   "position": "G",
+   "status": "Out",
+   "note": "Riley (head) is listed as out for Friday's game against the Spurs.",
+   "returnDate": "2027-01-03",
+   "updated": "2027-01-01T21:10Z"
+  },
+  {
+   "team": "WSH",
+   "playerId": "espn:None",
    "player": "Draymond Green",
    "position": "PF",
    "status": "Out",
@@ -1241,26 +1271,6 @@
    "note": "Porzingis and the Wizards are working on and expected to finalize a contract buyout in the coming days, per Shams Charania of ESPN.",
    "returnDate": "2027-01-15",
    "updated": "2026-12-31T23:06Z"
-  },
-  {
-   "team": "WSH",
-   "playerId": "espn:None",
-   "player": "Will Riley",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Riley (head) is listed as questionable for Friday's game against the Spurs.",
-   "returnDate": "2027-01-01",
-   "updated": "2026-12-31T21:55Z"
-  },
-  {
-   "team": "WSH",
-   "playerId": "espn:None",
-   "player": "Alex Sarr",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Sarr (thumb) is listed as questionable for Friday's game against the Spurs.",
-   "returnDate": "2027-01-01",
-   "updated": "2026-12-31T21:52Z"
   },
   {
    "team": "WSH",
