@@ -1,7 +1,7 @@
 {
  "season": 2027,
  "date": "2026-12-31",
- "generatedAt": "2027-01-01T02:42:05Z",
+ "generatedAt": "2027-01-01T03:45:44Z",
  "games": [
   {
    "id": "2026-12-31_SA_CHA",
@@ -285,7 +285,7 @@
    "seasonType": "regular",
    "away": "LAL",
    "home": "NO",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261228_195052",
     "frozenAt": "2027-01-01T00:39:10Z",
@@ -312,7 +312,17 @@
     "provider": "DraftKings",
     "asOf": "2027-01-01T00:39:10Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 116,
+     "home": 111
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "hit",
+     "total": "hit"
+    }
+   },
    "injuries": []
   },
   {
@@ -321,7 +331,7 @@
    "seasonType": "regular",
    "away": "MIA",
    "home": "OKC",
-   "status": "live",
+   "status": "final",
    "prediction": {
     "modelVersion": "20261228_195052",
     "frozenAt": "2027-01-01T00:39:10Z",
@@ -348,7 +358,17 @@
     "provider": "DraftKings",
     "asOf": "2027-01-01T00:39:10Z"
    },
-   "result": null,
+   "result": {
+    "score": {
+     "away": 109,
+     "home": 114
+    },
+    "grades": {
+     "winner": "hit",
+     "spread": "hit",
+     "total": "miss"
+    }
+   },
    "injuries": []
   },
   {

@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2027-01-01T02:42:34Z",
+ "updatedAt": "2027-01-01T03:46:22Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -6548,8 +6548,11 @@
    "away": "MIA",
    "home": "OKC",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 109,
+    "home": 114
+   }
   },
   {
    "id": "2026-12-31_LAL_NO",
@@ -6558,8 +6561,11 @@
    "away": "LAL",
    "home": "NO",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 116,
+    "home": 111
+   }
   },
   {
    "id": "2026-12-31_NY_PHX",
