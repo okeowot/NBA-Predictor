@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "capturedAt": "2027-01-01T15:16:09Z",
+ "capturedAt": "2027-01-01T20:57:38Z",
  "players": [
   {
    "team": "ATL",
@@ -65,32 +65,32 @@
   {
    "team": "BOS",
    "playerId": "espn:None",
-   "player": "Mitchell Robinson",
-   "position": "C",
-   "status": "Day-To-Day",
-   "note": "Robinson (rest) is listed as questionable for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
-   "returnDate": "2027-01-01",
-   "updated": "2027-01-01T00:18Z"
+   "player": "Devin Carter",
+   "position": "G",
+   "status": "Out",
+   "note": "Carter (right wrist sprain) is out for Friday's game against the Jazz, Jack Simone of BostonSportsJournal.com reports.",
+   "returnDate": "2027-01-02",
+   "updated": "2027-01-01T19:15Z"
   },
   {
    "team": "BOS",
    "playerId": "espn:None",
-   "player": "Devin Carter",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Carter (wrist) is listed as doubtful for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
-   "returnDate": "2027-01-01",
-   "updated": "2027-01-01T00:16Z"
+   "player": "Mitchell Robinson",
+   "position": "C",
+   "status": "Out",
+   "note": "Robinson (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
+   "returnDate": "2027-01-02",
+   "updated": "2027-01-01T19:13Z"
   },
   {
    "team": "BOS",
    "playerId": "espn:None",
    "player": "Jayson Tatum",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Tatum (rest) is questionable for Friday's game versus Utah, Bobby Krivitsky of Forbes.com reports.",
-   "returnDate": "2027-01-01",
-   "updated": "2027-01-01T00:13Z"
+   "status": "Out",
+   "note": "Tatum (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
+   "returnDate": "2027-01-02",
+   "updated": "2027-01-01T19:11Z"
   },
   {
    "team": "BKN",
@@ -151,6 +151,16 @@
    "note": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports.",
    "returnDate": "2027-01-04",
    "updated": "2026-12-27T00:30Z"
+  },
+  {
+   "team": "CLE",
+   "playerId": "espn:None",
+   "player": "Ernest Udeh Jr.",
+   "position": "C",
+   "status": "Day-To-Day",
+   "note": null,
+   "returnDate": "2027-01-02",
+   "updated": "2027-01-01T15:43Z"
   },
   {
    "team": "CLE",
@@ -355,16 +365,6 @@
   {
    "team": "GS",
    "playerId": "espn:None",
-   "player": "Anthony Davis",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
-   "returnDate": "2027-01-02",
-   "updated": "2026-12-31T05:43Z"
-  },
-  {
-   "team": "GS",
-   "playerId": "espn:None",
    "player": "Stephen Curry",
    "position": "G",
    "status": "Day-To-Day",
@@ -391,6 +391,16 @@
    "note": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.",
    "returnDate": "2027-01-15",
    "updated": "2026-12-11T01:02Z"
+  },
+  {
+   "team": "HOU",
+   "playerId": "espn:None",
+   "player": "Marcus Smart",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Smart is questionable for Friday's game against the Mavericks due to an illness.",
+   "returnDate": "2027-01-01",
+   "updated": "2027-01-01T17:40Z"
   },
   {
    "team": "HOU",
@@ -447,10 +457,20 @@
    "playerId": "espn:None",
    "player": "Baba Miller",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
-   "returnDate": "2027-01-01",
-   "updated": "2026-12-31T22:32Z"
+   "status": "Out",
+   "note": "Miller (foot) is out for Friday's game against Toronto.",
+   "returnDate": "2027-01-03",
+   "updated": "2027-01-01T18:08Z"
+  },
+  {
+   "team": "LAC",
+   "playerId": "espn:None",
+   "player": "Darius Garland",
+   "position": "G",
+   "status": "Out",
+   "note": "Garland has been ruled out for Friday's game against the Raptors due to a left ankle sprain, Ohm Youngmisuk of ESPN reports.",
+   "returnDate": "2027-01-03",
+   "updated": "2027-01-01T18:07Z"
   },
   {
    "team": "LAC",
@@ -559,7 +579,7 @@
    "position": "G",
    "status": "Out",
    "note": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
-   "returnDate": "2027-01-18",
+   "returnDate": "2027-01-02",
    "updated": "2026-11-07T17:24Z"
   },
   {
@@ -578,9 +598,9 @@
    "player": "Ryan Rollins",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Rollins (lumbar spine spasm) is out for Thursday's game against the Hawks.",
+   "note": "Rollins (lumbar spine spasm) is questionable for Friday's game against the 76ers.",
    "returnDate": "2027-01-01",
-   "updated": "2026-12-31T22:31Z"
+   "updated": "2027-01-01T19:08Z"
   },
   {
    "team": "MIL",
@@ -588,9 +608,9 @@
    "player": "Kyle Kuzma",
    "position": "F",
    "status": "Out",
-   "note": "Kuzma (right external oblique muscle strain) is out for Thursday's game against the Hawks.",
-   "returnDate": "2027-01-01",
-   "updated": "2026-12-30T21:51Z"
+   "note": "Kuzma (right external oblique muscle strain) is out for Friday's game against the 76ers.",
+   "returnDate": "2027-01-03",
+   "updated": "2027-01-01T19:05Z"
   },
   {
    "team": "MIL",
@@ -949,7 +969,7 @@
    "position": "G",
    "status": "Day-To-Day",
    "note": "Youngblood (heel) contributed zero points (0-2 FG, 0-2 3Pt) and two rebounds over eight minutes during Thursday's 118-109 victory over the Jazz.",
-   "returnDate": "2026-12-31",
+   "returnDate": "2027-01-06",
    "updated": "2026-12-30T16:26Z"
   },
   {
@@ -1015,6 +1035,36 @@
   {
    "team": "SA",
    "playerId": "espn:None",
+   "player": "Julian Champagnie",
+   "position": "F",
+   "status": "Out",
+   "note": "Champagnie is out for Friday's game against the Wizards due to rest.",
+   "returnDate": "2027-01-03",
+   "updated": "2027-01-01T17:32Z"
+  },
+  {
+   "team": "SA",
+   "playerId": "espn:None",
+   "player": "Keldon Johnson",
+   "position": "F",
+   "status": "Out",
+   "note": "Johnson (hamstring) is out for Friday's game against the Wizards.",
+   "returnDate": "2027-01-06",
+   "updated": "2027-01-01T17:25Z"
+  },
+  {
+   "team": "SA",
+   "playerId": "espn:None",
+   "player": "Stephon Castle",
+   "position": "G",
+   "status": "Out",
+   "note": "Castle is out for Friday's game against the Wizards due to rest.",
+   "returnDate": "2027-01-03",
+   "updated": "2027-01-01T17:23Z"
+  },
+  {
+   "team": "SA",
+   "playerId": "espn:None",
    "player": "Jayden Quaintance",
    "position": "F",
    "status": "Out",
@@ -1025,21 +1075,11 @@
   {
    "team": "SA",
    "playerId": "espn:None",
-   "player": "Keldon Johnson",
-   "position": "F",
-   "status": "Out",
-   "note": "Johnson (hamstring) won't play Thursday against the Hornets.",
-   "returnDate": "2027-01-06",
-   "updated": "2026-12-30T23:23Z"
-  },
-  {
-   "team": "SA",
-   "playerId": "espn:None",
    "player": "Maliq Brown",
    "position": "F",
    "status": "Day-To-Day",
    "note": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",
-   "returnDate": "2026-12-31",
+   "returnDate": "2027-01-03",
    "updated": "2026-12-22T16:11Z"
   },
   {
