@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "capturedAt": "2027-01-02T00:44:44Z",
+ "capturedAt": "2027-01-02T02:40:27Z",
  "players": [
   {
    "team": "ATL",
@@ -101,16 +101,6 @@
    "note": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",
    "returnDate": "2027-01-27",
    "updated": "2026-11-23T15:22Z"
-  },
-  {
-   "team": "CHA",
-   "playerId": "espn:None",
-   "player": "Grant Williams",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Williams (personal) has been ruled out for Thursday's game against the Spurs.",
-   "returnDate": "2027-01-02",
-   "updated": "2026-12-31T22:18Z"
   },
   {
    "team": "CHA",
@@ -285,6 +275,16 @@
   {
    "team": "DEN",
    "playerId": "espn:None",
+   "player": "Kris Dunn",
+   "position": "G",
+   "status": "Suspension",
+   "note": "Dunn (suspension) won't play in Saturday's game versus the Knicks.",
+   "returnDate": "2027-01-03",
+   "updated": "2027-01-02T02:05Z"
+  },
+  {
+   "team": "DEN",
+   "playerId": "espn:None",
    "player": "Derrick Jones Jr.",
    "position": "F",
    "status": "Out",
@@ -311,6 +311,16 @@
    "note": "Jones (thumb) has been ruled out for Monday's game against the Timberwolves.",
    "returnDate": "2027-01-05",
    "updated": "2026-12-28T20:11Z"
+  },
+  {
+   "team": "DET",
+   "playerId": "espn:None",
+   "player": "Paul Reed",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Reed will not return to Friday's game against the Magic due to a head injury, Coty M. Davis of The Detroit News reports.",
+   "returnDate": "2027-01-03",
+   "updated": "2027-01-02T02:16Z"
   },
   {
    "team": "DET",
@@ -355,22 +365,22 @@
   {
    "team": "GS",
    "playerId": "espn:None",
-   "player": "Brandin Podziemski",
+   "player": "De'Anthony Melton",
    "position": "G",
    "status": "Out",
-   "note": "Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ESPN.",
-   "returnDate": "2027-01-15",
-   "updated": "2026-12-31T21:39Z"
+   "note": "Melton (knee) has been ruled out for Saturday's game against Brooklyn.",
+   "returnDate": "2027-01-06",
+   "updated": "2027-01-02T01:31Z"
   },
   {
    "team": "GS",
    "playerId": "espn:None",
    "player": "Gary Payton II",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Payton (knee) is out for Wednesday's game against the Rockets.",
-   "returnDate": "2027-01-02",
-   "updated": "2026-12-31T05:43Z"
+   "status": "Out",
+   "note": "Payton (knee) has been ruled out for Saturday's game against the Nets.",
+   "returnDate": "2027-01-06",
+   "updated": "2027-01-02T01:27Z"
   },
   {
    "team": "GS",
@@ -378,19 +388,19 @@
    "player": "Stephen Curry",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a \"possibility\" that he could return for Saturday's game versus the Nets, Marc J. Spears of ESPN.com reports.",
+   "note": "Head coach Steve Kerr said Friday that Curry \"should play\" in Saturday's game against the Nets, Luca Evans of the San Francisco Chronicle reports.",
    "returnDate": "2027-01-02",
-   "updated": "2026-12-31T05:43Z"
+   "updated": "2027-01-02T01:23Z"
   },
   {
    "team": "GS",
    "playerId": "espn:None",
-   "player": "De'Anthony Melton",
+   "player": "Brandin Podziemski",
    "position": "G",
    "status": "Out",
-   "note": "Melton (knee) has been ruled out for Wednesday's game against the Rockets.",
-   "returnDate": "2027-01-02",
-   "updated": "2026-12-30T00:37Z"
+   "note": "Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ESPN.",
+   "returnDate": "2027-01-15",
+   "updated": "2026-12-31T21:39Z"
   },
   {
    "team": "GS",
@@ -451,6 +461,16 @@
    "note": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
    "returnDate": "2027-01-04",
    "updated": "2026-10-28T21:41Z"
+  },
+  {
+   "team": "LAC",
+   "playerId": "espn:None",
+   "player": "Jalen Pickett",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Pickett has been ruled out for the remainder of Friday's game against the Raptors due to a left calf contusion, per NBA writer Justin Russo.",
+   "returnDate": "2027-01-03",
+   "updated": "2027-01-02T02:35Z"
   },
   {
    "team": "LAC",
@@ -975,6 +995,16 @@
   {
    "team": "POR",
    "playerId": "espn:None",
+   "player": "Ja Morant",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Morant (illness) is listed as questionable for Saturday's game versus Boston.",
+   "returnDate": "2027-01-02",
+   "updated": "2027-01-02T01:36Z"
+  },
+  {
+   "team": "POR",
+   "playerId": "espn:None",
    "player": "Chris Youngblood",
    "position": "G",
    "status": "Day-To-Day",
@@ -1008,9 +1038,9 @@
    "player": "De'Andre Hunter",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Hunter (right hip soreness) is out for Thursday's game against the Nets.",
+   "note": "Hunter (hip) is listed as questionable for Saturday's game against the Suns.",
    "returnDate": "2027-01-02",
-   "updated": "2027-01-01T05:23Z"
+   "updated": "2027-01-02T00:42Z"
   },
   {
    "team": "SAC",
@@ -1101,6 +1131,16 @@
    "note": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
    "returnDate": "2027-01-06",
    "updated": "2026-12-14T17:28Z"
+  },
+  {
+   "team": "TOR",
+   "playerId": "espn:None",
+   "player": "Collin Murray-Boyles",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Murray-Boyles exited to the locker room due to a right hand injury during Friday's game against the Clippers, per Zulfi Sheikh of Sportsnet.",
+   "returnDate": "2027-01-01",
+   "updated": "2027-01-02T02:28Z"
   },
   {
    "team": "TOR",

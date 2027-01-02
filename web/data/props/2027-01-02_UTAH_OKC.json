@@ -1,7 +1,7 @@
 {
  "gameId": "2027-01-02_UTAH_OKC",
  "modelVersion": "20261228_195916",
- "frozenAt": "2027-01-02T00:44:44Z",
+ "frozenAt": "2027-01-02T02:40:27Z",
  "props": [
   {
    "player": "Ajay Mitchell",
@@ -31,7 +31,7 @@
    "team": "OKC",
    "position": "G",
    "stat": "reb",
-   "projection": 3.1,
+   "projection": 3.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -53,7 +53,7 @@
    "team": "OKC",
    "position": "G",
    "stat": "pra",
-   "projection": 22.3,
+   "projection": 22.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -130,7 +130,7 @@
    "team": "OKC",
    "position": "C",
    "stat": "pts",
-   "projection": 9.1,
+   "projection": 9.0,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -152,7 +152,7 @@
    "team": "OKC",
    "position": "C",
    "stat": "ast",
-   "projection": 3.6,
+   "projection": 3.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -174,7 +174,7 @@
    "team": "OKC",
    "position": "G",
    "stat": "min",
-   "projection": 29.4,
+   "projection": 29.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -218,7 +218,7 @@
    "team": "OKC",
    "position": "G",
    "stat": "pra",
-   "projection": 23.3,
+   "projection": 23.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -229,7 +229,7 @@
    "team": "OKC",
    "position": "G",
    "stat": "min",
-   "projection": 34.4,
+   "projection": 34.5,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -273,7 +273,7 @@
    "team": "OKC",
    "position": "G",
    "stat": "pra",
-   "projection": 41.4,
+   "projection": 41.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -284,7 +284,7 @@
    "team": "UTAH",
    "position": "G",
    "stat": "min",
-   "projection": 29.7,
+   "projection": 29.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -295,7 +295,7 @@
    "team": "UTAH",
    "position": "G",
    "stat": "pts",
-   "projection": 13.6,
+   "projection": 13.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -328,7 +328,7 @@
    "team": "UTAH",
    "position": "G",
    "stat": "pra",
-   "projection": 19.6,
+   "projection": 19.8,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -339,7 +339,7 @@
    "team": "UTAH",
    "position": "G",
    "stat": "min",
-   "projection": 25.4,
+   "projection": 25.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -350,7 +350,7 @@
    "team": "UTAH",
    "position": "G",
    "stat": "pts",
-   "projection": 12.3,
+   "projection": 12.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -361,7 +361,7 @@
    "team": "UTAH",
    "position": "G",
    "stat": "reb",
-   "projection": 3.0,
+   "projection": 3.1,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -372,7 +372,7 @@
    "team": "UTAH",
    "position": "G",
    "stat": "ast",
-   "projection": 3.3,
+   "projection": 3.4,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -382,61 +382,6 @@
    "playerId": "espn:5041955",
    "team": "UTAH",
    "position": "G",
-   "stat": "pra",
-   "projection": 18.6,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Jaren Jackson Jr.",
-   "playerId": "espn:4277961",
-   "team": "UTAH",
-   "position": "F",
-   "stat": "min",
-   "projection": 21.5,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Jaren Jackson Jr.",
-   "playerId": "espn:4277961",
-   "team": "UTAH",
-   "position": "F",
-   "stat": "pts",
-   "projection": 12.9,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Jaren Jackson Jr.",
-   "playerId": "espn:4277961",
-   "team": "UTAH",
-   "position": "F",
-   "stat": "reb",
-   "projection": 4.3,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Jaren Jackson Jr.",
-   "playerId": "espn:4277961",
-   "team": "UTAH",
-   "position": "F",
-   "stat": "ast",
-   "projection": 1.5,
-   "basis": "model",
-   "actual": null,
-   "grade": null
-  },
-  {
-   "player": "Jaren Jackson Jr.",
-   "playerId": "espn:4277961",
-   "team": "UTAH",
-   "position": "F",
    "stat": "pra",
    "projection": 18.8,
    "basis": "model",
@@ -444,12 +389,67 @@
    "grade": null
   },
   {
+   "player": "Jaren Jackson Jr.",
+   "playerId": "espn:4277961",
+   "team": "UTAH",
+   "position": "F",
+   "stat": "min",
+   "projection": 21.7,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Jaren Jackson Jr.",
+   "playerId": "espn:4277961",
+   "team": "UTAH",
+   "position": "F",
+   "stat": "pts",
+   "projection": 13.0,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Jaren Jackson Jr.",
+   "playerId": "espn:4277961",
+   "team": "UTAH",
+   "position": "F",
+   "stat": "reb",
+   "projection": 4.4,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Jaren Jackson Jr.",
+   "playerId": "espn:4277961",
+   "team": "UTAH",
+   "position": "F",
+   "stat": "ast",
+   "projection": 1.6,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
+   "player": "Jaren Jackson Jr.",
+   "playerId": "espn:4277961",
+   "team": "UTAH",
+   "position": "F",
+   "stat": "pra",
+   "projection": 18.9,
+   "basis": "model",
+   "actual": null,
+   "grade": null
+  },
+  {
    "player": "Keyonte George",
    "playerId": "espn:4433627",
    "team": "UTAH",
    "position": "G",
    "stat": "min",
-   "projection": 32.6,
+   "projection": 32.7,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -460,7 +460,7 @@
    "team": "UTAH",
    "position": "G",
    "stat": "pts",
-   "projection": 18.2,
+   "projection": 18.3,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -493,7 +493,7 @@
    "team": "UTAH",
    "position": "G",
    "stat": "pra",
-   "projection": 28.7,
+   "projection": 28.9,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -504,7 +504,7 @@
    "team": "UTAH",
    "position": "F",
    "stat": "min",
-   "projection": 31.1,
+   "projection": 31.2,
    "basis": "model",
    "actual": null,
    "grade": null
@@ -548,7 +548,7 @@
    "team": "UTAH",
    "position": "F",
    "stat": "pra",
-   "projection": 24.9,
+   "projection": 25.0,
    "basis": "model",
    "actual": null,
    "grade": null
