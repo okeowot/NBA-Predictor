@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2027-01-02T02:40:59Z",
+ "updatedAt": "2027-01-02T03:24:30Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -6600,8 +6600,11 @@
    "away": "ORL",
    "home": "DET",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 104,
+    "home": 119
+   }
   },
   {
    "id": "2027-01-01_LAC_TOR",
@@ -6610,8 +6613,11 @@
    "away": "LAC",
    "home": "TOR",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 95,
+    "home": 130
+   }
   },
   {
    "id": "2027-01-01_PHI_MIL",
