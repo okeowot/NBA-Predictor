@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updatedAt": "2027-01-01T22:14:15Z",
+ "updatedAt": "2027-01-02T00:45:14Z",
  "games": [
   {
    "id": "2026-10-20_BOS_DET",
@@ -6587,8 +6587,11 @@
    "away": "SA",
    "home": "WSH",
    "seasonType": "regular",
-   "status": "scheduled",
-   "score": null
+   "status": "final",
+   "score": {
+    "away": 120,
+    "home": 101
+   }
   },
   {
    "id": "2027-01-01_ORL_DET",

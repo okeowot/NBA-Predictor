@@ -1,16 +1,16 @@
 {
  "date": "2027-01-01",
- "capturedAt": "2027-01-01T22:13:43Z",
+ "capturedAt": "2027-01-02T00:44:44Z",
  "players": [
   {
    "team": "ATL",
    "playerId": "espn:None",
    "player": "Jock Landale",
    "position": "C",
-   "status": "Day-To-Day",
-   "note": "Landale (knee) has been ruled out for Thursday's game against the Bucks.",
-   "returnDate": "2027-01-02",
-   "updated": "2026-12-31T22:31Z"
+   "status": "Out",
+   "note": "Landale (knee) is listed as out ahead of Saturday's game against Dallas.",
+   "returnDate": "2027-01-04",
+   "updated": "2027-01-01T22:17Z"
   },
   {
    "team": "ATL",
@@ -205,42 +205,42 @@
   {
    "team": "DAL",
    "playerId": "espn:None",
-   "player": "Tobi Lawal",
-   "position": "F",
-   "status": "Out",
-   "note": "Lawal (ankle) has been ruled out for Friday's game against the Rockets.",
-   "returnDate": "2027-01-02",
-   "updated": "2026-12-31T22:56Z"
-  },
-  {
-   "team": "DAL",
-   "playerId": "espn:None",
-   "player": "Cooper Flagg",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Flagg (arm) is listed as doubtful for Friday's game against the Rockets.",
-   "returnDate": "2027-01-01",
-   "updated": "2026-12-31T22:54Z"
-  },
-  {
-   "team": "DAL",
-   "playerId": "espn:None",
    "player": "Caleb Martin",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Martin (left ankle contusion) is doubtful for Friday's game against the Rockets.",
-   "returnDate": "2027-01-01",
-   "updated": "2026-12-31T22:50Z"
+   "status": "Out",
+   "note": "Martin (ankle) has been ruled out for Friday's game against Houston.",
+   "returnDate": "2027-01-02",
+   "updated": "2027-01-02T00:05Z"
   },
   {
    "team": "DAL",
    "playerId": "espn:None",
    "player": "Daniel Gafford",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Gafford (left knee sprain) is doubtful for Friday's game against the Rockets.",
-   "returnDate": "2027-01-01",
-   "updated": "2026-12-31T22:48Z"
+   "status": "Out",
+   "note": "Gafford (knee) is listed as out for Friday's game against the Rockets.",
+   "returnDate": "2027-01-02",
+   "updated": "2027-01-02T00:03Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
+   "player": "Cooper Flagg",
+   "position": "F",
+   "status": "Out",
+   "note": "Flagg (arm) won't play in Friday's game against Houston.",
+   "returnDate": "2027-01-02",
+   "updated": "2027-01-01T23:59Z"
+  },
+  {
+   "team": "DAL",
+   "playerId": "espn:None",
+   "player": "Tobi Lawal",
+   "position": "F",
+   "status": "Out",
+   "note": "Lawal (ankle) has been ruled out for Friday's game against the Rockets.",
+   "returnDate": "2027-01-02",
+   "updated": "2026-12-31T22:56Z"
   },
   {
    "team": "DAL",
@@ -287,10 +287,10 @@
    "playerId": "espn:None",
    "player": "Derrick Jones Jr.",
    "position": "F",
-   "status": "Day-To-Day",
-   "note": "Jones (right adductor strain) is out for Thursday's game against Minnesota, per Brendan Vogt of TheDNVR.com.",
-   "returnDate": "2027-01-02",
-   "updated": "2027-01-01T05:22Z"
+   "status": "Out",
+   "note": "Jones (adductor) is listed as out for Saturday's game versus the Knicks.",
+   "returnDate": "2027-01-03",
+   "updated": "2027-01-01T22:57Z"
   },
   {
    "team": "DEN",
@@ -298,19 +298,9 @@
    "player": "Rui Hachimura",
    "position": "F",
    "status": "Out",
-   "note": "Hachimura (illness) is out for Thursday's game against Minnesota, per Harrison Wind of TheDNVR.com.",
-   "returnDate": "2027-01-02",
-   "updated": "2026-12-30T20:30Z"
-  },
-  {
-   "team": "DEN",
-   "playerId": "espn:None",
-   "player": "Trevon Brazile",
-   "position": "F",
-   "status": "Out",
-   "note": "Brazile (thumb) has been ruled out for Monday's game against Minnesota.",
-   "returnDate": "2027-01-05",
-   "updated": "2026-12-28T20:16Z"
+   "note": "Hachimura (illness) is listed as out for Saturday's game versus New York.",
+   "returnDate": "2027-01-03",
+   "updated": "2027-01-01T22:52Z"
   },
   {
    "team": "DEN",
@@ -417,20 +407,10 @@
    "playerId": "espn:None",
    "player": "Marcus Smart",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Smart is questionable for Friday's game against the Mavericks due to an illness.",
-   "returnDate": "2027-01-01",
-   "updated": "2027-01-01T17:40Z"
-  },
-  {
-   "team": "HOU",
-   "playerId": "espn:None",
-   "player": "Tari Eason",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Eason (thigh) is listed as questionable for Friday's game against the Rockets.",
-   "returnDate": "2027-01-01",
-   "updated": "2026-12-31T22:58Z"
+   "status": "Out",
+   "note": "Smart (illness) has been ruled out for Friday's game against the Mavericks, per Michael C. Wright of ESPN.com.",
+   "returnDate": "2027-01-03",
+   "updated": "2027-01-02T00:10Z"
   },
   {
    "team": "HOU",
@@ -517,10 +497,10 @@
    "playerId": "espn:None",
    "player": "Walker Kessler",
    "position": "C",
-   "status": "Out",
-   "note": "Kessler (illness) is listed as out for Thursday's game versus New Orleans, Khobi Price of The California Post reports.",
+   "status": "Day-To-Day",
+   "note": "Kessler (illness) is listed as questionable for Saturday's game in Chicago.",
    "returnDate": "2027-01-02",
-   "updated": "2026-12-31T23:10Z"
+   "updated": "2027-01-01T23:05Z"
   },
   {
    "team": "LAL",
@@ -605,6 +585,16 @@
   {
    "team": "MIA",
    "playerId": "espn:None",
+   "player": "Pelle Larsson",
+   "position": "G",
+   "status": "Day-To-Day",
+   "note": "Larsson (ankle) is listed as probable for Saturday's game against the Pelicans.",
+   "returnDate": "2027-01-02",
+   "updated": "2027-01-01T23:07Z"
+  },
+  {
+   "team": "MIA",
+   "playerId": "espn:None",
    "player": "Tim Hardaway Jr.",
    "position": "G",
    "status": "Day-To-Day",
@@ -617,10 +607,10 @@
    "playerId": "espn:None",
    "player": "Ryan Rollins",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Rollins (lumbar spine spasm) is questionable for Friday's game against the 76ers.",
-   "returnDate": "2027-01-01",
-   "updated": "2027-01-01T19:08Z"
+   "status": "Out",
+   "note": "Rollins (lumbar spine spasm) is out for Friday's game against Philadelphia.",
+   "returnDate": "2027-01-03",
+   "updated": "2027-01-01T23:06Z"
   },
   {
    "team": "MIL",
@@ -655,12 +645,12 @@
   {
    "team": "MIN",
    "playerId": "espn:None",
-   "player": "Jaylen Clark",
+   "player": "Terrence Shannon Jr.",
    "position": "G",
    "status": "Out",
-   "note": "Clark (hamstring) is out for Thursday's game against Denver.",
-   "returnDate": "2027-01-05",
-   "updated": "2026-12-30T22:20Z"
+   "note": "Shannon (wrist) is listed as questionable for Saturday's game versus the Pacers.",
+   "returnDate": "2027-01-02",
+   "updated": "2027-01-01T22:12Z"
   },
   {
    "team": "MIN",
@@ -668,9 +658,19 @@
    "player": "Bones Hyland",
    "position": "G",
    "status": "Out",
-   "note": "Hyland (ankle) has been ruled out for Thursday's game against the Nuggets.",
+   "note": "Hyland (ankle) is out for Saturday's game against the Pacers.",
    "returnDate": "2027-01-05",
-   "updated": "2026-12-30T22:19Z"
+   "updated": "2027-01-01T22:08Z"
+  },
+  {
+   "team": "MIN",
+   "playerId": "espn:None",
+   "player": "Jaylen Clark",
+   "position": "G",
+   "status": "Out",
+   "note": "Clark (hamstring) is out for Thursday's game against Denver.",
+   "returnDate": "2027-01-05",
+   "updated": "2026-12-30T22:20Z"
   },
   {
    "team": "MIN",
@@ -695,16 +695,6 @@
   {
    "team": "MIN",
    "playerId": "espn:None",
-   "player": "Terrence Shannon Jr.",
-   "position": "G",
-   "status": "Out",
-   "note": "Shannon (wrist) remains out for Monday's game against Minnesota, per Vinny Benedetto of The Denver Gazette.",
-   "returnDate": "2027-01-05",
-   "updated": "2026-12-28T20:11Z"
-  },
-  {
-   "team": "MIN",
-   "playerId": "espn:None",
    "player": "Anthony Edwards",
    "position": "G",
    "status": "Out",
@@ -715,12 +705,32 @@
   {
    "team": "NO",
    "playerId": "espn:None",
+   "player": "Herbert Jones",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Jones (ankle) is listed as questionable for Saturday's game against the Heat.",
+   "returnDate": "2027-01-02",
+   "updated": "2027-01-01T23:02Z"
+  },
+  {
+   "team": "NO",
+   "playerId": "espn:None",
+   "player": "Saddiq Bey",
+   "position": "F",
+   "status": "Day-To-Day",
+   "note": "Bey (illness) is listed as probable for Saturday's game versus Miami.",
+   "returnDate": "2027-01-02",
+   "updated": "2027-01-01T22:59Z"
+  },
+  {
+   "team": "NO",
+   "playerId": "espn:None",
    "player": "Zion Williamson",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Williamson (lower back pain) is out for Thursday's game against the Lakers.",
+   "note": "Williamson (back) is listed as probable for Saturday's game against the Heat.",
    "returnDate": "2027-01-02",
-   "updated": "2027-01-01T05:24Z"
+   "updated": "2027-01-01T22:55Z"
   },
   {
    "team": "NO",
@@ -728,29 +738,9 @@
    "player": "Michael Porter Jr.",
    "position": "F",
    "status": "Day-To-Day",
-   "note": "Porter (illness) has been ruled out for Thursday's game against the Lakers.",
+   "note": "Porter (illness) is listed as questionable for Saturday's game against Miami.",
    "returnDate": "2027-01-02",
-   "updated": "2027-01-01T05:24Z"
-  },
-  {
-   "team": "NO",
-   "playerId": "espn:None",
-   "player": "Herbert Jones",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Jones (ankle) has been ruled out for Thursday's game against the Lakers.",
-   "returnDate": "2027-01-02",
-   "updated": "2027-01-01T05:24Z"
-  },
-  {
-   "team": "NY",
-   "playerId": "espn:None",
-   "player": "OG Anunoby",
-   "position": "F",
-   "status": "Day-To-Day",
-   "note": "Anunoby (left toe sprain) is out for Thursday's game against the Suns.",
-   "returnDate": "2027-01-02",
-   "updated": "2027-01-01T05:25Z"
+   "updated": "2027-01-01T22:50Z"
   },
   {
    "team": "NY",
@@ -758,19 +748,29 @@
    "player": "Landry Shamet",
    "position": "G",
    "status": "Day-To-Day",
-   "note": "Shamet (calf) has been ruled out for Thursday's game at Phoenix.",
+   "note": "Shamet (shoulder) is listed as doubtful for Saturday's game against the Nuggets.",
    "returnDate": "2027-01-02",
-   "updated": "2027-01-01T05:24Z"
+   "updated": "2027-01-01T23:57Z"
   },
   {
    "team": "NY",
    "playerId": "espn:None",
    "player": "Jordan Clarkson",
    "position": "G",
+   "status": "Out",
+   "note": "Clarkson (foot) is out for Saturday's game versus the Nuggets.",
+   "returnDate": "2027-01-04",
+   "updated": "2027-01-01T23:52Z"
+  },
+  {
+   "team": "NY",
+   "playerId": "espn:None",
+   "player": "OG Anunoby",
+   "position": "F",
    "status": "Day-To-Day",
-   "note": "Clarkson (foot) won't return to Thursday's game against Phoenix. He finished with three points (1-4 FG, 1-2 FT), one rebound and one assist over 12 minutes.",
+   "note": "Anunoby (toe) is listed as questionable for Saturday's game versus Denver.",
    "returnDate": "2027-01-02",
-   "updated": "2027-01-01T05:24Z"
+   "updated": "2027-01-01T23:50Z"
   },
   {
    "team": "NY",
@@ -917,20 +917,20 @@
    "playerId": "espn:None",
    "player": "Kentavious Caldwell-Pope",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Caldwell-Pope (toe) is listed as questionable for Friday's game against the Bucks.",
-   "returnDate": "2027-01-01",
-   "updated": "2026-12-31T23:10Z"
+   "status": "Out",
+   "note": "Caldwell-Pope (toe) is out for Friday's game versus the Bucks, Adam Aaronson of PhillyVoice.com reports.",
+   "returnDate": "2027-01-04",
+   "updated": "2027-01-01T23:37Z"
   },
   {
    "team": "PHI",
    "playerId": "espn:None",
    "player": "VJ Edgecombe",
    "position": "G",
-   "status": "Day-To-Day",
-   "note": "Edgecombe (lumbar spine contusion) is questionable for Friday's game in Milwaukee, Austin Krell of Vertical 76 reports.",
-   "returnDate": "2027-01-01",
-   "updated": "2026-12-31T23:08Z"
+   "status": "Out",
+   "note": "Edgecombe (back) is listed as out for Friday's game in Milwaukee.",
+   "returnDate": "2027-01-04",
+   "updated": "2027-01-01T23:36Z"
   },
   {
    "team": "PHI",
@@ -941,16 +941,6 @@
    "note": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
    "returnDate": "2027-10-01",
    "updated": "2026-10-06T19:17Z"
-  },
-  {
-   "team": "PHX",
-   "playerId": "espn:None",
-   "player": "Dejounte Murray",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Murray (illness) is listed as out for Thursday's game versus New York, Duane Rankin of The Arizona Republic reports.",
-   "returnDate": "2027-01-02",
-   "updated": "2027-01-01T05:25Z"
   },
   {
    "team": "PHX",
@@ -1117,20 +1107,10 @@
    "playerId": "espn:None",
    "player": "Jakob Poeltl",
    "position": "C",
-   "status": "Day-To-Day",
-   "note": "Poeltl (rib) is listed as questionable for Friday's game against the Clippers.",
-   "returnDate": "2027-01-01",
-   "updated": "2026-12-31T21:19Z"
-  },
-  {
-   "team": "TOR",
-   "playerId": "espn:None",
-   "player": "Immanuel Quickley",
-   "position": "G",
-   "status": "Day-To-Day",
-   "note": "Quickley (finger) is questionable for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.",
-   "returnDate": "2027-01-01",
-   "updated": "2026-12-31T17:52Z"
+   "status": "Out",
+   "note": "Poeltl (rib) is out for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.",
+   "returnDate": "2027-01-03",
+   "updated": "2027-01-01T22:54Z"
   },
   {
    "team": "TOR",
